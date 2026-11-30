@@ -4623,6 +4623,17 @@ registerFach({
   themen,
   ikonen,
   fragen,
+  // Klausur-Fokus (Stufe je Lernmodul: material/COA1/klausur_fokus.md)
+  klausur: {
+    datum: "2026-12-04", text: "Fr 04.12. mittags",
+    plan: [
+      { tag: "2026-11-30", name: "Mo 30.11.", text: "Neuen Stoff von heute lesen · Spickzettel Tag 1 und Tag 2 · Klausur-Quiz" },
+      { tag: "2026-12-01", name: "Di 01.12.", text: "Neuen Stoff von heute lesen · Spickzettel Tag 3 und Tag 4 · Klausur-Quiz" },
+      { tag: "2026-12-02", name: "Mi 02.12.", text: "Neuen Stoff von heute lesen · Spickzettel Tag 5 · Fehler üben" },
+      { tag: "2026-12-03", name: "Do 03.12.", text: "Neuen Stoff von heute lesen · alle Spickzettel einmal durchblättern · Klausur-Quiz" },
+      { tag: "2026-12-04", name: "Fr 04.12. vormittags", text: "Nichts Neues mehr lesen · nur Fehler üben und Klausur-Quiz · ruhig bleiben 🍀" }
+    ]
+  },
   gruppen: [
     ["Buchkapitel (PC-Technik – Grundlagen)", buch],
     ["Nur im Unterricht (nicht im Buch)", [90, 91, 92]]

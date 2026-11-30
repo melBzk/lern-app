@@ -44,6 +44,7 @@ function registerModule(fid, list) {
     m.fach = fid;
     // jede Karte beginnt mit „## Typ: Titel“ (Trennlinien --- sind optional)
     m.karten = m.md.replace(/^-{3,}[ \t]*$/gm, "").split(/\n(?=##\s)/).map(s => s.trim()).filter(Boolean);
+    if (m.klausur === "neben") m.extra = true; // Nebenthema: freiwillig, nicht in automatischen Runden
     MODULE.push(m);
   });
   MODULE.sort((a, b) => a.fach.localeCompare(b.fach) || a.nr.split("-")[0].localeCompare(b.nr.split("-")[0]) || a.reihenfolge - b.reihenfolge);
@@ -134,11 +135,14 @@ function load() {
 let state = load();
 const gelesen = m => !!(state.read[modulKey(m)] || {}).fertig;
 // Neue Fragen eines Lernmoduls erst, wenn das Modul gelesen ist (erst verstehen, dann abfragen)
-const neuErlaubt = Q => !Q.m || !modulById(Q.fach, Q.m) || gelesen(modulById(Q.fach, Q.m));
+const neuErlaubt = Q => !Q.m || !modulById(Q.fach, Q.m) || gelesen(modulById(Q.fach, Q.m)) || spickGelesen(modulById(Q.fach, Q.m));
+const spickGelesen = m => !!(state.read[modulKey(m)] || {}).spick;
 // Nächstes ungelesenes Lernmodul (Fächer in Kursreihenfolge, innerhalb in Lernreihenfolge) – nur Kern, Extra ist freiwillig
 function naechstesModul(fid) {
   const reihe = FAECHER.map(f => f.id).filter(id => !fid || id === fid);
-  return reihe.flatMap(id => MODULE.filter(m => m.fach === id && !m.extra)).find(m => !gelesen(m)) || null;
+  const liste = reihe.flatMap(id => MODULE.filter(m => m.fach === id && !m.extra));
+  // vor einer Klausur zuerst die Klausur-Themen
+  return liste.find(m => m.klausur === "kern" && klausurAktiv(fachById(m.fach)) && !gelesen(m)) || liste.find(m => !gelesen(m)) || null;
 }
 function save() { localStorage.setItem(STORE_KEY, JSON.stringify(state)); }
 
@@ -245,7 +249,9 @@ function homeView() {
     if (stats(themaFragen(f, d)).weak) weakTopics.push([f, d]);
   }));
 
+  const kf = FAECHER.find(klausurAktiv);
   app.innerHTML = `
+    ${kf ? `<div class="card klausur-karte"><button class="btn primary" id="klausur">🎯 Klausur ${esc(kf.name)}: ${esc(kf.klausur.text)} <small>${tageText(kf)} · nur die ${kernModule(kf).length} Klausur-Themen lernen</small></button></div>` : ""}
     <div class="card">
       <div class="stats">
         <div class="stat hl"><div class="num">${streak()}🔥</div><div class="lbl">Tage in Folge</div></div>
@@ -293,6 +299,7 @@ function homeView() {
     </details>`;
 
   on("wissen", () => go(wissenView));
+  on("klausur", () => go(klausurView, kf));
   on("wdh", () => {
     const list = heuteRunde(20);
     if (list.length) startQuiz("Wiederholen", list);
@@ -406,7 +413,7 @@ function heuteRunde(n) {
   const neuHeute = Object.values(state.cards).filter(c => c.first === today()).length;
   const platz = Math.max(0, Math.min(n - liste.length, 2 * ROUND_SIZE - neuHeute));
   // neue Fragen: zuerst aus gelesenen Lernmodulen, dann abwechselnd aus den Fächern (Thema für Thema)
-  const ausModulen = MODULE.filter(gelesen).flatMap(m => modulFragen(m).filter(Q => isNew(Q) && aktiv(Q)));
+  const ausModulen = MODULE.filter(gelesen).sort((a, b) => (b.klausur === "kern") - (a.klausur === "kern")).flatMap(m => modulFragen(m).filter(Q => isNew(Q) && aktiv(Q)));
   const queues = FAECHER.map(f => fachFragen(f).filter(Q => isNew(Q) && neuErlaubt(Q) && !ausModulen.includes(Q)));
   const neu = ausModulen.slice(0, platz);
   for (let k = 0; neu.length < platz && queues.some(q => q.length); k++) {
@@ -460,6 +467,7 @@ function fachView(f) {
         <div class="stat hl"><div class="num">${fs.mastered}</div><div class="lbl">sicher</div></div>
         <div class="stat"><div class="num">${fs.quote === null ? "–" : pct(fs.quote * 100, 100) + "%"}</div><div class="lbl">Trefferquote</div></div>
       </div>
+      ${klausurAktiv(f) ? `<button class="btn primary" id="klausur">🎯 Klausur ${esc(f.klausur.text)} <small>${tageText(f)} · nur die ${kernModule(f).length} Klausur-Themen</small></button>` : ""}
       ${nm ? modulKnopf(nm, "next-modul").replace("🃏 Lernkarten lesen", ikonKlein(modulIkon(nm)) + " Weiterlesen: " + esc(nm.titel)) : ""}
       ${fachModule(f).length ? `<div class="kacheln">
         <button class="kachel" id="lesen"><span class="ki">📖</span><b>Lesen</b><small>Lernkarten mit Bildern · Thema frei wählen</small></button>
@@ -493,6 +501,7 @@ function fachView(f) {
     el.open ? openGroups.add(el.dataset.g) : openGroups.delete(el.dataset.g);
   });
   on("next-modul", () => go(kartenView, nm));
+  on("klausur", () => go(klausurView, f));
   on("lesen", () => go(lesenView, f));
   on("ueben", () => go(uebenView, f));
   on("mix", () => mixQuiz(f));
@@ -528,13 +537,13 @@ function modulZeile(m) {
   const r = state.read[modulKey(m)] || {};
   const status = r.fertig ? "✓ gelesen" : r.karte ? `▶ weiter bei Karte ${r.karte + 1}` : m.extra ? "freiwillig" : '<span class="hl">● neu</span>';
   return `<div class="row lese${m.extra ? " extra-modul" : ""}" data-nr="${esc(m.nr)}">${ikonHtml(modulIkon(m))}
-    <div class="name"><b>${m.extra ? "" : m.reihenfolge + ". "}${esc(m.titel)}</b>${m.extra ? ' <span class="pill extra">💡 Extra</span>' : ""}
+    <div class="name"><b>${m.extra ? "" : m.reihenfolge + ". "}${esc(m.titel)}</b>${m.klausur === "neben" ? ' <span class="pill extra">💡 Nebenthema</span>' : m.extra ? ' <span class="pill extra">💡 Extra</span>' : m.klausur === "kern" ? ' <span class="pill kern">🎯 Klausur</span>' : ""}
       <div class="meta">${status} · ${m.karten.length} Karten · ca. ${minuten(m)} Min.</div></div>
     <div class="chev">›</div></div>`;
 }
 // Extra-Themen eines Tages als eigener, klar abgesetzter Abschnitt
-const extraBlock = ms => ms.length ? `<div class="extra-kopf">💡 Extra-Wissen – freiwillig
-  <div class="meta">Nicht aus Buch oder Unterricht. Gut zum Verstehen, aber kein Kernstoff für die Klausur.</div></div>${ms.map(modulZeile).join("")}` : "";
+const extraBlock = ms => ms.length ? `<div class="extra-kopf">💡 Extra und Nebenthemen – freiwillig
+  <div class="meta">Gut zum Verstehen, aber kein Kernstoff für die Klausur.</div></div>${ms.map(modulZeile).join("")}` : "";
 function lesenView(f) {
   setTitle(f.name + " · Lesen", "Lernkarten");
   const gruppen = modulGruppen(f);
@@ -676,6 +685,123 @@ function themaView(f, d) {
   on("wrong", () => startQuiz(kurz.trim() + " · Fehler", shuffle(wrong)));
 }
 
+// ---------- Klausur-Fokus: nur die Klausur-Themen (Stufe „kern“), Spickzettel = Karte „Merke: Das Wichtigste“ ----------
+function klausurTage(f) {
+  const [y, mo, d] = f.klausur.datum.split("-").map(Number), [y2, mo2, d2] = today().split("-").map(Number);
+  return Math.round((Date.UTC(y, mo - 1, d) - Date.UTC(y2, mo2 - 1, d2)) / 864e5);
+}
+const klausurAktiv = f => !!(f && f.klausur && klausurTage(f) >= 0);
+const tageText = f => { const t = klausurTage(f); return t === 0 ? "heute!" : t === 1 ? "morgen" : `noch ${t} Tage`; };
+// Module eines Fachs in Unterrichtsreihenfolge (Tag für Tag, im Tag nach Lernreihenfolge)
+function moduleNachTag(f) {
+  const gesehen = new Set(), tage = [];
+  (f.bloecke || []).forEach(b => {
+    const ms = b.themen.map(d => modulZuThema(f, d)).filter(m => m && !gesehen.has(m));
+    ms.forEach(m => gesehen.add(m));
+    if (ms.length) tage.push({ name: b.name.split("·")[0].trim(), datum: b.datum, ikon: tagIkon(b), module: ms });
+  });
+  const rest = fachModule(f).filter(m => !gesehen.has(m));
+  if (rest.length) tage.push({ name: "Weitere Themen", module: rest });
+  return tage;
+}
+const kernModule = f => moduleNachTag(f).flatMap(t => t.module).filter(m => m.klausur === "kern");
+const spickKarte = m => m.karten.find(k => /^##\s*Merke\b/.test(k)) || m.karten[0];
+const kernFragen = f => { const nrs = new Set(kernModule(f).map(m => m.nr)); return fachFragen(f).filter(Q => nrs.has(Q.m)); };
+
+function klausurQuiz(f, nurFehler) {
+  const list = kernFragen(f);
+  if (nurFehler) return startQuiz("Klausur · Fehler", shuffle(list.filter(isWrongLast)).slice(0, 20));
+  const rang = Q => isWrongLast(Q) ? 0 : isDue(Q) ? 1 : isNew(Q) ? (neuErlaubt(Q) ? 2 : 9) : 3;
+  const pick = [0, 1, 2, 3].flatMap(r => shuffle(list.filter(Q => rang(Q) === r))).slice(0, 20);
+  if (pick.length) startQuiz("Klausur-Quiz", shuffle(pick));
+  else alert("Lies zuerst ein paar Spickzettel – danach gibt es hier Fragen dazu.");
+}
+
+function klausurView(f) {
+  setTitle(f.name + " · Klausur " + f.klausur.text, "🎯 Klausur-Fokus");
+  const tage = moduleNachTag(f), km = kernModule(f), kq = kernFragen(f), ks = stats(kq);
+  const wrong = kq.filter(isWrongLast);
+  const fertigM = m => spickGelesen(m) || gelesen(m);
+  const naechster = km.find(m => !fertigM(m));
+  const gut = fachModule(f).filter(m => m.klausur !== "kern" && !m.extra), neben = fachModule(f).filter(m => m.extra);
+  const zeile = m => {
+    const fr = modulFragen(m).filter(aktiv);
+    return `<div class="row spick" data-nr="${esc(m.nr)}">${ikonHtml(modulIkon(m))}
+      <div class="name"><b>${esc(m.titel)}</b>
+        <div class="meta">${fertigM(m) ? "✓ Spickzettel gelesen" : '<span class="hl">● Spickzettel lesen</span>'} · ${stats(fr).mastered}/${fr.length} Fragen sicher</div></div>
+      <div class="chev">›</div></div>`;
+  };
+  app.innerHTML = `
+    <div class="card">
+      <div class="stats">
+        <div class="stat hl"><div class="num">${klausurTage(f)}</div><div class="lbl">${klausurTage(f) === 1 ? "Tag" : "Tage"} bis zur Klausur</div></div>
+        <div class="stat"><div class="num">${km.filter(fertigM).length}/${km.length}</div><div class="lbl">Spickzettel gelesen</div></div>
+        <div class="stat"><div class="num">${pct(ks.mastered, ks.total)}%</div><div class="lbl">Klausur-Fragen sicher</div></div>
+      </div>
+      <p class="muted">Hier steht <b>nur, was für die Klausur zählt</b>: ${km.length} Themen aus dem Roten Faden. Je Thema ein Spickzettel (das Wichtigste auf einer Karte), dazu das Quiz.</p>
+      ${naechster ? `<button class="btn primary" id="spick">⭐ Spickzettel lernen <small>weiter mit: ${esc(naechster.titel)}</small></button>` : `<button class="btn ghost" id="spick">⭐ Alle Spickzettel nochmal durchblättern <small>${km.length} Karten, je 1–2 Min.</small></button>`}
+      <button class="btn ${naechster ? "dark" : "primary"}" id="kquiz">🎯 Klausur-Quiz: 20 Fragen <small>nur Klausur-Themen · Fehler und Fällige zuerst</small></button>
+      ${wrong.length ? `<button class="btn dark" id="kwrong">Nur meine Fehler <small>${wrong.length} Klausur-Fragen, die zuletzt falsch waren</small></button>` : ""}
+    </div>
+    <div class="card">
+      <h2>🗓 Dein Plan bis zur Klausur</h2>
+      ${f.klausur.plan.map(p => `<div class="plan${p.tag === today() ? " heute" : p.tag < today() ? " vorbei" : ""}"><b>${p.tag === today() ? "Heute · " : ""}${esc(p.name)}</b><div>${esc(p.text)}</div></div>`).join("")}
+    </div>
+    <div class="card">
+      <h2>🎯 Klausur-Themen</h2>
+      <p class="muted">Antippen: Spickzettel lesen. Von dort geht es zum Quiz oder zum ganzen Thema.</p>
+      ${tage.map(t => ({ ...t, module: t.module.filter(m => m.klausur === "kern") })).filter(t => t.module.length).map(t =>
+        `<div class="tag-kopf">${ikonKlein(t.ikon || "📖")} <b>${esc(t.name)}</b>${t.datum ? ` <span class="meta">${esc(t.datum)}</span>` : ""}</div>${t.module.map(zeile).join("")}`).join("")}
+    </div>
+    <details class="card group" data-g="${f.id}-kgut" ${openGroups.has(f.id + "-kgut") ? "open" : ""}>
+      <summary><div class="name"><b>○ Gut zu wissen – nur wenn Zeit bleibt</b><div class="meta">${gut.length} Themen · nicht im Mittelpunkt der Klausur</div></div><div class="chev">›</div></summary>
+      ${gut.map(modulZeile).join("")}
+    </details>
+    <details class="card group" data-g="${f.id}-kneben" ${openGroups.has(f.id + "-kneben") ? "open" : ""}>
+      <summary><div class="name"><b>💡 Nebenthemen – für die Klausur weglassen</b><div class="meta">${neben.length} Themen · freiwillig</div></div><div class="chev">›</div></summary>
+      ${neben.map(modulZeile).join("")}
+    </details>`;
+  app.querySelectorAll("details.group").forEach(el => el.ontoggle = () => { el.open ? openGroups.add(el.dataset.g) : openGroups.delete(el.dataset.g); });
+  on("spick", () => go(spickView, f, naechster || km[0]));
+  on("kquiz", () => klausurQuiz(f));
+  on("kwrong", () => klausurQuiz(f, true));
+  app.querySelectorAll(".row.spick").forEach(el => el.onclick = () => go(spickView, f, modulById(f.id, el.dataset.nr)));
+  app.querySelectorAll(".row.lese").forEach(el => el.onclick = () => go(kartenView, modulById(f.id, el.dataset.nr)));
+}
+
+// Ein Spickzettel: die Merke-Karte eines Klausur-Themas, dann weiter zum nächsten
+function spickView(f, m) {
+  const km = kernModule(f), i = km.indexOf(m), nach = km[i + 1];
+  const r = state.read[modulKey(m)] = state.read[modulKey(m)] || { karte: 0 };
+  if (!r.spick) { r.spick = today(); save(); }
+  const fr = modulFragen(m).filter(aktiv);
+  setTitle(`Spickzettel ${i + 1}/${km.length}`, m.titel);
+  document.body.classList.toggle("quellen", !!state.prefs.quellen);
+  app.innerHTML = `
+    <div class="progress"><div class="bar"><div class="fill" style="width:${pct(i + 1, km.length)}%"></div></div>${i + 1}/${km.length}</div>
+    <div class="card lernkarte md" id="karte">${karteHtml(spickKarte(m))}</div>
+    <div class="card">
+      ${fr.length ? `<button class="btn dark" id="squiz">🧠 Quiz zu diesem Thema <small>${fr.length} Fragen</small></button>` : ""}
+      <button class="btn ghost" id="sganz">📖 Ganzes Thema lesen <small>${m.karten.length} Karten · wenn du es genauer verstehen willst</small></button>
+    </div>
+    <div class="kartennav fixbar">
+      <button class="btn ghost" id="sliste">Übersicht</button>
+      ${nach ? `<button class="btn primary" id="snext">Nächster ›</button>` : `<button class="btn primary" id="sende">Fertig ✓</button>`}
+    </div>`;
+  markiereExtra(document.getElementById("karte"));
+  window.scrollTo(0, 0);
+  const weiter = () => { history.pop(); go(spickView, f, nach); };
+  on("snext", weiter);
+  on("sende", () => { history.pop(); render(); });
+  on("sliste", () => { history.pop(); render(); });
+  on("squiz", () => startQuiz(m.titel, fr.slice().sort((a, b) => (a.lv || 1) - (b.lv || 1))));
+  on("sganz", () => go(kartenView, m));
+  const k = document.getElementById("karte");
+  let x0 = null;
+  k.ontouchstart = e => { x0 = e.touches[0].clientX; };
+  k.ontouchend = e => { if (x0 !== null && x0 - e.changedTouches[0].clientX > 60 && nach) weiter(); x0 = null; };
+}
+
 // ---------- Lernkarten (ein Lernmodul Karte für Karte) ----------
 const KARTENTYP = { Vorab: "🤔 Rate mal", Begriffe: "🔤 Neue Wörter", Bild: "🖼 Bild", Alltag: "🏠 Aus dem Alltag",
   Erklärung: "💬 Erklärung", Beispiel: "✏️ Beispiel", Merke: "⭐ Merke", Verwechslung: "⚖️ Nicht verwechseln",
@@ -709,11 +835,11 @@ function kartenView(m) {
   const zeige = () => {
     r.karte = i; save();
     const letzte = i === m.karten.length - 1;
-    setTitle(m.extra ? "Lernkarten · 💡 Extra-Thema" : `Lernkarten · ${m.reihenfolge}. Thema`, m.titel);
+    setTitle(m.klausur === "neben" ? "Lernkarten · 💡 Nebenthema" : m.extra ? "Lernkarten · 💡 Extra-Thema" : `Lernkarten · ${m.reihenfolge}. Thema`, m.titel);
     document.body.classList.toggle("quellen", !!state.prefs.quellen);
     app.innerHTML = `
       <div class="progress"><div class="bar"><div class="fill" style="width:${pct(i + 1, m.karten.length)}%"></div></div>${i + 1}/${m.karten.length}</div>
-      ${m.extra ? `<div class="extra-hinweis">💡 <b>Extra-Wissen</b> – freiwillig, nicht aus Buch oder Unterricht.</div>` : ""}
+      ${m.klausur === "neben" ? `<div class="extra-hinweis">💡 <b>Nebenthema</b> – freiwillig, kein Kernstoff für die Klausur.</div>` : m.extra ? `<div class="extra-hinweis">💡 <b>Extra-Wissen</b> – freiwillig, nicht aus Buch oder Unterricht.</div>` : ""}
       <div class="card lernkarte md" id="karte">${karteHtml(m.karten[i])}</div>
       <p class="extra-legende muted klein" hidden>💡 Grau markiert = Extra-Wissen (Ergänzung zum Verstehen, kein Kernstoff).</p>
       ${letzte ? `<div class="card">
