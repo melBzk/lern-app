@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Live-Update mit dem Hersteller-Dienst. Auf dem PC läuft im Hintergrund ein Dienst, Zahnrad-Symbol. 1 Er fragt in festen Abständen, Uhr-Symbol, auf der Herstellerseite nach Updates für BIOS, Treiber und das Programmpaket. 2 Gibt es etwas Neues, meldet der PC: Neues BIOS oder neuer Treiber verfügbar, installieren? Prüfen per Hand geht auch. Unten grau durchgestrichen: Live-Update direkt über die Website des Herstellers, weitgehend verschwunden, weil die Hardware-Erkennung oft unzuverlässig war.</title>
+<defs>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3a6ed8"/></marker>
+</defs>
+<rect width="400" height="560" fill="#fff"/>
+<text x="200" y="26" font-size="17" font-weight="700" text-anchor="middle">Live-Update: der Hersteller-Dienst</text>
+
+<!-- Wolke Herstellerseite -->
+<g transform="translate(290 96)">
+<path d="M-70,30 C-92,30 -92,0 -70,0 C-70,-24 -36,-30 -24,-14 C-14,-36 26,-34 30,-8 C54,-12 64,12 50,30 Z" fill="#e8f0fe" stroke="#3a6ed8" stroke-width="2"/>
+<text x="-8" y="14" text-anchor="middle" font-weight="700" font-size="14" fill="#3a6ed8">Herstellerseite</text>
+</g>
+<!-- Uhr -->
+<g transform="translate(150 186)">
+<circle r="18" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<line x1="0" y1="0" x2="0" y2="-11" stroke="#222" stroke-width="2.5"/><line x1="0" y1="0" x2="8" y2="4" stroke="#222" stroke-width="2.5"/>
+</g>
+<text x="176" y="182" font-size="13" font-weight="700">in festen</text>
+<text x="176" y="198" font-size="13" font-weight="700">Abständen</text>
+
+<!-- PC -->
+<rect x="20" y="230" width="150" height="104" rx="6" fill="#333"/>
+<rect x="28" y="238" width="134" height="80" fill="#9fb3cf"/>
+<rect x="74" y="334" width="42" height="14" fill="#555"/><rect x="56" y="348" width="78" height="6" fill="#555"/>
+<!-- Zahnrad Dienst -->
+<g transform="translate(140 296)">
+<circle r="12" fill="#555"/>
+<g fill="#555"><rect x="-3.5" y="-17" width="7" height="34"/><rect x="-17" y="-3.5" width="34" height="7"/><rect x="-3.5" y="-17" width="7" height="34" transform="rotate(45)"/><rect x="-3.5" y="-17" width="7" height="34" transform="rotate(-45)"/></g>
+<circle r="5" fill="#9fb3cf"/>
+</g>
+<text x="36" y="262" font-size="13" font-weight="700">Dienst</text>
+<text x="36" y="280" font-size="13">läuft im</text>
+<text x="36" y="296" font-size="13">Hintergrund</text>
+
+<!-- Pfeil 1 hin -->
+<path d="M110,226 C110,150 150,110 212,104" fill="none" stroke="#222" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#k)"/>
+<circle cx="96" cy="160" r="11" fill="#222"/><text x="96" y="165" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">1</text>
+<text x="76" y="128" font-size="13" text-anchor="middle">sucht Updates:</text>
+<text x="76" y="144" font-size="13" text-anchor="middle" fill="#444">BIOS, Treiber</text>
+<!-- Pfeil 2 zurück -->
+<path d="M300,130 C310,200 290,240 260,252" fill="none" stroke="#3a6ed8" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#b)"/>
+<circle cx="318" cy="190" r="11" fill="#3a6ed8"/><text x="318" y="195" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">2</text>
+
+<!-- Sprechblase -->
+<path d="M190,256 L388,256 L388,336 L216,336 L200,350 L204,336 L190,336 Z" fill="#fff" stroke="#3a6ed8" stroke-width="2"/>
+<text x="200" y="278" font-size="13" font-weight="700">Neues BIOS / neuer Treiber</text>
+<text x="200" y="298" font-size="13" font-weight="700">verfügbar – installieren?</text>
+<rect x="226" y="308" width="52" height="22" rx="4" fill="#2e7d32"/><text x="252" y="324" text-anchor="middle" font-size="13" fill="#fff" font-weight="700">Ja</text>
+<rect x="288" y="308" width="64" height="22" rx="4" fill="#eceff1" stroke="#9aa5ad"/><text x="320" y="324" text-anchor="middle" font-size="13">Später</text>
+
+<!-- manuell -->
+<rect x="10" y="374" width="380" height="60" rx="10" fill="#eceff1"/>
+<!-- Mauszeiger -->
+<path d="M30,388 L30,418 L37,411 L42,422 L47,420 L42,409 L52,409 Z" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<text x="66" y="402" font-size="14" font-weight="700">Prüfen per Hand geht auch</text>
+<text x="66" y="422" font-size="13" fill="#444">Komplett-PC: Paket meist schon installiert</text>
+
+<!-- veraltet -->
+<rect x="10" y="452" width="380" height="88" rx="10" fill="#f2f2f2" stroke="#9aa5ad" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="200" y="482" text-anchor="middle" font-size="14" fill="#777">Live-Update über die Website</text>
+<text x="200" y="500" text-anchor="middle" font-size="14" fill="#777">des Herstellers</text>
+<line x1="100" y1="477" x2="300" y2="477" stroke="#777" stroke-width="2"/><line x1="146" y1="495" x2="254" y2="495" stroke="#777" stroke-width="2"/>
+<text x="200" y="526" text-anchor="middle" font-size="13" fill="#555">weitgehend verschwunden: Erkennung unzuverlässig</text>
+</svg>

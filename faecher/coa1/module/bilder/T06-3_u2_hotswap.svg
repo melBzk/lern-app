@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Oben die Vorderseite eines Servers mit fünf Laufwerksschächten. Die grüne Betriebs-LED leuchtet, der Server läuft. Ein Laufwerk wird gerade herausgezogen: Hot Swapping, Tausch im laufenden Betrieb. Unten die Rückseite: Vom Laufwerk führt ein Kabel zum Mainboard. U.2: mit Kabel, PCIe-schnell.</title>
+<defs>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c62828"/></marker>
+</defs>
+<rect width="400" height="500" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">U.2 im Server</text>
+
+<!-- Vorderseite -->
+<text x="20" y="58" font-size="13" fill="#444">Vorderseite</text>
+<text x="380" y="58" text-anchor="end" font-size="13" font-weight="700" fill="#2e7d32">Server läuft</text>
+<rect x="14" y="68" width="372" height="118" rx="6" fill="#cfd8dc" stroke="#555" stroke-width="2"/>
+<g fill="#eceff1" stroke="#555" stroke-width="1.5">
+<rect x="28" y="80" width="48" height="94" rx="3"/>
+<rect x="84" y="80" width="48" height="94" rx="3"/>
+<rect x="196" y="80" width="48" height="94" rx="3"/>
+<rect x="252" y="80" width="48" height="94" rx="3"/>
+</g>
+<rect x="140" y="80" width="48" height="94" rx="3" fill="#37474f"/>
+<g fill="#2e7d32"><circle cx="52" cy="90" r="3"/><circle cx="108" cy="90" r="3"/><circle cx="220" cy="90" r="3"/><circle cx="276" cy="90" r="3"/></g>
+<!-- Betriebs-LED -->
+<circle cx="350" cy="96" r="14" fill="#a5d6a7" opacity="0.6"/>
+<circle cx="350" cy="96" r="7" fill="#2e7d32"/>
+<line x1="350" y1="62" x2="350" y2="80" stroke="#2e7d32" stroke-width="1.5"/>
+<rect x="326" y="150" width="48" height="18" rx="3" fill="#90a4ae"/>
+
+<!-- herausgezogenes Laufwerk -->
+<rect x="140" y="150" width="48" height="94" rx="3" fill="#eceff1" stroke="#c62828" stroke-width="3"/>
+<rect x="150" y="230" width="28" height="8" rx="2" fill="#555"/>
+<line x1="124" y1="160" x2="124" y2="236" stroke="#c62828" stroke-width="3" marker-end="url(#r)"/>
+<text x="204" y="214" font-size="15" font-weight="700" fill="#c62828">Hot Swapping</text>
+<text x="204" y="233" font-size="13">Tausch im</text>
+<text x="204" y="250" font-size="13">laufenden Betrieb</text>
+
+<line x1="20" y1="278" x2="380" y2="278" stroke="#ccc" stroke-width="1.5"/>
+
+<!-- Rückseite -->
+<text x="20" y="304" font-size="13" fill="#444">dahinter</text>
+<rect x="24" y="320" width="100" height="64" rx="4" fill="#eceff1" stroke="#555" stroke-width="2"/>
+<text x="74" y="357" text-anchor="middle" font-size="13" font-weight="700">Laufwerk</text>
+<rect x="124" y="340" width="8" height="24" fill="#222"/>
+<path d="M132,352 C200,352 200,412 262,412" fill="none" stroke="#3a6ed8" stroke-width="6"/>
+<text x="196" y="346" font-size="13" font-weight="700" fill="#3a6ed8">Kabel</text>
+<rect x="262" y="370" width="120" height="72" rx="4" fill="#dfe9e1" stroke="#2e5e3a" stroke-width="1.5"/>
+<rect x="262" y="402" width="10" height="20" fill="#222"/>
+<text x="326" y="428" text-anchor="middle" font-size="13" fill="#2e5e3a">Mainboard</text>
+<text x="200" y="476" text-anchor="middle" font-size="16" font-weight="700"><tspan fill="#3a6ed8">U.2:</tspan> mit Kabel, PCIe-schnell</text>
+</svg>

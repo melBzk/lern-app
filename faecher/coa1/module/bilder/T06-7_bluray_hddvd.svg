@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 430" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Blu-ray gegen HD DVD als Zeitstrahl. Für Filme in hoher Auflösung reichte die DVD nicht mehr. Zwei Nachfolger, beide mit blauem Laser, konkurrieren: oben die Blu-ray-Spur in Blau, unten die HD-DVD-Spur in Grau. Bei Anfang 2008 eine Filmklappe: Ein großes Filmstudio veröffentlicht nur noch auf Blu-ray. Danach endet die HD-DVD-Spur mit eingestellt, die Blu-ray-Spur läuft weiter. Unten die Kapazitäten der Blu-ray: eine Schicht 23 bis 27 GB, zwei Schichten 50 bis 54 GB.</title>
+<rect width="400" height="430" fill="#fff"/>
+<text x="200" y="24" text-anchor="middle" font-size="17" font-weight="700">Blu-ray gegen HD DVD</text>
+<text x="200" y="46" text-anchor="middle" font-size="13" fill="#555">Für Filme in hoher Auflösung reichte die DVD nicht mehr.</text>
+
+<!-- Filmklappe -->
+<rect x="212" y="78" width="40" height="28" rx="2" fill="#222"/>
+<path d="M210,66 l42,-6 l2,10 l-42,6 z" fill="#222"/>
+<g stroke="#fff" stroke-width="3"><line x1="218" y1="74" x2="224" y2="64"/><line x1="230" y1="72" x2="236" y2="62"/><line x1="242" y1="70" x2="248" y2="60"/></g>
+<line x1="232" y1="110" x2="232" y2="236" stroke="#c62828" stroke-width="2.5" stroke-dasharray="6 4"/>
+
+<!-- Spur Blu-ray -->
+<text x="20" y="136" font-size="15" font-weight="700" fill="#3a6ed8">Blu-ray</text>
+<rect x="20" y="144" width="352" height="18" rx="4" fill="#3a6ed8"/>
+<path d="M370,138 L392,153 L370,168 z" fill="#3a6ed8"/>
+<text x="384" y="186" text-anchor="end" font-size="13" font-weight="700" fill="#3a6ed8">läuft weiter</text>
+
+<!-- Spur HD DVD -->
+<text x="20" y="204" font-size="15" font-weight="700" fill="#555">HD DVD</text>
+<rect x="20" y="212" width="212" height="18" rx="4" fill="#90a4ae"/>
+<circle cx="256" cy="221" r="14" fill="#555"/>
+<path d="M250,215 l12,12 M262,215 l-12,12" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/>
+<text x="276" y="226" font-size="14" font-weight="700" fill="#555">eingestellt</text>
+
+<!-- blauer Laser bei beiden -->
+<g fill="#3d3ad1" stroke="#fff" stroke-width="2"><circle cx="36" cy="153" r="6"/><circle cx="36" cy="221" r="6"/></g>
+<text x="20" y="254" font-size="13">beide: <tspan font-weight="700" fill="#3d3ad1">blauer Laser</tspan></text>
+
+<!-- Meilenstein -->
+<text x="232" y="262" text-anchor="middle" font-size="15" font-weight="700" fill="#c62828">Anfang 2008</text>
+<text x="232" y="282" text-anchor="middle" font-size="13">großes Filmstudio setzt</text>
+<text x="232" y="300" text-anchor="middle" font-size="13">nur noch auf Blu-ray</text>
+
+<!-- Kapazitäten -->
+<rect x="8" y="320" width="384" height="102" rx="10" fill="#eceff1"/>
+<text x="24" y="346" font-size="15" font-weight="700" fill="#3a6ed8">Blu-ray fasst</text>
+<rect x="20" y="358" width="176" height="52" rx="8" fill="#fff" stroke="#3a6ed8" stroke-width="2"/>
+<rect x="204" y="358" width="176" height="52" rx="8" fill="#fff" stroke="#3a6ed8" stroke-width="2"/>
+<g text-anchor="middle">
+<text x="108" y="378" font-size="13">1 Schicht</text>
+<text x="108" y="400" font-size="17" font-weight="700">23–27 GB</text>
+<text x="292" y="378" font-size="13">2 Schichten</text>
+<text x="292" y="400" font-size="17" font-weight="700">50–54 GB</text>
+</g>
+</svg>

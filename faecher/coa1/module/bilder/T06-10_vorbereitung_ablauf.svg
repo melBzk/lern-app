@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>BIOS-Update vorbereiten in vier Schritten, von oben nach unten: 1 Lohnt es sich? Gibt es einen triftigen Grund? 2 Mainboard und BIOS-Version ermitteln, mit Pause-Taste, msinfo32 oder CPU-Z. 3 Herstellerseite vergleichen: Gibt es eine neuere Version und bringt sie, was ich brauche? 4 Einstellungen festhalten: notieren, fotografieren oder Screenshot auf USB-Stick. Ziel: Verfahren wählen, Windows-Programm, Flash-Programm im BIOS oder Bootmedium.</title>
+<defs>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+</defs>
+<rect width="400" height="600" fill="#fff"/>
+<text x="200" y="26" font-size="17" font-weight="700" text-anchor="middle">BIOS-Update vorbereiten</text>
+
+<!-- 1 -->
+<circle cx="22" cy="79" r="11" fill="#222"/><text x="22" y="84" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">1</text>
+<rect x="40" y="44" width="350" height="70" rx="8" fill="#eceff1" stroke="#555" stroke-width="1.5"/>
+<circle cx="74" cy="79" r="20" fill="#F2B100"/><text x="74" y="89" text-anchor="middle" font-size="28" font-weight="700">?</text>
+<text x="106" y="73" font-weight="700" font-size="15">Lohnt es sich?</text>
+<text x="106" y="95" font-size="13" fill="#444">triftiger Grund?</text>
+<line x1="215" y1="114" x2="215" y2="134" stroke="#222" stroke-width="2.5" marker-end="url(#k)"/>
+
+<!-- 2 -->
+<circle cx="22" cy="171" r="11" fill="#222"/><text x="22" y="176" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">2</text>
+<rect x="40" y="136" width="350" height="70" rx="8" fill="#eceff1" stroke="#555" stroke-width="1.5"/>
+<rect x="52" y="154" width="34" height="30" rx="2" fill="#2e7d32"/>
+<rect x="57" y="159" width="10" height="10" fill="#9aa5ad"/><rect x="72" y="160" width="10" height="4" fill="#cfd8dc"/><rect x="72" y="168" width="10" height="4" fill="#cfd8dc"/>
+<circle cx="84" cy="176" r="10" fill="#fff" fill-opacity="0.4" stroke="#222" stroke-width="3"/><line x1="91" y1="183" x2="98" y2="190" stroke="#222" stroke-width="4"/>
+<text x="106" y="163" font-weight="700" font-size="15">Board + Version ermitteln</text>
+<text x="106" y="185" font-size="13" fill="#444">Pause-Taste · msinfo32 · CPU-Z</text>
+<line x1="215" y1="206" x2="215" y2="226" stroke="#222" stroke-width="2.5" marker-end="url(#k)"/>
+
+<!-- 3 -->
+<circle cx="22" cy="270" r="11" fill="#222"/><text x="22" y="275" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">3</text>
+<rect x="40" y="228" width="350" height="84" rx="8" fill="#eceff1" stroke="#555" stroke-width="1.5"/>
+<g transform="translate(72 270)">
+<circle r="18" fill="#9fb3cf" stroke="#3a6ed8" stroke-width="2"/>
+<ellipse rx="8" ry="18" fill="none" stroke="#3a6ed8" stroke-width="1.5"/>
+<line x1="-18" y1="0" x2="18" y2="0" stroke="#3a6ed8" stroke-width="1.5"/>
+</g>
+<text x="106" y="256" font-weight="700" font-size="15">Herstellerseite vergleichen</text>
+<text x="106" y="278" font-size="13" fill="#444">neuere Version?</text>
+<text x="106" y="297" font-size="13" fill="#444">bringt sie, was ich brauche?</text>
+<line x1="215" y1="312" x2="215" y2="332" stroke="#222" stroke-width="2.5" marker-end="url(#k)"/>
+
+<!-- 4 -->
+<circle cx="22" cy="376" r="11" fill="#222"/><text x="22" y="381" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">4</text>
+<rect x="40" y="334" width="350" height="84" rx="8" fill="#eceff1" stroke="#555" stroke-width="1.5"/>
+<rect x="50" y="352" width="38" height="28" rx="2" fill="#3a6ed8"/>
+<line x1="55" y1="360" x2="82" y2="360" stroke="#fff" stroke-width="2"/><line x1="55" y1="367" x2="78" y2="367" stroke="#fff" stroke-width="2"/>
+<rect x="64" y="374" width="28" height="20" rx="3" fill="#333"/><circle cx="78" cy="384" r="5.5" fill="#9fb3cf" stroke="#fff" stroke-width="1.5"/>
+<text x="106" y="362" font-weight="700" font-size="15">Einstellungen festhalten</text>
+<text x="106" y="384" font-size="13" fill="#444">notieren · fotografieren ·</text>
+<text x="106" y="403" font-size="13" fill="#444">Screenshot auf USB-Stick</text>
+<line x1="215" y1="418" x2="215" y2="446" stroke="#c62828" stroke-width="2.5" marker-end="url(#k)"/>
+
+<!-- Ziel -->
+<rect x="40" y="450" width="350" height="128" rx="10" fill="#fdecea" stroke="#c62828" stroke-width="2"/>
+<text x="215" y="478" text-anchor="middle" font-weight="700" font-size="16" fill="#c62828">Ziel: Verfahren wählen</text>
+<text x="64" y="506">• Windows-Programm (Live-Update)</text>
+<text x="64" y="530">• Flash-Programm im BIOS</text>
+<text x="64" y="554">• Bootmedium</text>
+</svg>

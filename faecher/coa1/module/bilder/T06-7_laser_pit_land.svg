@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Vereinfachtes Modell, wie der Laser die Scheibe liest, Querschnitt der Scheibe. Szene 1, über dem Land: Der Laser fällt von links oben schräg auf die glatte Oberfläche, wird zurückgeworfen und trifft rechts oben den Sensor. Häkchen: Licht kommt an. Szene 2, über dem Pit: Derselbe Strahl fällt in die Vertiefung, wird anders abgelenkt und verfehlt den Sensor. Kreuz: kein Licht. Unten: zwei Zustände ergeben Daten.</title>
+<defs>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c62828"/></marker>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+</defs>
+<rect width="400" height="560" fill="#fff"/>
+<text x="200" y="24" text-anchor="middle" font-size="17" font-weight="700">So liest der Laser</text>
+<text x="200" y="44" text-anchor="middle" font-size="13" fill="#555">(vereinfachtes Modell)</text>
+
+<!-- Szene 1: Land -->
+<rect x="8" y="56" width="384" height="214" rx="10" fill="#eceff1"/>
+<text x="22" y="80" font-size="15" font-weight="700">1 · über dem Land</text>
+<!-- Laser -->
+<rect x="22" y="94" width="56" height="30" rx="4" fill="#555"/>
+<text x="50" y="114" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Laser</text>
+<!-- Sensor -->
+<rect x="312" y="94" width="66" height="30" rx="4" fill="#fff" stroke="#555" stroke-width="2"/>
+<text x="345" y="114" text-anchor="middle" font-size="13" font-weight="700">Sensor</text>
+<!-- Scheibe -->
+<path d="M20,200 H380 V240 H20 Z" fill="#b0bec5" stroke="#555" stroke-width="1.5"/>
+<path d="M20,200 H380" stroke="#90a4ae" stroke-width="5"/>
+<!-- Strahl -->
+<path d="M70,124 L200,198 L330,124" fill="none" stroke="#c62828" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#r)"/>
+<text x="200" y="230" text-anchor="middle" font-size="14" font-weight="700">Land (glatt)</text>
+<!-- Häkchen -->
+<circle cx="335" cy="160" r="15" fill="#2e7d32"/>
+<path d="M328,160 l5,5 l9,-10" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="335" y="194" text-anchor="middle" font-size="13" font-weight="700" fill="#2e7d32">Licht kommt an</text>
+
+<!-- Szene 2: Pit -->
+<rect x="8" y="282" width="384" height="214" rx="10" fill="#eceff1"/>
+<text x="22" y="306" font-size="15" font-weight="700">2 · über dem Pit</text>
+<rect x="22" y="320" width="56" height="30" rx="4" fill="#555"/>
+<text x="50" y="340" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Laser</text>
+<rect x="312" y="320" width="66" height="30" rx="4" fill="#fff" stroke="#555" stroke-width="2"/>
+<text x="345" y="340" text-anchor="middle" font-size="13" font-weight="700">Sensor</text>
+<!-- Scheibe mit Vertiefung -->
+<path d="M20,426 H178 V452 H252 V426 H380 V466 H20 Z" fill="#b0bec5" stroke="#555" stroke-width="1.5"/>
+<path d="M20,426 H178 V452 H252 V426 H380" fill="none" stroke="#90a4ae" stroke-width="5"/>
+<!-- Strahl: hinein, an Boden und Wand abgelenkt, verfehlt Sensor -->
+<path d="M70,350 L236,450 L250,440 L170,384" fill="none" stroke="#c62828" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#r)"/>
+<text x="215" y="486" text-anchor="middle" font-size="14" font-weight="700">Pit (Vertiefung)</text>
+<!-- Kreuz -->
+<circle cx="345" cy="386" r="15" fill="#90a4ae"/>
+<path d="M339,380 l12,12 M351,380 l-12,12" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/>
+<text x="345" y="420" text-anchor="middle" font-size="13" font-weight="700" fill="#555">kein Licht</text>
+
+<!-- Fazit -->
+<rect x="8" y="508" width="384" height="44" rx="10" fill="#3a6ed8"/>
+<text x="200" y="536" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Licht / kein Licht = zwei Zustände → Daten</text>
+</svg>

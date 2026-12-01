@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Zwei Türen aus dem BIOS-Setup. Oben der Hinweis: Nur geschaut? Dann die grüne Tür. Linke Tür orange: F10 bedeutet Speichern und beenden, Save and Exit, die Änderungen werden übernommen. Rechte Tür grün: Esc oder im Menü Exit ohne Speichern verlassen, Discard Changes and Exit, die Änderungen werden verworfen. Darunter ein Notausgang: Standardwerte laden, Default, meist im Menü Verlassen, sie gelten erst nach dem Speichern, also danach mit F10 speichern. Damit sollte jeder PC starten.</title>
+<rect width="400" height="560" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Raus aus dem BIOS: zwei Türen</text>
+
+<rect x="200" y="40" width="186" height="34" rx="17" fill="#2e7d32"/>
+<text x="293" y="62" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Nur geschaut? → grün</text>
+<path d="M293,74 v12" stroke="#2e7d32" stroke-width="3"/>
+
+<!-- linke Tür -->
+<rect x="14" y="92" width="176" height="250" rx="8" fill="#e67e00"/>
+<rect x="26" y="104" width="152" height="226" rx="4" fill="none" stroke="#fff" stroke-width="2" opacity="0.6"/>
+<circle cx="166" cy="228" r="6" fill="#fff"/>
+<rect x="56" y="122" width="92" height="44" rx="8" fill="#fff"/>
+<text x="102" y="152" text-anchor="middle" font-size="22" font-weight="700" fill="#e67e00">F10</text>
+<text x="102" y="196" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Speichern</text>
+<text x="102" y="216" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">und beenden</text>
+<text x="102" y="238" text-anchor="middle" font-size="13" fill="#fff">(Save and Exit)</text>
+<text x="102" y="284" text-anchor="middle" font-size="13" fill="#fff">Änderungen werden</text>
+<text x="102" y="302" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">übernommen</text>
+
+<!-- rechte Tür -->
+<rect x="210" y="92" width="176" height="250" rx="8" fill="#2e7d32"/>
+<rect x="222" y="104" width="152" height="226" rx="4" fill="none" stroke="#fff" stroke-width="2" opacity="0.6"/>
+<circle cx="362" cy="228" r="6" fill="#fff"/>
+<rect x="232" y="122" width="132" height="44" rx="8" fill="#fff"/>
+<text x="298" y="151" text-anchor="middle" font-size="17" font-weight="700" fill="#2e7d32">Esc / Exit</text>
+<text x="298" y="196" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">ohne Speichern</text>
+<text x="298" y="216" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">verlassen</text>
+<text x="298" y="238" text-anchor="middle" font-size="13" fill="#fff">(Discard Changes</text>
+<text x="298" y="256" text-anchor="middle" font-size="13" fill="#fff">and Exit)</text>
+<text x="298" y="284" text-anchor="middle" font-size="13" fill="#fff">Änderungen werden</text>
+<text x="298" y="302" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">verworfen</text>
+
+<!-- Notausgang -->
+<rect x="14" y="372" width="372" height="170" rx="10" fill="#eceff1" stroke="#555" stroke-width="1.5" stroke-dasharray="6 4"/>
+<!-- Notausgang-Symbol -->
+<rect x="30" y="392" width="56" height="40" rx="4" fill="#2e7d32"/>
+<rect x="64" y="398" width="16" height="28" fill="#fff"/>
+<circle cx="48" cy="401" r="4" fill="#fff"/>
+<path d="M48,406 l-4,10 l-8,4 M44,416 l6,6 l-2,8 M46,410 l10,2" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>
+<text x="102" y="406" font-size="16" font-weight="700">Notausgang</text>
+<text x="102" y="426" font-size="13" fill="#444">für den Notfall</text>
+<text x="30" y="466" font-weight="700">Standardwerte laden (Default)</text>
+<text x="30" y="486" font-size="13">meist im Menü „Verlassen“ (Exit)</text>
+<text x="30" y="506" font-size="13">gelten erst nach Speichern: danach F10</text>
+<text x="30" y="530" font-size="14" font-weight="700" fill="#2e7d32">Damit sollte jeder PC starten.</text>
+</svg>

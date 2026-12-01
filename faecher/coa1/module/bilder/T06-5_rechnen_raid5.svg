@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 886" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>RAID 5, wie viel Platz? Formel: nutzbar gleich n minus 1 mal kleinste Platte, n ist die Anzahl der Platten. Beispiel 1: drei Platten zu je 1 TB, auf jeder ein Drittel Parität in Orange, zusammen eine Platte Parität: 3 minus 1 mal 1 TB gleich 2 TB. Beispiel 2: vier Platten zu je 1 TB: 4 minus 1 mal 1 TB gleich 3 TB. Beispiel 3: 1 TB, 1 TB und 2 TB, die kleinste Platte zählt, 1 TB der großen Platte bleibt grau und ungenutzt: 3 minus 1 mal 1 TB gleich 2 TB.</title>
+<defs>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+<marker id="ko" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ef8a17"/></marker>
+<marker id="kg" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e7d32"/></marker>
+<marker id="kr" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c62828"/></marker>
+</defs>
+<rect width="400" height="886" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">RAID 5 – wie viel Platz?</text>
+<rect x="20" y="40" width="360" height="46" rx="8" fill="#fff" stroke="#3a6ed8" stroke-width="2.5"/>
+<text x="200" y="69" text-anchor="middle" font-size="16" font-weight="700" fill="#3a6ed8">nutzbar = (n − 1) × kleinste Platte</text>
+<text x="200" y="108" text-anchor="middle" fill="#555">n = Anzahl Platten · orange = Parität</text>
+<rect x="10" y="124" width="380" height="220" rx="10" fill="#eceff1"/>
+<text x="24" y="150" text-anchor="start" font-size="15" font-weight="700">Beispiel 1: 3 Platten à 1 TB</text>
+<path d="M30,168 v82 a32,8 0 0 0 64,0 v-82 z" fill="#fff" stroke="#555" stroke-width="2"/><ellipse cx="62" cy="168" rx="32" ry="8" fill="#dfe5e8" stroke="#555" stroke-width="2"/>
+<rect x="38" y="180" width="48" height="22" rx="2" fill="#ef8a17"/>
+<rect x="38" y="202" width="48" height="42" rx="2" fill="#3a6ed8"/>
+<text x="62" y="274" text-anchor="middle" font-weight="700">1 TB</text>
+<path d="M112,168 v82 a32,8 0 0 0 64,0 v-82 z" fill="#fff" stroke="#555" stroke-width="2"/><ellipse cx="144" cy="168" rx="32" ry="8" fill="#dfe5e8" stroke="#555" stroke-width="2"/>
+<rect x="120" y="180" width="48" height="22" rx="2" fill="#ef8a17"/>
+<rect x="120" y="202" width="48" height="42" rx="2" fill="#3a6ed8"/>
+<text x="144" y="274" text-anchor="middle" font-weight="700">1 TB</text>
+<path d="M194,168 v82 a32,8 0 0 0 64,0 v-82 z" fill="#fff" stroke="#555" stroke-width="2"/><ellipse cx="226" cy="168" rx="32" ry="8" fill="#dfe5e8" stroke="#555" stroke-width="2"/>
+<rect x="202" y="180" width="48" height="22" rx="2" fill="#ef8a17"/>
+<rect x="202" y="202" width="48" height="42" rx="2" fill="#3a6ed8"/>
+<text x="226" y="274" text-anchor="middle" font-weight="700">1 TB</text>
+<text x="200" y="300" text-anchor="middle" fill="#555">Parität zusammen = 1 Platte</text>
+<text x="200" y="326" text-anchor="middle" font-size="17" font-weight="700">(3 − 1) × 1 TB = 2 TB</text>
+<rect x="10" y="356" width="380" height="220" rx="10" fill="#eceff1"/>
+<text x="24" y="382" text-anchor="start" font-size="15" font-weight="700">Beispiel 2: 4 Platten à 1 TB</text>
+<path d="M30,400 v82 a32,8 0 0 0 64,0 v-82 z" fill="#fff" stroke="#555" stroke-width="2"/><ellipse cx="62" cy="400" rx="32" ry="8" fill="#dfe5e8" stroke="#555" stroke-width="2"/>
+<rect x="38" y="412" width="48" height="16.5" rx="2" fill="#ef8a17"/>
+<rect x="38" y="428.5" width="48" height="47.5" rx="2" fill="#3a6ed8"/>
+<text x="62" y="506" text-anchor="middle" font-weight="700">1 TB</text>
+<path d="M112,400 v82 a32,8 0 0 0 64,0 v-82 z" fill="#fff" stroke="#555" stroke-width="2"/><ellipse cx="144" cy="400" rx="32" ry="8" fill="#dfe5e8" stroke="#555" stroke-width="2"/>
+<rect x="120" y="412" width="48" height="16.5" rx="2" fill="#ef8a17"/>
+<rect x="120" y="428.5" width="48" height="47.5" rx="2" fill="#3a6ed8"/>
+<text x="144" y="506" text-anchor="middle" font-weight="700">1 TB</text>
+<path d="M194,400 v82 a32,8 0 0 0 64,0 v-82 z" fill="#fff" stroke="#555" stroke-width="2"/><ellipse cx="226" cy="400" rx="32" ry="8" fill="#dfe5e8" stroke="#555" stroke-width="2"/>
+<rect x="202" y="412" width="48" height="16.5" rx="2" fill="#ef8a17"/>
+<rect x="202" y="428.5" width="48" height="47.5" rx="2" fill="#3a6ed8"/>
+<text x="226" y="506" text-anchor="middle" font-weight="700">1 TB</text>
+<path d="M276,400 v82 a32,8 0 0 0 64,0 v-82 z" fill="#fff" stroke="#555" stroke-width="2"/><ellipse cx="308" cy="400" rx="32" ry="8" fill="#dfe5e8" stroke="#555" stroke-width="2"/>
+<rect x="284" y="412" width="48" height="16.5" rx="2" fill="#ef8a17"/>
+<rect x="284" y="428.5" width="48" height="47.5" rx="2" fill="#3a6ed8"/>
+<text x="308" y="506" text-anchor="middle" font-weight="700">1 TB</text>
+<text x="200" y="532" text-anchor="middle" fill="#555">Parität zusammen = 1 Platte</text>
+<text x="200" y="558" text-anchor="middle" font-size="17" font-weight="700">(4 − 1) × 1 TB = 3 TB</text>
+<rect x="10" y="588" width="380" height="286" rx="10" fill="#eceff1"/>
+<text x="24" y="614" text-anchor="start" font-size="15" font-weight="700">Beispiel 3: 1 TB + 1 TB + 2 TB</text>
+<path d="M30,698 v82 a32,8 0 0 0 64,0 v-82 z" fill="#fff" stroke="#555" stroke-width="2"/><ellipse cx="62" cy="698" rx="32" ry="8" fill="#dfe5e8" stroke="#555" stroke-width="2"/>
+<rect x="38" y="710" width="48" height="22" rx="2" fill="#ef8a17"/>
+<rect x="38" y="732" width="48" height="42" rx="2" fill="#3a6ed8"/>
+<text x="62" y="804" text-anchor="middle" font-weight="700">1 TB</text>
+<path d="M112,698 v82 a32,8 0 0 0 64,0 v-82 z" fill="#fff" stroke="#555" stroke-width="2"/><ellipse cx="144" cy="698" rx="32" ry="8" fill="#dfe5e8" stroke="#555" stroke-width="2"/>
+<rect x="120" y="710" width="48" height="22" rx="2" fill="#ef8a17"/>
+<rect x="120" y="732" width="48" height="42" rx="2" fill="#3a6ed8"/>
+<text x="144" y="804" text-anchor="middle" font-weight="700">1 TB</text>
+<path d="M194,632 v148 a32,8 0 0 0 64,0 v-148 z" fill="#fff" stroke="#555" stroke-width="2"/><ellipse cx="226" cy="632" rx="32" ry="8" fill="#dfe5e8" stroke="#555" stroke-width="2"/>
+<rect x="202" y="644" width="48" height="64" rx="2" fill="#cfd8dc"/>
+<text x="226" y="675" text-anchor="middle" font-size="13" fill="#222">unge-</text>
+<text x="226" y="691" text-anchor="middle" font-size="13" fill="#222">nutzt</text>
+<rect x="202" y="710" width="48" height="22" rx="2" fill="#ef8a17"/>
+<rect x="202" y="732" width="48" height="42" rx="2" fill="#3a6ed8"/>
+<text x="226" y="804" text-anchor="middle" font-weight="700">2 TB</text>
+<text x="200" y="830" text-anchor="middle" fill="#555">kleinste Platte zählt: 1 TB bleibt ungenutzt</text>
+<text x="200" y="856" text-anchor="middle" font-size="17" font-weight="700">(3 − 1) × 1 TB = 2 TB</text>
+</svg>

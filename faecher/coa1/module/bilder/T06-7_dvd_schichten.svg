@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 490" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Die DVD mit Schichten und Seiten als Tabelle mit vier Querschnitten. Spalten: 1 Seite und 2 Seiten. Zeilen: 1 Schicht und 2 Schichten. Oben links DVD 5 mit 4,7 GB: eine Datenschicht, ein Laser von unten. Oben rechts DVD 10 mit 9,4 GB: je eine Schicht auf beiden Seiten, Seite 2 wird nach dem Umdrehen gelesen. Unten links DVD 9 mit 8,5 GB: zwei Schichten übereinander, der Laser stellt sich scharf auf die untere oder die obere. Unten rechts DVD 18 mit 17 GB: zwei Seiten mit je zwei Schichten. Hinweise: 2 Seiten heißt Scheibe umdrehen. 2 Schichten heißt, der Laser stellt sich auf eine Schicht scharf.</title>
+<defs>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c62828"/></marker>
+</defs>
+<rect width="400" height="490" fill="#fff"/>
+<g font-size="15" font-weight="700" text-anchor="middle"><text x="150" y="26">1 Seite</text><text x="314" y="26">2 Seiten</text></g>
+<g font-size="15" font-weight="700" text-anchor="middle">
+<text x="42" y="118" transform="rotate(-90 42 118)">1 Schicht</text>
+<text x="42" y="286" transform="rotate(-90 42 286)">2 Schichten</text>
+</g>
+<rect x="72" y="38" width="156" height="160" rx="10" fill="#eceff1"/>
+<text x="150" y="60" text-anchor="middle" font-size="15" font-weight="700">DVD 5</text>
+<rect x="86" y="100" width="128" height="32" rx="3" fill="#cfd8dc" stroke="#555" stroke-width="1.5"/>
+<line x1="88" y1="116" x2="212" y2="116" stroke="#3a6ed8" stroke-width="3"/>
+<line x1="150" y1="166" x2="150" y2="119" stroke="#c62828" stroke-width="3" marker-end="url(#r)"/>
+<text x="150" y="188" text-anchor="middle" font-size="18" font-weight="700" fill="#c62828">4,7 GB</text>
+<rect x="236" y="38" width="156" height="160" rx="10" fill="#eceff1"/>
+<text x="314" y="60" text-anchor="middle" font-size="15" font-weight="700">DVD 10</text>
+<rect x="250" y="100" width="128" height="32" rx="3" fill="#cfd8dc" stroke="#555" stroke-width="1.5"/>
+<line x1="252" y1="109" x2="376" y2="109" stroke="#3a6ed8" stroke-width="3"/>
+<line x1="252" y1="123" x2="376" y2="123" stroke="#3a6ed8" stroke-width="3"/>
+<line x1="314" y1="166" x2="314" y2="126" stroke="#c62828" stroke-width="3" marker-end="url(#r)"/>
+<line x1="314" y1="68" x2="314" y2="106" stroke="#c62828" stroke-width="3" marker-end="url(#r)"/>
+<text x="314" y="188" text-anchor="middle" font-size="18" font-weight="700" fill="#c62828">9,4 GB</text>
+<rect x="72" y="206" width="156" height="160" rx="10" fill="#eceff1"/>
+<text x="150" y="228" text-anchor="middle" font-size="15" font-weight="700">DVD 9</text>
+<rect x="86" y="268" width="128" height="32" rx="3" fill="#cfd8dc" stroke="#555" stroke-width="1.5"/>
+<line x1="88" y1="280" x2="212" y2="280" stroke="#3a6ed8" stroke-width="3"/>
+<line x1="88" y1="289" x2="212" y2="289" stroke="#3a6ed8" stroke-width="3"/>
+<line x1="128" y1="334" x2="128" y2="292" stroke="#c62828" stroke-width="3" marker-end="url(#r)"/>
+<line x1="172" y1="334" x2="172" y2="283" stroke="#c62828" stroke-width="3" stroke-dasharray="5 3" marker-end="url(#r)"/>
+<text x="150" y="330" text-anchor="middle" font-size="13" font-weight="700" fill="#c62828">oder</text>
+<text x="150" y="356" text-anchor="middle" font-size="18" font-weight="700" fill="#c62828">8,5 GB</text>
+<rect x="236" y="206" width="156" height="160" rx="10" fill="#eceff1"/>
+<text x="314" y="228" text-anchor="middle" font-size="15" font-weight="700">DVD 18</text>
+<rect x="250" y="268" width="128" height="32" rx="3" fill="#cfd8dc" stroke="#555" stroke-width="1.5"/>
+<line x1="252" y1="274" x2="376" y2="274" stroke="#3a6ed8" stroke-width="3"/>
+<line x1="252" y1="279" x2="376" y2="279" stroke="#3a6ed8" stroke-width="3"/>
+<line x1="252" y1="289" x2="376" y2="289" stroke="#3a6ed8" stroke-width="3"/>
+<line x1="252" y1="294" x2="376" y2="294" stroke="#3a6ed8" stroke-width="3"/>
+<line x1="292" y1="334" x2="292" y2="297" stroke="#c62828" stroke-width="3" marker-end="url(#r)"/>
+<line x1="336" y1="334" x2="336" y2="292" stroke="#c62828" stroke-width="3" stroke-dasharray="5 3" marker-end="url(#r)"/>
+<text x="314" y="330" text-anchor="middle" font-size="13" font-weight="700" fill="#c62828">oder</text>
+<line x1="314" y1="236" x2="314" y2="271" stroke="#c62828" stroke-width="3" marker-end="url(#r)"/>
+<text x="314" y="356" text-anchor="middle" font-size="18" font-weight="700" fill="#c62828">17 GB</text>
+<!-- Hinweise -->
+<rect x="8" y="378" width="384" height="104" rx="10" fill="#fff" stroke="#90a4ae" stroke-width="1.5"/>
+<path d="M44,404 a14,14 0 1 1 -4,18" fill="none" stroke="#222" stroke-width="3"/>
+<path d="M33,418 l8,6 l3,-10" fill="none" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="72" y="410" font-size="14" font-weight="700">2 Seiten = Scheibe umdrehen</text>
+<line x1="20" y1="436" x2="64" y2="436" stroke="#3a6ed8" stroke-width="3"/>
+<line x1="20" y1="446" x2="64" y2="446" stroke="#3a6ed8" stroke-width="3"/>
+<text x="72" y="446" font-size="14" font-weight="700">2 Schichten = Laser stellt sich</text>
+<text x="72" y="466" font-size="14" font-weight="700">auf eine Schicht scharf</text>
+</svg>

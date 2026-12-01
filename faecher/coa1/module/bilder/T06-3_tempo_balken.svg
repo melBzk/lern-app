@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Balkendiagramm der realen Geschwindigkeit in MB/s, alle auf derselben Skala: SATA 3 ungefähr 550, PCIe 2.0 x2 ungefähr 800, PCIe 2.0 x4 ungefähr 1600, PCIe 3.0 x2 ungefähr 1600, PCIe 3.0 x4 ungefähr 3200. Darunter die Rechnung: 3200 geteilt durch 550 ist ungefähr 5,8, also knapp 6-mal so schnell.</title>
+<rect width="400" height="440" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Wie schnell? Real in MB/s</text>
+<text x="200" y="46" text-anchor="middle" font-size="13" fill="#555">mit Overhead, gleiche Skala</text>
+
+<!-- Gitterlinien: 0,08 px pro MB/s, Start x=118 -->
+<g stroke="#ddd" stroke-width="1">
+<line x1="198" y1="64" x2="198" y2="322"/>
+<line x1="278" y1="64" x2="278" y2="322"/>
+<line x1="358" y1="64" x2="358" y2="322"/>
+</g>
+<line x1="118" y1="64" x2="118" y2="322" stroke="#555" stroke-width="2"/>
+<g font-size="13" fill="#555" text-anchor="middle">
+<text x="118" y="340">0</text><text x="198" y="340">1000</text><text x="278" y="340">2000</text><text x="358" y="340">3000</text>
+</g>
+
+<g font-size="14" font-weight="700" text-anchor="end">
+<text x="110" y="95">SATA 3</text>
+<text x="110" y="145">PCIe 2.0 x2</text>
+<text x="110" y="195">PCIe 2.0 x4</text>
+<text x="110" y="245">PCIe 3.0 x2</text>
+<text x="110" y="295">PCIe 3.0 x4</text>
+</g>
+<rect x="118" y="74" width="44" height="30" fill="#9aa5b1"/>
+<rect x="118" y="124" width="64" height="30" fill="#3a6ed8"/>
+<rect x="118" y="174" width="128" height="30" fill="#3a6ed8"/>
+<rect x="118" y="224" width="128" height="30" fill="#3a6ed8"/>
+<rect x="118" y="274" width="256" height="30" fill="#3a6ed8"/>
+<g font-size="14" font-weight="700">
+<text x="168" y="95">~ 550</text>
+<text x="188" y="145">~ 800</text>
+<text x="252" y="195">~ 1600</text>
+<text x="252" y="245">~ 1600</text>
+<text x="364" y="295" text-anchor="end" fill="#fff">~ 3200</text>
+</g>
+
+<!-- Rechnung -->
+<rect x="10" y="360" width="380" height="70" rx="8" fill="#ffebee" stroke="#c62828" stroke-width="1.5"/>
+<text x="200" y="388" text-anchor="middle" font-size="16">3200 ÷ 550 ≈ <tspan font-weight="700">5,8</tspan></text>
+<text x="200" y="414" text-anchor="middle" font-size="16" font-weight="700" fill="#c62828">knapp 6-mal so schnell</text>
+</svg>

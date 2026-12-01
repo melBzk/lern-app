@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>RAID 5 mit drei Platten zu je 1 TB. Streifen A: A1 auf Platte 1, A2 auf Platte 2, Parität Ap auf Platte 3. Streifen B: B1, Parität Bp, B2. Streifen C: Parität Cp, C1, C2. Datenblöcke blau, Paritätsblöcke orange; die Parität wandert reihum. Zusammen ein Laufwerk mit 2 TB nutzbar, eine Platte darf ausfallen. Unten: Ap wird aus A1 und A2 berechnet.</title>
+<defs>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+<marker id="ko" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ef8a17"/></marker>
+<marker id="kg" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e7d32"/></marker>
+<marker id="kr" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c62828"/></marker>
+</defs>
+<rect width="400" height="500" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">RAID 5 – Daten und Parität verteilt</text>
+<text x="75" y="56" text-anchor="middle" font-weight="700">Platte 1</text>
+<path d="M20,82 v124 a55,8 0 0 0 110,0 v-124 z" fill="#fff" stroke="#555" stroke-width="2"/><ellipse cx="75" cy="82" rx="55" ry="8" fill="#dfe5e8" stroke="#555" stroke-width="2"/>
+<rect x="35" y="98" width="80" height="28" rx="4" fill="#3a6ed8" stroke="#fff" stroke-width="1.5"/><text x="75" y="116.9" text-anchor="middle" font-weight="700" fill="#fff">A1</text>
+<rect x="35" y="132" width="80" height="28" rx="4" fill="#3a6ed8" stroke="#fff" stroke-width="1.5"/><text x="75" y="150.9" text-anchor="middle" font-weight="700" fill="#fff">B1</text>
+<rect x="35" y="166" width="80" height="28" rx="4" fill="#ef8a17" stroke="#fff" stroke-width="1.5"/><text x="75" y="184.9" text-anchor="middle" font-weight="700" fill="#222">Cp</text>
+<text x="75" y="236" text-anchor="middle" fill="#555">1 TB</text>
+<text x="200" y="56" text-anchor="middle" font-weight="700">Platte 2</text>
+<path d="M145,82 v124 a55,8 0 0 0 110,0 v-124 z" fill="#fff" stroke="#555" stroke-width="2"/><ellipse cx="200" cy="82" rx="55" ry="8" fill="#dfe5e8" stroke="#555" stroke-width="2"/>
+<rect x="160" y="98" width="80" height="28" rx="4" fill="#3a6ed8" stroke="#fff" stroke-width="1.5"/><text x="200" y="116.9" text-anchor="middle" font-weight="700" fill="#fff">A2</text>
+<rect x="160" y="132" width="80" height="28" rx="4" fill="#ef8a17" stroke="#fff" stroke-width="1.5"/><text x="200" y="150.9" text-anchor="middle" font-weight="700" fill="#222">Bp</text>
+<rect x="160" y="166" width="80" height="28" rx="4" fill="#3a6ed8" stroke="#fff" stroke-width="1.5"/><text x="200" y="184.9" text-anchor="middle" font-weight="700" fill="#fff">C1</text>
+<text x="200" y="236" text-anchor="middle" fill="#555">1 TB</text>
+<text x="325" y="56" text-anchor="middle" font-weight="700">Platte 3</text>
+<path d="M270,82 v124 a55,8 0 0 0 110,0 v-124 z" fill="#fff" stroke="#555" stroke-width="2"/><ellipse cx="325" cy="82" rx="55" ry="8" fill="#dfe5e8" stroke="#555" stroke-width="2"/>
+<rect x="285" y="98" width="80" height="28" rx="4" fill="#ef8a17" stroke="#fff" stroke-width="1.5"/><text x="325" y="116.9" text-anchor="middle" font-weight="700" fill="#222">Ap</text>
+<rect x="285" y="132" width="80" height="28" rx="4" fill="#3a6ed8" stroke="#fff" stroke-width="1.5"/><text x="325" y="150.9" text-anchor="middle" font-weight="700" fill="#fff">B2</text>
+<rect x="285" y="166" width="80" height="28" rx="4" fill="#3a6ed8" stroke="#fff" stroke-width="1.5"/><text x="325" y="184.9" text-anchor="middle" font-weight="700" fill="#fff">C2</text>
+<text x="325" y="236" text-anchor="middle" fill="#555">1 TB</text>
+<path d="M24,250 v10 H376 v-10" fill="none" stroke="#222" stroke-width="2"/>
+<text x="200" y="284" text-anchor="middle" font-size="16" font-weight="700">1 Laufwerk · 2 TB nutzbar</text>
+<text x="200" y="306" text-anchor="middle" font-weight="700" fill="#2e7d32">1 Platte darf ausfallen</text>
+<text x="200" y="330" text-anchor="middle" fill="#555">Parität (orange) wandert reihum</text>
+<rect x="10" y="348" width="380" height="138" rx="10" fill="#eceff1"/>
+<text x="24" y="374" text-anchor="start" font-size="16" font-weight="700">So entsteht Ap:</text>
+<rect x="28" y="394" width="56" height="32" rx="4" fill="#3a6ed8" stroke="#fff" stroke-width="1.5"/><text x="56" y="414.9" text-anchor="middle" font-weight="700" fill="#fff">A1</text>
+<text x="56" y="446" text-anchor="middle">Daten</text>
+<text x="100" y="415" text-anchor="middle" font-weight="700">und</text>
+<rect x="116" y="394" width="56" height="32" rx="4" fill="#3a6ed8" stroke="#fff" stroke-width="1.5"/><text x="144" y="414.9" text-anchor="middle" font-weight="700" fill="#fff">A2</text>
+<text x="144" y="446" text-anchor="middle">Daten</text>
+<line x1="180" y1="410" x2="202.0" y2="410.0" stroke="#222" stroke-width="2.5"/><polygon points="212.0,410.0 200.0,416.0 200.0,404.0" fill="#222"/>
+<rect x="218" y="386" width="40" height="50" rx="5" fill="#555"/>
+<rect x="224" y="391" width="28" height="10" rx="2" fill="#cfd8dc"/>
+<rect x="224" y="406" width="7" height="8" rx="1" fill="#fff"/>
+<rect x="234" y="406" width="7" height="8" rx="1" fill="#fff"/>
+<rect x="244" y="406" width="7" height="8" rx="1" fill="#fff"/>
+<rect x="224" y="418" width="7" height="8" rx="1" fill="#fff"/>
+<rect x="234" y="418" width="7" height="8" rx="1" fill="#fff"/>
+<rect x="244" y="418" width="7" height="8" rx="1" fill="#fff"/>
+<line x1="264" y1="410" x2="286.0" y2="410.0" stroke="#222" stroke-width="2.5"/><polygon points="296.0,410.0 284.0,416.0 284.0,404.0" fill="#222"/>
+<rect x="302" y="394" width="62" height="32" rx="4" fill="#ef8a17" stroke="#fff" stroke-width="1.5"/><text x="333" y="414.9" text-anchor="middle" font-weight="700" fill="#222">Ap</text>
+<text x="333" y="446" text-anchor="middle" font-weight="700" fill="#b35c00">Parität</text>
+<text x="333" y="464" text-anchor="middle" font-size="13" fill="#555">berechnet</text>
+</svg>

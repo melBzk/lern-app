@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Bootreihenfolge, im BIOS einstellbar, als Beispiel-Liste: 1 SSD oder Festplatte, auch an einem RAID-Controller. 2 optisches Laufwerk, DVD oder Blu-ray. 3 USB-Stick oder USB-Festplatte. 4 Netzwerk. 5 Speicherkartenleser. Grau durchgestrichen: Diskette, nur bei alten PCs. Ein Pfeil und eine Lupe zeigen: Das BIOS sucht von oben nach unten, wo ein Startprogramm ist. Hinweis: Ein deaktiviertes Gerät wird übersprungen.</title>
+<defs>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3a6ed8"/></marker>
+</defs>
+<rect width="400" height="560" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Bootreihenfolge</text>
+<text x="200" y="46" text-anchor="middle" font-size="13" fill="#555">im BIOS einstellbar – hier ein Beispiel</text>
+
+<!-- Suchpfeil -->
+<line x1="26" y1="70" x2="26" y2="368" stroke="#3a6ed8" stroke-width="5" marker-end="url(#k)"/>
+
+<g>
+<rect x="46" y="64" width="270" height="46" rx="8" fill="#eceff1" stroke="#3a6ed8" stroke-width="2.5"/>
+<circle cx="68" cy="87" r="12" fill="#3a6ed8"/><text x="68" y="92" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">1</text>
+<text x="90" y="84" font-weight="700">SSD / Festplatte</text>
+<text x="90" y="101" font-size="13" fill="#444">auch am RAID-Controller</text>
+
+<rect x="46" y="118" width="270" height="46" rx="8" fill="#eceff1" stroke="#555" stroke-width="1.5"/>
+<circle cx="68" cy="141" r="12" fill="#222"/><text x="68" y="146" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">2</text>
+<text x="90" y="138" font-weight="700">optisches Laufwerk</text>
+<text x="90" y="155" font-size="13" fill="#444">DVD / Blu-ray</text>
+
+<rect x="46" y="172" width="270" height="46" rx="8" fill="#eceff1" stroke="#555" stroke-width="1.5"/>
+<circle cx="68" cy="195" r="12" fill="#222"/><text x="68" y="200" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">3</text>
+<text x="90" y="192" font-weight="700">USB-Stick</text>
+<text x="90" y="209" font-size="13" fill="#444">oder USB-Festplatte</text>
+
+<rect x="46" y="226" width="270" height="46" rx="8" fill="#eceff1" stroke="#555" stroke-width="1.5"/>
+<circle cx="68" cy="249" r="12" fill="#222"/><text x="68" y="254" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">4</text>
+<text x="90" y="254" font-weight="700">Netzwerk</text>
+
+<rect x="46" y="280" width="270" height="46" rx="8" fill="#eceff1" stroke="#555" stroke-width="1.5"/>
+<circle cx="68" cy="303" r="12" fill="#222"/><text x="68" y="308" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">5</text>
+<text x="90" y="308" font-weight="700">Speicherkartenleser</text>
+
+<rect x="46" y="334" width="270" height="40" rx="8" fill="#fff" stroke="#bbb" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="90" y="359" fill="#888">Diskette (alte PCs)</text>
+<line x1="84" y1="354" x2="226" y2="354" stroke="#888" stroke-width="2"/>
+</g>
+
+<!-- Lupe an Platz 1 -->
+<circle cx="350" cy="82" r="20" fill="#fff" stroke="#222" stroke-width="4"/>
+<line x1="364" y1="97" x2="382" y2="116" stroke="#222" stroke-width="6" stroke-linecap="round"/>
+<text x="350" y="88" text-anchor="middle" font-size="17" font-weight="700" fill="#3a6ed8">?</text>
+
+<!-- Erklärung -->
+<rect x="20" y="396" width="360" height="70" rx="10" fill="#3a6ed8"/>
+<text x="200" y="424" text-anchor="middle" font-weight="700" fill="#fff">BIOS sucht von oben nach unten:</text>
+<text x="200" y="448" text-anchor="middle" fill="#fff">Wo ist ein Startprogramm?</text>
+
+<rect x="20" y="482" width="360" height="56" rx="10" fill="#fff" stroke="#9aa5ad" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="38" y="500" width="34" height="20" rx="10" fill="#9aa5ad"/><circle cx="48" cy="510" r="7" fill="#fff"/>
+<text x="86" y="515" font-size="13" fill="#444">Gerät deaktivieren = wird übersprungen</text>
+</svg>

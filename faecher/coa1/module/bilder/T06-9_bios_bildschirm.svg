@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Schematische Zeichnung eines klassischen BIOS-Bildschirms: blau, nur Text. Oben die Registerleiste Main, Advanced, Power, Security, Boot, Exit. Links die Zeilen System Time, System Date, BIOS Version und Memory. Rechts die Tastenhilfe: Pfeil links rechts wählt das Register, Pfeil hoch runter die Zeile, Plus und Minus ändern den Wert, Enter öffnet ein Untermenü oder eine Auswahl, F1 Hilfe, F10 speichern und beenden, orange markiert, Esc beenden ohne Speichern nach einer Rückfrage, grün markiert. Unten eine Sprechblase: Keine Maus, nur Tastatur.</title>
+<rect width="400" height="520" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">So sieht ein klassisches BIOS aus</text>
+
+<!-- Bildschirm -->
+<rect x="6" y="40" width="388" height="350" rx="10" fill="#333"/>
+<rect x="16" y="50" width="368" height="330" fill="#1f3fa0"/>
+<!-- Register -->
+<rect x="16" y="50" width="368" height="30" fill="#cfd8dc"/>
+<rect x="20" y="54" width="46" height="22" fill="#1f3fa0"/>
+<g font-size="13" font-weight="700">
+<text x="43" y="70" text-anchor="middle" fill="#fff">Main</text>
+<text x="104" y="70" text-anchor="middle" fill="#1f3fa0">Advanced</text>
+<text x="170" y="70" text-anchor="middle" fill="#1f3fa0">Power</text>
+<text x="235" y="70" text-anchor="middle" fill="#1f3fa0">Security</text>
+<text x="298" y="70" text-anchor="middle" fill="#1f3fa0">Boot</text>
+<text x="350" y="70" text-anchor="middle" fill="#1f3fa0">Exit</text>
+</g>
+<!-- linke Spalte -->
+<g font-size="13" fill="#fff">
+<text x="28" y="112">System Time</text>
+<text x="28" y="146">System Date</text>
+<text x="28" y="180">BIOS Version</text>
+<text x="28" y="214">Memory</text>
+</g>
+<g fill="#5c7fd6"><rect x="130" y="100" width="70" height="16" rx="2"/><rect x="130" y="134" width="70" height="16" rx="2"/><rect x="130" y="168" width="70" height="16" rx="2"/><rect x="130" y="202" width="70" height="16" rx="2"/></g>
+<rect x="22" y="94" width="186" height="28" fill="none" stroke="#F2B100" stroke-width="2"/>
+<!-- Tastenhilfe -->
+<line x1="216" y1="88" x2="216" y2="372" stroke="#cfd8dc" stroke-width="1.5"/>
+<g font-size="13" fill="#fff">
+<text x="226" y="110"><tspan font-weight="700">← →</tspan> Register</text>
+<text x="226" y="134"><tspan font-weight="700">↑ ↓</tspan> Zeile</text>
+<text x="226" y="158"><tspan font-weight="700">+ −</tspan> Wert ändern</text>
+<text x="226" y="182"><tspan font-weight="700">Enter</tspan> Untermenü</text>
+<text x="226" y="206"><tspan font-weight="700">F1</tspan> Hilfe</text>
+</g>
+<rect x="222" y="222" width="156" height="52" rx="6" fill="#e67e00"/>
+<text x="232" y="244" font-size="14" font-weight="700" fill="#fff">F10</text>
+<text x="232" y="264" font-size="13" fill="#fff">speichern + beenden</text>
+<rect x="222" y="284" width="156" height="52" rx="6" fill="#2e7d32"/>
+<text x="232" y="306" font-size="14" font-weight="700" fill="#fff">Esc <tspan font-size="12" font-weight="400">(mit Rückfrage)</tspan></text>
+<text x="232" y="326" font-size="13" fill="#fff">raus ohne Speichern</text>
+
+<!-- Sprechblase -->
+<path d="M60,418 h280 a12,12 0 0 1 12,12 v46 a12,12 0 0 1 -12,12 h-180 l-20,18 l2,-18 h-82 a12,12 0 0 1 -12,-12 v-46 a12,12 0 0 1 12,-12 z" fill="#eceff1" stroke="#555" stroke-width="1.5"/>
+<!-- Maus durchgestrichen -->
+<rect x="70" y="432" width="28" height="40" rx="14" fill="#fff" stroke="#555" stroke-width="2"/>
+<line x1="84" y1="432" x2="84" y2="448" stroke="#555" stroke-width="2"/>
+<line x1="64" y1="476" x2="104" y2="428" stroke="#c62828" stroke-width="4" stroke-linecap="round"/>
+<text x="118" y="450" font-size="15" font-weight="700">Keine Maus –</text>
+<text x="118" y="472" font-size="15" font-weight="700">nur Tastatur</text>
+</svg>

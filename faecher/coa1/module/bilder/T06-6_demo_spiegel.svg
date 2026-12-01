@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 430" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Die Vorführung: zwei Platten spiegeln. Links zwei Platten, Datenträger 1 mit 50 GB und Datenträger 2 mit 50 GB, auf beiden liegt derselbe Ordner. Darüber ein roter Balken über beide: Mirror S, Spiegelung. Ein Pfeil führt zum Explorer, dort erscheint das Laufwerk Mirror S mit 50 GB. Unten der Vergleich bei zwei Platten mit je 50 GB: übergreifend 50 plus 50 gleich 100 GB, Stripeset 50 plus 50 gleich 100 GB, gespiegelt 50 GB.</title>
+<defs>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+</defs>
+<rect width="400" height="430" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Vorführung: 2 Platten spiegeln</text>
+
+<!-- Roter Balken -->
+<rect x="12" y="44" width="186" height="46" rx="6" fill="#c62828"/>
+<text x="105" y="63" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Mirror (S:)</text>
+<text x="105" y="82" text-anchor="middle" font-size="13" fill="#fff">Spiegelung</text>
+<g stroke="#c62828" stroke-width="3"><line x1="56" y1="90" x2="56" y2="104"/><line x1="154" y1="90" x2="154" y2="104"/></g>
+<!-- Platten -->
+<rect x="14" y="104" width="84" height="96" rx="6" fill="#555"/>
+<rect x="112" y="104" width="84" height="96" rx="6" fill="#555"/>
+<circle cx="56" cy="152" r="32" fill="#b0bec5" stroke="#cfd8dc" stroke-width="2"/>
+<circle cx="154" cy="152" r="32" fill="#b0bec5" stroke="#cfd8dc" stroke-width="2"/>
+<path d="M40,138 h12 l4,5 h16 v22 h-32 z" fill="#f2c200" stroke="#333" stroke-width="1.2"/>
+<path d="M138,138 h12 l4,5 h16 v22 h-32 z" fill="#f2c200" stroke="#333" stroke-width="1.2"/>
+<text x="56" y="220" text-anchor="middle" font-size="13" font-weight="700">Datenträger 1</text>
+<text x="56" y="238" text-anchor="middle" font-size="13">50 GB</text>
+<text x="154" y="220" text-anchor="middle" font-size="13" font-weight="700">Datenträger 2</text>
+<text x="154" y="238" text-anchor="middle" font-size="13">50 GB</text>
+
+<line x1="204" y1="140" x2="234" y2="140" stroke="#222" stroke-width="2.5" marker-end="url(#k)"/>
+
+<!-- Explorer -->
+<rect x="238" y="70" width="152" height="140" rx="6" fill="#fff" stroke="#555" stroke-width="2"/>
+<rect x="238" y="70" width="152" height="26" rx="6" fill="#3a6ed8"/>
+<rect x="238" y="86" width="152" height="10" fill="#3a6ed8"/>
+<text x="250" y="88" font-size="13" font-weight="700" fill="#fff">Explorer</text>
+<rect x="256" y="112" width="40" height="26" rx="3" fill="#90a4ae" stroke="#555" stroke-width="1.5"/>
+<circle cx="288" cy="131" r="2.5" fill="#2e7d32"/>
+<text x="304" y="130" font-size="14" font-weight="700">Mirror (S:)</text>
+<text x="314" y="182" text-anchor="middle" font-size="26" font-weight="700" fill="#c62828">50 GB</text>
+<text x="314" y="200" text-anchor="middle" font-size="13">nutzbar</text>
+
+<!-- Vergleich -->
+<text x="200" y="282" text-anchor="middle" font-size="14" font-weight="700">Zum Vergleich: 2 Platten je 50 GB</text>
+<rect x="8" y="296" width="122" height="120" rx="10" fill="#eceff1"/>
+<rect x="139" y="296" width="122" height="120" rx="10" fill="#eceff1"/>
+<rect x="270" y="296" width="122" height="120" rx="10" fill="#fff" stroke="#c62828" stroke-width="3"/>
+<g text-anchor="middle">
+<text x="69" y="324" font-size="14" font-weight="700">übergreifend</text>
+<text x="69" y="360" font-size="14">50 + 50</text>
+<text x="69" y="394" font-size="18" font-weight="700">= 100 GB</text>
+<text x="200" y="324" font-size="14" font-weight="700">Stripeset</text>
+<text x="200" y="360" font-size="14">50 + 50</text>
+<text x="200" y="394" font-size="18" font-weight="700">= 100 GB</text>
+<text x="331" y="324" font-size="14" font-weight="700">gespiegelt</text>
+<text x="331" y="360" font-size="14">Kopie</text>
+<text x="331" y="394" font-size="18" font-weight="700" fill="#c62828">= 50 GB</text>
+</g>
+</svg>

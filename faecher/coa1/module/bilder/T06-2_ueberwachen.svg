@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 460" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Den Zustand der SSD überwachen. Ein Laptop-Bildschirm zeigt das Fenster eines Überwachungstools vom SSD-Hersteller: Ampel auf Grün, Zustand gut. Ein Balken: Lebensdauer verbraucht 12 Prozent. Eine Zeile: S.M.A.R.T. OK. Die Werte sind Beispiele. Darunter ein Kalender mit Häkchen: ab und zu nachsehen, weil das Ende der SSD plötzlich kommt.</title>
+<rect width="400" height="460" fill="#fff"/>
+<text x="200" y="26" font-size="17" font-weight="700" text-anchor="middle">SSD-Zustand überwachen</text>
+
+<!-- Laptop -->
+<rect x="20" y="42" width="360" height="256" rx="10" fill="#333"/>
+<rect x="32" y="54" width="336" height="232" rx="3" fill="#eceff1"/>
+<path d="M4,298 h392 l-14,16 h-364 z" fill="#78909c"/>
+<!-- Fenster -->
+<rect x="44" y="64" width="312" height="212" rx="6" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<rect x="44" y="64" width="312" height="28" rx="6" fill="#3a6ed8"/>
+<rect x="44" y="84" width="312" height="8" fill="#3a6ed8"/>
+<text x="56" y="83" font-size="14" font-weight="700" fill="#fff">Tool vom SSD-Hersteller</text>
+<!-- Ampel -->
+<rect x="60" y="104" width="34" height="88" rx="8" fill="#37474f"/>
+<circle cx="77" cy="121" r="10" fill="#5d4037" opacity="0.6"/>
+<circle cx="77" cy="148" r="10" fill="#6d5d00" opacity="0.6"/>
+<circle cx="77" cy="175" r="11" fill="#43a047" stroke="#c8e6c9" stroke-width="2"/>
+<text x="110" y="144" font-size="13" fill="#555">Zustand:</text>
+<text x="110" y="166" font-size="18" font-weight="700" fill="#2e7d32">gut</text>
+<!-- Balken -->
+<text x="60" y="216" font-size="13">Lebensdauer verbraucht</text>
+<rect x="60" y="224" width="230" height="16" rx="8" fill="#e0e0e0"/>
+<rect x="60" y="224" width="28" height="16" rx="8" fill="#43a047"/>
+<text x="300" y="237" font-size="15" font-weight="700">12 %</text>
+<!-- SMART -->
+<text x="60" y="264" font-size="14" font-weight="700">S.M.A.R.T.: OK</text>
+<path d="M176,256 l5,6 l10,-12" fill="none" stroke="#2e7d32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="350" y="264" text-anchor="end" font-size="13" fill="#8a6d00">Beispielwerte</text>
+
+<!-- Kalender -->
+<rect x="70" y="348" width="64" height="60" rx="6" fill="#fff" stroke="#555" stroke-width="2"/>
+<rect x="70" y="348" width="64" height="16" rx="6" fill="#c62828"/>
+<rect x="70" y="356" width="64" height="8" fill="#c62828"/>
+<line x1="86" y1="340" x2="86" y2="352" stroke="#555" stroke-width="3" stroke-linecap="round"/>
+<line x1="118" y1="340" x2="118" y2="352" stroke="#555" stroke-width="3" stroke-linecap="round"/>
+<path d="M86,386 l9,10 l18,-20" fill="none" stroke="#2e7d32" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="152" y="372" font-size="16" font-weight="700">ab und zu nachsehen</text>
+<text x="152" y="394" font-size="13" fill="#555">das Ende kommt plötzlich</text>
+<text x="200" y="444" text-anchor="middle" font-size="13" fill="#555">Erst prüfen: Welcher Hersteller ist es?</text>
+</svg>

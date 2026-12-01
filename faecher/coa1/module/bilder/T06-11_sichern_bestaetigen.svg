@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Altes BIOS sichern und mit Y bestätigen. Oben ein schwarzer Textbildschirm im DOS-Stil mit zwei beispielhaften Fragen: Save current BIOS to file? Y/N, also aktuelles BIOS in eine Datei sichern, und Start programming? Y/N, also Flashen starten. Darunter ein Ausschnitt einer deutschen Tastatur mit den Tasten Z und Y: ohne deutschen Tastaturtreiber sind sie evtl. vertauscht, dann drückst du für Y die Z-Taste. Unten ein Ordner: Sicherung des alten BIOS gut aufheben, um es zurückzuspielen.</title>
+<defs>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c62828"/></marker>
+</defs>
+<rect width="400" height="560" fill="#fff"/>
+<text x="200" y="26" font-size="17" font-weight="700" text-anchor="middle">Altes BIOS sichern, mit Y starten</text>
+
+<!-- DOS-Bildschirm -->
+<rect x="10" y="42" width="380" height="150" rx="6" fill="#111"/>
+<text x="24" y="66" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#9aa5ad">Beispiel</text>
+<text x="24" y="98" font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#fff">Save current BIOS to file?</text>
+<text x="24" y="118" font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#F2B100">(Y/N) _</text>
+<text x="24" y="152" font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#fff">Start programming?</text>
+<text x="24" y="172" font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#F2B100">(Y/N) _</text>
+<text x="376" y="110" text-anchor="end" font-size="13" fill="#9fb3cf">① altes BIOS sichern</text>
+<text x="376" y="164" text-anchor="end" font-size="13" fill="#9fb3cf">② Flashen starten</text>
+
+<!-- Tastatur -->
+<rect x="10" y="206" width="380" height="186" rx="10" fill="#eceff1"/>
+<text x="24" y="230" font-weight="700" font-size="15">Deutsche Tastatur</text>
+<g font-weight="700" font-size="18">
+<rect x="24" y="246" width="44" height="44" rx="6" fill="#fff" stroke="#555" stroke-width="1.5"/><text x="46" y="275" text-anchor="middle" fill="#9aa5ad">T</text>
+<rect x="74" y="246" width="44" height="44" rx="6" fill="#fff" stroke="#c62828" stroke-width="3"/><text x="96" y="275" text-anchor="middle">Z</text>
+<rect x="124" y="246" width="44" height="44" rx="6" fill="#fff" stroke="#555" stroke-width="1.5"/><text x="146" y="275" text-anchor="middle" fill="#9aa5ad">U</text>
+<rect x="40" y="300" width="44" height="44" rx="6" fill="#fff" stroke="#c62828" stroke-width="3"/><text x="62" y="329" text-anchor="middle">Y</text>
+<rect x="90" y="300" width="44" height="44" rx="6" fill="#fff" stroke="#555" stroke-width="1.5"/><text x="112" y="329" text-anchor="middle" fill="#9aa5ad">X</text>
+</g>
+<line x1="88" y1="293" x2="72" y2="303" stroke="#c62828" stroke-width="3" marker-start="url(#r)" marker-end="url(#r)"/>
+<text x="186" y="262" font-weight="700" font-size="14" fill="#c62828">ohne deutschen</text>
+<text x="186" y="280" font-weight="700" font-size="14" fill="#c62828">Tastaturtreiber:</text>
+<text x="186" y="300" font-weight="700" font-size="14" fill="#c62828">Y und Z evtl.</text>
+<text x="186" y="318" font-weight="700" font-size="14" fill="#c62828">vertauscht!</text>
+<text x="24" y="374" font-size="14">→ für „Y“ dann die <tspan font-weight="700">Z-Taste</tspan> drücken</text>
+
+<!-- Ordner -->
+<rect x="10" y="406" width="380" height="134" rx="10" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<path d="M30,440 L60,440 L68,448 L112,448 L112,506 L30,506 Z" fill="#F2B100" stroke="#8a6d00" stroke-width="1.5"/>
+<rect x="44" y="462" width="54" height="30" rx="2" fill="#2e7d32"/>
+<text x="71" y="482" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">BIOS</text>
+<text x="128" y="446" font-weight="700" font-size="15" fill="#2e7d32">Sicherung altes BIOS</text>
+<text x="128" y="470" font-size="14">gut aufheben!</text>
+<text x="128" y="494" font-size="13" fill="#444">Macht das neue BIOS Probleme,</text>
+<text x="128" y="512" font-size="13" fill="#444">spielst du das alte zurück.</text>
+</svg>

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Chips statt Scheiben, stark vereinfacht. Links eine HDD von oben: Magnetscheibe, Motor in der Mitte, Arm mit Kopf. Sie arbeitet magnetisch und hat bewegliche Teile. Rechts eine SSD: flache Platine mit einem Controller-Chip und vier NAND-Flash-Chips. Pfeile vom Controller zu den Chips: Er verteilt die Daten. Sie arbeitet elektronisch, ohne bewegliche Teile. Unten ein Flash-Chip vergrößert: Er ist in viele kleine Pages eingeteilt, mehrere Pages bilden zusammen einen Block.</title>
+<defs>
+<marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+</defs>
+<rect width="400" height="560" fill="#fff"/>
+<text x="200" y="26" font-size="17" font-weight="700" text-anchor="middle">Chips statt Scheiben</text>
+
+<!-- HDD -->
+<text x="100" y="60" text-anchor="middle" font-size="16" font-weight="700">HDD</text>
+<rect x="12" y="70" width="176" height="192" rx="10" fill="#eceff1" stroke="#555" stroke-width="2"/>
+<circle cx="92" cy="152" r="64" fill="#9fb3cf" stroke="#3a6ed8" stroke-width="2"/>
+<circle cx="92" cy="152" r="11" fill="#555"/>
+<text x="70" y="114" text-anchor="middle" font-size="13" font-weight="700">Scheibe</text>
+<text x="92" y="186" text-anchor="middle" font-size="13" font-weight="700">Motor</text>
+<line x1="162" y1="232" x2="114" y2="128" stroke="#7a7f88" stroke-width="7" stroke-linecap="round"/>
+<rect x="106" y="120" width="15" height="11" rx="2" fill="#555"/>
+<circle cx="162" cy="232" r="9" fill="#555"/>
+<text x="22" y="250" font-size="13" font-weight="700">Arm mit Kopf</text>
+<text x="100" y="284" text-anchor="middle" font-size="13">magnetisch,</text>
+<text x="100" y="302" text-anchor="middle" font-size="13" font-weight="700">bewegliche Teile</text>
+
+<!-- SSD -->
+<text x="300" y="60" text-anchor="middle" font-size="16" font-weight="700">SSD</text>
+<rect x="212" y="70" width="176" height="192" rx="10" fill="#e8f0fe" stroke="#3a6ed8" stroke-width="2"/>
+<rect x="255" y="80" width="90" height="32" rx="4" fill="#c62828"/>
+<text x="300" y="101" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Controller</text>
+<g stroke="#222" stroke-width="2">
+<line x1="262" y1="112" x2="246" y2="152" marker-end="url(#k)"/>
+<line x1="338" y1="112" x2="354" y2="152" marker-end="url(#k)"/>
+</g>
+<text x="300" y="131" text-anchor="middle" font-size="13">verteilt</text>
+<text x="300" y="147" text-anchor="middle" font-size="13">die Daten</text>
+<g fill="#37474f">
+<rect x="224" y="158" width="72" height="34" rx="3"/>
+<rect x="304" y="158" width="72" height="34" rx="3"/>
+<rect x="224" y="200" width="72" height="34" rx="3"/>
+<rect x="304" y="200" width="72" height="34" rx="3"/>
+</g>
+<text x="300" y="253" text-anchor="middle" font-size="13" font-weight="700">NAND-Flash-Chips</text>
+<text x="300" y="284" text-anchor="middle" font-size="13">elektronisch,</text>
+<text x="300" y="302" text-anchor="middle" font-size="13" font-weight="700">keine beweglichen Teile</text>
+
+<!-- Lupe -->
+<rect x="10" y="324" width="380" height="226" rx="10" fill="#f5f7fa" stroke="#555" stroke-width="1.5"/>
+<circle cx="34" cy="346" r="9" fill="none" stroke="#222" stroke-width="2.5"/>
+<line x1="41" y1="353" x2="49" y2="361" stroke="#222" stroke-width="3.5" stroke-linecap="round"/>
+<text x="60" y="352" font-size="15" font-weight="700">ein Flash-Chip vergrößert</text>
+
+<g font-size="15" font-weight="700" fill="#c62828" text-anchor="middle">
+<text x="80" y="386">Block</text>
+<text x="200" y="386">Block</text>
+<text x="320" y="386">Block</text>
+</g>
+<g fill="#fff" stroke="#c62828" stroke-width="2.5">
+<rect x="30" y="394" width="100" height="126" rx="6"/>
+<rect x="150" y="394" width="100" height="126" rx="6"/>
+<rect x="270" y="394" width="100" height="126" rx="6"/>
+</g>
+<g fill="#e8f0fe" stroke="#3a6ed8" stroke-width="1.5">
+<rect x="40" y="402" width="80" height="24" rx="3"/><rect x="40" y="431" width="80" height="24" rx="3"/><rect x="40" y="460" width="80" height="24" rx="3"/><rect x="40" y="489" width="80" height="24" rx="3"/>
+<rect x="160" y="402" width="80" height="24" rx="3"/><rect x="160" y="431" width="80" height="24" rx="3"/><rect x="160" y="460" width="80" height="24" rx="3"/><rect x="160" y="489" width="80" height="24" rx="3"/>
+<rect x="280" y="402" width="80" height="24" rx="3"/><rect x="280" y="431" width="80" height="24" rx="3"/><rect x="280" y="460" width="80" height="24" rx="3"/><rect x="280" y="489" width="80" height="24" rx="3"/>
+</g>
+<g font-size="13" text-anchor="middle" fill="#1f4fa8">
+<text x="80" y="419">Page</text><text x="80" y="448">Page</text><text x="80" y="477">Page</text><text x="80" y="506">Page</text>
+<text x="200" y="419">Page</text><text x="200" y="448">Page</text><text x="200" y="477">Page</text><text x="200" y="506">Page</text>
+<text x="320" y="419">Page</text><text x="320" y="448">Page</text><text x="320" y="477">Page</text><text x="320" y="506">Page</text>
+</g>
+<text x="200" y="540" text-anchor="middle" font-size="14" font-weight="700">mehrere Pages = 1 Block</text>
+</svg>

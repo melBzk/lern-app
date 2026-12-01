@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 770" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>RAID 5, Platte tauschen in drei Schritten. 1: Platte 3 fällt aus, roter Blitz, der Verbund läuft weiter. 2: Die defekte Platte kommt raus, eine neue, mindestens gleich große Platte kommt rein. 3: Rebuild: Aus den Daten und der Parität auf Platte 1 und 2 wird der Inhalt der neuen Platte neu berechnet und geschrieben. Warnschild: hohe Belastung, kann viele Stunden dauern, jetzt darf keine zweite Platte ausfallen.</title>
+<defs>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+<marker id="ko" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ef8a17"/></marker>
+<marker id="kg" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e7d32"/></marker>
+<marker id="kr" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c62828"/></marker>
+</defs>
+<rect width="400" height="770" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">RAID 5 – Platte tauschen</text>
+<rect x="10" y="42" width="380" height="188" rx="10" fill="#eceff1"/>
+<circle cx="32" cy="66" r="14" fill="#3a6ed8"/>
+<text x="32" y="71" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">1</text>
+<text x="54" y="71" text-anchor="start" font-size="15" font-weight="700">Platte 3 fällt aus</text>
+<path d="M40,96 v64 a35,8 0 0 0 70,0 v-64 z" fill="#fff" stroke="#555" stroke-width="2"/><ellipse cx="75" cy="96" rx="35" ry="8" fill="#dfe5e8" stroke="#555" stroke-width="2"/>
+<rect x="52" y="108" width="46" height="12" rx="2" fill="#3a6ed8"/>
+<rect x="52" y="124" width="46" height="12" rx="2" fill="#3a6ed8"/>
+<rect x="52" y="140" width="46" height="12" rx="2" fill="#ef8a17"/>
+<path d="M165,96 v64 a35,8 0 0 0 70,0 v-64 z" fill="#fff" stroke="#555" stroke-width="2"/><ellipse cx="200" cy="96" rx="35" ry="8" fill="#dfe5e8" stroke="#555" stroke-width="2"/>
+<rect x="177" y="108" width="46" height="12" rx="2" fill="#3a6ed8"/>
+<rect x="177" y="124" width="46" height="12" rx="2" fill="#ef8a17"/>
+<rect x="177" y="140" width="46" height="12" rx="2" fill="#3a6ed8"/>
+<path d="M290,96 v64 a35,8 0 0 0 70,0 v-64 z" fill="#eceff1" stroke="#555" stroke-width="2" stroke-dasharray="6 4"/><ellipse cx="325" cy="96" rx="35" ry="8" fill="#dfe5e8" stroke="#555" stroke-width="2" stroke-dasharray="6 4"/>
+<polygon points="325,108 340.4,108 331.6,122.3 342.6,122.3 320.6,145.4 326.1,127.8 316.2,127.8" fill="#c62828" stroke="#fff" stroke-width="1.5"/>
+<text x="75" y="188" text-anchor="middle" font-size="13" font-weight="700">Platte 1</text>
+<text x="200" y="188" text-anchor="middle" font-size="13" font-weight="700">Platte 2</text>
+<text x="325" y="188" text-anchor="middle" font-size="13" font-weight="700">Platte 3</text>
+<text x="200" y="218" text-anchor="middle" font-weight="700" fill="#2e7d32">Verbund läuft weiter</text>
+<rect x="10" y="244" width="380" height="198" rx="10" fill="#eceff1"/>
+<circle cx="32" cy="268" r="14" fill="#3a6ed8"/>
+<text x="32" y="273" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">2</text>
+<text x="54" y="273" text-anchor="start" font-size="15" font-weight="700">defekte Platte tauschen</text>
+<path d="M30,308 v64 a35,8 0 0 0 70,0 v-64 z" fill="#fff" stroke="#555" stroke-width="2"/><ellipse cx="65" cy="308" rx="35" ry="8" fill="#dfe5e8" stroke="#555" stroke-width="2"/>
+<rect x="42" y="320" width="46" height="12" rx="2" fill="#3a6ed8"/>
+<rect x="42" y="336" width="46" height="12" rx="2" fill="#3a6ed8"/>
+<rect x="42" y="352" width="46" height="12" rx="2" fill="#ef8a17"/>
+<path d="M120,308 v64 a35,8 0 0 0 70,0 v-64 z" fill="#fff" stroke="#555" stroke-width="2"/><ellipse cx="155" cy="308" rx="35" ry="8" fill="#dfe5e8" stroke="#555" stroke-width="2"/>
+<rect x="132" y="320" width="46" height="12" rx="2" fill="#3a6ed8"/>
+<rect x="132" y="336" width="46" height="12" rx="2" fill="#ef8a17"/>
+<rect x="132" y="352" width="46" height="12" rx="2" fill="#3a6ed8"/>
+<path d="M214,308 v64 a35,8 0 0 0 70,0 v-64 z" fill="#eceff1" stroke="#555" stroke-width="2" stroke-dasharray="6 4"/><ellipse cx="249" cy="308" rx="35" ry="8" fill="#dfe5e8" stroke="#555" stroke-width="2" stroke-dasharray="6 4"/>
+<polygon points="249,320 264.4,320 255.6,334.3 266.6,334.3 244.6,357.4 250.1,339.8 240.2,339.8" fill="#c62828" stroke="#fff" stroke-width="1.5"/>
+<line x1="249" y1="302" x2="249.0" y2="288.0" stroke="#c62828" stroke-width="2.5"/><polygon points="249.0,278.0 255.0,290.0 243.0,290.0" fill="#c62828"/>
+<text x="249" y="400" text-anchor="middle" font-size="13" font-weight="700" fill="#c62828">alt: raus</text>
+<path d="M306,308 v64 a35,8 0 0 0 70,0 v-64 z" fill="#fff" stroke="#555" stroke-width="2"/><ellipse cx="341" cy="308" rx="35" ry="8" fill="#dfe5e8" stroke="#555" stroke-width="2"/>
+<text x="341" y="350" text-anchor="middle" font-weight="700">neu</text>
+<line x1="341" y1="278" x2="341.0" y2="292.0" stroke="#2e7d32" stroke-width="2.5"/><polygon points="341.0,302.0 335.0,290.0 347.0,290.0" fill="#2e7d32"/>
+<text x="341" y="400" text-anchor="middle" font-size="13" font-weight="700" fill="#2e7d32">neu: rein</text>
+<text x="200" y="430" text-anchor="middle" fill="#555">neue Platte mindestens gleich groß</text>
+<rect x="10" y="456" width="380" height="300" rx="10" fill="#eceff1"/>
+<circle cx="32" cy="480" r="14" fill="#3a6ed8"/>
+<text x="32" y="485" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">3</text>
+<text x="54" y="485" text-anchor="start" font-size="15" font-weight="700">Rebuild (Wiederaufbau)</text>
+<path d="M40,510 v64 a35,8 0 0 0 70,0 v-64 z" fill="#fff" stroke="#555" stroke-width="2"/><ellipse cx="75" cy="510" rx="35" ry="8" fill="#dfe5e8" stroke="#555" stroke-width="2"/>
+<rect x="52" y="522" width="46" height="12" rx="2" fill="#3a6ed8"/>
+<rect x="52" y="538" width="46" height="12" rx="2" fill="#3a6ed8"/>
+<rect x="52" y="554" width="46" height="12" rx="2" fill="#ef8a17"/>
+<path d="M165,510 v64 a35,8 0 0 0 70,0 v-64 z" fill="#fff" stroke="#555" stroke-width="2"/><ellipse cx="200" cy="510" rx="35" ry="8" fill="#dfe5e8" stroke="#555" stroke-width="2"/>
+<rect x="177" y="522" width="46" height="12" rx="2" fill="#3a6ed8"/>
+<rect x="177" y="538" width="46" height="12" rx="2" fill="#ef8a17"/>
+<rect x="177" y="554" width="46" height="12" rx="2" fill="#3a6ed8"/>
+<path d="M290,510 v64 a35,8 0 0 0 70,0 v-64 z" fill="#fff" stroke="#555" stroke-width="2"/><ellipse cx="325" cy="510" rx="35" ry="8" fill="#dfe5e8" stroke="#555" stroke-width="2"/>
+<rect x="302" y="522" width="46" height="12" rx="2" fill="#ef8a17"/>
+<rect x="302" y="538" width="46" height="12" rx="2" fill="#3a6ed8"/>
+<rect x="302" y="554" width="46" height="12" rx="2" fill="#fff" stroke="#ef8a17" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M75,588 L75,604 L325,604 L325,596" fill="none" stroke="#ef8a17" stroke-width="3"/><polygon points="325.0,586.0 331.0,598.0 319.0,598.0" fill="#ef8a17"/>
+<path d="M200,588 V604" fill="none" stroke="#ef8a17" stroke-width="3"/>
+<text x="200" y="628" text-anchor="middle" font-weight="700">Daten aus Rest + Parität</text>
+<text x="200" y="648" text-anchor="middle" font-weight="700">neu berechnen und schreiben</text>
+<rect x="24" y="666" width="352" height="92" rx="8" fill="#fff8e1" stroke="#f2c200" stroke-width="2.5"/>
+<path d="M58,684 l22,38 h-44 z" fill="#f2c200" stroke="#222" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="58" y="716" text-anchor="middle" font-size="18" font-weight="700">!</text>
+<text x="96" y="694" text-anchor="start" font-weight="700">hohe Belastung,</text>
+<text x="96" y="714" text-anchor="start">kann viele Stunden dauern</text>
+<text x="96" y="740" text-anchor="start" font-weight="700" fill="#c62828">keine 2. Platte darf ausfallen!</text>
+</svg>

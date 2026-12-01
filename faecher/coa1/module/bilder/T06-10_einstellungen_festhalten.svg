@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>BIOS-Einstellungen festhalten. Oben ein Bildschirm mit einer BIOS-Einstellungsseite mit den Zeilen Boot und Advanced. Davon führen drei Wege weg: 1 mit Stift auf einem Notizblock notieren, 2 mit der Handy-Kamera fotografieren, 3 bei modernen BIOS einen Screenshot auf einen USB-Stick speichern, beim ASUS-Board mit der Taste F12, bei anderen Herstellern eventuell mit einer anderen Taste. Unten: nach dem Update vergleichen.</title>
+<defs>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+</defs>
+<rect width="400" height="560" fill="#fff"/>
+<text x="200" y="26" font-size="17" font-weight="700" text-anchor="middle">Vor dem Update: Einstellungen festhalten</text>
+
+<!-- BIOS-Bildschirm -->
+<rect x="90" y="42" width="220" height="130" rx="6" fill="#222"/>
+<rect x="98" y="50" width="204" height="106" fill="#1f4fae"/>
+<text x="110" y="72" font-size="13" font-weight="700" fill="#fff">BIOS-Setup</text>
+<rect x="106" y="82" width="188" height="22" fill="#F2B100"/>
+<text x="114" y="98" font-size="13" font-weight="700" fill="#222">Boot</text>
+<text x="114" y="124" font-size="13" fill="#fff">Advanced</text>
+<line x1="200" y1="120" x2="286" y2="120" stroke="#9fb3cf" stroke-width="4"/>
+<line x1="114" y1="142" x2="250" y2="142" stroke="#9fb3cf" stroke-width="4"/>
+<rect x="180" y="172" width="40" height="12" fill="#555"/>
+
+<!-- Pfeile -->
+<line x1="150" y1="188" x2="66" y2="226" stroke="#222" stroke-width="2.5" marker-end="url(#k)"/>
+<line x1="200" y1="188" x2="200" y2="226" stroke="#222" stroke-width="2.5" marker-end="url(#k)"/>
+<line x1="250" y1="188" x2="334" y2="226" stroke="#222" stroke-width="2.5" marker-end="url(#k)"/>
+
+<!-- 1 notieren -->
+<rect x="10" y="232" width="120" height="196" rx="10" fill="#eceff1"/>
+<circle cx="28" cy="252" r="11" fill="#222"/><text x="28" y="257" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">1</text>
+<rect x="38" y="272" width="64" height="80" fill="#fff8d6" stroke="#8a6d00" stroke-width="1.5"/>
+<line x1="46" y1="290" x2="94" y2="290" stroke="#8a6d00"/><line x1="46" y1="306" x2="90" y2="306" stroke="#8a6d00"/><line x1="46" y1="322" x2="94" y2="322" stroke="#8a6d00"/>
+<path d="M96,330 L118,300 L124,305 L102,335 L94,338 Z" fill="#3a6ed8" stroke="#222" stroke-width="1"/>
+<text x="70" y="384" text-anchor="middle" font-weight="700" font-size="15">notieren</text>
+<text x="70" y="404" text-anchor="middle" font-size="13" fill="#444">jede Seite</text>
+
+<!-- 2 fotografieren -->
+<rect x="140" y="232" width="120" height="196" rx="10" fill="#eceff1"/>
+<circle cx="158" cy="252" r="11" fill="#222"/><text x="158" y="257" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">2</text>
+<rect x="176" y="264" width="48" height="90" rx="8" fill="#333"/>
+<rect x="181" y="274" width="38" height="66" fill="#1f4fae"/>
+<rect x="185" y="282" width="30" height="8" fill="#F2B100"/>
+<line x1="185" y1="300" x2="212" y2="300" stroke="#9fb3cf" stroke-width="3"/>
+<line x1="185" y1="310" x2="206" y2="310" stroke="#9fb3cf" stroke-width="3"/>
+<circle cx="200" cy="347" r="3" fill="#777"/>
+<text x="200" y="384" text-anchor="middle" font-weight="700" font-size="15">fotografieren</text>
+<text x="200" y="404" text-anchor="middle" font-size="13" fill="#444">am einfachsten</text>
+
+<!-- 3 USB -->
+<rect x="270" y="232" width="120" height="196" rx="10" fill="#eceff1"/>
+<circle cx="288" cy="252" r="11" fill="#222"/><text x="288" y="257" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">3</text>
+<rect x="312" y="264" width="20" height="18" fill="#9aa5ad" stroke="#555" stroke-width="1.5"/>
+<rect x="306" y="282" width="32" height="64" rx="5" fill="#3a6ed8"/>
+<rect x="296" y="266" width="24" height="16" rx="3" fill="#fff" stroke="#c62828" stroke-width="2"/>
+<text x="308" y="279" text-anchor="middle" font-size="13" font-weight="700" fill="#c62828">F12</text>
+<text x="330" y="366" text-anchor="middle" font-weight="700" font-size="15">Screenshot</text>
+<text x="330" y="382" text-anchor="middle" font-size="13" fill="#444">auf USB-Stick</text>
+<text x="330" y="398" text-anchor="middle" font-size="11" fill="#444">bei ASUS: F12,</text>
+<text x="330" y="411" text-anchor="middle" font-size="11" fill="#444">andere Hersteller:</text>
+<text x="330" y="424" text-anchor="middle" font-size="11" fill="#444">evtl. andere Taste</text>
+
+<!-- Unten -->
+<rect x="10" y="452" width="380" height="88" rx="10" fill="#2e7d32"/>
+<text x="200" y="484" text-anchor="middle" font-weight="700" font-size="16" fill="#fff">Nach dem Update vergleichen</text>
+<text x="200" y="510" text-anchor="middle" font-size="14" fill="#fff">Werte stehen oft auf Standard –</text>
+<text x="200" y="528" text-anchor="middle" font-size="14" fill="#fff">mit deinen Notizen stellst du sie wieder her</text>
+</svg>

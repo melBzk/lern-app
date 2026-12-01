@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 650" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Hardware-RAID für das System einrichten, vier Schritte als Treppe von links unten nach rechts oben. Schritt 1: Controller einbauen, eine Karte wird in den Steckplatz gesteckt. Schritt 2: Im BIOS vom Controller starten, Bildschirm mit Liste, der Controller steht ganz oben. Schritt 3: RAID-Level einstellen, oft per Tastenkombination beim Start, Tastatur-Symbol. Schritt 4: Windows installieren und den Treiber für den Controller, Fenster mit Zahnrad. Unten: Erst mit Treiber sieht Windows das RAID-Laufwerk.</title>
+<defs>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+</defs>
+<rect width="400" height="650" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Hardware-RAID fürs System</text>
+
+<!-- Pfeile zwischen den Stufen -->
+<g stroke="#222" stroke-width="2.5" fill="none">
+<path d="M170,509 H210 V436" marker-end="url(#k)"/>
+<path d="M246,374 H290 V301" marker-end="url(#k)"/>
+<path d="M322,239 H366 V166" marker-end="url(#k)"/>
+</g>
+
+<!-- Schritt 1 -->
+<rect x="10" y="449" width="160" height="118" rx="10" fill="#eceff1" stroke="#90a4ae" stroke-width="1.5"/>
+<circle cx="32" cy="472" r="15" fill="#c62828"/><text x="32" y="478" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">1</text>
+<rect x="84" y="456" width="52" height="26" rx="3" fill="#5b8a68"/>
+<g fill="#f2c200"><rect x="92" y="482" width="5" height="6"/><rect x="101" y="482" width="5" height="6"/><rect x="110" y="482" width="5" height="6"/><rect x="119" y="482" width="5" height="6"/></g>
+<line x1="150" y1="458" x2="150" y2="486" stroke="#222" stroke-width="2.5" marker-end="url(#k)"/>
+<rect x="80" y="492" width="72" height="8" rx="2" fill="#222"/>
+<text x="20" y="530" font-size="14" font-weight="700">Controller</text>
+<text x="20" y="548" font-size="14" font-weight="700">einbauen</text>
+
+<!-- Schritt 2 -->
+<rect x="86" y="314" width="160" height="118" rx="10" fill="#eceff1" stroke="#90a4ae" stroke-width="1.5"/>
+<circle cx="108" cy="337" r="15" fill="#c62828"/><text x="108" y="343" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">2</text>
+<rect x="160" y="322" width="76" height="48" rx="3" fill="#1e3a6e" stroke="#555" stroke-width="2"/>
+<rect x="166" y="328" width="64" height="9" fill="#c62828"/>
+<g fill="#b0bec5"><rect x="166" y="342" width="52" height="6"/><rect x="166" y="353" width="44" height="6"/></g>
+<text x="96" y="392" font-size="14" font-weight="700">BIOS: vom</text>
+<text x="96" y="410" font-size="14" font-weight="700">Controller starten</text>
+
+<!-- Schritt 3 -->
+<rect x="162" y="179" width="160" height="118" rx="10" fill="#eceff1" stroke="#90a4ae" stroke-width="1.5"/>
+<circle cx="184" cy="202" r="15" fill="#c62828"/><text x="184" y="208" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">3</text>
+<rect x="232" y="188" width="80" height="34" rx="4" fill="#fff" stroke="#555" stroke-width="2"/>
+<g fill="#90a4ae"><rect x="237" y="193" width="10" height="7"/><rect x="250" y="193" width="10" height="7"/><rect x="263" y="193" width="10" height="7"/><rect x="276" y="193" width="10" height="7"/><rect x="289" y="193" width="10" height="7"/><rect x="237" y="203" width="10" height="7"/><rect x="250" y="203" width="10" height="7"/><rect x="263" y="203" width="10" height="7"/><rect x="276" y="203" width="10" height="7"/><rect x="289" y="203" width="10" height="7"/><rect x="250" y="213" width="36" height="5"/></g>
+<rect x="237" y="193" width="10" height="7" fill="#c62828"/><rect x="263" y="203" width="10" height="7" fill="#c62828"/>
+<text x="172" y="244" font-size="14" font-weight="700">RAID-Level einstellen</text>
+<text x="172" y="262" font-size="13">oft per Tastenkombi-</text>
+<text x="172" y="280" font-size="13">nation beim Start</text>
+
+<!-- Schritt 4 -->
+<rect x="230" y="44" width="160" height="118" rx="10" fill="#eceff1" stroke="#90a4ae" stroke-width="1.5"/>
+<circle cx="252" cy="67" r="15" fill="#c62828"/><text x="252" y="73" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">4</text>
+<rect x="302" y="52" width="78" height="46" rx="3" fill="#fff" stroke="#555" stroke-width="2"/>
+<rect x="302" y="52" width="78" height="9" fill="#3a6ed8"/>
+<circle cx="341" cy="80" r="10" fill="none" stroke="#555" stroke-width="5" stroke-dasharray="3.5 2.8"/>
+<circle cx="341" cy="80" r="8" fill="#555"/><circle cx="341" cy="80" r="3" fill="#fff"/>
+<text x="240" y="114" font-size="14" font-weight="700">Windows installieren</text>
+<text x="240" y="132" font-size="13">+ <tspan font-weight="700" fill="#c62828">Treiber</tspan> für den</text>
+<text x="240" y="150" font-size="13">Controller</text>
+
+<!-- Fußzeile -->
+<rect x="10" y="586" width="380" height="54" rx="10" fill="#fff" stroke="#c62828" stroke-width="2"/>
+<text x="200" y="608" text-anchor="middle" font-size="14" font-weight="700">Erst mit <tspan fill="#c62828">Treiber</tspan> sieht Windows</text>
+<text x="200" y="628" text-anchor="middle" font-size="14" font-weight="700">das RAID-Laufwerk.</text>
+</svg>

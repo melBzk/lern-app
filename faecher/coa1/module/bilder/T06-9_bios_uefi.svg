@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 640" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Gegenüberstellung. Oben das klassische BIOS: blauer Bildschirm, nur Text, Bedienung nur mit der Tastatur, meist Englisch. Darunter UEFI: grafische Oberfläche mit Kacheln für CPU-Temperatur, Speicher und Bootreihenfolge; die Laufwerkssymbole der Bootreihenfolge zieht man mit der Maus, Drag and Drop. Bedienung mit Maus und Tastatur, Sprachauswahl Deutsch, Englisch und weitere, Schalter Einfach oder Erweitert. Unten ein Balken: Grundfunktionen gleich.</title>
+<defs>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e67e00"/></marker>
+<g id="tast"><rect x="0" y="0" width="54" height="26" rx="4" fill="#fff" stroke="#555" stroke-width="2"/><g fill="#555"><rect x="5" y="5" width="7" height="6"/><rect x="15" y="5" width="7" height="6"/><rect x="25" y="5" width="7" height="6"/><rect x="35" y="5" width="7" height="6"/><rect x="45" y="5" width="5" height="6"/><rect x="10" y="15" width="34" height="6"/></g></g>
+<g id="maus"><rect x="0" y="0" width="22" height="32" rx="11" fill="#fff" stroke="#555" stroke-width="2"/><line x1="11" y1="0" x2="11" y2="12" stroke="#555" stroke-width="2"/></g>
+</defs>
+<rect width="400" height="640" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Klassisches BIOS und UEFI</text>
+
+<!-- klassisches BIOS -->
+<text x="14" y="58" font-size="16" font-weight="700">klassisches BIOS</text>
+<rect x="14" y="68" width="220" height="136" rx="6" fill="#333"/>
+<rect x="22" y="76" width="204" height="120" fill="#1f3fa0"/>
+<rect x="22" y="76" width="204" height="18" fill="#cfd8dc"/>
+<g fill="#cfd8dc" opacity="0.8"><rect x="32" y="106" width="90" height="8"/><rect x="32" y="124" width="70" height="8"/><rect x="32" y="142" width="96" height="8"/><rect x="32" y="160" width="60" height="8"/><rect x="150" y="106" width="64" height="8"/><rect x="150" y="124" width="54" height="8"/><rect x="150" y="142" width="64" height="8"/></g>
+<g transform="translate(250,82)"><use href="#tast"/></g>
+<g font-size="13"><text x="250" y="132" font-weight="700">nur Text</text><text x="250" y="152">nur Tastatur</text><text x="250" y="172">meist Englisch</text></g>
+
+<!-- UEFI -->
+<text x="14" y="244" font-size="16" font-weight="700" fill="#3a6ed8">UEFI (modern)</text>
+<rect x="14" y="254" width="372" height="220" rx="8" fill="#333"/>
+<rect x="22" y="262" width="356" height="204" fill="#eef3fb"/>
+<!-- Kopfzeile: Schalter, Sprache -->
+<rect x="30" y="270" width="150" height="28" rx="14" fill="#cfd8dc"/>
+<rect x="32" y="272" width="70" height="24" rx="12" fill="#3a6ed8"/>
+<text x="67" y="289" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Einfach</text>
+<text x="141" y="289" text-anchor="middle" font-size="13" font-weight="700">Erweitert</text>
+<rect x="268" y="270" width="102" height="28" rx="6" fill="#fff" stroke="#9aa5ad" stroke-width="1.5"/>
+<text x="319" y="289" text-anchor="middle" font-size="13" font-weight="700">DE / EN / …</text>
+<!-- Kachel Temperatur -->
+<rect x="30" y="308" width="104" height="70" rx="8" fill="#fff" stroke="#9aa5ad" stroke-width="1.5"/>
+<rect x="44" y="320" width="8" height="34" rx="4" fill="#fff" stroke="#c62828" stroke-width="2"/><circle cx="48" cy="358" r="7" fill="#c62828"/><rect x="46" y="334" width="4" height="22" fill="#c62828"/>
+<text x="62" y="338" font-size="13" font-weight="700">CPU-</text>
+<text x="62" y="356" font-size="13" font-weight="700">Temp.</text>
+<!-- Kachel Speicher -->
+<rect x="30" y="386" width="104" height="70" rx="8" fill="#fff" stroke="#9aa5ad" stroke-width="1.5"/>
+<rect x="42" y="400" width="80" height="16" rx="2" fill="#2e7d32"/><g fill="#F2B100"><rect x="46" y="404" width="8" height="8"/><rect x="58" y="404" width="8" height="8"/><rect x="70" y="404" width="8" height="8"/><rect x="82" y="404" width="8" height="8"/><rect x="94" y="404" width="8" height="8"/><rect x="106" y="404" width="8" height="8"/></g>
+<text x="82" y="440" text-anchor="middle" font-size="13" font-weight="700">Speicher</text>
+<!-- Kachel Bootreihenfolge -->
+<rect x="144" y="308" width="226" height="148" rx="8" fill="#fff" stroke="#9aa5ad" stroke-width="1.5"/>
+<text x="257" y="328" text-anchor="middle" font-size="13" font-weight="700">Bootreihenfolge</text>
+<g>
+<rect x="156" y="342" width="56" height="40" rx="6" fill="#333"/><text x="184" y="367" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">SSD</text>
+<rect x="222" y="342" width="56" height="40" rx="6" fill="#3a6ed8"/><text x="250" y="367" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">USB</text>
+<rect x="288" y="342" width="56" height="40" rx="6" fill="#9aa5ad"/><text x="316" y="367" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">DVD</text>
+</g>
+<path d="M250,388 q-30,36 -62,0" fill="none" stroke="#e67e00" stroke-width="3" marker-end="url(#k)"/>
+<g transform="translate(244,396)"><path d="M0,0 v22 l6,-5 l5,10 l4,-2 l-5,-10 h8 z" fill="#fff" stroke="#222" stroke-width="1.5"/></g>
+<text x="300" y="434" text-anchor="middle" font-size="13" font-weight="700" fill="#e67e00">Drag &amp; Drop</text>
+<!-- Bedienung -->
+<g transform="translate(30,488)"><use href="#tast"/></g>
+<g transform="translate(94,486)"><use href="#maus"/></g>
+<text x="128" y="506" font-size="13" font-weight="700">Maus und Tastatur, Grafik</text>
+
+<!-- gemeinsamer Balken -->
+<rect x="14" y="548" width="372" height="64" rx="10" fill="#3a6ed8"/>
+<text x="200" y="576" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">Grundfunktionen gleich</text>
+<text x="200" y="598" text-anchor="middle" font-size="13" fill="#fff">UEFI hat teils mehr Einstellungen</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 484" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Parität ist keine Kopie. Oben RAID 1: Block A1 und daneben ein gleicher Block A1 als Kopie, gleicher Inhalt doppelt gespeichert. Unten RAID 5: Die Blöcke A1 und A2 gehen in einen Rechner, heraus kommt der orange Paritätsblock Ap, berechnet und keine Kopie. Ganz unten: beide helfen beim Ausfall einer Platte.</title>
+<defs>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+<marker id="ko" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ef8a17"/></marker>
+<marker id="kg" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e7d32"/></marker>
+<marker id="kr" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c62828"/></marker>
+</defs>
+<rect width="400" height="484" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Parität ist keine Kopie</text>
+<rect x="10" y="42" width="380" height="170" rx="10" fill="#eceff1"/>
+<text x="24" y="68" text-anchor="start" font-size="16" font-weight="700">RAID 1 – Kopie</text>
+<path d="M70,88 h66 l14,14 v50 h-80 z" fill="#3a6ed8" stroke="#555" stroke-width="2"/>
+<path d="M136,88 v14 h14" fill="none" stroke="#555" stroke-width="2"/>
+<text x="110" y="127" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">A1</text>
+<text x="200" y="128" text-anchor="middle" font-size="24" font-weight="700">=</text>
+<path d="M250,88 h66 l14,14 v50 h-80 z" fill="#a9c4f5" stroke="#555" stroke-width="2"/>
+<path d="M316,88 v14 h14" fill="none" stroke="#555" stroke-width="2"/>
+<text x="290" y="127" text-anchor="middle" font-size="18" font-weight="700" fill="#222">A1</text>
+<text x="110" y="174" text-anchor="middle">Original</text>
+<text x="290" y="174" text-anchor="middle">Kopie</text>
+<text x="200" y="198" text-anchor="middle" font-weight="700">gleicher Inhalt, doppelt gespeichert</text>
+<rect x="10" y="226" width="380" height="200" rx="10" fill="#eceff1"/>
+<text x="24" y="252" text-anchor="start" font-size="16" font-weight="700">RAID 5 – Parität</text>
+<path d="M24,274 h42 l14,14 v36 h-56 z" fill="#3a6ed8" stroke="#555" stroke-width="2"/>
+<path d="M66,274 v14 h14" fill="none" stroke="#555" stroke-width="2"/>
+<text x="52" y="306" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">A1</text>
+<path d="M24,334 h42 l14,14 v36 h-56 z" fill="#3a6ed8" stroke="#555" stroke-width="2"/>
+<path d="M66,334 v14 h14" fill="none" stroke="#555" stroke-width="2"/>
+<text x="52" y="366" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">A2</text>
+<line x1="84" y1="299" x2="130.9" y2="319.9" stroke="#222" stroke-width="2.5"/><polygon points="140.0,324.0 126.6,324.6 131.5,313.6" fill="#222"/>
+<line x1="84" y1="359" x2="130.6" y2="341.5" stroke="#222" stroke-width="2.5"/><polygon points="140.0,338.0 130.9,347.8 126.7,336.6" fill="#222"/>
+<rect x="146" y="296" width="50" height="64" rx="6" fill="#555"/>
+<rect x="153" y="302" width="36" height="13" rx="2" fill="#cfd8dc"/>
+<rect x="153" y="322" width="9" height="10" rx="1" fill="#fff"/>
+<rect x="166" y="322" width="9" height="10" rx="1" fill="#fff"/>
+<rect x="179" y="322" width="9" height="10" rx="1" fill="#fff"/>
+<rect x="153" y="337" width="9" height="10" rx="1" fill="#fff"/>
+<rect x="166" y="337" width="9" height="10" rx="1" fill="#fff"/>
+<rect x="179" y="337" width="9" height="10" rx="1" fill="#fff"/>
+<line x1="202" y1="329" x2="234.0" y2="329.0" stroke="#222" stroke-width="2.5"/><polygon points="244.0,329.0 232.0,335.0 232.0,323.0" fill="#222"/>
+<path d="M250,296 h66 l14,14 v50 h-80 z" fill="#ef8a17" stroke="#555" stroke-width="2"/>
+<path d="M316,296 v14 h14" fill="none" stroke="#555" stroke-width="2"/>
+<text x="290" y="335" text-anchor="middle" font-size="18" font-weight="700" fill="#222">Ap</text>
+<text x="290" y="382" text-anchor="middle" font-weight="700" fill="#b35c00">berechnet,</text>
+<text x="290" y="400" text-anchor="middle" font-weight="700" fill="#b35c00">keine Kopie</text>
+<text x="171" y="382" text-anchor="middle" fill="#555">rechnen</text>
+<circle cx="60" cy="460" r="13" fill="#2e7d32"/><path d="M54.15,460 l4.55,4.94 l7.8,-9.75" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="82" y="465" text-anchor="start" font-weight="700" fill="#2e7d32">beide helfen beim Ausfall einer Platte</text>
+</svg>

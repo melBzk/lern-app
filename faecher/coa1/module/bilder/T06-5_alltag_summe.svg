@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Der Zettel mit der Summe. Oben: Anna merkt sich 3, Ben 5, Cem schreibt nur die Summe 8 auf, orange. Unten: Ben hat seine Zahl vergessen, sein Zettel zeigt ein Fragezeichen. Die Rechnung 8 minus 3 gleich 5 bringt die 5 zurück, grüner Haken: wiederhergestellt, ohne Kopie.</title>
+<defs>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+<marker id="ko" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ef8a17"/></marker>
+<marker id="kg" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e7d32"/></marker>
+<marker id="kr" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c62828"/></marker>
+</defs>
+<rect width="400" height="560" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Der Zettel mit der Summe</text>
+<rect x="10" y="40" width="380" height="170" rx="10" fill="#eceff1"/>
+<text x="24" y="64" text-anchor="start" font-size="15" font-weight="700">1 · Jeder merkt sich etwas</text>
+<circle cx="70" cy="87" r="11" fill="#607d8b"/><path d="M50,122 a20,20 0 0 1 40,0 v6 h-40 z" fill="#607d8b"/>
+<text x="70" y="144" text-anchor="middle" font-weight="700">Anna</text>
+<circle cx="200" cy="87" r="11" fill="#607d8b"/><path d="M180,122 a20,20 0 0 1 40,0 v6 h-40 z" fill="#607d8b"/>
+<text x="200" y="144" text-anchor="middle" font-weight="700">Ben</text>
+<circle cx="330" cy="87" r="11" fill="#607d8b"/><path d="M310,122 a20,20 0 0 1 40,0 v6 h-40 z" fill="#607d8b"/>
+<text x="330" y="144" text-anchor="middle" font-weight="700">Cem</text>
+<rect x="35" y="156" width="70" height="40" rx="4" fill="#fff" stroke="#555" stroke-width="2"/>
+<text x="70" y="182" text-anchor="middle" font-size="16" font-weight="700">3</text>
+<rect x="165" y="156" width="70" height="40" rx="4" fill="#fff" stroke="#555" stroke-width="2"/>
+<text x="200" y="182" text-anchor="middle" font-size="16" font-weight="700">5</text>
+<rect x="278" y="156" width="104" height="40" rx="4" fill="#ef8a17" stroke="#555" stroke-width="2"/>
+<text x="330" y="182" text-anchor="middle" font-size="16" font-weight="700">Summe: 8</text>
+<rect x="10" y="226" width="380" height="296" rx="10" fill="#eceff1"/>
+<text x="24" y="250" text-anchor="start" font-size="15" font-weight="700">2 · Ben vergisst seine Zahl</text>
+<circle cx="70" cy="273" r="11" fill="#607d8b"/><path d="M50,308 a20,20 0 0 1 40,0 v6 h-40 z" fill="#607d8b"/>
+<text x="70" y="330" text-anchor="middle" font-weight="700">Anna</text>
+<circle cx="200" cy="273" r="11" stroke-dasharray="5 3" fill="none" stroke="#90a4ae" stroke-width="2"/><path d="M180,308 a20,20 0 0 1 40,0 v6 h-40 z" stroke-dasharray="5 3" fill="none" stroke="#90a4ae" stroke-width="2"/>
+<text x="200" y="330" text-anchor="middle" font-weight="700" fill="#555">Ben</text>
+<circle cx="330" cy="273" r="11" fill="#607d8b"/><path d="M310,308 a20,20 0 0 1 40,0 v6 h-40 z" fill="#607d8b"/>
+<text x="330" y="330" text-anchor="middle" font-weight="700">Cem</text>
+<rect x="35" y="342" width="70" height="40" rx="4" fill="#fff" stroke="#555" stroke-width="2"/>
+<text x="70" y="368" text-anchor="middle" font-size="16" font-weight="700">3</text>
+<rect x="165" y="342" width="70" height="40" rx="4" fill="#fff" stroke="#c62828" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="200" y="370" text-anchor="middle" font-size="20" font-weight="700" fill="#c62828">?</text>
+<rect x="278" y="342" width="104" height="40" rx="4" fill="#ef8a17" stroke="#555" stroke-width="2"/>
+<text x="330" y="368" text-anchor="middle" font-size="16" font-weight="700">Summe: 8</text>
+<rect x="90" y="406" width="220" height="44" rx="20" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="200" y="435" text-anchor="middle" font-size="18" font-weight="700">8 − 3 = 5</text>
+<line x1="200" y1="452" x2="200.0" y2="468.0" stroke="#2e7d32" stroke-width="2.5"/><polygon points="200.0,478.0 194.0,466.0 206.0,466.0" fill="#2e7d32"/>
+<rect x="165" y="482" width="70" height="40" rx="4" fill="#e8f5e9" stroke="#555" stroke-width="2"/>
+<text x="200" y="508" text-anchor="middle" font-size="16" font-weight="700">5</text>
+<circle cx="244" cy="488" r="12" fill="#2e7d32"/><path d="M238.6,488 l4.2,4.56 l7.2,-9" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="200" y="544" text-anchor="middle" font-size="15" font-weight="700" fill="#2e7d32">wiederhergestellt – ohne Kopie</text>
+</svg>

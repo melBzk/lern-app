@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Schritt 3 in zwei Teilen. Teil a: Im CMOS-Chip stehen die BIOS-Einstellungen, zum Beispiel Uhrzeit, Bootreihenfolge und Passwörter. Darunter die Knopfzelle, sie hält die Einstellungen ohne Netzstrom. Ein Pfeil zeigt: Die Einstellungen werden in den RAM geladen. Teil b: Das BIOS schickt Steuersignale an CPU, SSD und Grafikkarte: Bist du da? Jedes Gerät bestätigt mit einem grünen Haken.</title>
+<defs>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+<g id="chk"><circle r="11" fill="#2e7d32"/><path d="M-5,0 l4,4 l7,-7" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round"/></g>
+</defs>
+<rect width="400" height="600" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Schritt 3: Einstellungen laden, prüfen</text>
+
+<!-- Teil a -->
+<rect x="10" y="40" width="380" height="250" rx="10" fill="#eceff1"/>
+<text x="24" y="64" font-size="15" font-weight="700">a · Einstellungen laden</text>
+<!-- CMOS-Chip -->
+<g stroke="#555" stroke-width="2"><line x1="40" y1="80" x2="40" y2="86"/><line x1="56" y1="80" x2="56" y2="86"/><line x1="72" y1="80" x2="72" y2="86"/><line x1="88" y1="80" x2="88" y2="86"/><line x1="104" y1="80" x2="104" y2="86"/><line x1="40" y1="130" x2="40" y2="136"/><line x1="56" y1="130" x2="56" y2="136"/><line x1="72" y1="130" x2="72" y2="136"/><line x1="88" y1="130" x2="88" y2="136"/><line x1="104" y1="130" x2="104" y2="136"/></g>
+<rect x="30" y="86" width="84" height="44" rx="4" fill="#222"/>
+<text x="72" y="113" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">CMOS</text>
+<text x="30" y="158" font-size="13" font-weight="700">BIOS-Einstellungen:</text>
+<text x="30" y="177" font-size="13">Uhrzeit, Bootreihenfolge,</text>
+<text x="30" y="196" font-size="13">Passwörter …</text>
+<!-- Knopfzelle -->
+<ellipse cx="72" cy="242" rx="30" ry="9" fill="#9aa5ad" stroke="#555" stroke-width="1.5"/>
+<rect x="42" y="226" width="60" height="16" fill="#cfd8dc"/>
+<ellipse cx="72" cy="226" rx="30" ry="9" fill="#e0e0e0" stroke="#555" stroke-width="1.5"/>
+<text x="72" y="231" text-anchor="middle" font-size="13" font-weight="700">+</text>
+<line x1="42" y1="226" x2="42" y2="242" stroke="#555" stroke-width="1.5"/><line x1="102" y1="226" x2="102" y2="242" stroke="#555" stroke-width="1.5"/>
+<text x="114" y="236" font-size="13" font-weight="700" fill="#2e7d32">Knopfzelle: hält die</text>
+<text x="114" y="255" font-size="13" fill="#2e7d32">Einstellungen ohne Netzstrom</text>
+<!-- Pfeil zum RAM -->
+<line x1="120" y1="108" x2="262" y2="108" stroke="#222" stroke-width="2.5" marker-end="url(#k)"/>
+<text x="190" y="98" text-anchor="middle" font-size="13" font-weight="700">wird geladen</text>
+<rect x="266" y="86" width="110" height="44" rx="4" fill="#2e7d32"/>
+<g fill="#F2B100"><rect x="276" y="114" width="10" height="10"/><rect x="292" y="114" width="10" height="10"/><rect x="308" y="114" width="10" height="10"/><rect x="324" y="114" width="10" height="10"/><rect x="340" y="114" width="10" height="10"/><rect x="356" y="114" width="10" height="10"/></g>
+<text x="321" y="106" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">RAM</text>
+
+<!-- Teil b -->
+<rect x="10" y="302" width="380" height="286" rx="10" fill="#eceff1"/>
+<text x="24" y="326" font-size="15" font-weight="700">b · Geräte prüfen</text>
+<rect x="24" y="382" width="96" height="120" rx="10" fill="#3a6ed8"/>
+<text x="72" y="448" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">BIOS</text>
+<text x="196" y="352" text-anchor="middle" font-size="13" font-weight="700">Steuersignal:</text>
+<text x="196" y="370" text-anchor="middle" font-size="13" font-weight="700">„Bist du da?“</text>
+<g stroke="#222" stroke-width="2.5">
+<line x1="122" y1="400" x2="248" y2="400" marker-end="url(#k)"/>
+<line x1="122" y1="442" x2="248" y2="456" marker-end="url(#k)"/>
+<line x1="122" y1="484" x2="248" y2="512" marker-end="url(#k)"/>
+</g>
+<g font-weight="700">
+<rect x="252" y="380" width="128" height="40" rx="6" fill="#fff" stroke="#555" stroke-width="1.5"/><text x="300" y="405" text-anchor="middle">CPU</text>
+<rect x="252" y="436" width="128" height="40" rx="6" fill="#fff" stroke="#555" stroke-width="1.5"/><text x="300" y="461" text-anchor="middle">SSD</text>
+<rect x="252" y="492" width="128" height="40" rx="6" fill="#fff" stroke="#555" stroke-width="1.5"/><text x="300" y="517" text-anchor="middle" font-size="13">Grafikkarte</text>
+</g>
+<use href="#chk" x="362" y="400"/>
+<use href="#chk" x="362" y="456"/>
+<use href="#chk" x="362" y="512"/>
+<text x="380" y="564" text-anchor="end" font-size="13" font-weight="700" fill="#2e7d32">Haken = Gerät bestätigt</text>
+</svg>

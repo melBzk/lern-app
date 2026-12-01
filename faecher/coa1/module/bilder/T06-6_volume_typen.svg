@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 550"font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Rechtsklick-Menü der Datenträgerverwaltung mit fünf Einträgen, daneben je ein Mini-Bild. Neues einfaches Volume: nur eine Platte. Neues übergreifendes Volume: Platte A wird gefüllt, danach Platte B, kein RAID. Neues Stripesetvolume: Blöcke 1 und 3 auf Platte A, 2 und 4 auf Platte B, gleich RAID 0. Neues gespiegeltes Volume: dieselben Blöcke 1 und 2 auf A und auf B, gleich RAID 1. Neues RAID-5-Volume: drei Platten A, B, C, gleich RAID 5, mindestens 3 Platten, laut Microsoft nur in Windows-Server-Versionen.</title>
+<defs>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+</defs>
+<rect width="400" height="550" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Rechtsklick auf freien Platz</text>
+
+<!-- Menü -->
+<rect x="13" y="45" width="186" height="464" rx="4" fill="#bbb" opacity="0.5"/>
+<rect x="10" y="42" width="186" height="464" rx="4" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<g stroke="#cfd8dc" stroke-width="1.5"><line x1="16" y1="134" x2="190" y2="134"/><line x1="16" y1="226" x2="190" y2="226"/><line x1="16" y1="318" x2="190" y2="318"/><line x1="16" y1="410" x2="190" y2="410"/></g>
+<g font-size="14">
+<text x="22" y="82">Neues <tspan font-weight="700">einfaches</tspan></text><text x="22" y="101">Volume</text>
+<text x="22" y="174">Neues <tspan font-weight="700">übergreifendes</tspan></text><text x="22" y="193">Volume</text>
+<text x="22" y="266">Neues <tspan font-weight="700">Stripeset</tspan>-</text><text x="22" y="285">volume</text>
+<text x="22" y="358">Neues <tspan font-weight="700">gespiegeltes</tspan></text><text x="22" y="377">Volume</text>
+<text x="22" y="450">Neues <tspan font-weight="700">RAID-5</tspan>-</text><text x="22" y="469">Volume</text>
+</g>
+
+<!-- Zeile 1: einfach -->
+<rect x="212" y="56" width="34" height="58" rx="4" fill="#fff" stroke="#555" stroke-width="2"/>
+<g fill="#3a6ed8"><rect x="216" y="96" width="26" height="14"/><rect x="216" y="80" width="26" height="14"/></g>
+<text x="229" y="128" text-anchor="middle" font-size="13" font-weight="700">A</text>
+<text x="262" y="82" font-size="13" font-weight="700">1 Platte</text>
+
+<!-- Zeile 2: übergreifend -->
+<rect x="212" y="148" width="34" height="58" rx="4" fill="#fff" stroke="#555" stroke-width="2"/>
+<rect x="268" y="148" width="34" height="58" rx="4" fill="#fff" stroke="#555" stroke-width="2"/>
+<g fill="#3a6ed8"><rect x="216" y="188" width="26" height="14"/><rect x="216" y="172" width="26" height="14"/><rect x="216" y="156" width="26" height="14"/><rect x="272" y="188" width="26" height="14"/></g>
+<line x1="248" y1="164" x2="264" y2="194" stroke="#222" stroke-width="2.2" marker-end="url(#k)"/>
+<text x="229" y="220" text-anchor="middle" font-size="13" font-weight="700">A</text>
+<text x="285" y="220" text-anchor="middle" font-size="13" font-weight="700">B</text>
+<text x="310" y="168" font-size="13">erst A,</text><text x="310" y="186" font-size="13">dann B</text>
+<rect x="310" y="194" width="78" height="22" rx="11" fill="#90a4ae"/>
+<text x="349" y="210" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">kein RAID</text>
+
+<!-- Zeile 3: Stripeset -->
+<rect x="212" y="240" width="34" height="58" rx="4" fill="#fff" stroke="#555" stroke-width="2"/>
+<rect x="256" y="240" width="34" height="58" rx="4" fill="#fff" stroke="#555" stroke-width="2"/>
+<g fill="#3a6ed8"><rect x="216" y="280" width="26" height="14"/><rect x="216" y="264" width="26" height="14"/><rect x="260" y="280" width="26" height="14"/><rect x="260" y="264" width="26" height="14"/></g>
+<g font-size="13" font-weight="700" fill="#fff" text-anchor="middle"><text x="229" y="292">1</text><text x="229" y="276">3</text><text x="273" y="292">2</text><text x="273" y="276">4</text></g>
+<text x="229" y="312" text-anchor="middle" font-size="13" font-weight="700">A</text>
+<text x="273" y="312" text-anchor="middle" font-size="13" font-weight="700">B</text>
+<rect x="304" y="258" width="84" height="26" rx="13" fill="#c62828"/>
+<text x="346" y="276" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">= RAID 0</text>
+
+<!-- Zeile 4: gespiegelt -->
+<rect x="212" y="332" width="34" height="58" rx="4" fill="#fff" stroke="#555" stroke-width="2"/>
+<rect x="256" y="332" width="34" height="58" rx="4" fill="#fff" stroke="#555" stroke-width="2"/>
+<g fill="#3a6ed8"><rect x="216" y="372" width="26" height="14"/><rect x="216" y="356" width="26" height="14"/><rect x="260" y="372" width="26" height="14"/><rect x="260" y="356" width="26" height="14"/></g>
+<g font-size="13" font-weight="700" fill="#fff" text-anchor="middle"><text x="229" y="384">1</text><text x="229" y="368">2</text><text x="273" y="384">1</text><text x="273" y="368">2</text></g>
+<text x="229" y="404" text-anchor="middle" font-size="13" font-weight="700">A</text>
+<text x="273" y="404" text-anchor="middle" font-size="13" font-weight="700">B</text>
+<rect x="304" y="350" width="84" height="26" rx="13" fill="#c62828"/>
+<text x="346" y="368" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">= RAID 1</text>
+
+<!-- Zeile 5: RAID 5 -->
+<rect x="212" y="424" width="30" height="58" rx="4" fill="#fff" stroke="#555" stroke-width="2"/>
+<rect x="248" y="424" width="30" height="58" rx="4" fill="#fff" stroke="#555" stroke-width="2"/>
+<rect x="284" y="424" width="30" height="58" rx="4" fill="#fff" stroke="#555" stroke-width="2"/>
+<g fill="#3a6ed8"><rect x="216" y="464" width="22" height="14"/><rect x="216" y="448" width="22" height="14"/><rect x="252" y="464" width="22" height="14"/><rect x="252" y="448" width="22" height="14"/><rect x="288" y="464" width="22" height="14"/><rect x="288" y="448" width="22" height="14"/></g>
+<text x="227" y="496" text-anchor="middle" font-size="13" font-weight="700">A</text>
+<text x="263" y="496" text-anchor="middle" font-size="13" font-weight="700">B</text>
+<text x="299" y="496" text-anchor="middle" font-size="13" font-weight="700">C</text>
+<rect x="320" y="430" width="72" height="26" rx="13" fill="#c62828"/>
+<text x="356" y="448" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">RAID 5</text>
+<text x="356" y="474" text-anchor="middle" font-size="13" font-weight="700">mind. 3</text>
+<text x="356" y="491" text-anchor="middle" font-size="13" font-weight="700">Platten</text>
+<text x="200" y="536" text-anchor="middle" font-size="13" font-weight="700" fill="#c62828">RAID-5: laut Microsoft nur Windows Server</text>
+</svg>

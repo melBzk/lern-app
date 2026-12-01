@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 700" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Zwei Platten mit je 1 TB, vier Möglichkeiten. 1 Einzeln: zwei Laufwerke C: und G:, je 1 TB. 2 Übergreifendes Volume: ein Laufwerk D: mit 2 TB, erst wird Platte 1 voll, dann geht es auf Platte 2 weiter; kein Tempo, keine Sicherheit. 3 RAID 0: ein Laufwerk D: mit 2 TB, Blöcke A1 und A3 auf Platte 1, A2 und A4 auf Platte 2, abwechselnd verteilt; schneller, keine Sicherheit. 4 RAID 1: ein Laufwerk D: mit 1 TB, A1 und A2 auf beiden Platten, Platte 2 ist die Kopie; Ausfallsicherheit.</title>
+<defs>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+<marker id="ko" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ef8a17"/></marker>
+<marker id="kg" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e7d32"/></marker>
+<marker id="kr" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c62828"/></marker>
+</defs>
+<rect width="400" height="700" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Zwei Platten – vier Möglichkeiten</text>
+<text x="200" y="46" text-anchor="middle" fill="#555">jede Platte: 1 TB</text>
+<rect x="10" y="58" width="380" height="150" rx="10" fill="#eceff1"/>
+<text x="24" y="82" text-anchor="start" font-size="16" font-weight="700">1 · Einzeln</text>
+<rect x="36" y="94" width="44" height="26" rx="13" fill="#222"/><text x="58" y="112" text-anchor="middle" font-weight="700" fill="#fff">C:</text>
+<rect x="142" y="94" width="44" height="26" rx="13" fill="#222"/><text x="164" y="112" text-anchor="middle" font-weight="700" fill="#fff">G:</text>
+<path d="M20,138 v56 a38,8 0 0 0 76,0 v-56 z" fill="#fff" stroke="#555" stroke-width="2"/><ellipse cx="58" cy="138" rx="38" ry="8" fill="#dfe5e8" stroke="#555" stroke-width="2"/>
+<path d="M126,138 v56 a38,8 0 0 0 76,0 v-56 z" fill="#fff" stroke="#555" stroke-width="2"/><ellipse cx="164" cy="138" rx="38" ry="8" fill="#dfe5e8" stroke="#555" stroke-width="2"/>
+<text x="58" y="174" text-anchor="middle" font-weight="700">1 TB</text>
+<text x="164" y="174" text-anchor="middle" font-weight="700">1 TB</text>
+<text x="214" y="114" text-anchor="start" font-weight="700" fill="#222">2 Laufwerke</text>
+<text x="214" y="136" text-anchor="start" fill="#222">je 1 TB</text>
+<rect x="10" y="216" width="380" height="150" rx="10" fill="#eceff1"/>
+<text x="24" y="240" text-anchor="start" font-size="16" font-weight="700">2 · Übergreifendes Volume</text>
+<rect x="20" y="252" width="182" height="26" rx="13" fill="#222"/><text x="111" y="270" text-anchor="middle" font-weight="700" fill="#fff">D:</text>
+<path d="M20,296 v56 a38,8 0 0 0 76,0 v-56 z" fill="#3a6ed8" stroke="#555" stroke-width="2"/><ellipse cx="58" cy="296" rx="38" ry="8" fill="#dfe5e8" stroke="#555" stroke-width="2"/>
+<text x="58" y="330" text-anchor="middle" font-weight="700" fill="#fff">voll</text>
+<path d="M126,296 v56 a38,8 0 0 0 76,0 v-56 z" fill="#fff" stroke="#555" stroke-width="2"/><ellipse cx="164" cy="296" rx="38" ry="8" fill="#dfe5e8" stroke="#555" stroke-width="2"/>
+<path d="M126,326 v26 a38,8 0 0 0 76,0 v-26 z" fill="#3a6ed8" stroke="#555" stroke-width="2"/>
+<line x1="98" y1="326" x2="114.0" y2="326.0" stroke="#222" stroke-width="3"/><polygon points="124.0,326.0 112.0,332.0 112.0,320.0" fill="#222"/>
+<text x="214" y="272" text-anchor="start" font-weight="700" fill="#222">1 Laufwerk · 2 TB</text>
+<text x="214" y="294" text-anchor="start" fill="#222">erst voll, dann weiter</text>
+<text x="214" y="316" text-anchor="start" fill="#c62828">kein Tempo</text>
+<text x="214" y="338" text-anchor="start" fill="#c62828">keine Sicherheit</text>
+<rect x="10" y="374" width="380" height="150" rx="10" fill="#eceff1"/>
+<text x="24" y="398" text-anchor="start" font-size="16" font-weight="700">3 · RAID 0</text>
+<rect x="20" y="410" width="182" height="26" rx="13" fill="#222"/><text x="111" y="428" text-anchor="middle" font-weight="700" fill="#fff">D:</text>
+<path d="M20,454 v56 a38,8 0 0 0 76,0 v-56 z" fill="#fff" stroke="#555" stroke-width="2"/><ellipse cx="58" cy="454" rx="38" ry="8" fill="#dfe5e8" stroke="#555" stroke-width="2"/>
+<path d="M126,454 v56 a38,8 0 0 0 76,0 v-56 z" fill="#fff" stroke="#555" stroke-width="2"/><ellipse cx="164" cy="454" rx="38" ry="8" fill="#dfe5e8" stroke="#555" stroke-width="2"/>
+<rect x="30" y="466" width="56" height="20" rx="4" fill="#3a6ed8" stroke="#fff" stroke-width="1.5"/><text x="58" y="480.9" text-anchor="middle" font-weight="700" fill="#fff">A1</text>
+<rect x="136" y="466" width="56" height="20" rx="4" fill="#3a6ed8" stroke="#fff" stroke-width="1.5"/><text x="164" y="480.9" text-anchor="middle" font-weight="700" fill="#fff">A2</text>
+<rect x="30" y="490" width="56" height="20" rx="4" fill="#3a6ed8" stroke="#fff" stroke-width="1.5"/><text x="58" y="504.9" text-anchor="middle" font-weight="700" fill="#fff">A3</text>
+<rect x="136" y="490" width="56" height="20" rx="4" fill="#3a6ed8" stroke="#fff" stroke-width="1.5"/><text x="164" y="504.9" text-anchor="middle" font-weight="700" fill="#fff">A4</text>
+<text x="214" y="430" text-anchor="start" font-weight="700" fill="#222">1 Laufwerk · 2 TB</text>
+<text x="214" y="452" text-anchor="start" fill="#222">Blöcke abwechselnd</text>
+<text x="214" y="474" text-anchor="start" font-weight="700" fill="#2e7d32">schneller</text>
+<text x="214" y="496" text-anchor="start" fill="#c62828">keine Sicherheit</text>
+<rect x="10" y="532" width="380" height="150" rx="10" fill="#eceff1"/>
+<text x="24" y="556" text-anchor="start" font-size="16" font-weight="700">4 · RAID 1</text>
+<rect x="20" y="568" width="182" height="26" rx="13" fill="#222"/><text x="111" y="586" text-anchor="middle" font-weight="700" fill="#fff">D:</text>
+<path d="M20,612 v56 a38,8 0 0 0 76,0 v-56 z" fill="#fff" stroke="#555" stroke-width="2"/><ellipse cx="58" cy="612" rx="38" ry="8" fill="#dfe5e8" stroke="#555" stroke-width="2"/>
+<path d="M126,612 v56 a38,8 0 0 0 76,0 v-56 z" fill="#fff" stroke="#555" stroke-width="2"/><ellipse cx="164" cy="612" rx="38" ry="8" fill="#dfe5e8" stroke="#555" stroke-width="2"/>
+<rect x="30" y="624" width="56" height="20" rx="4" fill="#3a6ed8" stroke="#fff" stroke-width="1.5"/><text x="58" y="638.9" text-anchor="middle" font-weight="700" fill="#fff">A1</text>
+<rect x="136" y="624" width="56" height="20" rx="4" fill="#a9c4f5" stroke="#fff" stroke-width="1.5"/><text x="164" y="638.9" text-anchor="middle" font-weight="700" fill="#222">A1</text>
+<rect x="30" y="648" width="56" height="20" rx="4" fill="#3a6ed8" stroke="#fff" stroke-width="1.5"/><text x="58" y="662.9" text-anchor="middle" font-weight="700" fill="#fff">A2</text>
+<rect x="136" y="648" width="56" height="20" rx="4" fill="#a9c4f5" stroke="#fff" stroke-width="1.5"/><text x="164" y="662.9" text-anchor="middle" font-weight="700" fill="#222">A2</text>
+<text x="214" y="588" text-anchor="start" font-weight="700" fill="#222">1 Laufwerk · 1 TB</text>
+<text x="214" y="610" text-anchor="start" fill="#222">Platte 2 = Kopie</text>
+<text x="214" y="632" text-anchor="start" font-weight="700" fill="#2e7d32">Ausfallsicherheit</text>
+</svg>

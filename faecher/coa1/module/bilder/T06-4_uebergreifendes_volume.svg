@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 474" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Übergreifendes Volume: zwei Platten mit je 50 GB hintereinander, gemeinsames Laufwerk D: mit 100 GB. Ein Pfeil zeigt: Platte 1 wird zuerst voll geschrieben, dann geht es auf Platte 2 weiter, die halb gefüllt ist. Darunter: Haken bei mehr Platz, 50 plus 50 gleich 100 GB; Kreuze bei kein Tempo und keine Sicherheit; Hinweis: kein RAID.</title>
+<defs>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+<marker id="ko" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ef8a17"/></marker>
+<marker id="kg" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e7d32"/></marker>
+<marker id="kr" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c62828"/></marker>
+</defs>
+<rect width="400" height="474" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Übergreifendes Volume</text>
+<text x="200" y="46" text-anchor="middle" fill="#555">Platten hintereinander</text>
+<rect x="50" y="62" width="300" height="26" rx="13" fill="#222"/><text x="200" y="80" text-anchor="middle" font-weight="700" fill="#fff">D: – 100 GB</text>
+<path d="M40,124 v140 a60,8 0 0 0 120,0 v-140 z" fill="#3a6ed8" stroke="#555" stroke-width="2"/><ellipse cx="100" cy="124" rx="60" ry="8" fill="#dfe5e8" stroke="#555" stroke-width="2"/>
+<text x="100" y="204" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">voll</text>
+<path d="M240,124 v140 a60,8 0 0 0 120,0 v-140 z" fill="#fff" stroke="#555" stroke-width="2"/><ellipse cx="300" cy="124" rx="60" ry="8" fill="#dfe5e8" stroke="#555" stroke-width="2"/>
+<path d="M240,199 v65 a60,8 0 0 0 120,0 v-65 z" fill="#3a6ed8" stroke="#555" stroke-width="2"/>
+<text x="300" y="174" text-anchor="middle" fill="#555">frei</text>
+<path d="M100,154 L200,154 L200,234 L250,234" fill="none" stroke="#222" stroke-width="3"/><polygon points="260.0,234.0 248.0,240.0 248.0,228.0" fill="#222"/>
+<text x="100" y="298" text-anchor="middle" font-weight="700">Platte 1 · 50 GB</text>
+<text x="100" y="318" text-anchor="middle">1. zuerst voll</text>
+<text x="300" y="298" text-anchor="middle" font-weight="700">Platte 2 · 50 GB</text>
+<text x="300" y="318" text-anchor="middle">2. dann weiter</text>
+<rect x="10" y="340" width="380" height="120" rx="10" fill="#eceff1"/>
+<circle cx="44" cy="368" r="12" fill="#2e7d32"/><path d="M38.6,368 l4.2,4.56 l7.2,-9" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="66" y="373" text-anchor="start" font-weight="700" fill="#2e7d32">mehr Platz (50 + 50 = 100 GB)</text>
+<circle cx="44" cy="400" r="12" fill="#78909c"/><path d="M39.2,395.2 l9.6,9.6 M48.8,395.2 l-9.6,9.6" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+<text x="66" y="405" text-anchor="start">kein Tempo</text>
+<circle cx="44" cy="432" r="12" fill="#78909c"/><path d="M39.2,427.2 l9.6,9.6 M48.8,427.2 l-9.6,9.6" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+<text x="66" y="437" text-anchor="start">keine Sicherheit</text>
+<rect x="270" y="410" width="104" height="30" rx="15" fill="#78909c"/>
+<text x="322" y="430" text-anchor="middle" font-weight="700" fill="#fff">kein RAID</text>
+</svg>

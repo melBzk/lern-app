@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 510" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Die sieben Vorteile der SSD als Liste mit Symbolen. Ziel: 3 bis 7 davon nennen können. 1 Stoppuhr: schnellerer Zugriff, vor allem bei vielen kleinen Dateien. 2 Doppelpfeil: Lesen und Schreiben 2- bis 5-mal so schnell. 3 Stecker mit Blitz: weniger Strom, gut für Laptops. 4 durchgestrichener Lautsprecher: lautlos. 5 Thermometer mit niedrigem Stand: wenig Wärme. 6 Laufwerk mit Erschütterungslinien: stoßfest. 7 Lineal: kompakt, passt in flache Geräte.</title>
+<defs>
+<marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f4fa8"/></marker>
+</defs>
+<rect width="400" height="510" fill="#fff"/>
+<text x="200" y="26" font-size="17" font-weight="700" text-anchor="middle">7 Vorteile der SSD</text>
+<rect x="90" y="38" width="220" height="26" rx="13" fill="#fdecea" stroke="#c62828" stroke-width="1.5"/>
+<text x="200" y="56" text-anchor="middle" font-size="14" font-weight="700" fill="#c62828">3 bis 7 davon nennen können</text>
+<!-- SSD -->
+<rect x="150" y="76" width="100" height="44" rx="5" fill="#333"/>
+<rect x="157" y="83" width="86" height="30" rx="3" fill="#cfd8dc"/>
+<text x="200" y="104" text-anchor="middle" font-size="15" font-weight="700">SSD</text>
+
+<g stroke="#eee" stroke-width="1.2">
+<line x1="14" y1="179" x2="386" y2="179"/><line x1="14" y1="233" x2="386" y2="233"/><line x1="14" y1="287" x2="386" y2="287"/><line x1="14" y1="341" x2="386" y2="341"/><line x1="14" y1="395" x2="386" y2="395"/><line x1="14" y1="449" x2="386" y2="449"/>
+</g>
+
+<!-- 1 Stoppuhr -->
+<rect x="44" y="132" width="10" height="5" rx="2" fill="#555"/>
+<circle cx="49" cy="154" r="16" fill="#fff" stroke="#1f4fa8" stroke-width="3"/>
+<line x1="49" y1="154" x2="58" y2="145" stroke="#222" stroke-width="2.5" stroke-linecap="round"/>
+<text x="20" y="159" font-size="13" font-weight="700" fill="#888">1</text>
+<text x="86" y="151" font-size="15" font-weight="700">schnellerer Zugriff</text>
+<text x="86" y="169" font-size="13" fill="#555">vor allem viele kleine Dateien</text>
+
+<!-- 2 Doppelpfeil -->
+<line x1="36" y1="200" x2="64" y2="200" stroke="#1f4fa8" stroke-width="3" marker-end="url(#b)"/>
+<line x1="64" y1="214" x2="36" y2="214" stroke="#1f4fa8" stroke-width="3" marker-end="url(#b)"/>
+<text x="20" y="213" font-size="13" font-weight="700" fill="#888">2</text>
+<text x="86" y="205" font-size="15" font-weight="700">2- bis 5-mal so schnell</text>
+<text x="86" y="223" font-size="13" fill="#555">lesen und schreiben</text>
+
+<!-- 3 Stecker mit Blitz -->
+<rect x="36" y="252" width="22" height="20" rx="4" fill="#1f4fa8"/>
+<line x1="41" y1="252" x2="41" y2="244" stroke="#555" stroke-width="3"/>
+<line x1="53" y1="252" x2="53" y2="244" stroke="#555" stroke-width="3"/>
+<line x1="47" y1="272" x2="47" y2="280" stroke="#555" stroke-width="3"/>
+<path d="M66,246 l-6,10 h5 l-4,10 l10,-13 h-5 l4,-7 z" fill="#f2b705" stroke="#8a6d00" stroke-width="1"/>
+<text x="20" y="267" font-size="13" font-weight="700" fill="#888">3</text>
+<text x="86" y="259" font-size="15" font-weight="700">weniger Strom</text>
+<text x="86" y="277" font-size="13" fill="#555">gut für Laptops</text>
+
+<!-- 4 Lautsprecher durchgestrichen -->
+<path d="M36,308 h7 l10,-9 v30 l-10,-9 h-7 z" fill="#1f4fa8"/>
+<line x1="34" y1="328" x2="66" y2="298" stroke="#c62828" stroke-width="3" stroke-linecap="round"/>
+<text x="20" y="321" font-size="13" font-weight="700" fill="#888">4</text>
+<text x="86" y="320" font-size="15" font-weight="700">lautlos</text>
+
+<!-- 5 Thermometer -->
+<rect x="44" y="350" width="10" height="28" rx="5" fill="#fff" stroke="#555" stroke-width="2"/>
+<circle cx="49" cy="382" r="7" fill="#1f4fa8" stroke="#555" stroke-width="2"/>
+<rect x="47" y="370" width="4" height="10" fill="#1f4fa8"/>
+<text x="20" y="375" font-size="13" font-weight="700" fill="#888">5</text>
+<text x="86" y="374" font-size="15" font-weight="700">wenig Wärme</text>
+
+<!-- 6 stossfest -->
+<rect x="38" y="412" width="24" height="18" rx="3" fill="#333"/>
+<g stroke="#1f4fa8" stroke-width="2.5" stroke-linecap="round" fill="none">
+<path d="M33,410 q-4,11 0,22"/><path d="M67,410 q4,11 0,22"/>
+</g>
+<text x="20" y="429" font-size="13" font-weight="700" fill="#888">6</text>
+<text x="86" y="420" font-size="15" font-weight="700">stoßfest</text>
+<text x="86" y="438" font-size="13" fill="#555">keine beweglichen Teile</text>
+
+<!-- 7 Lineal -->
+<rect x="32" y="468" width="36" height="14" rx="2" fill="#f2b705" stroke="#8a6d00" stroke-width="1.5"/>
+<g stroke="#8a6d00" stroke-width="1.5">
+<line x1="38" y1="468" x2="38" y2="475"/><line x1="44" y1="468" x2="44" y2="473"/><line x1="50" y1="468" x2="50" y2="475"/><line x1="56" y1="468" x2="56" y2="473"/><line x1="62" y1="468" x2="62" y2="475"/>
+</g>
+<text x="20" y="483" font-size="13" font-weight="700" fill="#888">7</text>
+<text x="86" y="474" font-size="15" font-weight="700">kompakt</text>
+<text x="86" y="492" font-size="13" fill="#555">passt in flache Geräte</text>
+</svg>

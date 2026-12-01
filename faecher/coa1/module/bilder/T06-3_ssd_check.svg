@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Notizzettel SSD-Check mit drei Haken. Erstens: Passt die Länge, also der Größencode, zum Beispiel 2280? Zweitens: Passt die Kerbe, Key M, B oder B+M? Drittens: Hat der Steckplatz PCIe, wie viele Lanes, oder nur SATA? Daneben ein Handbuch-Symbol: Das steht im Mainboard-Handbuch.</title>
+<rect width="400" height="440" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">SSD-Check vor dem Kauf</text>
+
+<!-- Notizzettel -->
+<rect x="20" y="44" width="360" height="270" rx="4" fill="#fff8d6" stroke="#c9b458" stroke-width="1.5"/>
+<g fill="#fff" stroke="#2e7d32" stroke-width="2.5">
+<rect x="38" y="68" width="26" height="26" rx="3"/>
+<rect x="38" y="152" width="26" height="26" rx="3"/>
+<rect x="38" y="236" width="26" height="26" rx="3"/>
+</g>
+<g fill="none" stroke="#2e7d32" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M43,81 L50,89 L61,72"/>
+<path d="M43,165 L50,173 L61,156"/>
+<path d="M43,249 L50,257 L61,240"/>
+</g>
+<text x="78" y="84" font-size="16" font-weight="700">1 · Länge passt?</text>
+<text x="78" y="106" font-size="13">Größencode, z. B. 2280</text>
+<line x1="34" y1="128" x2="366" y2="128" stroke="#e0d49a" stroke-width="1"/>
+<text x="78" y="168" font-size="16" font-weight="700">2 · Kerbe passt?</text>
+<text x="78" y="190" font-size="13">Key M, B oder B+M</text>
+<line x1="34" y1="212" x2="366" y2="212" stroke="#e0d49a" stroke-width="1"/>
+<text x="78" y="252" font-size="16" font-weight="700">3 · Steckplatz mit <tspan fill="#c62828">PCIe</tspan>?</text>
+<text x="78" y="274" font-size="13">wie viele Lanes – oder nur SATA?</text>
+
+<!-- Handbuch -->
+<rect x="40" y="340" width="56" height="74" rx="3" fill="#3a6ed8"/>
+<rect x="46" y="340" width="4" height="74" fill="#2a54a8"/>
+<rect x="58" y="356" width="30" height="5" fill="#fff"/>
+<rect x="58" y="366" width="24" height="5" fill="#fff"/>
+<text x="112" y="370" font-size="15">steht im</text>
+<text x="112" y="392" font-size="15" font-weight="700">Mainboard-Handbuch</text>
+</svg>

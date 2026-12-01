@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Schema einer RAID-Controller-Steckkarte. In der Mitte der Karte sitzt ein eigener Chip mit eigener Firmware. Rechts an der Karte sind vier Anschlüsse für die Festplatten, von jedem geht ein Pfeil zu einer Festplatte. Unten an der Karte ist die goldene Kontaktleiste, sie steckt im Erweiterungssteckplatz PCIe des Mainboards. Darunter ein Kasten zur Alternative: Ein Mainboard mit eingebautem einfachem RAID-Chip kann nur bestimmte RAID-Level und ist oft langsamer.</title>
+<defs>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+</defs>
+<rect width="400" height="500" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">RAID-Controller als Steckkarte</text>
+
+<!-- Beschriftung Chip -->
+<text x="40" y="56" font-size="14" font-weight="700" fill="#c62828">eigener Chip mit</text>
+<text x="40" y="74" font-size="14" font-weight="700" fill="#c62828">eigener Firmware</text>
+<line x1="110" y1="80" x2="132" y2="124" stroke="#c62828" stroke-width="2.5" marker-end="url(#k)"/>
+<!-- Beschriftung Anschlüsse -->
+<text x="392" y="56" text-anchor="end" font-size="14" font-weight="700">Anschlüsse für</text>
+<text x="392" y="74" text-anchor="end" font-size="14" font-weight="700">die Festplatten</text>
+
+<line x1="300" y1="80" x2="276" y2="104" stroke="#222" stroke-width="2.2" marker-end="url(#k)"/>
+<!-- Slotblech -->
+<rect x="14" y="94" width="10" height="150" rx="2" fill="#b0bec5" stroke="#555" stroke-width="1.5"/>
+<!-- Platine -->
+<rect x="24" y="100" width="246" height="120" rx="4" fill="#5b8a68" stroke="#3e6249" stroke-width="2"/>
+<g stroke="#7fae8b" stroke-width="2" fill="none"><path d="M176,152 H226 V118 H256"/><path d="M176,162 H236 V144 H256"/><path d="M176,172 H236 V170 H256"/><path d="M176,182 H226 V196 H256"/></g>
+<!-- Chip -->
+<rect x="112" y="128" width="64" height="64" rx="4" fill="#222" stroke="#c62828" stroke-width="3"/>
+<text x="144" y="166" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Chip</text>
+<!-- Anschlüsse -->
+<g fill="#222" stroke="#eceff1" stroke-width="1.5"><rect x="254" y="108" width="24" height="18" rx="2"/><rect x="254" y="134" width="24" height="18" rx="2"/><rect x="254" y="160" width="24" height="18" rx="2"/><rect x="254" y="186" width="24" height="18" rx="2"/></g>
+<!-- Pfeile zu Platten -->
+<g stroke="#222" stroke-width="2.2"><line x1="280" y1="117" x2="318" y2="117" marker-end="url(#k)"/><line x1="280" y1="143" x2="318" y2="143" marker-end="url(#k)"/><line x1="280" y1="169" x2="318" y2="169" marker-end="url(#k)"/><line x1="280" y1="195" x2="318" y2="195" marker-end="url(#k)"/></g>
+<g fill="#555"><rect x="322" y="106" width="66" height="22" rx="4"/><rect x="322" y="132" width="66" height="22" rx="4"/><rect x="322" y="158" width="66" height="22" rx="4"/><rect x="322" y="184" width="66" height="22" rx="4"/></g>
+<g fill="#b0bec5"><circle cx="345" cy="117" r="7"/><circle cx="345" cy="143" r="7"/><circle cx="345" cy="169" r="7"/><circle cx="345" cy="195" r="7"/></g>
+<text x="355" y="232" text-anchor="middle" font-size="13">4 Platten</text>
+
+<!-- Kontaktleiste -->
+<rect x="60" y="220" width="180" height="16" fill="#5b8a68"/>
+<g fill="#f2c200"><rect x="64" y="222" width="7" height="14"/><rect x="76" y="222" width="7" height="14"/><rect x="88" y="222" width="7" height="14"/><rect x="100" y="222" width="7" height="14"/><rect x="112" y="222" width="7" height="14"/><rect x="124" y="222" width="7" height="14"/><rect x="136" y="222" width="7" height="14"/><rect x="148" y="222" width="7" height="14"/><rect x="160" y="222" width="7" height="14"/><rect x="172" y="222" width="7" height="14"/><rect x="184" y="222" width="7" height="14"/><rect x="196" y="222" width="7" height="14"/><rect x="208" y="222" width="7" height="14"/><rect x="220" y="222" width="7" height="14"/><rect x="232" y="222" width="6" height="14"/></g>
+<line x1="150" y1="242" x2="150" y2="266" stroke="#222" stroke-width="2.5" marker-end="url(#k)"/>
+<!-- Steckplatz -->
+<rect x="20" y="272" width="300" height="26" rx="3" fill="#cfd8dc" stroke="#555" stroke-width="1.5"/>
+<rect x="56" y="278" width="188" height="14" rx="2" fill="#222"/>
+<text x="326" y="290" font-size="13">Mainboard</text>
+<text x="20" y="324" font-size="14" font-weight="700">Kontaktleiste → steckt im</text>
+<text x="20" y="344" font-size="14" font-weight="700">Erweiterungssteckplatz (PCIe)</text>
+
+<!-- Alternative -->
+<rect x="8" y="370" width="384" height="120" rx="10" fill="#eceff1"/>
+<rect x="22" y="390" width="78" height="78" rx="4" fill="#5b8a68" stroke="#3e6249" stroke-width="2"/>
+<rect x="30" y="398" width="30" height="20" rx="2" fill="#90a4ae"/>
+<rect x="30" y="426" width="58" height="6" fill="#222"/><rect x="30" y="440" width="58" height="6" fill="#222"/>
+<rect x="68" y="452" width="18" height="12" rx="1" fill="#222" stroke="#c62828" stroke-width="2"/>
+<text x="114" y="396" font-size="14" font-weight="700">Auch möglich: Mainboard</text>
+<text x="114" y="416" font-size="13">mit eingebautem, einfachem</text>
+<text x="114" y="434" font-size="13">RAID-Chip</text>
+<text x="114" y="458" font-size="13" font-weight="700" fill="#c62828">nur bestimmte RAID-Level,</text>
+<text x="114" y="476" font-size="13" font-weight="700" fill="#c62828">oft langsamer</text>
+</svg>

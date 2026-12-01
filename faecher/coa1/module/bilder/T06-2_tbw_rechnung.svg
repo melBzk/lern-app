@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Wie lange hält eine SSD? Beispielrechnung. Ein langer Balken steht für das Schreib-Budget: 600 TBW, also 600 000 GB dürfen insgesamt geschrieben werden. Kleine Stücke darin sind je 50 GB pro Tag, eine ausgedachte Annahme. Rechenkette von oben nach unten: 600 TB mal 1000 ergibt 600 000 GB. Geteilt durch 50 GB pro Tag ergibt 12 000 Tage. Geteilt durch 365 ergibt etwa 33 Jahre. Darunter ein Kalender: Die Garantie endet nach 5 Jahren, es gilt, was zuerst eintritt.</title>
+<defs>
+<marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+</defs>
+<rect width="400" height="560" fill="#fff"/>
+<text x="200" y="26" font-size="17" font-weight="700" text-anchor="middle">Wie lange hält die SSD?</text>
+<text x="200" y="46" font-size="13" text-anchor="middle" fill="#555">Beispielrechnung für eine SSD mit 1 TB</text>
+
+<!-- Budget-Balken -->
+<text x="20" y="76" font-size="15" font-weight="700">Schreib-Budget: 600 TBW</text>
+<text x="20" y="94" font-size="13">= 600 000 GB dürfen geschrieben werden</text>
+<rect x="20" y="104" width="360" height="36" rx="6" fill="#e8f0fe" stroke="#3a6ed8" stroke-width="2"/>
+<g fill="#3a6ed8">
+<rect x="24" y="108" width="8" height="28" rx="1"/><rect x="34" y="108" width="8" height="28" rx="1"/><rect x="44" y="108" width="8" height="28" rx="1"/><rect x="54" y="108" width="8" height="28" rx="1"/><rect x="64" y="108" width="8" height="28" rx="1"/>
+</g>
+<text x="86" y="128" font-size="13" fill="#1f4fa8">…</text>
+<line x1="28" y1="140" x2="28" y2="156" stroke="#1f4fa8" stroke-width="1.5"/>
+<text x="20" y="172" font-size="13" font-weight="700" fill="#1f4fa8">1 Stück = 50 GB pro Tag (Annahme)</text>
+
+<!-- Rechenkette -->
+<rect x="20" y="190" width="200" height="38" rx="8" fill="#e8f0fe" stroke="#3a6ed8" stroke-width="2"/>
+<text x="120" y="215" text-anchor="middle" font-size="15" font-weight="700">600 TB</text>
+<line x1="60" y1="228" x2="74" y2="256" stroke="#222" stroke-width="2.5" marker-end="url(#k)"/>
+<text x="86" y="248" font-size="14" font-weight="700" fill="#1f4fa8">× 1000</text>
+<rect x="40" y="258" width="200" height="38" rx="8" fill="#e8f0fe" stroke="#3a6ed8" stroke-width="2"/>
+<text x="140" y="283" text-anchor="middle" font-size="15" font-weight="700">600 000 GB</text>
+<line x1="80" y1="296" x2="94" y2="324" stroke="#222" stroke-width="2.5" marker-end="url(#k)"/>
+<text x="106" y="316" font-size="14" font-weight="700" fill="#1f4fa8">÷ 50 GB pro Tag</text>
+<rect x="60" y="326" width="200" height="38" rx="8" fill="#e8f0fe" stroke="#3a6ed8" stroke-width="2"/>
+<text x="160" y="351" text-anchor="middle" font-size="15" font-weight="700">12 000 Tage</text>
+<line x1="100" y1="364" x2="114" y2="392" stroke="#222" stroke-width="2.5" marker-end="url(#k)"/>
+<text x="126" y="384" font-size="14" font-weight="700" fill="#1f4fa8">÷ 365</text>
+<rect x="80" y="394" width="200" height="40" rx="8" fill="#fdecea" stroke="#c62828" stroke-width="2.5"/>
+<text x="180" y="421" text-anchor="middle" font-size="18" font-weight="700" fill="#c62828">≈ 33 Jahre</text>
+
+<!-- Garantie -->
+<rect x="10" y="452" width="380" height="80" rx="10" fill="#f5f7fa" stroke="#555" stroke-width="1.5"/>
+<rect x="26" y="468" width="50" height="48" rx="5" fill="#fff" stroke="#555" stroke-width="2"/>
+<rect x="26" y="468" width="50" height="14" rx="5" fill="#2e7d32"/>
+<rect x="26" y="476" width="50" height="6" fill="#2e7d32"/>
+<line x1="38" y1="462" x2="38" y2="472" stroke="#555" stroke-width="3" stroke-linecap="round"/>
+<line x1="64" y1="462" x2="64" y2="472" stroke="#555" stroke-width="3" stroke-linecap="round"/>
+<text x="51" y="507" text-anchor="middle" font-size="18" font-weight="700">5</text>
+<text x="92" y="484" font-size="15" font-weight="700" fill="#2e7d32">Garantie: 5 Jahre</text>
+<text x="92" y="506" font-size="14">es gilt, was zuerst eintritt</text>
+<text x="200" y="552" text-anchor="middle" font-size="13" fill="#555">Alle Zahlen hier sind Beispielwerte</text>
+</svg>

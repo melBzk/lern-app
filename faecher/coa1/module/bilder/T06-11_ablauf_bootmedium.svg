@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 820" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>BIOS-Update mit Bootmedium in drei Abschnitten. A Vorbereiten: 1 USB-Stick bootfähig machen, mit FAT32 und DOS-Startdateien. 2 ZIP-Datei vom Hersteller entpacken. 3 Zwei Dateien auf den Stick: Flash-Programm und BIOS-Datei. B Durchführen: 4 Programme beenden, Stick einstecken, neu starten. 5 Bootreihenfolge: Stick an erster Stelle. 6 Anleitung lesen, Flash-Programm starten. 7 Altes BIOS sichern. 8 Mit Y bestätigen, Achtung, Y und Z können vertauscht sein. 9 Warnung: Das Flashen nicht unterbrechen. C Danach: 10 Ins BIOS-Setup, die Einstellungen mit dem Foto vergleichen, dann neu starten.</title>
+<defs>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+</defs>
+<rect width="400" height="820" fill="#fff"/>
+<text x="200" y="26" font-size="17" font-weight="700" text-anchor="middle">BIOS-Update mit Bootmedium</text>
+
+<!-- A Vorbereiten -->
+<rect x="10" y="40" width="380" height="196" rx="10" fill="#e8f0fe" stroke="#3a6ed8" stroke-width="2"/>
+<text x="24" y="64" font-weight="700" font-size="16" fill="#3a6ed8">A  Vorbereiten</text>
+<g font-size="14">
+<circle cx="36" cy="92" r="11" fill="#3a6ed8"/><text x="36" y="97" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">1</text>
+<text x="56" y="90" font-weight="700">USB-Stick bootfähig machen</text>
+<text x="56" y="108" font-size="13" fill="#444">FAT32 + DOS-Startdateien</text>
+<circle cx="36" cy="136" r="11" fill="#3a6ed8"/><text x="36" y="141" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">2</text>
+<text x="56" y="141" font-weight="700">ZIP vom Hersteller entpacken</text>
+<circle cx="36" cy="172" r="11" fill="#3a6ed8"/><text x="36" y="177" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">3</text>
+<text x="56" y="177" font-weight="700">zwei Dateien auf den Stick:</text>
+<rect x="56" y="190" width="140" height="30" rx="4" fill="#fff" stroke="#3a6ed8" stroke-width="1.5"/>
+<text x="126" y="210" text-anchor="middle" font-size="13">Flash-Programm</text>
+<text x="208" y="210" text-anchor="middle" font-weight="700">+</text>
+<rect x="222" y="190" width="120" height="30" rx="4" fill="#fff" stroke="#3a6ed8" stroke-width="1.5"/>
+<text x="282" y="210" text-anchor="middle" font-size="13">BIOS-Datei</text>
+</g>
+<line x1="200" y1="236" x2="200" y2="256" stroke="#222" stroke-width="2.5" marker-end="url(#k)"/>
+
+<!-- B Durchführen -->
+<rect x="10" y="260" width="380" height="390" rx="10" fill="#fff3e0" stroke="#e65100" stroke-width="2"/>
+<text x="24" y="284" font-weight="700" font-size="16" fill="#e65100">B  Durchführen</text>
+<g font-size="14">
+<circle cx="36" cy="312" r="11" fill="#e65100"/><text x="36" y="317" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">4</text>
+<text x="56" y="310" font-weight="700">Programme beenden,</text>
+<text x="56" y="328" font-weight="700">Stick einstecken, Neustart</text>
+<circle cx="36" cy="360" r="11" fill="#e65100"/><text x="36" y="365" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">5</text>
+<text x="56" y="358" font-weight="700">Bootreihenfolge:</text>
+<text x="56" y="376" font-size="13" fill="#444">Stick an <tspan font-weight="700" fill="#222">erster Stelle</tspan></text>
+<!-- kleine Bootliste -->
+<rect x="250" y="342" width="124" height="20" rx="3" fill="#2e7d32"/><text x="258" y="357" font-size="13" fill="#fff" font-weight="700">1. USB-Stick</text>
+<rect x="250" y="364" width="124" height="20" rx="3" fill="#eceff1" stroke="#9aa5ad"/><text x="258" y="379" font-size="13" fill="#444">2. Festplatte</text>
+<circle cx="36" cy="410" r="11" fill="#e65100"/><text x="36" y="415" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">6</text>
+<text x="56" y="408" font-weight="700">Anleitung lesen,</text>
+<text x="56" y="426" font-weight="700">Flash-Programm starten</text>
+<circle cx="36" cy="456" r="11" fill="#e65100"/><text x="36" y="461" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">7</text>
+<text x="56" y="461" font-weight="700">altes BIOS sichern</text>
+<circle cx="36" cy="498" r="11" fill="#e65100"/><text x="36" y="503" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">8</text>
+<text x="56" y="496" font-weight="700">mit „Y“ bestätigen</text>
+<text x="56" y="514" font-size="13" fill="#444">Achtung: Y und Z evtl. vertauscht</text>
+<rect x="288" y="482" width="30" height="30" rx="4" fill="#fff" stroke="#555" stroke-width="1.5"/><text x="303" y="503" text-anchor="middle" font-weight="700">Y</text>
+<text x="333" y="503" text-anchor="middle" font-size="16">⇄</text>
+<rect x="346" y="482" width="30" height="30" rx="4" fill="#fff" stroke="#555" stroke-width="1.5"/><text x="361" y="503" text-anchor="middle" font-weight="700">Z</text>
+</g>
+<!-- 9 Warnung -->
+<rect x="22" y="532" width="356" height="104" rx="8" fill="#c62828"/>
+<circle cx="44" cy="556" r="11" fill="#fff"/><text x="44" y="561" text-anchor="middle" fill="#c62828" font-weight="700" font-size="13">9</text>
+<!-- Stecker -->
+<g transform="translate(86 594)">
+<rect x="-16" y="-18" width="32" height="30" rx="5" fill="#fff"/>
+<rect x="-10" y="-30" width="5" height="13" fill="#fff"/><rect x="5" y="-30" width="5" height="13" fill="#fff"/>
+<rect x="-4" y="12" width="8" height="18" fill="#fff"/>
+<line x1="-26" y1="-28" x2="26" y2="28" stroke="#F2B100" stroke-width="4"/>
+</g>
+<text x="130" y="574" font-weight="700" font-size="18" fill="#fff">NICHT unterbrechen!</text>
+<text x="130" y="598" font-size="14" fill="#fff">nicht ausschalten,</text>
+<text x="130" y="618" font-size="14" fill="#fff">keinen Stecker ziehen</text>
+<line x1="200" y1="650" x2="200" y2="670" stroke="#222" stroke-width="2.5" marker-end="url(#k)"/>
+
+<!-- C Danach -->
+<rect x="10" y="674" width="380" height="126" rx="10" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<text x="24" y="698" font-weight="700" font-size="16" fill="#2e7d32">C  Danach</text>
+<circle cx="36" cy="728" r="12" fill="#2e7d32"/><text x="36" y="733" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">10</text>
+<text x="58" y="726" font-weight="700">ins BIOS-Setup</text>
+<text x="58" y="746" font-size="14">Einstellungen mit dem <tspan font-weight="700">Foto</tspan></text>
+<text x="58" y="764" font-size="14">vergleichen, dann <tspan font-weight="700">neu starten</tspan></text>
+<text x="58" y="786" font-size="13" fill="#444">oft stehen Werte auf Standard</text>
+<!-- Foto-Symbol -->
+<rect x="318" y="718" width="54" height="40" rx="5" fill="#333"/><circle cx="345" cy="738" r="11" fill="#9fb3cf" stroke="#fff" stroke-width="2"/><rect x="326" y="712" width="14" height="8" fill="#333"/>
+</svg>

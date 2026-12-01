@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 380" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Zwei Arten von Verschleiß. Links die HDD, mechanischer Verschleiß: Festplatte mit Scheibe, Motor und Arm, daneben ein Zahnrad mit Riss und ein Autoreifen. Bewegte Teile nutzen sich ab, wie Autoreifen. Rechts die SSD, Verschleiß durch Schreiben: ein Raster aus Speicherzellen, einige mit Strichlisten für Schreib- und Löschvorgänge, eine Zelle rot: Limit erreicht. Jede Zelle verträgt nur begrenzt viele Schreibvorgänge.</title>
+<defs>
+<marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c62828"/></marker>
+</defs>
+<rect width="400" height="380" fill="#fff"/>
+<text x="200" y="26" font-size="17" font-weight="700" text-anchor="middle">Zwei Arten von Verschleiß</text>
+<line x1="200" y1="44" x2="200" y2="366" stroke="#ddd" stroke-width="1.5"/>
+
+<!-- HDD -->
+<text x="100" y="62" text-anchor="middle" font-size="16" font-weight="700">HDD</text>
+<text x="100" y="80" text-anchor="middle" font-size="13" fill="#555">mechanischer Verschleiß</text>
+<rect x="40" y="94" width="120" height="104" rx="8" fill="#eceff1" stroke="#555" stroke-width="2"/>
+<circle cx="88" cy="146" r="40" fill="#9fb3cf" stroke="#3a6ed8" stroke-width="2"/>
+<circle cx="88" cy="146" r="7" fill="#555"/>
+<line x1="144" y1="182" x2="104" y2="122" stroke="#7a7f88" stroke-width="5" stroke-linecap="round"/>
+<circle cx="144" cy="182" r="6" fill="#555"/>
+<!-- Zahnrad mit Riss -->
+<g fill="#78909c">
+<rect x="61" y="214" width="10" height="52" rx="2"/>
+<rect x="40" y="235" width="52" height="10" rx="2"/>
+<rect x="61" y="214" width="10" height="52" rx="2" transform="rotate(45 66 240)"/>
+<rect x="61" y="214" width="10" height="52" rx="2" transform="rotate(-45 66 240)"/>
+<circle cx="66" cy="240" r="19"/>
+</g>
+<circle cx="66" cy="240" r="7" fill="#fff"/>
+<path d="M58,223 l6,8 l-4,5 l7,8" fill="none" stroke="#c62828" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<!-- Reifen -->
+<circle cx="138" cy="240" r="25" fill="#333"/>
+<circle cx="138" cy="240" r="11" fill="#cfd8dc"/>
+<g stroke="#777" stroke-width="3">
+<line x1="138" y1="215" x2="138" y2="221"/><line x1="138" y1="259" x2="138" y2="265"/><line x1="113" y1="240" x2="119" y2="240"/><line x1="157" y1="240" x2="163" y2="240"/>
+</g>
+<text x="100" y="300" text-anchor="middle" font-size="14" font-weight="700">bewegte Teile</text>
+<text x="100" y="318" text-anchor="middle" font-size="14" font-weight="700">nutzen sich ab</text>
+<text x="100" y="340" text-anchor="middle" font-size="13" fill="#555">wie Autoreifen</text>
+
+<!-- SSD -->
+<text x="300" y="62" text-anchor="middle" font-size="16" font-weight="700">SSD</text>
+<text x="300" y="80" text-anchor="middle" font-size="13" fill="#555">Verschleiß durch Schreiben</text>
+<g fill="#e8f0fe" stroke="#3a6ed8" stroke-width="1.5">
+<rect x="225" y="98" width="34" height="24" rx="3"/><rect x="263" y="98" width="34" height="24" rx="3"/><rect x="301" y="98" width="34" height="24" rx="3"/><rect x="339" y="98" width="34" height="24" rx="3"/>
+<rect x="225" y="126" width="34" height="24" rx="3"/><rect x="263" y="126" width="34" height="24" rx="3"/><rect x="301" y="126" width="34" height="24" rx="3"/><rect x="339" y="126" width="34" height="24" rx="3"/>
+<rect x="225" y="154" width="34" height="24" rx="3"/><rect x="263" y="154" width="34" height="24" rx="3"/><rect x="301" y="154" width="34" height="24" rx="3"/><rect x="339" y="154" width="34" height="24" rx="3"/>
+<rect x="225" y="182" width="34" height="24" rx="3"/><rect x="301" y="182" width="34" height="24" rx="3"/><rect x="339" y="182" width="34" height="24" rx="3"/>
+</g>
+<rect x="263" y="182" width="34" height="24" rx="3" fill="#c62828"/>
+<!-- Strichlisten -->
+<g stroke="#1f4fa8" stroke-width="1.8">
+<line x1="270" y1="131" x2="270" y2="145"/><line x1="275" y1="131" x2="275" y2="145"/><line x1="280" y1="131" x2="280" y2="145"/>
+<line x1="232" y1="187" x2="232" y2="201"/><line x1="237" y1="187" x2="237" y2="201"/>
+<line x1="308" y1="159" x2="308" y2="173"/>
+</g>
+<g stroke="#fff" stroke-width="1.8">
+<line x1="270" y1="187" x2="270" y2="201"/><line x1="275" y1="187" x2="275" y2="201"/><line x1="280" y1="187" x2="280" y2="201"/><line x1="285" y1="187" x2="285" y2="201"/><line x1="267" y1="198" x2="289" y2="190"/>
+</g>
+<line x1="280" y1="238" x2="280" y2="210" stroke="#c62828" stroke-width="2.5" marker-end="url(#r)"/>
+<text x="300" y="254" text-anchor="middle" font-size="14" font-weight="700" fill="#c62828">Limit erreicht</text>
+<text x="300" y="300" text-anchor="middle" font-size="14" font-weight="700">jede Zelle verträgt</text>
+<text x="300" y="318" text-anchor="middle" font-size="14" font-weight="700">nur begrenzt viele</text>
+<text x="300" y="340" text-anchor="middle" font-size="13" fill="#555">Schreib-/Löschvorgänge</text>
+</svg>

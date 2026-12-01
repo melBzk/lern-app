@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Zwei gleich volle Wasserbehälter stehen für dieselbe schnelle SSD. Links fließt das Wasser durch einen engen Flaschenhals ab: SATA 3, höchstens ca. 550 MB/s. Rechts fließt es durch ein breites Rohr ab: PCI Express, viel mehr. Unten der Hinweis: PCIe-Steckkarte ist schnell, aber teurer und nur im Desktop.</title>
+<rect width="400" height="480" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">SATA bremst die SSD</text>
+<text x="200" y="46" text-anchor="middle" font-size="13" fill="#555">gleiche SSD, verschiedene Schnittstelle</text>
+
+<!-- links: Flaschenhals -->
+<text x="100" y="76" text-anchor="middle" font-size="13" font-weight="700">schnelle SSD</text>
+<path d="M40,86 V196 L92,236 V290 H108 V236 L160,196 V86" fill="none" stroke="#555" stroke-width="3"/>
+<path d="M42,104 H158 V195 L106,235 V288 H94 V235 L42,195 Z" fill="#9fc3f0"/>
+<path d="M96,290 V346" stroke="#3a6ed8" stroke-width="5"/>
+<circle cx="100" cy="258" r="24" fill="none" stroke="#c62828" stroke-width="3"/>
+<text x="100" y="376" text-anchor="middle" font-size="15" font-weight="700" fill="#c62828">SATA 3</text>
+<text x="100" y="396" text-anchor="middle" font-size="13">höchstens</text>
+<text x="100" y="414" text-anchor="middle" font-size="13" font-weight="700">ca. 550 MB/s</text>
+
+<!-- rechts: breites Rohr -->
+<text x="300" y="76" text-anchor="middle" font-size="13" font-weight="700">schnelle SSD</text>
+<path d="M240,86 V196 L265,226 V290 H335 V226 L360,196 V86" fill="none" stroke="#555" stroke-width="3"/>
+<path d="M242,104 H358 V195 L333,225 V288 H267 V225 L242,195 Z" fill="#9fc3f0"/>
+<rect x="270" y="290" width="60" height="56" fill="#3a6ed8"/>
+<text x="300" y="376" text-anchor="middle" font-size="15" font-weight="700" fill="#3a6ed8">PCI Express</text>
+<text x="300" y="396" text-anchor="middle" font-size="13" font-weight="700">viel mehr</text>
+
+<!-- Hinweis -->
+<rect x="10" y="430" width="380" height="42" rx="8" fill="#eceff1"/>
+<text x="200" y="448" text-anchor="middle" font-size="13"><tspan font-weight="700">PCIe-Steckkarte:</tspan> schnell, aber teurer</text>
+<text x="200" y="465" text-anchor="middle" font-size="13">und <tspan font-weight="700">nur im Desktop</tspan></text>
+</svg>

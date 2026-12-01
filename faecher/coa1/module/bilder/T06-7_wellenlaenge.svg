@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Rot oder blau, die Farbe des Lasers. Drei Wellenlinien übereinander: oben die längste Welle in Dunkelrot für die CD, fast rot (Infrarot). In der Mitte eine kürzere Welle in Rot für die DVD. Unten die kürzeste Welle in Blau für die Blu-ray. Rechts daneben je ein Lichtfleck auf feinen Spuren: oben groß, er deckt mehrere Spuren, in der Mitte kleiner, unten klein, er trifft genau eine Spur. Darunter die Kette: kürzere Welle, kleinerer Lichtfleck, feinere Spuren lesbar. Ganz unten zwei Laufwerke: Ein Blu-ray-Laufwerk liest CD, DVD und Blu-ray, mit einer Extra-Optik für CD und DVD. Ein CD-Laufwerk liest keine Blu-ray.</title>
+<defs>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+<clipPath id="s1"><rect x="282" y="56" width="104" height="64" rx="4"/></clipPath>
+<clipPath id="s2"><rect x="282" y="146" width="104" height="64" rx="4"/></clipPath>
+<clipPath id="s3"><rect x="282" y="236" width="104" height="64" rx="4"/></clipPath>
+</defs>
+<rect width="400" height="560" fill="#fff"/>
+<text x="200" y="24" text-anchor="middle" font-size="17" font-weight="700">Rot oder blau – die Farbe des Lasers</text>
+<text x="334" y="48" text-anchor="middle" font-size="13" fill="#555">Lichtfleck</text>
+<rect x="8" y="56" width="268" height="64" rx="8" fill="#eceff1"/>
+<text x="18" y="76" font-size="14" font-weight="700">CD: <tspan font-weight="400">fast rot, längste Welle</tspan></text>
+<path d="M18,100 q20.0,-18 40.0,0 t40.0,0 t40.0,0 t40.0,0 t40.0,0 t40.0,0" fill="none" stroke="#8e1b1b" stroke-width="3.5"/>
+<rect x="282" y="56" width="104" height="64" rx="4" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<g clip-path="url(#s1)" stroke="#90a4ae" stroke-width="3">
+<line x1="282" y1="56" x2="386" y2="56" stroke-dasharray="7 3 3 3 10 3" stroke-dashoffset="6"/>
+<line x1="282" y1="64" x2="386" y2="64" stroke-dasharray="7 3 3 3 10 3" stroke-dashoffset="11"/>
+<line x1="282" y1="72" x2="386" y2="72" stroke-dasharray="7 3 3 3 10 3" stroke-dashoffset="3"/>
+<line x1="282" y1="80" x2="386" y2="80" stroke-dasharray="7 3 3 3 10 3" stroke-dashoffset="8"/>
+<line x1="282" y1="88" x2="386" y2="88" stroke-dasharray="7 3 3 3 10 3" stroke-dashoffset="0"/>
+<line x1="282" y1="96" x2="386" y2="96" stroke-dasharray="7 3 3 3 10 3" stroke-dashoffset="5"/>
+<line x1="282" y1="104" x2="386" y2="104" stroke-dasharray="7 3 3 3 10 3" stroke-dashoffset="10"/>
+<line x1="282" y1="112" x2="386" y2="112" stroke-dasharray="7 3 3 3 10 3" stroke-dashoffset="2"/>
+<line x1="282" y1="120" x2="386" y2="120" stroke-dasharray="7 3 3 3 10 3" stroke-dashoffset="7"/>
+</g>
+<circle cx="334" cy="88" r="22" fill="#8e1b1b" opacity="0.75"/>
+<rect x="8" y="146" width="268" height="64" rx="8" fill="#eceff1"/>
+<text x="18" y="166" font-size="14" font-weight="700">DVD: <tspan font-weight="400">rot, kürzere Welle</tspan></text>
+<path d="M18,190 q14.0,-18 28.0,0 t28.0,0 t28.0,0 t28.0,0 t28.0,0 t28.0,0 t28.0,0 t28.0,0" fill="none" stroke="#d32f2f" stroke-width="3.5"/>
+<rect x="282" y="146" width="104" height="64" rx="4" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<g clip-path="url(#s2)" stroke="#90a4ae" stroke-width="3">
+<line x1="282" y1="146" x2="386" y2="146" stroke-dasharray="7 3 3 3 10 3" stroke-dashoffset="6"/>
+<line x1="282" y1="154" x2="386" y2="154" stroke-dasharray="7 3 3 3 10 3" stroke-dashoffset="11"/>
+<line x1="282" y1="162" x2="386" y2="162" stroke-dasharray="7 3 3 3 10 3" stroke-dashoffset="3"/>
+<line x1="282" y1="170" x2="386" y2="170" stroke-dasharray="7 3 3 3 10 3" stroke-dashoffset="8"/>
+<line x1="282" y1="178" x2="386" y2="178" stroke-dasharray="7 3 3 3 10 3" stroke-dashoffset="0"/>
+<line x1="282" y1="186" x2="386" y2="186" stroke-dasharray="7 3 3 3 10 3" stroke-dashoffset="5"/>
+<line x1="282" y1="194" x2="386" y2="194" stroke-dasharray="7 3 3 3 10 3" stroke-dashoffset="10"/>
+<line x1="282" y1="202" x2="386" y2="202" stroke-dasharray="7 3 3 3 10 3" stroke-dashoffset="2"/>
+<line x1="282" y1="210" x2="386" y2="210" stroke-dasharray="7 3 3 3 10 3" stroke-dashoffset="7"/>
+</g>
+<circle cx="334" cy="178" r="13" fill="#d32f2f" opacity="0.75"/>
+<rect x="8" y="236" width="268" height="64" rx="8" fill="#eceff1"/>
+<text x="18" y="256" font-size="14" font-weight="700">Blu-ray: <tspan font-weight="400">blau, kürzeste Welle</tspan></text>
+<path d="M18,280 q8.0,-18 16.0,0 t16.0,0 t16.0,0 t16.0,0 t16.0,0 t16.0,0 t16.0,0 t16.0,0 t16.0,0 t16.0,0 t16.0,0 t16.0,0 t16.0,0 t16.0,0 t16.0,0" fill="none" stroke="#3d3ad1" stroke-width="3.5"/>
+<rect x="282" y="236" width="104" height="64" rx="4" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<g clip-path="url(#s3)" stroke="#90a4ae" stroke-width="3">
+<line x1="282" y1="236" x2="386" y2="236" stroke-dasharray="7 3 3 3 10 3" stroke-dashoffset="6"/>
+<line x1="282" y1="244" x2="386" y2="244" stroke-dasharray="7 3 3 3 10 3" stroke-dashoffset="11"/>
+<line x1="282" y1="252" x2="386" y2="252" stroke-dasharray="7 3 3 3 10 3" stroke-dashoffset="3"/>
+<line x1="282" y1="260" x2="386" y2="260" stroke-dasharray="7 3 3 3 10 3" stroke-dashoffset="8"/>
+<line x1="282" y1="268" x2="386" y2="268" stroke-dasharray="7 3 3 3 10 3" stroke-dashoffset="0"/>
+<line x1="282" y1="276" x2="386" y2="276" stroke-dasharray="7 3 3 3 10 3" stroke-dashoffset="5"/>
+<line x1="282" y1="284" x2="386" y2="284" stroke-dasharray="7 3 3 3 10 3" stroke-dashoffset="10"/>
+<line x1="282" y1="292" x2="386" y2="292" stroke-dasharray="7 3 3 3 10 3" stroke-dashoffset="2"/>
+<line x1="282" y1="300" x2="386" y2="300" stroke-dasharray="7 3 3 3 10 3" stroke-dashoffset="7"/>
+</g>
+<circle cx="334" cy="268" r="4.5" fill="#3d3ad1" opacity="0.75"/>
+<g font-size="13" font-weight="700" text-anchor="end">
+<text x="386" y="136" fill="#8e1b1b">groß</text>
+<text x="386" y="226" fill="#d32f2f">kleiner</text>
+<text x="386" y="316" fill="#3d3ad1">klein: 1 Spur</text>
+</g>
+<!-- Kette -->
+<rect x="8" y="330" width="384" height="84" rx="10" fill="#eceff1"/>
+<g fill="#fff" stroke="#3a6ed8" stroke-width="2"><rect x="16" y="342" width="102" height="60" rx="8"/><rect x="146" y="342" width="108" height="60" rx="8"/></g>
+<rect x="282" y="342" width="102" height="60" rx="8" fill="#3a6ed8"/>
+<g stroke="#222" stroke-width="2.5"><line x1="120" y1="372" x2="142" y2="372" marker-end="url(#k)"/><line x1="256" y1="372" x2="278" y2="372" marker-end="url(#k)"/></g>
+<g text-anchor="middle" font-size="14" font-weight="700">
+<text x="67" y="368">kürzere</text><text x="67" y="386">Welle</text>
+<text x="200" y="368">kleinerer</text><text x="200" y="386">Lichtfleck</text>
+<text x="333" y="361" fill="#fff">feinere</text><text x="333" y="378" fill="#fff">Spuren</text><text x="333" y="395" fill="#fff">lesbar</text>
+</g>
+<!-- Laufwerke -->
+<rect x="8" y="428" width="188" height="124" rx="10" fill="#fff" stroke="#2e7d32" stroke-width="2.5"/>
+<rect x="204" y="428" width="188" height="124" rx="10" fill="#fff" stroke="#c62828" stroke-width="2.5"/>
+<g fill="#555"><rect x="20" y="440" width="70" height="26" rx="3"/><rect x="216" y="440" width="70" height="26" rx="3"/></g>
+<g fill="#cfd8dc"><rect x="26" y="449" width="44" height="6" rx="2"/><rect x="222" y="449" width="44" height="6" rx="2"/></g>
+<circle cx="81" cy="453" r="4" fill="#3d3ad1"/><circle cx="277" cy="453" r="4" fill="#d32f2f"/>
+<text x="96" y="458" font-size="13" font-weight="700">Blu-ray-</text>
+<text x="96" y="474" font-size="13" font-weight="700">Laufwerk</text>
+<text x="292" y="458" font-size="13" font-weight="700">CD-</text>
+<text x="292" y="474" font-size="13" font-weight="700">Laufwerk</text>
+<text x="20" y="500" font-size="14">liest CD, DVD,</text>
+<text x="20" y="520" font-size="14">Blu-ray</text>
+<circle cx="168" cy="526" r="15" fill="#2e7d32"/>
+<path d="M161,526 l5,5 l9,-10" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="216" y="500" font-size="14">liest Blu-ray</text>
+<text x="216" y="520" font-size="14" font-weight="700" fill="#c62828">nicht</text>
+<circle cx="364" cy="526" r="15" fill="#c62828"/>
+<path d="M358,520 l12,12 M370,520 l-12,12" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/>
+<text x="20" y="542" font-size="13" fill="#555">+ Optik für CD/DVD</text>
+<text x="216" y="542" font-size="13" fill="#555">Fleck zu groß</text>
+</svg>

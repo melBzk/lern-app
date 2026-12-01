@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>HTTPS – der Handschlag. Links der Browser, rechts der Server. Beim Handshake fragt der Browser: Welches Verfahren? Der Server antwortet: Dieses! Dann haben beide einen gemeinsamen Schlüssel. Darunter die Adresszeile mit Schloss-Symbol und https. Unten ein Lauscher in der Mitte der Leitung, der nur Zeichensalat sieht.</title>
+<defs>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+</defs>
+<rect width="400" height="560" fill="#fff"/>
+<text x="200" y="26" font-size="17" font-weight="700" text-anchor="middle">HTTPS: erst der Handschlag</text>
+
+<!-- Browser -->
+<rect x="14" y="48" width="96" height="76" rx="6" fill="#fff" stroke="#3a6ed8" stroke-width="2"/>
+<rect x="14" y="48" width="96" height="18" rx="6" fill="#3a6ed8"/>
+<circle cx="24" cy="57" r="3" fill="#fff"/><circle cx="34" cy="57" r="3" fill="#fff"/>
+<line x1="24" y1="84" x2="98" y2="84" stroke="#cfd8dc" stroke-width="6"/><line x1="24" y1="100" x2="86" y2="100" stroke="#cfd8dc" stroke-width="6"/>
+<text x="62" y="144" text-anchor="middle" font-weight="700">Browser</text>
+<!-- Server -->
+<rect x="306" y="44" width="80" height="26" rx="3" fill="#555"/>
+<rect x="306" y="74" width="80" height="26" rx="3" fill="#555"/>
+<rect x="306" y="104" width="80" height="22" rx="3" fill="#555"/>
+<circle cx="372" cy="57" r="3" fill="#66bb6a"/><circle cx="372" cy="87" r="3" fill="#66bb6a"/><circle cx="372" cy="115" r="3" fill="#66bb6a"/>
+<text x="346" y="144" text-anchor="middle" font-weight="700">Server</text>
+
+<!-- Händeschütteln -->
+<line x1="116" y1="104" x2="186" y2="104" stroke="#3a6ed8" stroke-width="16" stroke-linecap="round"/>
+<line x1="214" y1="104" x2="300" y2="104" stroke="#555" stroke-width="16" stroke-linecap="round"/>
+<ellipse cx="200" cy="104" rx="22" ry="14" fill="#d7a77f" stroke="#8d6e63" stroke-width="2"/>
+<path d="M190,94 Q200,104 190,114 M200,92 Q210,104 200,116 M210,94 Q220,104 210,114" fill="none" stroke="#8d6e63" stroke-width="1.5"/>
+<text x="200" y="144" text-anchor="middle" font-size="13" fill="#444">Handshake</text>
+
+<!-- Sprechblasen -->
+<path d="M14,162 L50,162 L60,148 L68,162 L196,162 L196,198 L14,198 Z" fill="#e8f0fe" stroke="#3a6ed8" stroke-width="1.5"/>
+<text x="105" y="185" text-anchor="middle" font-weight="700">① Welches Verfahren?</text>
+<path d="M240,214 L334,214 L346,200 L352,214 L386,214 L386,250 L240,250 Z" fill="#eceff1" stroke="#555" stroke-width="1.5"/>
+<text x="313" y="237" text-anchor="middle" font-weight="700">② Dieses!</text>
+<!-- gemeinsamer Schlüssel -->
+<rect x="70" y="276" width="260" height="44" rx="8" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<g transform="translate(96 298)" stroke="#2e7d32" fill="none">
+<circle r="7" stroke-width="4"/><line x1="7" y1="0" x2="28" y2="0" stroke-width="4"/><line x1="23" y1="0" x2="23" y2="7" stroke-width="4"/>
+</g>
+<text x="136" y="303" font-weight="700" fill="#2e7d32">③ gemeinsamer Schlüssel</text>
+
+<!-- Adresszeile -->
+<rect x="20" y="340" width="360" height="40" rx="20" fill="#eceff1" stroke="#555" stroke-width="1.5"/>
+<path d="M42,358 L42,353 A7,7 0 0 1 56,353 L56,358" fill="none" stroke="#2e7d32" stroke-width="3"/>
+<rect x="38" y="357" width="22" height="16" rx="3" fill="#2e7d32"/>
+<text x="70" y="367" font-size="16"><tspan font-weight="700" fill="#2e7d32">https://</tspan>beispiel.de</text>
+
+<!-- Leitung mit Lauscher -->
+<line x1="30" y1="440" x2="370" y2="440" stroke="#2e7d32" stroke-width="4"/>
+<text x="30" y="430" font-size="13" fill="#444">Browser</text>
+<text x="370" y="430" font-size="13" fill="#444" text-anchor="end">Server</text>
+<!-- Datenpakete -->
+<rect x="70" y="430" width="70" height="20" rx="3" fill="#fff" stroke="#2e7d32" stroke-width="1.5"/>
+<text x="105" y="445" text-anchor="middle" font-size="13" font-family="Consolas, monospace">x7#Qp</text>
+<rect x="260" y="430" width="70" height="20" rx="3" fill="#fff" stroke="#2e7d32" stroke-width="1.5"/>
+<text x="295" y="445" text-anchor="middle" font-size="13" font-family="Consolas, monospace">k%2zR</text>
+<!-- Lauscher -->
+<circle cx="200" cy="478" r="12" fill="#333"/>
+<rect x="188" y="473" width="24" height="6" fill="#111"/>
+<path d="M184,520 L184,500 Q184,492 200,492 Q216,492 216,500 L216,520 Z" fill="#333"/>
+<text x="226" y="486" font-size="20" font-weight="700" fill="#c62828">?</text>
+<text x="196" y="542" text-anchor="end" font-size="14">Lauscher sieht nur</text>
+<text x="200" y="542" font-size="14" font-weight="700" fill="#c62828">Zeichensalat</text>
+</svg>

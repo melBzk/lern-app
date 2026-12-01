@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 620" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Öffentlicher und privater Schlüssel. Person B hat ein Schlüsselpaar: einen grünen öffentlichen Schlüssel, den jeder haben darf, und einen roten privaten Schlüssel, den nur B hat. 1 B gibt A den grünen öffentlichen Schlüssel. 2 A verschließt die Nachricht mit dem grünen Schlüssel in einer Kiste. 3 Die Kiste reist zu B. Ein Dieb unterwegs hat zwar auch den grünen Schlüssel, kann die Kiste damit aber nicht öffnen. 4 B öffnet die Kiste mit dem roten privaten Schlüssel.</title>
+<defs>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+<g id="schl">
+<circle cx="0" cy="0" r="9" fill="none" stroke-width="5"/>
+<line x1="9" y1="0" x2="34" y2="0" stroke-width="5"/>
+<line x1="28" y1="0" x2="28" y2="8" stroke-width="5"/><line x1="20" y1="0" x2="20" y2="6" stroke-width="5"/>
+</g>
+<g id="kiste">
+<rect x="-30" y="-20" width="60" height="40" rx="4" fill="#8d6e63" stroke="#5d4037" stroke-width="2"/>
+<line x1="-30" y1="-6" x2="30" y2="-6" stroke="#5d4037" stroke-width="2"/>
+<rect x="-7" y="-10" width="14" height="14" rx="2" fill="#F2B100" stroke="#8a6d00"/>
+</g>
+<g id="person">
+<circle cx="0" cy="-30" r="12" fill="#333"/>
+<path d="M-16,20 L-16,-8 Q-16,-16 0,-16 Q16,-16 16,-8 L16,20 Z" fill="#333"/>
+</g>
+</defs>
+<rect width="400" height="620" fill="#fff"/>
+<text x="200" y="26" font-size="17" font-weight="700" text-anchor="middle">Öffentlicher und privater Schlüssel</text>
+
+<!-- Schlüsselpaar von B -->
+<rect x="10" y="40" width="380" height="96" rx="10" fill="#eceff1"/>
+<text x="24" y="62" font-weight="700" font-size="14">B hat ein Schlüsselpaar:</text>
+<g transform="translate(36 98)" stroke="#2e7d32"><use href="#schl"/></g>
+<text x="82" y="94" font-weight="700" fill="#2e7d32">öffentlich</text>
+<text x="82" y="112" font-size="13">darf jeder haben</text>
+<g transform="translate(226 98)" stroke="#c62828"><use href="#schl"/></g>
+<text x="272" y="94" font-weight="700" fill="#c62828">privat</text>
+<text x="272" y="112" font-size="13">nur B</text>
+
+<!-- Personen A und B -->
+<g transform="translate(50 196)"><use href="#person"/></g>
+<text x="50" y="236" text-anchor="middle" font-weight="700" font-size="16">A</text>
+<g transform="translate(350 196)"><use href="#person"/></g>
+<text x="350" y="236" text-anchor="middle" font-weight="700" font-size="16">B</text>
+
+<!-- 1 -->
+<circle cx="200" cy="164" r="11" fill="#222"/><text x="200" y="169" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">1</text>
+<line x1="326" y1="190" x2="76" y2="190" stroke="#2e7d32" stroke-width="2.5" marker-end="url(#k)"/>
+<g transform="translate(170 208)" stroke="#2e7d32"><use href="#schl"/></g>
+<text x="200" y="244" text-anchor="middle" font-size="13">B gibt A den öffentlichen Schlüssel</text>
+
+<!-- 2 -->
+<rect x="10" y="262" width="380" height="86" rx="10" fill="#e8f5e9"/>
+<circle cx="30" cy="284" r="11" fill="#222"/><text x="30" y="289" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">2</text>
+<path d="M50,288 L84,288 L94,298 L94,330 L50,330 Z" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<line x1="56" y1="304" x2="86" y2="304" stroke="#9aa5ad" stroke-width="3"/><line x1="56" y1="316" x2="80" y2="316" stroke="#9aa5ad" stroke-width="3"/>
+<line x1="100" y1="309" x2="124" y2="309" stroke="#222" stroke-width="2.5" marker-end="url(#k)"/>
+<g transform="translate(162 308)"><use href="#kiste"/></g>
+<g transform="translate(176 292) scale(0.6)" stroke="#2e7d32"><use href="#schl"/></g>
+<text x="210" y="300" font-size="14">A verschließt mit dem</text>
+<text x="210" y="320" font-size="14" font-weight="700" fill="#2e7d32">öffentlichen Schlüssel</text>
+
+<!-- 3 -->
+<rect x="10" y="360" width="380" height="140" rx="10" fill="#fdecea"/>
+<circle cx="30" cy="382" r="11" fill="#222"/><text x="30" y="387" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">3</text>
+<text x="50" y="388" font-size="14">Kiste reist zu B</text>
+<line x1="40" y1="438" x2="370" y2="438" stroke="#222" stroke-width="2.5" stroke-dasharray="8 6" marker-end="url(#k)"/>
+<g transform="translate(90 438)"><use href="#kiste"/></g>
+<!-- Dieb -->
+<g transform="translate(236 448)"><use href="#person"/></g>
+<rect x="224" y="414" width="24" height="6" fill="#111"/>
+<g transform="translate(258 456) scale(0.6)" stroke="#2e7d32"><use href="#schl"/></g>
+<g stroke="#c62828" stroke-width="5" stroke-linecap="round"><line x1="290" y1="404" x2="318" y2="432"/><line x1="318" y1="404" x2="290" y2="432"/></g>
+<text x="276" y="486" text-anchor="middle" font-size="13" font-weight="700" fill="#c62828">Dieb: grüner Schlüssel öffnet NICHT</text>
+
+<!-- 4 -->
+<rect x="10" y="512" width="380" height="92" rx="10" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<circle cx="30" cy="534" r="11" fill="#222"/><text x="30" y="539" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">4</text>
+<g transform="translate(90 568)"><use href="#kiste"/></g>
+<rect x="60" y="540" width="60" height="8" rx="2" fill="#8d6e63" stroke="#5d4037" transform="rotate(-20 60 548)"/>
+<g transform="translate(140 568)" stroke="#c62828"><use href="#schl"/></g>
+<text x="194" y="562" font-size="14">B öffnet mit dem</text>
+<text x="194" y="582" font-size="14" font-weight="700" fill="#c62828">privaten Schlüssel</text>
+</svg>

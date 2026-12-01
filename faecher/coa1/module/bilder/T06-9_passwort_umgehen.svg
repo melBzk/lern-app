@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 640" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Warum ein BIOS-Passwort nur begrenzt schützt. Oben ein Schloss: Das BIOS-Passwort schützt den Start und oder die Einstellungen. Aber: Man fährt den PC herunter, zieht den Netzstecker und öffnet das Gehäuse. Dann nimmt man die Knopfzelle einige Minuten heraus, oder man steckt den Löschjumper um. Ergebnis: Alle BIOS-Einstellungen und Passwörter sind gelöscht, der PC startet mit Standardwerten. Unten: Profi-Schutz durch Kensington-Schloss und einen Sensor, der das Öffnen des Gehäuses meldet.</title>
+<defs>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+</defs>
+<rect width="400" height="640" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">BIOS-Passwort: nur ein Gartenzaun</text>
+
+<!-- Schloss -->
+<rect x="14" y="42" width="372" height="76" rx="10" fill="#eceff1"/>
+<path d="M40,72 v-10 a14,14 0 0 1 28,0 v10" fill="none" stroke="#555" stroke-width="5"/>
+<rect x="32" y="72" width="44" height="34" rx="4" fill="#F2B100" stroke="#555" stroke-width="1.5"/>
+<circle cx="54" cy="86" r="4" fill="#555"/><rect x="52" y="88" width="4" height="10" fill="#555"/>
+<text x="92" y="74" font-weight="700">BIOS-Passwort schützt</text>
+<text x="92" y="96" font-size="13">den Start und/oder die Einstellungen</text>
+
+<text x="200" y="140" text-anchor="middle" font-size="16" font-weight="700" fill="#c62828">Aber: Gehäuse auf …</text>
+<text x="200" y="158" text-anchor="middle" font-size="13" fill="#444">(vorher herunterfahren, Netzstecker ziehen)</text>
+<line x1="200" y1="162" x2="200" y2="174" stroke="#222" stroke-width="2.5" marker-end="url(#k)"/>
+
+<!-- Weg 1: Knopfzelle -->
+<rect x="24" y="176" width="152" height="150" rx="10" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<text x="102" y="198" text-anchor="middle" font-weight="700">Knopfzelle raus</text>
+<ellipse cx="102" cy="262" rx="32" ry="10" fill="#9aa5ad" stroke="#555" stroke-width="1.5"/>
+<rect x="70" y="246" width="64" height="16" fill="#cfd8dc"/>
+<line x1="70" y1="246" x2="70" y2="262" stroke="#555" stroke-width="1.5"/><line x1="134" y1="246" x2="134" y2="262" stroke="#555" stroke-width="1.5"/>
+<ellipse cx="102" cy="246" rx="32" ry="10" fill="#e0e0e0" stroke="#555" stroke-width="1.5"/>
+<path d="M102,236 V214" stroke="#222" stroke-width="2.5" marker-end="url(#k)"/>
+<text x="102" y="300" text-anchor="middle" font-size="13" fill="#444">einige Minuten</text>
+
+<text x="200" y="256" text-anchor="middle" font-size="14" font-weight="700">oder</text>
+
+<!-- Weg 2: Jumper -->
+<rect x="224" y="176" width="152" height="150" rx="10" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<text x="298" y="198" text-anchor="middle" font-weight="700">Jumper umstecken</text>
+<g fill="#b0a060" stroke="#555" stroke-width="1"><rect x="262" y="262" width="6" height="22"/><rect x="292" y="262" width="6" height="22"/><rect x="322" y="262" width="6" height="22"/></g>
+<rect x="282" y="248" width="52" height="20" rx="3" fill="#222"/>
+<rect x="252" y="228" width="26" height="14" rx="3" fill="none" stroke="#9aa5ad" stroke-width="2" stroke-dasharray="3 3"/>
+<path d="M272,226 q20,-18 30,16" fill="none" stroke="#222" stroke-width="2" marker-end="url(#k)"/>
+<text x="298" y="310" text-anchor="middle" font-size="13" fill="#444">Steckbrücke</text>
+
+<line x1="200" y1="330" x2="200" y2="354" stroke="#222" stroke-width="2.5" marker-end="url(#k)"/>
+
+<!-- Ergebnis -->
+<rect x="14" y="358" width="372" height="86" rx="10" fill="#fdecea" stroke="#c62828" stroke-width="2.5"/>
+<text x="200" y="384" text-anchor="middle" font-weight="700" fill="#c62828">Alle BIOS-Einstellungen</text>
+<text x="200" y="404" text-anchor="middle" font-weight="700" fill="#c62828">samt Passwörtern gelöscht</text>
+<text x="200" y="428" text-anchor="middle" font-size="13">Start mit Standardwerten</text>
+
+<!-- Profi-Schutz -->
+<rect x="14" y="468" width="372" height="152" rx="10" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<text x="30" y="494" font-size="15" font-weight="700" fill="#2e7d32">Profi-Schutz zusätzlich</text>
+<!-- Kensington -->
+<rect x="32" y="512" width="34" height="24" rx="4" fill="#555"/>
+<path d="M66,524 q30,0 40,20" fill="none" stroke="#555" stroke-width="4"/>
+<text x="120" y="534" font-size="13" font-weight="700">Kensington-Schloss</text>
+<!-- Sensor -->
+<circle cx="49" cy="584" r="12" fill="#c62828"/>
+<g stroke="#c62828" stroke-width="2" fill="none"><path d="M66,574 a14,14 0 0 1 0,20"/><path d="M74,568 a22,22 0 0 1 0,32"/></g>
+<text x="120" y="580" font-size="13" font-weight="700">Sensor meldet:</text>
+<text x="120" y="598" font-size="13">Gehäuse wurde geöffnet</text>
+</svg>

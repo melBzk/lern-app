@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 580" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Links ein Notebook mit einer 2,5-Zoll-Festplatte: wenig Platz; langsamere Drehzahl bedeutet weniger Strom, aber langsamer. Rechts ein Tower mit einem 3,5-Zoll-Schacht; hier zählt der Akku nicht. Unten: grüner Pfeil von der 2,5-Zoll-Platte zum Tower, passt mit Einbaurahmen. Roter, durchgestrichener Pfeil von der 3,5-Zoll-Platte zum Notebook, passt nicht.</title>
+<defs>
+<marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2e7d32"/></marker>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c62828"/></marker>
+</defs>
+<rect width="400" height="580" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">2,5″ im Notebook, 3,5″ im Desktop</text>
+
+<!-- Notebook -->
+<rect x="40" y="56" width="120" height="76" rx="4" fill="#fff" stroke="#555" stroke-width="2"/>
+<path d="M28,134 H172 L182,148 H18 Z" fill="#555"/>
+<!-- 2,5-Zoll-Platte -->
+<rect x="72" y="160" width="56" height="80" rx="4" fill="#eceff1" stroke="#555" stroke-width="2"/>
+<circle cx="98" cy="190" r="21" fill="#9fb3cf" stroke="#3a6ed8" stroke-width="1.5"/>
+<circle cx="98" cy="190" r="4" fill="#555"/>
+<text x="100" y="268" text-anchor="middle" font-size="17" font-weight="700" fill="#c62828">2,5″ · Notebook</text>
+<text x="100" y="290" text-anchor="middle" font-size="13">wenig Platz</text>
+<text x="100" y="310" text-anchor="middle" font-size="13">langsamere Drehzahl</text>
+<text x="100" y="328" text-anchor="middle" font-size="13">= weniger Strom,</text>
+<text x="100" y="346" text-anchor="middle" font-size="13">aber langsamer</text>
+
+<!-- Tower -->
+<rect x="250" y="52" width="100" height="188" rx="6" fill="#eceff1" stroke="#555" stroke-width="2"/>
+<rect x="262" y="72" width="76" height="50" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<rect x="266" y="76" width="68" height="42" rx="3" fill="#9fb3cf" stroke="#3a6ed8" stroke-width="1.5"/>
+<text x="300" y="102" text-anchor="middle" font-size="13" font-weight="700">3,5″</text>
+<circle cx="300" cy="216" r="7" fill="#555"/>
+<text x="300" y="268" text-anchor="middle" font-size="17" font-weight="700" fill="#3a6ed8">3,5″ · Desktop</text>
+<text x="300" y="290" text-anchor="middle" font-size="13">3,5″-Schacht</text>
+<text x="300" y="310" text-anchor="middle" font-size="13">Akku zählt nicht</text>
+
+<!-- Passt / passt nicht -->
+<rect x="10" y="370" width="380" height="96" rx="8" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.5"/>
+<rect x="28" y="390" width="40" height="56" rx="3" fill="#eceff1" stroke="#555" stroke-width="2"/>
+<text x="48" y="423" text-anchor="middle" font-size="13" font-weight="700">2,5″</text>
+<line x1="76" y1="418" x2="142" y2="418" stroke="#2e7d32" stroke-width="3" marker-end="url(#g)"/>
+<rect x="150" y="384" width="40" height="70" rx="4" fill="#eceff1" stroke="#555" stroke-width="2"/>
+<circle cx="170" cy="440" r="4" fill="#555"/>
+<text x="206" y="412" font-weight="700" fill="#2e7d32">passt ✓</text>
+<text x="206" y="432" font-size="13">mit Einbaurahmen</text>
+<text x="206" y="450" font-size="13">in den Tower</text>
+
+<rect x="10" y="476" width="380" height="96" rx="8" fill="#ffebee" stroke="#c62828" stroke-width="1.5"/>
+<rect x="24" y="490" width="48" height="68" rx="3" fill="#eceff1" stroke="#555" stroke-width="2"/>
+<text x="48" y="529" text-anchor="middle" font-size="13" font-weight="700">3,5″</text>
+<line x1="80" y1="524" x2="132" y2="524" stroke="#c62828" stroke-width="3" marker-end="url(#r)"/>
+<line x1="96" y1="510" x2="116" y2="538" stroke="#c62828" stroke-width="3"/>
+<line x1="116" y1="510" x2="96" y2="538" stroke="#c62828" stroke-width="3"/>
+<rect x="146" y="506" width="48" height="30" rx="3" fill="#fff" stroke="#555" stroke-width="2"/>
+<path d="M140,538 H200 L205,546 H135 Z" fill="#555"/>
+<text x="216" y="518" font-weight="700" fill="#c62828">passt nicht ✗</text>
+<text x="216" y="538" font-size="13">3,5″ ins Notebook</text>
+</svg>

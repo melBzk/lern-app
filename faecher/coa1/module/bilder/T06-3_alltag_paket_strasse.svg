@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Vergleich aus dem Alltag. Oben: ein kleines Paket passt durch den Schlitz eines Briefkastens, ein großes Paket passt nicht. Das ist der Formfaktor: passt es hinein? Unten: zwei Straßen zum selben Haus. Eine schmale Landstraße steht für SATA mit ca. 550 MB/s, eine breite Autobahn mit 4 Spuren für PCIe 3.0 x4 mit ca. 3200 MB/s. Auf beiden fährt das gleiche Paket. Die Straße ist die Anbindung und bestimmt das Tempo.</title>
+<defs>
+<marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2e7d32"/></marker>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c62828"/></marker>
+</defs>
+<rect width="400" height="500" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Paketgröße und Straße</text>
+
+<!-- Formfaktor -->
+<rect x="10" y="40" width="380" height="200" rx="10" fill="#eceff1"/>
+<text x="24" y="64" font-size="15" font-weight="700">1 · Formfaktor: <tspan fill="#3a6ed8">passt es hinein?</tspan></text>
+<!-- Briefkasten -->
+<rect x="268" y="84" width="100" height="130" rx="10" fill="#3a6ed8"/>
+<rect x="286" y="112" width="64" height="12" rx="3" fill="#222"/>
+<!-- kleines Paket -->
+<rect x="40" y="96" width="46" height="26" fill="#c8a06a" stroke="#7a5a2e" stroke-width="1.5"/>
+<line x1="63" y1="96" x2="63" y2="122" stroke="#7a5a2e" stroke-width="1.5"/>
+<line x1="96" y1="110" x2="278" y2="118" stroke="#2e7d32" stroke-width="3" marker-end="url(#g)"/>
+<text x="150" y="102" font-weight="700" fill="#2e7d32">passt ✓</text>
+<!-- großes Paket -->
+<rect x="30" y="150" width="90" height="62" fill="#c8a06a" stroke="#7a5a2e" stroke-width="1.5"/>
+<line x1="75" y1="150" x2="75" y2="212" stroke="#7a5a2e" stroke-width="1.5"/>
+<line x1="130" y1="180" x2="250" y2="140" stroke="#c62828" stroke-width="3" marker-end="url(#r)"/>
+<text x="150" y="200" font-weight="700" fill="#c62828">passt nicht ✗</text>
+
+<!-- Anbindung -->
+<rect x="10" y="254" width="380" height="236" rx="10" fill="#eceff1"/>
+<text x="24" y="278" font-size="15" font-weight="700">2 · Anbindung: <tspan fill="#3a6ed8">wie schnell?</tspan></text>
+<!-- Haus -->
+<path d="M312,320 L346,292 L380,320 Z" fill="#c62828"/>
+<rect x="318" y="320" width="56" height="112" fill="#fff" stroke="#555" stroke-width="2"/>
+<rect x="337" y="400" width="18" height="32" fill="#555"/>
+<!-- Landstraße -->
+<text x="24" y="306" font-size="13" font-weight="700">SATA – ca. 550 MB/s</text>
+<rect x="20" y="314" width="298" height="12" fill="#9aa5b1"/>
+<rect x="110" y="309" width="24" height="18" fill="#c8a06a" stroke="#7a5a2e" stroke-width="1.5"/>
+<!-- Autobahn 4 Spuren -->
+<rect x="20" y="352" width="298" height="56" fill="#9aa5b1"/>
+<g stroke="#fff" stroke-width="2" stroke-dasharray="10 8">
+<line x1="20" y1="366" x2="318" y2="366"/>
+<line x1="20" y1="380" x2="318" y2="380"/>
+<line x1="20" y1="394" x2="318" y2="394"/>
+</g>
+<rect x="220" y="368" width="24" height="18" fill="#c8a06a" stroke="#7a5a2e" stroke-width="1.5"/>
+<text x="24" y="430" font-size="14" font-weight="700" fill="#3a6ed8">PCIe 3.0 x4 – ca. 3200 MB/s</text>
+<text x="24" y="448" font-size="13" fill="#444">4 Spuren = 4 Lanes</text>
+<text x="200" y="476" text-anchor="middle" font-size="13">gleiches Paket – die <tspan font-weight="700">Straße</tspan> bestimmt das Tempo</text>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 510"font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Zwei Wege zum RAID. Links Hardware-RAID: Das Betriebssystem Windows schickt die Daten an einen RAID-Controller. Eine gute Steckkarte mit eigenem Prozessor rechnet selbst. Von der Karte gehen drei Pfeile zu drei Festplatten. Windows sieht nur ein Laufwerk. Rechts Software-RAID: Im Betriebssystem Windows läuft ein RAID-Programm, symbolisiert durch ein Zahnrad, der Prozessor rechnet mit. Drei Pfeile gehen direkt von Windows zu drei Festplatten an normalen Anschlüssen. Darunter ein Hinweis: Ein einfacher RAID-Chip auf dem Mainboard lässt meist den Hauptprozessor mitrechnen und ist langsamer. Unten: Beides geht. Ohne Controller kein RAID.</title>
+<defs>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+</defs>
+<rect width="400" height="510" fill="#fff"/>
+
+<!-- Links: Hardware-RAID -->
+<rect x="8" y="8" width="188" height="368" rx="10" fill="#eceff1"/>
+<text x="102" y="34" text-anchor="middle" font-size="16" font-weight="700">Hardware-RAID</text>
+<rect x="18" y="48" width="168" height="70" rx="8" fill="#fff" stroke="#3a6ed8" stroke-width="2"/>
+<text x="102" y="70" text-anchor="middle" font-size="14" font-weight="700">Betriebssystem</text>
+<text x="102" y="88" text-anchor="middle" font-size="13">(Windows)</text>
+<text x="102" y="108" text-anchor="middle" font-size="13" font-weight="700" fill="#3a6ed8">sieht 1 Laufwerk</text>
+<line x1="102" y1="118" x2="102" y2="146" stroke="#222" stroke-width="2.5" marker-end="url(#k)"/>
+<!-- Steckkarte -->
+<rect x="18" y="150" width="168" height="74" rx="4" fill="#c62828"/>
+<rect x="26" y="157" width="16" height="16" rx="2" fill="#222"/>
+<g fill="#f2c200"><rect x="40" y="224" width="10" height="7"/><rect x="56" y="224" width="10" height="7"/><rect x="72" y="224" width="10" height="7"/><rect x="88" y="224" width="10" height="7"/><rect x="104" y="224" width="10" height="7"/><rect x="120" y="224" width="10" height="7"/><rect x="136" y="224" width="10" height="7"/><rect x="152" y="224" width="10" height="7"/></g>
+<text x="108" y="172" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">RAID-Controller</text>
+<text x="102" y="192" text-anchor="middle" font-size="13" fill="#fff">gute Steckkarte:</text>
+<text x="102" y="212" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">rechnet selbst</text>
+<g stroke="#222" stroke-width="2.5"><line x1="102" y1="234" x2="50" y2="266" marker-end="url(#k)"/><line x1="102" y1="234" x2="102" y2="266" marker-end="url(#k)"/><line x1="102" y1="234" x2="154" y2="266" marker-end="url(#k)"/></g>
+
+<!-- Rechts: Software-RAID -->
+<rect x="204" y="8" width="188" height="368" rx="10" fill="#eceff1"/>
+<text x="298" y="34" text-anchor="middle" font-size="16" font-weight="700">Software-RAID</text>
+<rect x="214" y="48" width="168" height="176" rx="8" fill="#fff" stroke="#3a6ed8" stroke-width="2"/>
+<text x="298" y="70" text-anchor="middle" font-size="14" font-weight="700">Betriebssystem</text>
+<text x="298" y="88" text-anchor="middle" font-size="13">(Windows)</text>
+<!-- Zahnrad -->
+<circle cx="298" cy="126" r="20" fill="none" stroke="#c62828" stroke-width="9" stroke-dasharray="6 4.5"/>
+<circle cx="298" cy="126" r="17" fill="#c62828"/>
+<circle cx="298" cy="126" r="6" fill="#fff"/>
+<text x="298" y="172" text-anchor="middle" font-size="14" font-weight="700" fill="#c62828">RAID-Programm</text>
+<text x="298" y="190" text-anchor="middle" font-size="13">im Betriebssystem –</text>
+<text x="298" y="208" text-anchor="middle" font-size="13" font-weight="700">Prozessor rechnet mit</text>
+<g stroke="#222" stroke-width="2.5"><line x1="298" y1="226" x2="246" y2="266" marker-end="url(#k)"/><line x1="298" y1="226" x2="298" y2="266" marker-end="url(#k)"/><line x1="298" y1="226" x2="350" y2="266" marker-end="url(#k)"/></g>
+
+<!-- Platten links und rechts -->
+<g fill="#555">
+<rect x="28" y="270" width="44" height="52" rx="5"/><rect x="80" y="270" width="44" height="52" rx="5"/><rect x="132" y="270" width="44" height="52" rx="5"/>
+<rect x="224" y="270" width="44" height="52" rx="5"/><rect x="276" y="270" width="44" height="52" rx="5"/><rect x="328" y="270" width="44" height="52" rx="5"/>
+</g>
+<g fill="#b0bec5" stroke="#cfd8dc" stroke-width="1.5">
+<circle cx="50" cy="296" r="15"/><circle cx="102" cy="296" r="15"/><circle cx="154" cy="296" r="15"/>
+<circle cx="246" cy="296" r="15"/><circle cx="298" cy="296" r="15"/><circle cx="350" cy="296" r="15"/>
+</g>
+<g fill="#555"><circle cx="50" cy="296" r="3"/><circle cx="102" cy="296" r="3"/><circle cx="154" cy="296" r="3"/><circle cx="246" cy="296" r="3"/><circle cx="298" cy="296" r="3"/><circle cx="350" cy="296" r="3"/></g>
+<text x="102" y="346" text-anchor="middle" font-size="13">Platten hängen</text>
+<text x="102" y="364" text-anchor="middle" font-size="13" font-weight="700">am Controller</text>
+<text x="298" y="346" text-anchor="middle" font-size="13">Platten hängen an</text>
+<text x="298" y="364" text-anchor="middle" font-size="13" font-weight="700">normalen Anschlüssen</text>
+
+<!-- Hinweis Mainboard-Chip -->
+<rect x="8" y="388" width="384" height="52" rx="10" fill="#fff8e1" stroke="#f2a900" stroke-width="2"/>
+<text x="200" y="410" text-anchor="middle" font-size="13" font-weight="700">Einfacher RAID-Chip auf dem Mainboard:</text>
+<text x="200" y="430" text-anchor="middle" font-size="13">Hauptprozessor rechnet meist mit, langsamer</text>
+
+<!-- Fußzeile -->
+<rect x="8" y="448" width="384" height="52" rx="10" fill="#fff" stroke="#c62828" stroke-width="2"/>
+<text x="200" y="470" text-anchor="middle" font-size="15" font-weight="700">Beides geht.</text>
+<text x="200" y="490" text-anchor="middle" font-size="15" font-weight="700" fill="#c62828">Ohne Controller kein RAID.</text>
+</svg>

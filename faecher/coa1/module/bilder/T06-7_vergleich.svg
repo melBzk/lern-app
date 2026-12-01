@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Vergleich CD, DVD und Blu-ray als drei Karten. CD, silber: Spurabstand 1,6 Mikrometer, Laser fast rot (Infrarot) mit langer Welle, Kapazität 700 MB, großer Lichtfleck. DVD, rot: Spurabstand 0,74 Mikrometer, Laser rot, Kapazität 4,7 bis 17 GB, kleinerer Lichtfleck. Blu-ray, blau: Spurabstand noch enger, Laser blau mit kurzer Welle, Kapazität 23 bis 54 GB, kleiner Lichtfleck.</title>
+<rect width="400" height="400" fill="#fff"/>
+<rect x="8" y="8" width="124" height="384" rx="10" fill="#eceff1" stroke="#b0bec5" stroke-width="2.5"/>
+<path d="M8,18 a10,10 0 0 1 10,-10 h104 a10,10 0 0 1 10,10 v30 h-124 z" fill="#b0bec5"/>
+<text x="70" y="36" text-anchor="middle" font-size="17" font-weight="700" fill="#222">CD</text>
+<circle cx="70" cy="84" r="30" fill="#fff" stroke="#90a4ae" stroke-width="1.5"/>
+<circle cx="70" cy="84" r="20" fill="#8e1b1b" opacity="0.8"/>
+<text x="70" y="134" text-anchor="middle" font-size="13" fill="#555">Lichtfleck</text>
+<text x="70" y="160" text-anchor="middle" font-size="13" fill="#555">Spurabstand</text>
+<text x="70" y="180" text-anchor="middle" font-size="16" font-weight="700">1,6 µm</text>
+<line x1="20" y1="194" x2="120" y2="194" stroke="#cfd8dc" stroke-width="1.5"/>
+<text x="70" y="216" text-anchor="middle" font-size="13" fill="#555">Laser</text>
+<text x="70" y="238" text-anchor="middle" font-size="15" font-weight="700" fill="#8e1b1b">fast rot,</text>
+<text x="70" y="257" text-anchor="middle" font-size="15" font-weight="700" fill="#8e1b1b">lange Welle</text>
+<line x1="20" y1="290" x2="120" y2="290" stroke="#cfd8dc" stroke-width="1.5"/>
+<text x="70" y="316" text-anchor="middle" font-size="13" fill="#555">Kapazität</text>
+<text x="70" y="342" text-anchor="middle" font-size="16" font-weight="700">700 MB</text>
+<rect x="138" y="8" width="124" height="384" rx="10" fill="#eceff1" stroke="#d32f2f" stroke-width="2.5"/>
+<path d="M138,18 a10,10 0 0 1 10,-10 h104 a10,10 0 0 1 10,10 v30 h-124 z" fill="#d32f2f"/>
+<text x="200" y="36" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">DVD</text>
+<circle cx="200" cy="84" r="30" fill="#fff" stroke="#90a4ae" stroke-width="1.5"/>
+<circle cx="200" cy="84" r="12" fill="#d32f2f" opacity="0.8"/>
+<text x="200" y="134" text-anchor="middle" font-size="13" fill="#555">Lichtfleck</text>
+<text x="200" y="160" text-anchor="middle" font-size="13" fill="#555">Spurabstand</text>
+<text x="200" y="180" text-anchor="middle" font-size="16" font-weight="700">0,74 µm</text>
+<line x1="150" y1="194" x2="250" y2="194" stroke="#cfd8dc" stroke-width="1.5"/>
+<text x="200" y="216" text-anchor="middle" font-size="13" fill="#555">Laser</text>
+<text x="200" y="238" text-anchor="middle" font-size="15" font-weight="700" fill="#d32f2f">rot</text>
+<line x1="150" y1="290" x2="250" y2="290" stroke="#cfd8dc" stroke-width="1.5"/>
+<text x="200" y="316" text-anchor="middle" font-size="13" fill="#555">Kapazität</text>
+<text x="200" y="342" text-anchor="middle" font-size="16" font-weight="700">4,7–17 GB</text>
+<rect x="268" y="8" width="124" height="384" rx="10" fill="#eceff1" stroke="#3a6ed8" stroke-width="2.5"/>
+<path d="M268,18 a10,10 0 0 1 10,-10 h104 a10,10 0 0 1 10,10 v30 h-124 z" fill="#3a6ed8"/>
+<text x="330" y="36" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">Blu-ray</text>
+<circle cx="330" cy="84" r="30" fill="#fff" stroke="#90a4ae" stroke-width="1.5"/>
+<circle cx="330" cy="84" r="5" fill="#3d3ad1" opacity="0.8"/>
+<text x="330" y="134" text-anchor="middle" font-size="13" fill="#555">Lichtfleck</text>
+<text x="330" y="160" text-anchor="middle" font-size="13" fill="#555">Spurabstand</text>
+<text x="330" y="180" text-anchor="middle" font-size="16" font-weight="700">noch enger</text>
+<line x1="280" y1="194" x2="380" y2="194" stroke="#cfd8dc" stroke-width="1.5"/>
+<text x="330" y="216" text-anchor="middle" font-size="13" fill="#555">Laser</text>
+<text x="330" y="238" text-anchor="middle" font-size="15" font-weight="700" fill="#3d3ad1">blau,</text>
+<text x="330" y="257" text-anchor="middle" font-size="15" font-weight="700" fill="#3d3ad1">kurze Welle</text>
+<line x1="280" y1="290" x2="380" y2="290" stroke="#cfd8dc" stroke-width="1.5"/>
+<text x="330" y="316" text-anchor="middle" font-size="13" fill="#555">Kapazität</text>
+<text x="330" y="342" text-anchor="middle" font-size="16" font-weight="700">23–54 GB</text>
+</svg>

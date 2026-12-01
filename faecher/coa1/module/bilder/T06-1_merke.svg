@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 470" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Spickzettel SSD mit fünf Zeilen. Chip: SSD bedeutet Flash-Chips, keine beweglichen Teile. Stoppuhr und Blitz: schneller, sparsamer, lautlos, kühl, stoßfest, kompakt. Euro-Zeichen: Nachteil, teurer je GB. Notizblock: Eine Page muss vor dem Neuschreiben gelöscht werden, gelöscht wird ein ganzer Block, darum ist Schreiben oft langsamer als Lesen. Festplatte mit Chip: SSHD gleich HDD plus SSD-Cache.</title>
+<rect width="400" height="470" fill="#fff"/>
+<rect x="8" y="8" width="384" height="454" rx="12" fill="#fffde7" stroke="#8a6d00" stroke-width="1.5"/>
+<text x="200" y="40" font-size="17" font-weight="700" text-anchor="middle">Merke: SSD</text>
+<g stroke="#e6dcae" stroke-width="1.2">
+<line x1="20" y1="138" x2="380" y2="138"/><line x1="20" y1="214" x2="380" y2="214"/><line x1="20" y1="290" x2="380" y2="290"/><line x1="20" y1="366" x2="380" y2="366"/>
+</g>
+
+<!-- 1 Chip -->
+<g stroke="#555" stroke-width="2">
+<line x1="34" y1="88" x2="34" y2="80"/><line x1="44" y1="88" x2="44" y2="80"/><line x1="54" y1="88" x2="54" y2="80"/><line x1="64" y1="88" x2="64" y2="80"/>
+<line x1="34" y1="112" x2="34" y2="120"/><line x1="44" y1="112" x2="44" y2="120"/><line x1="54" y1="112" x2="54" y2="120"/><line x1="64" y1="112" x2="64" y2="120"/>
+</g>
+<rect x="26" y="88" width="46" height="24" rx="3" fill="#37474f"/>
+<text x="88" y="96" font-size="15" font-weight="700">SSD = Flash-Chips (NAND)</text>
+<text x="88" y="116" font-size="14">keine beweglichen Teile</text>
+
+<!-- 2 Stoppuhr + Blitz -->
+<rect x="37" y="154" width="8" height="5" rx="2" fill="#555"/>
+<circle cx="41" cy="176" r="15" fill="#fff" stroke="#1f4fa8" stroke-width="3"/>
+<line x1="41" y1="176" x2="49" y2="168" stroke="#222" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M70,160 l-7,12 h6 l-5,12 l12,-15 h-6 l5,-9 z" fill="#f2b705" stroke="#8a6d00" stroke-width="1"/>
+<text x="88" y="172" font-size="15" font-weight="700">schneller, sparsamer, lautlos,</text>
+<text x="88" y="192" font-size="15" font-weight="700">kühl, stoßfest, kompakt</text>
+
+<!-- 3 Euro -->
+<circle cx="49" cy="252" r="20" fill="#c62828"/>
+<text x="49" y="261" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">€</text>
+<text x="88" y="248" font-size="15" font-weight="700" fill="#c62828">Nachteil: teurer je GB</text>
+<text x="88" y="268" font-size="14">viel Platz günstig: HDD</text>
+
+<!-- 4 Notizblock -->
+<rect x="30" y="308" width="38" height="42" rx="2" fill="#fff" stroke="#8a6d00" stroke-width="1.5"/>
+<g stroke="#1f4fa8" stroke-width="2"><line x1="35" y1="318" x2="63" y2="318"/><line x1="35" y1="327" x2="58" y2="327"/></g>
+<g stroke="#b0bec5" stroke-width="1.2"><line x1="35" y1="336" x2="63" y2="336"/><line x1="35" y1="344" x2="63" y2="344"/></g>
+<text x="88" y="320" font-size="15" font-weight="700">Page: erst löschen, dann neu</text>
+<text x="88" y="338" font-size="14">gelöscht wird ein ganzer Block</text>
+<text x="88" y="356" font-size="14">→ Schreiben oft langsamer als Lesen</text>
+
+<!-- 5 HDD mit Chip -->
+<rect x="26" y="382" width="48" height="44" rx="5" fill="#eceff1" stroke="#555" stroke-width="1.5"/>
+<circle cx="44" cy="406" r="15" fill="#9fb3cf" stroke="#3a6ed8" stroke-width="1.5"/>
+<rect x="60" y="386" width="11" height="9" rx="1" fill="#c62828"/>
+<text x="88" y="400" font-size="15" font-weight="700">SSHD = HDD + SSD-Cache</text>
+<text x="88" y="420" font-size="14">ein Laufwerk</text>
+</svg>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 380" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Ohne Verteilen nutzt sich die SSD ungleich ab. Ein Raster aus 8 mal 6 Kästchen steht für die Speicherbereiche der SSD. Die oberen zwei Reihen sind grau: Betriebssystem, einmal geschrieben. Unten links vier rote Kästchen mit je 100 mal: Brief schreiben, löschen, neu schreiben, immer im selben Bereich. Der Rest ist weiß: kaum benutzt. Ein Pfeil zeigt auf den roten Bereich: Hier ist das Limit zuerst erreicht.</title>
+<defs><marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c62828"/></marker></defs>
+<rect width="400" height="380" fill="#fff"/>
+<text x="200" y="26" font-size="17" font-weight="700" text-anchor="middle">Ohne Verteilen: ungleich abgenutzt</text>
+<text x="200" y="46" font-size="13" text-anchor="middle" fill="#555">Kästchen = Speicherbereiche der SSD</text>
+<rect x="16" y="58" width="368" height="216" rx="8" fill="#f5f7fa" stroke="#555" stroke-width="2"/>
+<rect x="24" y="64" width="40" height="30" rx="3" fill="#b0bec5" stroke="#78909c" stroke-width="1.2"/>
+<rect x="68" y="64" width="40" height="30" rx="3" fill="#b0bec5" stroke="#78909c" stroke-width="1.2"/>
+<rect x="112" y="64" width="40" height="30" rx="3" fill="#b0bec5" stroke="#78909c" stroke-width="1.2"/>
+<rect x="156" y="64" width="40" height="30" rx="3" fill="#b0bec5" stroke="#78909c" stroke-width="1.2"/>
+<rect x="200" y="64" width="40" height="30" rx="3" fill="#b0bec5" stroke="#78909c" stroke-width="1.2"/>
+<rect x="244" y="64" width="40" height="30" rx="3" fill="#b0bec5" stroke="#78909c" stroke-width="1.2"/>
+<rect x="288" y="64" width="40" height="30" rx="3" fill="#b0bec5" stroke="#78909c" stroke-width="1.2"/>
+<rect x="332" y="64" width="40" height="30" rx="3" fill="#b0bec5" stroke="#78909c" stroke-width="1.2"/>
+<rect x="24" y="98" width="40" height="30" rx="3" fill="#b0bec5" stroke="#78909c" stroke-width="1.2"/>
+<rect x="68" y="98" width="40" height="30" rx="3" fill="#b0bec5" stroke="#78909c" stroke-width="1.2"/>
+<rect x="112" y="98" width="40" height="30" rx="3" fill="#b0bec5" stroke="#78909c" stroke-width="1.2"/>
+<rect x="156" y="98" width="40" height="30" rx="3" fill="#b0bec5" stroke="#78909c" stroke-width="1.2"/>
+<rect x="200" y="98" width="40" height="30" rx="3" fill="#b0bec5" stroke="#78909c" stroke-width="1.2"/>
+<rect x="244" y="98" width="40" height="30" rx="3" fill="#b0bec5" stroke="#78909c" stroke-width="1.2"/>
+<rect x="288" y="98" width="40" height="30" rx="3" fill="#b0bec5" stroke="#78909c" stroke-width="1.2"/>
+<rect x="332" y="98" width="40" height="30" rx="3" fill="#b0bec5" stroke="#78909c" stroke-width="1.2"/>
+<rect x="24" y="132" width="40" height="30" rx="3" fill="#fff" stroke="#b0bec5" stroke-width="1.2"/>
+<rect x="68" y="132" width="40" height="30" rx="3" fill="#fff" stroke="#b0bec5" stroke-width="1.2"/>
+<rect x="112" y="132" width="40" height="30" rx="3" fill="#fff" stroke="#b0bec5" stroke-width="1.2"/>
+<rect x="156" y="132" width="40" height="30" rx="3" fill="#fff" stroke="#b0bec5" stroke-width="1.2"/>
+<rect x="200" y="132" width="40" height="30" rx="3" fill="#fff" stroke="#b0bec5" stroke-width="1.2"/>
+<rect x="244" y="132" width="40" height="30" rx="3" fill="#fff" stroke="#b0bec5" stroke-width="1.2"/>
+<rect x="288" y="132" width="40" height="30" rx="3" fill="#fff" stroke="#b0bec5" stroke-width="1.2"/>
+<rect x="332" y="132" width="40" height="30" rx="3" fill="#fff" stroke="#b0bec5" stroke-width="1.2"/>
+<rect x="24" y="166" width="40" height="30" rx="3" fill="#fff" stroke="#b0bec5" stroke-width="1.2"/>
+<rect x="68" y="166" width="40" height="30" rx="3" fill="#fff" stroke="#b0bec5" stroke-width="1.2"/>
+<rect x="112" y="166" width="40" height="30" rx="3" fill="#fff" stroke="#b0bec5" stroke-width="1.2"/>
+<rect x="156" y="166" width="40" height="30" rx="3" fill="#fff" stroke="#b0bec5" stroke-width="1.2"/>
+<rect x="200" y="166" width="40" height="30" rx="3" fill="#fff" stroke="#b0bec5" stroke-width="1.2"/>
+<rect x="244" y="166" width="40" height="30" rx="3" fill="#fff" stroke="#b0bec5" stroke-width="1.2"/>
+<rect x="288" y="166" width="40" height="30" rx="3" fill="#fff" stroke="#b0bec5" stroke-width="1.2"/>
+<rect x="332" y="166" width="40" height="30" rx="3" fill="#fff" stroke="#b0bec5" stroke-width="1.2"/>
+<rect x="24" y="200" width="40" height="30" rx="3" fill="#c62828"/>
+<text x="44" y="220" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">100×</text>
+<rect x="68" y="200" width="40" height="30" rx="3" fill="#c62828"/>
+<text x="88" y="220" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">100×</text>
+<rect x="112" y="200" width="40" height="30" rx="3" fill="#fff" stroke="#b0bec5" stroke-width="1.2"/>
+<rect x="156" y="200" width="40" height="30" rx="3" fill="#fff" stroke="#b0bec5" stroke-width="1.2"/>
+<rect x="200" y="200" width="40" height="30" rx="3" fill="#fff" stroke="#b0bec5" stroke-width="1.2"/>
+<rect x="244" y="200" width="40" height="30" rx="3" fill="#fff" stroke="#b0bec5" stroke-width="1.2"/>
+<rect x="288" y="200" width="40" height="30" rx="3" fill="#fff" stroke="#b0bec5" stroke-width="1.2"/>
+<rect x="332" y="200" width="40" height="30" rx="3" fill="#fff" stroke="#b0bec5" stroke-width="1.2"/>
+<rect x="24" y="234" width="40" height="30" rx="3" fill="#c62828"/>
+<text x="44" y="254" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">100×</text>
+<rect x="68" y="234" width="40" height="30" rx="3" fill="#c62828"/>
+<text x="88" y="254" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">100×</text>
+<rect x="112" y="234" width="40" height="30" rx="3" fill="#fff" stroke="#b0bec5" stroke-width="1.2"/>
+<rect x="156" y="234" width="40" height="30" rx="3" fill="#fff" stroke="#b0bec5" stroke-width="1.2"/>
+<rect x="200" y="234" width="40" height="30" rx="3" fill="#fff" stroke="#b0bec5" stroke-width="1.2"/>
+<rect x="244" y="234" width="40" height="30" rx="3" fill="#fff" stroke="#b0bec5" stroke-width="1.2"/>
+<rect x="288" y="234" width="40" height="30" rx="3" fill="#fff" stroke="#b0bec5" stroke-width="1.2"/>
+<rect x="332" y="234" width="40" height="30" rx="3" fill="#fff" stroke="#b0bec5" stroke-width="1.2"/>
+<rect x="62" y="84" width="276" height="26" rx="6" fill="#fff" stroke="#78909c" stroke-width="1"/>
+<text x="200" y="102" text-anchor="middle" font-size="14" font-weight="700">Betriebssystem: einmal geschrieben</text>
+<rect x="186" y="181" width="120" height="26" rx="6" fill="#fff"/>
+<text x="246" y="199" text-anchor="middle" font-size="14" fill="#555">kaum benutzt</text>
+<line x1="66" y1="304" x2="66" y2="276" stroke="#c62828" stroke-width="2.5" marker-end="url(#r)"/>
+<text x="24" y="324" font-size="14">Brief schreiben, löschen, neu schreiben …</text>
+<text x="24" y="346" font-size="13" fill="#555">immer im selben Bereich</text>
+<text x="200" y="372" text-anchor="middle" font-size="15" font-weight="700" fill="#c62828">Hier ist das Limit zuerst erreicht.</text>
+</svg>

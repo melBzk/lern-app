@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 586" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Vier Platten mit je 2 TB, jeder RAID-Level. RAID 0: alle vier Platten blau, 4 mal 2 TB gleich 8 TB, keine Reserve. RAID 1: eine Platte blau, drei hellblau als Kopie, nutzbar die kleinste, 2 TB. RAID 5: auf jeder Platte ein Viertel orange als Parität, zusammen eine Platte: 4 minus 1 mal 2 TB gleich 6 TB. RAID 10: zwei Platten blau, zwei hellblau als Kopie: 4 mal 2 TB geteilt durch 2 gleich 4 TB. Trick: erst alles zusammenrechnen, 8 TB, dann die Reserve abziehen.</title>
+<defs>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+<marker id="ko" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ef8a17"/></marker>
+<marker id="kg" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e7d32"/></marker>
+<marker id="kr" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c62828"/></marker>
+</defs>
+<rect width="400" height="586" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">4 Platten à 2 TB – jeder Level</text>
+<text x="200" y="46" text-anchor="middle" fill="#555">n = 4 · kleinste Platte = 2 TB</text>
+<rect x="10" y="60" width="380" height="104" rx="10" fill="#eceff1"/>
+<text x="24" y="84" text-anchor="start" font-size="15" font-weight="700">RAID 0</text>
+<rect x="24" y="96" width="44" height="56" rx="0" fill="#3a6ed8"/>
+<text x="46" y="129" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">2 TB</text>
+<rect x="24" y="96" width="44" height="56" rx="3" fill="none" stroke="#222" stroke-width="2"/>
+<rect x="74" y="96" width="44" height="56" rx="0" fill="#3a6ed8"/>
+<text x="96" y="129" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">2 TB</text>
+<rect x="74" y="96" width="44" height="56" rx="3" fill="none" stroke="#222" stroke-width="2"/>
+<rect x="124" y="96" width="44" height="56" rx="0" fill="#3a6ed8"/>
+<text x="146" y="129" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">2 TB</text>
+<rect x="124" y="96" width="44" height="56" rx="3" fill="none" stroke="#222" stroke-width="2"/>
+<rect x="174" y="96" width="44" height="56" rx="0" fill="#3a6ed8"/>
+<text x="196" y="129" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">2 TB</text>
+<rect x="174" y="96" width="44" height="56" rx="3" fill="none" stroke="#222" stroke-width="2"/>
+<text x="226" y="122" text-anchor="start" font-weight="700">4 × 2 TB = 8 TB</text>
+<text x="226" y="144" text-anchor="start" font-size="13" fill="#555">keine Reserve</text>
+<rect x="10" y="174" width="380" height="104" rx="10" fill="#eceff1"/>
+<text x="24" y="198" text-anchor="start" font-size="15" font-weight="700">RAID 1</text>
+<rect x="24" y="210" width="44" height="56" rx="0" fill="#3a6ed8"/>
+<text x="46" y="243" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">2 TB</text>
+<rect x="24" y="210" width="44" height="56" rx="3" fill="none" stroke="#222" stroke-width="2"/>
+<rect x="74" y="210" width="44" height="56" rx="0" fill="#a9c4f5"/>
+<text x="96" y="243" text-anchor="middle" font-size="13" font-weight="700" fill="#222">2 TB</text>
+<rect x="74" y="210" width="44" height="56" rx="3" fill="none" stroke="#222" stroke-width="2"/>
+<rect x="124" y="210" width="44" height="56" rx="0" fill="#a9c4f5"/>
+<text x="146" y="243" text-anchor="middle" font-size="13" font-weight="700" fill="#222">2 TB</text>
+<rect x="124" y="210" width="44" height="56" rx="3" fill="none" stroke="#222" stroke-width="2"/>
+<rect x="174" y="210" width="44" height="56" rx="0" fill="#a9c4f5"/>
+<text x="196" y="243" text-anchor="middle" font-size="13" font-weight="700" fill="#222">2 TB</text>
+<rect x="174" y="210" width="44" height="56" rx="3" fill="none" stroke="#222" stroke-width="2"/>
+<text x="226" y="236" text-anchor="start" font-weight="700">kleinste = 2 TB</text>
+<text x="226" y="258" text-anchor="start" font-size="13" fill="#555">3 Platten = Kopie</text>
+<rect x="10" y="288" width="380" height="104" rx="10" fill="#eceff1"/>
+<text x="24" y="312" text-anchor="start" font-size="15" font-weight="700">RAID 5</text>
+<rect x="24" y="324" width="44" height="14" rx="0" fill="#ef8a17"/>
+<rect x="24" y="338" width="44" height="42" rx="0" fill="#3a6ed8"/>
+<text x="46" y="365" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">2 TB</text>
+<rect x="24" y="324" width="44" height="56" rx="3" fill="none" stroke="#222" stroke-width="2"/>
+<rect x="74" y="324" width="44" height="14" rx="0" fill="#ef8a17"/>
+<rect x="74" y="338" width="44" height="42" rx="0" fill="#3a6ed8"/>
+<text x="96" y="365" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">2 TB</text>
+<rect x="74" y="324" width="44" height="56" rx="3" fill="none" stroke="#222" stroke-width="2"/>
+<rect x="124" y="324" width="44" height="14" rx="0" fill="#ef8a17"/>
+<rect x="124" y="338" width="44" height="42" rx="0" fill="#3a6ed8"/>
+<text x="146" y="365" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">2 TB</text>
+<rect x="124" y="324" width="44" height="56" rx="3" fill="none" stroke="#222" stroke-width="2"/>
+<rect x="174" y="324" width="44" height="14" rx="0" fill="#ef8a17"/>
+<rect x="174" y="338" width="44" height="42" rx="0" fill="#3a6ed8"/>
+<text x="196" y="365" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">2 TB</text>
+<rect x="174" y="324" width="44" height="56" rx="3" fill="none" stroke="#222" stroke-width="2"/>
+<text x="226" y="350" text-anchor="start" font-weight="700">(4 − 1) × 2 TB = 6 TB</text>
+<text x="226" y="372" text-anchor="start" font-size="13" fill="#555">Parität (orange) = 1 Platte</text>
+<rect x="10" y="402" width="380" height="104" rx="10" fill="#eceff1"/>
+<text x="24" y="426" text-anchor="start" font-size="15" font-weight="700">RAID 10</text>
+<rect x="24" y="438" width="44" height="56" rx="0" fill="#3a6ed8"/>
+<text x="46" y="471" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">2 TB</text>
+<rect x="24" y="438" width="44" height="56" rx="3" fill="none" stroke="#222" stroke-width="2"/>
+<rect x="74" y="438" width="44" height="56" rx="0" fill="#a9c4f5"/>
+<text x="96" y="471" text-anchor="middle" font-size="13" font-weight="700" fill="#222">2 TB</text>
+<rect x="74" y="438" width="44" height="56" rx="3" fill="none" stroke="#222" stroke-width="2"/>
+<rect x="124" y="438" width="44" height="56" rx="0" fill="#3a6ed8"/>
+<text x="146" y="471" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">2 TB</text>
+<rect x="124" y="438" width="44" height="56" rx="3" fill="none" stroke="#222" stroke-width="2"/>
+<rect x="174" y="438" width="44" height="56" rx="0" fill="#a9c4f5"/>
+<text x="196" y="471" text-anchor="middle" font-size="13" font-weight="700" fill="#222">2 TB</text>
+<rect x="174" y="438" width="44" height="56" rx="3" fill="none" stroke="#222" stroke-width="2"/>
+<text x="226" y="464" text-anchor="start" font-weight="700">4 × 2 TB ÷ 2 = 4 TB</text>
+<text x="226" y="486" text-anchor="start" font-size="13" fill="#555">Hälfte = Kopie</text>
+<rect x="20" y="520" width="360" height="52" rx="8" fill="#fff" stroke="#3a6ed8" stroke-width="2"/>
+<text x="200" y="542" text-anchor="middle" font-weight="700" fill="#3a6ed8">Trick: erst alles zusammen (8 TB),</text>
+<text x="200" y="562" text-anchor="middle" font-weight="700" fill="#3a6ed8">dann die Reserve abziehen</text>
+</svg>

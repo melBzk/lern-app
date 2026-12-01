@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Drei Wege zur BIOS-Version. 1 Beim Start: Am unteren Bildschirmrand erscheint eine Zeichenkette, du drückst die Pause-Taste und notierst sie. 2 Windows-Bordmittel: Im Fenster Ausführen msinfo32 eingeben, in der Systemübersicht steht die Zeile BIOS-Version und Datum. 3 Zusatzprogramm: CPU-Z mit dem Register Mainboard, auch Sandra Lite zeigt das BIOS. Alle drei zeigen, welches BIOS drinsteckt.</title>
+<rect width="400" height="600" fill="#fff"/>
+<text x="200" y="26" font-size="17" font-weight="700" text-anchor="middle">Drei Wege zur BIOS-Version</text>
+
+<!-- 1 Beim Start -->
+<rect x="10" y="42" width="380" height="150" rx="10" fill="#eceff1"/>
+<circle cx="30" cy="64" r="11" fill="#222"/><text x="30" y="69" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">1</text>
+<text x="50" y="70" font-weight="700" font-size="16">Beim Start</text>
+<!-- Monitor -->
+<rect x="24" y="86" width="150" height="90" rx="4" fill="#222"/>
+<rect x="30" y="92" width="138" height="72" fill="#111"/>
+<rect x="34" y="150" width="130" height="10" fill="#F2B100"/>
+<text x="99" y="134" text-anchor="middle" font-size="13" fill="#bbb">PC startet …</text>
+<!-- Taste Pause -->
+<rect x="196" y="92" width="84" height="40" rx="6" fill="#fff" stroke="#c62828" stroke-width="3"/>
+<text x="238" y="117" text-anchor="middle" font-weight="700" fill="#c62828">Pause</text>
+<!-- Notizzettel -->
+<rect x="296" y="88" width="80" height="58" fill="#fff8d6" stroke="#8a6d00" stroke-width="1.5"/>
+<line x1="304" y1="104" x2="368" y2="104" stroke="#8a6d00"/><line x1="304" y1="118" x2="360" y2="118" stroke="#8a6d00"/><line x1="304" y1="132" x2="364" y2="132" stroke="#8a6d00"/>
+<text x="196" y="156" font-size="13">Zeichenkette am Rand</text>
+<text x="196" y="174" font-size="13">anhalten und <tspan font-weight="700">notieren</tspan></text>
+
+<!-- 2 msinfo32 -->
+<rect x="10" y="204" width="380" height="166" rx="10" fill="#eceff1"/>
+<circle cx="30" cy="226" r="11" fill="#222"/><text x="30" y="231" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">2</text>
+<text x="50" y="232" font-weight="700" font-size="16">Windows-Bordmittel</text>
+<!-- Fenster Ausführen -->
+<rect x="24" y="248" width="150" height="70" rx="4" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<rect x="24" y="248" width="150" height="20" rx="4" fill="#3a6ed8"/>
+<text x="32" y="263" font-size="13" fill="#fff">Ausführen</text>
+<rect x="34" y="280" width="130" height="26" fill="#fff" stroke="#555"/>
+<text x="42" y="298" font-weight="700">msinfo32</text>
+<text x="24" y="340" font-size="13" fill="#444">Windows + R</text>
+<!-- Pfeil -->
+<path d="M180,283 L204,283" stroke="#222" stroke-width="2.5"/><path d="M204,276 L214,283 L204,290 Z" fill="#222"/>
+<!-- Systemübersicht -->
+<rect x="218" y="248" width="160" height="108" rx="4" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<text x="226" y="266" font-size="13" font-weight="700">Systemübersicht</text>
+<line x1="226" y1="280" x2="360" y2="280" stroke="#cfd8dc" stroke-width="6"/>
+<line x1="226" y1="294" x2="340" y2="294" stroke="#cfd8dc" stroke-width="6"/>
+<rect x="222" y="304" width="152" height="40" rx="3" fill="#fdecea" stroke="#c62828" stroke-width="2"/>
+<text x="230" y="320" font-size="13" font-weight="700" fill="#c62828">BIOS-Version/</text>
+<text x="230" y="337" font-size="13" font-weight="700" fill="#c62828">-Datum</text>
+
+<!-- 3 CPU-Z -->
+<rect x="10" y="382" width="380" height="150" rx="10" fill="#eceff1"/>
+<circle cx="30" cy="404" r="11" fill="#222"/><text x="30" y="409" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">3</text>
+<text x="50" y="410" font-weight="700" font-size="16">Zusatzprogramm</text>
+<rect x="24" y="426" width="230" height="92" rx="4" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<rect x="24" y="426" width="230" height="20" rx="4" fill="#555"/>
+<text x="32" y="441" font-size="13" fill="#fff">CPU-Z</text>
+<!-- Register -->
+<rect x="30" y="452" width="40" height="22" fill="#eceff1" stroke="#9aa5ad"/><text x="50" y="468" text-anchor="middle" font-size="13">CPU</text>
+<rect x="72" y="450" width="92" height="26" fill="#fdecea" stroke="#c62828" stroke-width="2.5"/><text x="118" y="468" text-anchor="middle" font-size="13" font-weight="700" fill="#c62828">Mainboard</text>
+<rect x="166" y="452" width="52" height="22" fill="#eceff1" stroke="#9aa5ad"/><text x="192" y="468" text-anchor="middle" font-size="13">…</text>
+<text x="34" y="496" font-size="13">Board + BIOS</text>
+<line x1="130" y1="492" x2="240" y2="492" stroke="#cfd8dc" stroke-width="6"/>
+<line x1="34" y1="508" x2="200" y2="508" stroke="#cfd8dc" stroke-width="6"/>
+<text x="270" y="462" font-size="13" fill="#444">auch:</text>
+<text x="270" y="482" font-size="14" font-weight="700">Sandra Lite</text>
+
+<!-- Unterschrift -->
+<rect x="10" y="546" width="380" height="42" rx="10" fill="#3a6ed8"/>
+<text x="200" y="573" text-anchor="middle" font-weight="700" font-size="15" fill="#fff">Alle drei zeigen: Welches BIOS steckt drin?</text>
+</svg>

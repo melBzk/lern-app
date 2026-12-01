@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Gleiche Scheibe, engere Spuren. Drei gleich große Scheiben nebeneinander: CD, DVD und Blu-ray. Unter jeder Scheibe zeigt eine Lupe die Datenspuren aus länglichen Pits. Bei der CD liegen die Spuren weit auseinander, Spurabstand 1,6 Mikrometer. Bei der DVD enger, 0,74 Mikrometer. Bei der Blu-ray noch enger. Kapazität: CD 700 MB, DVD 4,7 GB, Blu-ray 23 bis 27 GB mit einer Schicht. Unten die Kette: engere Spuren, mehr Spuren auf gleicher Fläche, mehr Daten.</title>
+<defs>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+<clipPath id="c1"><circle cx="68" cy="222" r="52"/></clipPath>
+<clipPath id="c2"><circle cx="200" cy="222" r="52"/></clipPath>
+<clipPath id="c3"><circle cx="332" cy="222" r="52"/></clipPath>
+</defs>
+<rect width="400" height="520" fill="#fff"/>
+<text x="200" y="24" text-anchor="middle" font-size="17" font-weight="700">Gleich groß – engere Spuren</text>
+
+<!-- Scheiben -->
+<g stroke="#555" stroke-width="1.5">
+<circle cx="68" cy="86" r="44" fill="#cfd8dc"/>
+<circle cx="200" cy="86" r="44" fill="#d9d2e6"/>
+<circle cx="332" cy="86" r="44" fill="#bcd0f0"/>
+</g>
+<g fill="#fff" stroke="#555" stroke-width="1.5"><circle cx="68" cy="86" r="8"/><circle cx="200" cy="86" r="8"/><circle cx="332" cy="86" r="8"/></g>
+<g font-size="15" font-weight="700" text-anchor="middle"><text x="68" y="68">CD</text><text x="200" y="68">DVD</text><text x="332" y="68">Blu-ray</text></g>
+<!-- Lupenausschnitt -->
+<g fill="none" stroke="#222" stroke-width="1.5">
+<rect x="60" y="108" width="16" height="12"/><rect x="192" y="108" width="16" height="12"/><rect x="324" y="108" width="16" height="12"/>
+<line x1="60" y1="120" x2="22" y2="196"/><line x1="76" y1="120" x2="114" y2="196"/>
+<line x1="192" y1="120" x2="154" y2="196"/><line x1="208" y1="120" x2="246" y2="196"/>
+<line x1="324" y1="120" x2="286" y2="196"/><line x1="340" y1="120" x2="378" y2="196"/>
+</g>
+
+<!-- Lupe CD -->
+<circle cx="68" cy="222" r="52" fill="#fff"/>
+<g clip-path="url(#c1)" stroke="#555" stroke-width="9">
+<line x1="10" y1="192" x2="130" y2="192" stroke-dasharray="22 10 12 10 30 10"/>
+<line x1="10" y1="222" x2="130" y2="222" stroke-dasharray="14 10 26 10 12 10" stroke-dashoffset="8"/>
+<line x1="10" y1="252" x2="130" y2="252" stroke-dasharray="30 10 12 10 20 10" stroke-dashoffset="4"/>
+</g>
+<!-- Lupe DVD -->
+<circle cx="200" cy="222" r="52" fill="#fff"/>
+<g clip-path="url(#c2)" stroke="#555" stroke-width="5">
+<line x1="140" y1="180" x2="260" y2="180" stroke-dasharray="12 6 6 6 18 6"/>
+<line x1="140" y1="194" x2="260" y2="194" stroke-dasharray="8 6 16 6 6 6" stroke-dashoffset="5"/>
+<line x1="140" y1="208" x2="260" y2="208" stroke-dasharray="18 6 8 6 12 6" stroke-dashoffset="2"/>
+<line x1="140" y1="222" x2="260" y2="222" stroke-dasharray="12 6 6 6 18 6" stroke-dashoffset="9"/>
+<line x1="140" y1="236" x2="260" y2="236" stroke-dasharray="8 6 16 6 6 6"/>
+<line x1="140" y1="250" x2="260" y2="250" stroke-dasharray="18 6 8 6 12 6" stroke-dashoffset="7"/>
+<line x1="140" y1="264" x2="260" y2="264" stroke-dasharray="12 6 6 6 18 6" stroke-dashoffset="3"/>
+</g>
+<!-- Lupe Blu-ray -->
+<circle cx="332" cy="222" r="52" fill="#fff"/>
+<g clip-path="url(#c3)" stroke="#555" stroke-width="2.6">
+<line x1="270" y1="174" x2="394" y2="174" stroke-dasharray="6 3 3 3 9 3"/>
+<line x1="270" y1="180" x2="394" y2="180" stroke-dasharray="4 3 8 3 3 3" stroke-dashoffset="2"/>
+<line x1="270" y1="186" x2="394" y2="186" stroke-dasharray="9 3 4 3 6 3" stroke-dashoffset="5"/>
+<line x1="270" y1="192" x2="394" y2="192" stroke-dasharray="6 3 3 3 9 3" stroke-dashoffset="1"/>
+<line x1="270" y1="198" x2="394" y2="198" stroke-dasharray="4 3 8 3 3 3" stroke-dashoffset="6"/>
+<line x1="270" y1="204" x2="394" y2="204" stroke-dasharray="9 3 4 3 6 3"/>
+<line x1="270" y1="210" x2="394" y2="210" stroke-dasharray="6 3 3 3 9 3" stroke-dashoffset="4"/>
+<line x1="270" y1="216" x2="394" y2="216" stroke-dasharray="4 3 8 3 3 3" stroke-dashoffset="1"/>
+<line x1="270" y1="222" x2="394" y2="222" stroke-dasharray="9 3 4 3 6 3" stroke-dashoffset="7"/>
+<line x1="270" y1="228" x2="394" y2="228" stroke-dasharray="6 3 3 3 9 3" stroke-dashoffset="2"/>
+<line x1="270" y1="234" x2="394" y2="234" stroke-dasharray="4 3 8 3 3 3" stroke-dashoffset="5"/>
+<line x1="270" y1="240" x2="394" y2="240" stroke-dasharray="9 3 4 3 6 3" stroke-dashoffset="3"/>
+<line x1="270" y1="246" x2="394" y2="246" stroke-dasharray="6 3 3 3 9 3"/>
+<line x1="270" y1="252" x2="394" y2="252" stroke-dasharray="4 3 8 3 3 3" stroke-dashoffset="6"/>
+<line x1="270" y1="258" x2="394" y2="258" stroke-dasharray="9 3 4 3 6 3" stroke-dashoffset="2"/>
+<line x1="270" y1="264" x2="394" y2="264" stroke-dasharray="6 3 3 3 9 3" stroke-dashoffset="5"/>
+<line x1="270" y1="270" x2="394" y2="270" stroke-dasharray="4 3 8 3 3 3" stroke-dashoffset="1"/>
+</g>
+<g fill="none" stroke="#222" stroke-width="3"><circle cx="68" cy="222" r="52"/><circle cx="200" cy="222" r="52"/><circle cx="332" cy="222" r="52"/></g>
+<!-- Maß: Abstand zweier Spuren -->
+<g stroke="#c62828" stroke-width="3" fill="none">
+<path d="M94,192 h8 v30 h-8"/>
+<path d="M226,208 h8 v14 h-8"/>
+<path d="M358,216 h8 v6 h-8"/>
+</g>
+
+<!-- Werte -->
+<g text-anchor="middle">
+<text x="68" y="298" font-size="13">Spurabstand</text>
+<text x="200" y="298" font-size="13">Spurabstand</text>
+<text x="332" y="298" font-size="13">Spurabstand</text>
+<text x="68" y="318" font-size="16" font-weight="700" fill="#c62828">1,6 µm</text>
+<text x="200" y="318" font-size="16" font-weight="700" fill="#c62828">0,74 µm</text>
+<text x="332" y="318" font-size="16" font-weight="700" fill="#c62828">noch enger</text>
+</g>
+<g fill="#eceff1"><rect x="14" y="332" width="108" height="34" rx="8"/><rect x="146" y="332" width="108" height="34" rx="8"/><rect x="278" y="332" width="108" height="34" rx="8"/></g>
+<g text-anchor="middle" font-size="15" font-weight="700"><text x="68" y="355">700 MB</text><text x="200" y="355">4,7 GB</text><text x="332" y="355">23–27 GB</text></g>
+<text x="332" y="384" text-anchor="middle" font-size="13">(1 Schicht)</text>
+
+<!-- Kette -->
+<rect x="8" y="402" width="384" height="108" rx="10" fill="#eceff1"/>
+<g fill="#fff" stroke="#3a6ed8" stroke-width="2"><rect x="18" y="420" width="96" height="72" rx="8"/><rect x="142" y="420" width="116" height="72" rx="8"/></g>
+<rect x="286" y="420" width="96" height="72" rx="8" fill="#3a6ed8"/>
+<g stroke="#222" stroke-width="2.5"><line x1="116" y1="456" x2="138" y2="456" marker-end="url(#k)"/><line x1="260" y1="456" x2="282" y2="456" marker-end="url(#k)"/></g>
+<g text-anchor="middle" font-size="14" font-weight="700">
+<text x="66" y="452">engere</text><text x="66" y="470">Spuren</text>
+<text x="200" y="444">mehr Spuren</text><text x="200" y="462">auf gleicher</text><text x="200" y="480">Fläche</text>
+<text x="334" y="452" fill="#fff">mehr</text><text x="334" y="470" fill="#fff">Daten</text>
+</g>
+</svg>

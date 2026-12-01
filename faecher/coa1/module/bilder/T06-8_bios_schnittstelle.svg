@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 470" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Drei Schichten von unten nach oben: unten die Hardware mit CPU, RAM und SSD, in der Mitte blau das BIOS als Schnittstelle, es steckt in einem Flash-Chip, der seine Daten ohne Strom behält. Oben das Betriebssystem, zum Beispiel Windows. Darunter ein Zeitstrahl: früher steckte das BIOS im ROM und war nicht änderbar, heute im Flash-Speicher, ein Update ist möglich, das nennt man Flashen.</title>
+<defs>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+</defs>
+<rect width="400" height="470" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Das BIOS sitzt dazwischen</text>
+
+<!-- Betriebssystem -->
+<rect x="20" y="44" width="360" height="56" rx="10" fill="#333"/>
+<rect x="38" y="58" width="34" height="28" rx="3" fill="#fff"/><rect x="38" y="58" width="34" height="7" fill="#3a6ed8"/>
+<text x="88" y="70" font-weight="700" fill="#fff">Betriebssystem</text>
+<text x="88" y="89" font-size="13" fill="#fff">z. B. Windows</text>
+
+<line x1="200" y1="102" x2="200" y2="118" stroke="#222" stroke-width="2.5" marker-start="url(#k)" marker-end="url(#k)"/>
+
+<!-- BIOS -->
+<rect x="20" y="120" width="360" height="104" rx="10" fill="#3a6ed8"/>
+<text x="36" y="148" font-size="16" font-weight="700" fill="#fff">BIOS = Schnittstelle</text>
+<!-- Chip -->
+<g transform="translate(40,164)">
+<g stroke="#cfd8dc" stroke-width="2"><line x1="6" y1="-5" x2="6" y2="0"/><line x1="16" y1="-5" x2="16" y2="0"/><line x1="26" y1="-5" x2="26" y2="0"/><line x1="36" y1="-5" x2="36" y2="0"/><line x1="6" y1="42" x2="6" y2="47"/><line x1="16" y1="42" x2="16" y2="47"/><line x1="26" y1="42" x2="26" y2="47"/><line x1="36" y1="42" x2="36" y2="47"/></g>
+<rect x="0" y="0" width="42" height="42" rx="3" fill="#222"/>
+<circle cx="8" cy="8" r="3" fill="#9aa5ad"/>
+</g>
+<text x="98" y="182" font-size="13" font-weight="700" fill="#fff">Flash-Chip</text>
+<text x="98" y="200" font-size="13" fill="#fff">behält Daten ohne Strom</text>
+
+<line x1="200" y1="226" x2="200" y2="242" stroke="#222" stroke-width="2.5" marker-start="url(#k)" marker-end="url(#k)"/>
+
+<!-- Hardware -->
+<rect x="20" y="244" width="360" height="56" rx="10" fill="#eceff1" stroke="#555" stroke-width="1.5"/>
+<text x="36" y="268" font-weight="700">Hardware</text>
+<text x="36" y="288" font-size="13">CPU, RAM, SSD …</text>
+<g transform="translate(250,256)">
+<rect x="0" y="4" width="30" height="30" rx="3" fill="#555"/><rect x="7" y="11" width="16" height="16" fill="#9aa5ad"/>
+<rect x="40" y="14" width="44" height="12" rx="2" fill="#2e7d32"/><g fill="#F2B100"><rect x="44" y="17" width="6" height="6"/><rect x="54" y="17" width="6" height="6"/><rect x="64" y="17" width="6" height="6"/><rect x="74" y="17" width="6" height="6"/></g>
+<rect x="92" y="8" width="24" height="24" rx="3" fill="#333"/>
+</g>
+
+<!-- Zeitstrahl -->
+<text x="200" y="344" text-anchor="middle" font-size="15" font-weight="700">Wo steckt das BIOS?</text>
+<rect x="20" y="358" width="150" height="86" rx="10" fill="#eceff1" stroke="#555" stroke-width="1.5"/>
+<text x="95" y="382" text-anchor="middle" font-size="13" fill="#555">früher</text>
+<text x="95" y="404" text-anchor="middle" font-size="15" font-weight="700">ROM</text>
+<text x="95" y="428" text-anchor="middle" font-size="13">nicht änderbar</text>
+<line x1="174" y1="401" x2="222" y2="401" stroke="#222" stroke-width="2.5" marker-end="url(#k)"/>
+<rect x="226" y="358" width="154" height="86" rx="10" fill="#fff" stroke="#3a6ed8" stroke-width="2.5"/>
+<text x="303" y="382" text-anchor="middle" font-size="13" fill="#555">heute</text>
+<text x="303" y="404" text-anchor="middle" font-size="15" font-weight="700" fill="#3a6ed8">Flash</text>
+<text x="303" y="428" text-anchor="middle" font-size="13">Update = „Flashen“</text>
+</svg>

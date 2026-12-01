@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Beim Start bekommt jedes Gerät seine Ressourcen. Das BIOS verteilt wie ein Postbote an drei Häuser: Netzwerkkarte, Soundkarte und USB-Controller. Darunter ein Haus vergrößert: Die Hausnummer steht für die Speicheradresse, der Briefkasten für den I/O-Port, die Klingel für den IRQ, die Unterbrechung. Die Lieferantentür steht für den DMA-Kanal: Sie führt direkt ins Lager, den RAM, ohne Umweg über die CPU.</title>
+<defs>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+<g id="haus"><path d="M-50,30 L0,4 L50,30 Z" fill="#9aa5ad"/><rect x="-44" y="30" width="88" height="44" fill="#eceff1" stroke="#555" stroke-width="1.5"/><rect x="-10" y="48" width="20" height="26" fill="#a1887f"/></g>
+</defs>
+<rect width="400" height="600" fill="#fff"/>
+<text x="200" y="24" text-anchor="middle" font-size="17" font-weight="700">Beim Start: Jedes Gerät</text>
+<text x="200" y="46" text-anchor="middle" font-size="17" font-weight="700">bekommt seine Ressourcen</text>
+
+<!-- BIOS als Postbote -->
+<rect x="120" y="60" width="160" height="34" rx="17" fill="#3a6ed8"/>
+<rect x="134" y="69" width="20" height="15" fill="#fff"/><path d="M134,69 l10,8 l10,-8" fill="none" stroke="#3a6ed8" stroke-width="1.5"/>
+<text x="216" y="82" text-anchor="middle" font-weight="700" fill="#fff">BIOS verteilt</text>
+<g stroke="#222" stroke-width="2.5">
+<line x1="150" y1="94" x2="84" y2="112" marker-end="url(#k)"/>
+<line x1="200" y1="94" x2="200" y2="112" marker-end="url(#k)"/>
+<line x1="250" y1="94" x2="316" y2="112" marker-end="url(#k)"/>
+</g>
+<use href="#haus" x="70" y="110"/>
+<use href="#haus" x="200" y="110"/>
+<use href="#haus" x="330" y="110"/>
+<g font-size="13" font-weight="700" text-anchor="middle">
+<text x="70" y="204">Netzwerkkarte</text><text x="200" y="204">Soundkarte</text><text x="330" y="204">USB-Controller</text>
+</g>
+
+<line x1="20" y1="222" x2="380" y2="222" stroke="#cfd8dc" stroke-width="2"/>
+<text x="200" y="248" text-anchor="middle" font-size="15" font-weight="700">Was jedes Haus bekommt:</text>
+
+<!-- großes Haus -->
+<path d="M20,300 L105,256 L190,300 Z" fill="#9aa5ad"/>
+<rect x="30" y="300" width="160" height="170" fill="#eceff1" stroke="#555" stroke-width="2"/>
+<!-- Hausnummer -->
+<rect x="148" y="310" width="34" height="24" rx="3" fill="#3a6ed8"/><text x="165" y="327" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Nr.</text>
+<!-- Briefkasten -->
+<rect x="120" y="356" width="32" height="22" rx="3" fill="#F2B100" stroke="#555" stroke-width="1.5"/><line x1="126" y1="364" x2="146" y2="364" stroke="#555" stroke-width="2"/>
+<!-- Haustür -->
+<rect x="56" y="396" width="42" height="74" rx="3" fill="#a1887f" stroke="#555" stroke-width="1.5"/><circle cx="90" cy="434" r="3" fill="#555"/>
+<!-- Klingel -->
+<circle cx="112" cy="404" r="7" fill="#c62828" stroke="#555" stroke-width="1.5"/>
+<!-- Lieferantentür -->
+<rect x="156" y="420" width="30" height="50" rx="2" fill="#555"/>
+
+<!-- Beschriftungen -->
+<g stroke="#555" stroke-width="1.5" stroke-dasharray="4 3">
+<line x1="184" y1="322" x2="212" y2="322"/>
+<line x1="154" y1="367" x2="212" y2="367"/>
+<line x1="120" y1="404" x2="212" y2="404"/>
+<line x1="188" y1="446" x2="212" y2="446"/>
+</g>
+<g font-size="13">
+<text x="216" y="318" font-weight="700">Hausnummer</text><text x="216" y="336">= Speicheradresse</text>
+<text x="216" y="363" font-weight="700">Briefkasten</text><text x="216" y="381">= I/O-Port</text>
+<text x="216" y="400" font-weight="700">Klingel = IRQ</text><text x="216" y="418">(Unterbrechung)</text>
+<text x="216" y="442" font-weight="700">Lieferantentür</text><text x="216" y="460">= DMA-Kanal</text>
+</g>
+
+<!-- Lager RAM -->
+<path d="M171,472 V506" stroke="#222" stroke-width="2.5" marker-end="url(#k)"/>
+<rect x="100" y="510" width="200" height="40" rx="6" fill="#2e7d32"/>
+<text x="200" y="536" text-anchor="middle" font-weight="700" fill="#fff">Lager = RAM</text>
+<text x="200" y="578" text-anchor="middle" font-size="13" font-weight="700" fill="#2e7d32">direkt hinein, ohne Umweg über die CPU</text>
+</svg>

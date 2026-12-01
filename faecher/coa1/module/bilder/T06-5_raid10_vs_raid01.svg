@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 716" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>RAID 10 oder RAID 0+1. Oben RAID 10, 1 plus 0: unten zwei Spiegelpaare RAID 1, Platte 1 und 2 tragen A1 und A3, Platte 3 und 4 tragen A2 und A4; darüber RAID 0, das die Paare per Striping verbindet. Also erst spiegeln, dann verteilen. Darunter RAID 0+1: unten zwei Striping-Sets RAID 0, Platte 1 trägt A1 und A3, Platte 2 A2 und A4, Platte 3 und 4 sind die Kopie davon; darüber RAID 1, das die beiden Sets spiegelt. Also erst verteilen, dann spiegeln. Für beide gilt: mindestens 4 Platten, die Hälfte ist nutzbar.</title>
+<defs>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+<marker id="ko" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ef8a17"/></marker>
+<marker id="kg" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e7d32"/></marker>
+<marker id="kr" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c62828"/></marker>
+</defs>
+<rect width="400" height="716" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">RAID 10 oder RAID 0+1?</text>
+<rect x="10" y="40" width="380" height="300" rx="10" fill="#eceff1"/>
+<text x="24" y="66" text-anchor="start" font-size="16" font-weight="700">RAID 10 (1+0)</text>
+<rect x="130" y="82" width="140" height="32" rx="8" fill="#222"/>
+<text x="200" y="103" text-anchor="middle" font-weight="700" fill="#fff">RAID 0</text>
+<path d="M200,114 V128 H110 V142" fill="none" stroke="#222" stroke-width="2"/>
+<rect x="30" y="142" width="160" height="30" rx="8" fill="#fff" stroke="#3a6ed8" stroke-width="2"/>
+<text x="110" y="162" text-anchor="middle" font-weight="700" fill="#3a6ed8">RAID 1</text>
+<path d="M69,172 V190" fill="none" stroke="#222" stroke-width="2"/>
+<path d="M151,172 V190" fill="none" stroke="#222" stroke-width="2"/>
+<path d="M200,114 V128 H290 V142" fill="none" stroke="#222" stroke-width="2"/>
+<rect x="210" y="142" width="160" height="30" rx="8" fill="#fff" stroke="#3a6ed8" stroke-width="2"/>
+<text x="290" y="162" text-anchor="middle" font-weight="700" fill="#3a6ed8">RAID 1</text>
+<path d="M249,172 V190" fill="none" stroke="#222" stroke-width="2"/>
+<path d="M331,172 V190" fill="none" stroke="#222" stroke-width="2"/>
+<path d="M38,196 v62 a31,8 0 0 0 62,0 v-62 z" fill="#fff" stroke="#555" stroke-width="2"/><ellipse cx="69" cy="196" rx="31" ry="8" fill="#dfe5e8" stroke="#555" stroke-width="2"/>
+<rect x="47" y="208" width="44" height="20" rx="4" fill="#3a6ed8" stroke="#fff" stroke-width="1.5"/><text x="69" y="222.55" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">A1</text>
+<rect x="47" y="232" width="44" height="20" rx="4" fill="#3a6ed8" stroke="#fff" stroke-width="1.5"/><text x="69" y="246.55" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">A3</text>
+<text x="69" y="284" text-anchor="middle" font-size="13" font-weight="700">Platte 1</text>
+<path d="M120,196 v62 a31,8 0 0 0 62,0 v-62 z" fill="#fff" stroke="#555" stroke-width="2"/><ellipse cx="151" cy="196" rx="31" ry="8" fill="#dfe5e8" stroke="#555" stroke-width="2"/>
+<rect x="129" y="208" width="44" height="20" rx="4" fill="#a9c4f5" stroke="#fff" stroke-width="1.5"/><text x="151" y="222.55" text-anchor="middle" font-size="13" font-weight="700" fill="#222">A1</text>
+<rect x="129" y="232" width="44" height="20" rx="4" fill="#a9c4f5" stroke="#fff" stroke-width="1.5"/><text x="151" y="246.55" text-anchor="middle" font-size="13" font-weight="700" fill="#222">A3</text>
+<text x="151" y="284" text-anchor="middle" font-size="13" font-weight="700">Platte 2</text>
+<path d="M218,196 v62 a31,8 0 0 0 62,0 v-62 z" fill="#fff" stroke="#555" stroke-width="2"/><ellipse cx="249" cy="196" rx="31" ry="8" fill="#dfe5e8" stroke="#555" stroke-width="2"/>
+<rect x="227" y="208" width="44" height="20" rx="4" fill="#3a6ed8" stroke="#fff" stroke-width="1.5"/><text x="249" y="222.55" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">A2</text>
+<rect x="227" y="232" width="44" height="20" rx="4" fill="#3a6ed8" stroke="#fff" stroke-width="1.5"/><text x="249" y="246.55" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">A4</text>
+<text x="249" y="284" text-anchor="middle" font-size="13" font-weight="700">Platte 3</text>
+<path d="M300,196 v62 a31,8 0 0 0 62,0 v-62 z" fill="#fff" stroke="#555" stroke-width="2"/><ellipse cx="331" cy="196" rx="31" ry="8" fill="#dfe5e8" stroke="#555" stroke-width="2"/>
+<rect x="309" y="208" width="44" height="20" rx="4" fill="#a9c4f5" stroke="#fff" stroke-width="1.5"/><text x="331" y="222.55" text-anchor="middle" font-size="13" font-weight="700" fill="#222">A2</text>
+<rect x="309" y="232" width="44" height="20" rx="4" fill="#a9c4f5" stroke="#fff" stroke-width="1.5"/><text x="331" y="246.55" text-anchor="middle" font-size="13" font-weight="700" fill="#222">A4</text>
+<text x="331" y="284" text-anchor="middle" font-size="13" font-weight="700">Platte 4</text>
+<text x="200" y="324" text-anchor="middle" font-weight="700">erst spiegeln (unten), dann verteilen (oben)</text>
+<rect x="10" y="354" width="380" height="300" rx="10" fill="#eceff1"/>
+<text x="24" y="380" text-anchor="start" font-size="16" font-weight="700">RAID 0+1 (01)</text>
+<rect x="130" y="396" width="140" height="32" rx="8" fill="#222"/>
+<text x="200" y="417" text-anchor="middle" font-weight="700" fill="#fff">RAID 1</text>
+<path d="M200,428 V442 H110 V456" fill="none" stroke="#222" stroke-width="2"/>
+<rect x="30" y="456" width="160" height="30" rx="8" fill="#fff" stroke="#3a6ed8" stroke-width="2"/>
+<text x="110" y="476" text-anchor="middle" font-weight="700" fill="#3a6ed8">RAID 0</text>
+<path d="M69,486 V504" fill="none" stroke="#222" stroke-width="2"/>
+<path d="M151,486 V504" fill="none" stroke="#222" stroke-width="2"/>
+<path d="M200,428 V442 H290 V456" fill="none" stroke="#222" stroke-width="2"/>
+<rect x="210" y="456" width="160" height="30" rx="8" fill="#fff" stroke="#3a6ed8" stroke-width="2"/>
+<text x="290" y="476" text-anchor="middle" font-weight="700" fill="#3a6ed8">RAID 0</text>
+<path d="M249,486 V504" fill="none" stroke="#222" stroke-width="2"/>
+<path d="M331,486 V504" fill="none" stroke="#222" stroke-width="2"/>
+<path d="M38,510 v62 a31,8 0 0 0 62,0 v-62 z" fill="#fff" stroke="#555" stroke-width="2"/><ellipse cx="69" cy="510" rx="31" ry="8" fill="#dfe5e8" stroke="#555" stroke-width="2"/>
+<rect x="47" y="522" width="44" height="20" rx="4" fill="#3a6ed8" stroke="#fff" stroke-width="1.5"/><text x="69" y="536.55" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">A1</text>
+<rect x="47" y="546" width="44" height="20" rx="4" fill="#3a6ed8" stroke="#fff" stroke-width="1.5"/><text x="69" y="560.55" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">A3</text>
+<text x="69" y="598" text-anchor="middle" font-size="13" font-weight="700">Platte 1</text>
+<path d="M120,510 v62 a31,8 0 0 0 62,0 v-62 z" fill="#fff" stroke="#555" stroke-width="2"/><ellipse cx="151" cy="510" rx="31" ry="8" fill="#dfe5e8" stroke="#555" stroke-width="2"/>
+<rect x="129" y="522" width="44" height="20" rx="4" fill="#3a6ed8" stroke="#fff" stroke-width="1.5"/><text x="151" y="536.55" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">A2</text>
+<rect x="129" y="546" width="44" height="20" rx="4" fill="#3a6ed8" stroke="#fff" stroke-width="1.5"/><text x="151" y="560.55" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">A4</text>
+<text x="151" y="598" text-anchor="middle" font-size="13" font-weight="700">Platte 2</text>
+<path d="M218,510 v62 a31,8 0 0 0 62,0 v-62 z" fill="#fff" stroke="#555" stroke-width="2"/><ellipse cx="249" cy="510" rx="31" ry="8" fill="#dfe5e8" stroke="#555" stroke-width="2"/>
+<rect x="227" y="522" width="44" height="20" rx="4" fill="#a9c4f5" stroke="#fff" stroke-width="1.5"/><text x="249" y="536.55" text-anchor="middle" font-size="13" font-weight="700" fill="#222">A1</text>
+<rect x="227" y="546" width="44" height="20" rx="4" fill="#a9c4f5" stroke="#fff" stroke-width="1.5"/><text x="249" y="560.55" text-anchor="middle" font-size="13" font-weight="700" fill="#222">A3</text>
+<text x="249" y="598" text-anchor="middle" font-size="13" font-weight="700">Platte 3</text>
+<path d="M300,510 v62 a31,8 0 0 0 62,0 v-62 z" fill="#fff" stroke="#555" stroke-width="2"/><ellipse cx="331" cy="510" rx="31" ry="8" fill="#dfe5e8" stroke="#555" stroke-width="2"/>
+<rect x="309" y="522" width="44" height="20" rx="4" fill="#a9c4f5" stroke="#fff" stroke-width="1.5"/><text x="331" y="536.55" text-anchor="middle" font-size="13" font-weight="700" fill="#222">A2</text>
+<rect x="309" y="546" width="44" height="20" rx="4" fill="#a9c4f5" stroke="#fff" stroke-width="1.5"/><text x="331" y="560.55" text-anchor="middle" font-size="13" font-weight="700" fill="#222">A4</text>
+<text x="331" y="598" text-anchor="middle" font-size="13" font-weight="700">Platte 4</text>
+<text x="200" y="638" text-anchor="middle" font-weight="700">erst verteilen (unten), dann spiegeln (oben)</text>
+<rect x="40" y="670" width="320" height="34" rx="17" fill="#3a6ed8"/>
+<text x="200" y="692" text-anchor="middle" font-weight="700" fill="#fff">beide: mind. 4 Platten · Hälfte nutzbar</text>
+</svg>

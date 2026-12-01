@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 466" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>RAID 10: Eine Datei mit den Blöcken A1 bis A4 geht an RAID 0, Striping. Es verteilt abwechselnd: A1 und A3 an das erste Paar, A2 und A4 an das zweite Paar. Jedes Paar ist ein RAID 1: Platte 1 und 2 tragen beide A1 und A3, Platte 3 und 4 tragen beide A2 und A4, die zweite Platte ist jeweils die Kopie. Unten: 4 mal 1 TB, nutzbar 2 TB, die Hälfte; mindestens 4 Platten.</title>
+<defs>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+<marker id="ko" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ef8a17"/></marker>
+<marker id="kg" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e7d32"/></marker>
+<marker id="kr" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c62828"/></marker>
+</defs>
+<rect width="400" height="466" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">RAID 10 – Spiegelpaare + Striping</text>
+<text x="24" y="62" text-anchor="start" font-weight="700">Datei</text>
+<rect x="84" y="46" width="56" height="26" rx="4" fill="#3a6ed8" stroke="#fff" stroke-width="1.5"/><text x="112" y="63.9" text-anchor="middle" font-weight="700" fill="#fff">A1</text>
+<rect x="146" y="46" width="56" height="26" rx="4" fill="#3a6ed8" stroke="#fff" stroke-width="1.5"/><text x="174" y="63.9" text-anchor="middle" font-weight="700" fill="#fff">A2</text>
+<rect x="208" y="46" width="56" height="26" rx="4" fill="#3a6ed8" stroke="#fff" stroke-width="1.5"/><text x="236" y="63.9" text-anchor="middle" font-weight="700" fill="#fff">A3</text>
+<rect x="270" y="46" width="56" height="26" rx="4" fill="#3a6ed8" stroke="#fff" stroke-width="1.5"/><text x="298" y="63.9" text-anchor="middle" font-weight="700" fill="#fff">A4</text>
+<line x1="200" y1="76" x2="200.0" y2="90.0" stroke="#222" stroke-width="2.5"/><polygon points="200.0,100.0 194.0,88.0 206.0,88.0" fill="#222"/>
+<rect x="20" y="102" width="360" height="40" rx="8" fill="#222"/>
+<text x="200" y="127" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">RAID 0 (Striping)</text>
+<line x1="140" y1="144" x2="114.4" y2="174.4" stroke="#222" stroke-width="2.5"/><polygon points="108.0,182.0 111.1,169.0 120.3,176.7" fill="#222"/>
+<line x1="260" y1="144" x2="285.6" y2="174.4" stroke="#222" stroke-width="2.5"/><polygon points="292.0,182.0 279.7,176.7 288.9,169.0" fill="#222"/>
+<text x="96" y="166" text-anchor="end" font-weight="700">A1, A3</text>
+<text x="304" y="166" text-anchor="start" font-weight="700">A2, A4</text>
+<rect x="16" y="186" width="180" height="186" rx="10" fill="#e3ecfb" stroke="#3a6ed8" stroke-width="2"/>
+<text x="106" y="210" text-anchor="middle" font-size="15" font-weight="700" fill="#3a6ed8">RAID 1</text>
+<path d="M32,232 v84 a33,8 0 0 0 66,0 v-84 z" fill="#fff" stroke="#555" stroke-width="2"/><ellipse cx="65" cy="232" rx="33" ry="8" fill="#dfe5e8" stroke="#555" stroke-width="2"/>
+<rect x="42" y="248" width="46" height="24" rx="4" fill="#3a6ed8" stroke="#fff" stroke-width="1.5"/><text x="65" y="264.9" text-anchor="middle" font-weight="700" fill="#fff">A1</text>
+<rect x="42" y="278" width="46" height="24" rx="4" fill="#3a6ed8" stroke="#fff" stroke-width="1.5"/><text x="65" y="294.9" text-anchor="middle" font-weight="700" fill="#fff">A3</text>
+<text x="65" y="344" text-anchor="middle" font-size="13" font-weight="700">Platte 1</text>
+<text x="65" y="362" text-anchor="middle" font-size="13" fill="#555">1 TB</text>
+<path d="M114,232 v84 a33,8 0 0 0 66,0 v-84 z" fill="#fff" stroke="#555" stroke-width="2"/><ellipse cx="147" cy="232" rx="33" ry="8" fill="#dfe5e8" stroke="#555" stroke-width="2"/>
+<rect x="124" y="248" width="46" height="24" rx="4" fill="#a9c4f5" stroke="#fff" stroke-width="1.5"/><text x="147" y="264.9" text-anchor="middle" font-weight="700" fill="#222">A1</text>
+<rect x="124" y="278" width="46" height="24" rx="4" fill="#a9c4f5" stroke="#fff" stroke-width="1.5"/><text x="147" y="294.9" text-anchor="middle" font-weight="700" fill="#222">A3</text>
+<text x="147" y="344" text-anchor="middle" font-size="13" font-weight="700">Platte 2</text>
+<text x="147" y="362" text-anchor="middle" font-size="13" fill="#555">1 TB</text>
+<text x="106" y="278" text-anchor="middle" font-size="18" font-weight="700" fill="#3a6ed8">=</text>
+<rect x="204" y="186" width="180" height="186" rx="10" fill="#e3ecfb" stroke="#3a6ed8" stroke-width="2"/>
+<text x="294" y="210" text-anchor="middle" font-size="15" font-weight="700" fill="#3a6ed8">RAID 1</text>
+<path d="M220,232 v84 a33,8 0 0 0 66,0 v-84 z" fill="#fff" stroke="#555" stroke-width="2"/><ellipse cx="253" cy="232" rx="33" ry="8" fill="#dfe5e8" stroke="#555" stroke-width="2"/>
+<rect x="230" y="248" width="46" height="24" rx="4" fill="#3a6ed8" stroke="#fff" stroke-width="1.5"/><text x="253" y="264.9" text-anchor="middle" font-weight="700" fill="#fff">A2</text>
+<rect x="230" y="278" width="46" height="24" rx="4" fill="#3a6ed8" stroke="#fff" stroke-width="1.5"/><text x="253" y="294.9" text-anchor="middle" font-weight="700" fill="#fff">A4</text>
+<text x="253" y="344" text-anchor="middle" font-size="13" font-weight="700">Platte 3</text>
+<text x="253" y="362" text-anchor="middle" font-size="13" fill="#555">1 TB</text>
+<path d="M302,232 v84 a33,8 0 0 0 66,0 v-84 z" fill="#fff" stroke="#555" stroke-width="2"/><ellipse cx="335" cy="232" rx="33" ry="8" fill="#dfe5e8" stroke="#555" stroke-width="2"/>
+<rect x="312" y="248" width="46" height="24" rx="4" fill="#a9c4f5" stroke="#fff" stroke-width="1.5"/><text x="335" y="264.9" text-anchor="middle" font-weight="700" fill="#222">A2</text>
+<rect x="312" y="278" width="46" height="24" rx="4" fill="#a9c4f5" stroke="#fff" stroke-width="1.5"/><text x="335" y="294.9" text-anchor="middle" font-weight="700" fill="#222">A4</text>
+<text x="335" y="344" text-anchor="middle" font-size="13" font-weight="700">Platte 4</text>
+<text x="335" y="362" text-anchor="middle" font-size="13" fill="#555">1 TB</text>
+<text x="294" y="278" text-anchor="middle" font-size="18" font-weight="700" fill="#3a6ed8">=</text>
+<rect x="20" y="390" width="360" height="62" rx="8" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="200" y="416" text-anchor="middle" font-size="15" font-weight="700">4 × 1 TB → nutzbar 2 TB (die Hälfte)</text>
+<text x="200" y="438" text-anchor="middle">mindestens 4 Platten</text>
+</svg>

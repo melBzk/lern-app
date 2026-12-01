@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 638" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Rechentafel: Wie viel Platz geben zwei Platten? Fall A, zwei Platten mit je 1 TB: übergreifend 1 TB plus 1 TB gleich 2 TB; RAID 0 2 mal 1 TB gleich 2 TB; RAID 1 nur die kleinste Platte, 1 TB, die zweite Platte ist Kopie. Fall B, 1 TB und 2 TB: übergreifend 3 TB; RAID 0 2 mal 1 TB gleich 2 TB, 1 TB der großen Platte ist verschenkt; RAID 1 1 TB, die große Platte hält 1 TB Kopie und 1 TB ist verschenkt. Tipp: für RAID gleich große Platten.</title>
+<defs>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+<marker id="ko" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ef8a17"/></marker>
+<marker id="kg" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e7d32"/></marker>
+<marker id="kr" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c62828"/></marker>
+</defs>
+<rect width="400" height="638" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Zwei Platten – wie viel Platz?</text>
+<rect x="10" y="42" width="380" height="268" rx="10" fill="#eceff1"/>
+<text x="24" y="68" text-anchor="start" font-size="16" font-weight="700">Fall A: 2 Platten à 1 TB</text>
+<text x="24" y="98" text-anchor="start" font-weight="700">Übergreifend</text>
+<rect x="24" y="108" width="50" height="30" rx="0" fill="#3a6ed8"/>
+<text x="49" y="128" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">1 TB</text>
+<rect x="24" y="108" width="50" height="30" rx="3" fill="none" stroke="#222" stroke-width="2"/>
+<rect x="82" y="108" width="50" height="30" rx="0" fill="#3a6ed8"/>
+<text x="107" y="128" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">1 TB</text>
+<rect x="82" y="108" width="50" height="30" rx="3" fill="none" stroke="#222" stroke-width="2"/>
+<text x="196" y="129" text-anchor="start" font-weight="700">1 TB + 1 TB = 2 TB</text>
+<text x="24" y="174" text-anchor="start" font-weight="700">RAID 0</text>
+<rect x="24" y="184" width="50" height="30" rx="0" fill="#3a6ed8"/>
+<text x="49" y="204" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">1 TB</text>
+<rect x="24" y="184" width="50" height="30" rx="3" fill="none" stroke="#222" stroke-width="2"/>
+<rect x="82" y="184" width="50" height="30" rx="0" fill="#3a6ed8"/>
+<text x="107" y="204" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">1 TB</text>
+<rect x="82" y="184" width="50" height="30" rx="3" fill="none" stroke="#222" stroke-width="2"/>
+<text x="196" y="205" text-anchor="start" font-weight="700">2 × 1 TB = 2 TB</text>
+<text x="24" y="250" text-anchor="start" font-weight="700">RAID 1</text>
+<rect x="24" y="260" width="50" height="30" rx="0" fill="#3a6ed8"/>
+<text x="49" y="280" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">1 TB</text>
+<rect x="24" y="260" width="50" height="30" rx="3" fill="none" stroke="#222" stroke-width="2"/>
+<rect x="82" y="260" width="50" height="30" rx="0" fill="#a9c4f5"/>
+<text x="107" y="280" text-anchor="middle" font-size="13" font-weight="700" fill="#222">1 TB</text>
+<rect x="82" y="260" width="50" height="30" rx="3" fill="none" stroke="#222" stroke-width="2"/>
+<text x="196" y="281" text-anchor="start" font-weight="700">kleinste Platte = 1 TB</text>
+<text x="196" y="300" text-anchor="start" font-size="13" fill="#555">2. Platte = Kopie</text>
+<rect x="10" y="324" width="380" height="268" rx="10" fill="#eceff1"/>
+<text x="24" y="350" text-anchor="start" font-size="16" font-weight="700">Fall B: 1 TB + 2 TB</text>
+<text x="24" y="380" text-anchor="start" font-weight="700">Übergreifend</text>
+<rect x="24" y="390" width="50" height="30" rx="0" fill="#3a6ed8"/>
+<text x="49" y="410" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">1 TB</text>
+<rect x="24" y="390" width="50" height="30" rx="3" fill="none" stroke="#222" stroke-width="2"/>
+<rect x="82" y="390" width="50" height="30" rx="0" fill="#3a6ed8"/>
+<text x="107" y="410" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">1 TB</text>
+<rect x="132" y="390" width="50" height="30" rx="0" fill="#3a6ed8"/>
+<text x="157" y="410" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">1 TB</text>
+<rect x="82" y="390" width="100" height="30" rx="3" fill="none" stroke="#222" stroke-width="2"/>
+<text x="196" y="411" text-anchor="start" font-weight="700">1 TB + 2 TB = 3 TB</text>
+<text x="24" y="456" text-anchor="start" font-weight="700">RAID 0</text>
+<rect x="24" y="466" width="50" height="30" rx="0" fill="#3a6ed8"/>
+<text x="49" y="486" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">1 TB</text>
+<rect x="24" y="466" width="50" height="30" rx="3" fill="none" stroke="#222" stroke-width="2"/>
+<rect x="82" y="466" width="50" height="30" rx="0" fill="#3a6ed8"/>
+<text x="107" y="486" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">1 TB</text>
+<rect x="132" y="466" width="50" height="30" rx="0" fill="#cfd8dc"/>
+<text x="157" y="486" text-anchor="middle" font-size="13" font-weight="700" fill="#222">1 TB</text>
+<rect x="82" y="466" width="100" height="30" rx="3" fill="none" stroke="#222" stroke-width="2"/>
+<text x="196" y="487" text-anchor="start" font-weight="700">2 × 1 TB = 2 TB</text>
+<text x="196" y="506" text-anchor="start" font-size="13" fill="#555">1 TB grau = verschenkt</text>
+<text x="24" y="532" text-anchor="start" font-weight="700">RAID 1</text>
+<rect x="24" y="542" width="50" height="30" rx="0" fill="#3a6ed8"/>
+<text x="49" y="562" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">1 TB</text>
+<rect x="24" y="542" width="50" height="30" rx="3" fill="none" stroke="#222" stroke-width="2"/>
+<rect x="82" y="542" width="50" height="30" rx="0" fill="#a9c4f5"/>
+<text x="107" y="562" text-anchor="middle" font-size="13" font-weight="700" fill="#222">1 TB</text>
+<rect x="132" y="542" width="50" height="30" rx="0" fill="#cfd8dc"/>
+<text x="157" y="562" text-anchor="middle" font-size="13" font-weight="700" fill="#222">1 TB</text>
+<rect x="82" y="542" width="100" height="30" rx="3" fill="none" stroke="#222" stroke-width="2"/>
+<text x="196" y="563" text-anchor="start" font-weight="700">kleinste Platte = 1 TB</text>
+<text x="196" y="582" text-anchor="start" font-size="13" fill="#555">1 TB grau = verschenkt</text>
+<text x="200" y="622" text-anchor="middle" font-weight="700" fill="#3a6ed8">Tipp: für RAID gleich große Platten</text>
+</svg>
