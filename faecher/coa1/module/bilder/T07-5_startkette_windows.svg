@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 730" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Die Startkette von Windows von oben nach unten. Kennst du schon: BIOS oder UEFI mit POST und Bootreihenfolge (T06-8), dann zwei Wege (T07-3): beim BIOS über MBR und Boot-Record, beim UEFI direkt mit der Datei bootmgfw.efi aus der EFI-Partition; beide führen zum Bootmanager bootmgr (T07-3). Neu in diesem Modul: Phase 1, der OS-Loader, Windows wird geladen. Laut Unterricht erscheint etwa beim Übergang zu Phase 2 das Windows-Logo. Phase 2, die OS-Initialisierung, Windows wird gestartet. Am Ende steht der Anmeldebildschirm von Winlogon.exe.</title>
+<rect width="400" height="730" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Vom Einschalten zur Anmeldung</text>
+
+<!-- Gruppe: kennst du schon -->
+<rect x="16" y="44" width="368" height="226" rx="12" fill="#fafafa" stroke="#9aa5ad" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="28" y="34" width="130" height="22" rx="11" fill="#9aa5ad"/>
+<text x="93" y="50" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">kennst du schon</text>
+
+<rect x="34" y="66" width="332" height="48" rx="10" fill="#eceff1" stroke="#555" stroke-width="1.5"/>
+<text x="50" y="86" font-weight="700">BIOS / UEFI</text>
+<text x="50" y="105" font-size="13" fill="#444">POST, Bootreihenfolge (T06-8)</text>
+<line x1="200" y1="114" x2="200" y2="130" stroke="#222" stroke-width="2.5"/>
+<polygon points="193,129 207,129 200,140" fill="#222"/>
+
+<rect x="34" y="142" width="332" height="48" rx="10" fill="#eceff1" stroke="#555" stroke-width="1.5"/>
+<text x="50" y="162" font-size="13"><tspan font-weight="700">BIOS:</tspan> MBR → Boot-Record <tspan fill="#444">(T07-3)</tspan></text>
+<text x="50" y="181" font-size="13"><tspan font-weight="700">UEFI:</tspan> bootmgfw.efi direkt aus EFI-Partition</text>
+<line x1="200" y1="190" x2="200" y2="206" stroke="#222" stroke-width="2.5"/>
+<polygon points="193,205 207,205 200,216" fill="#222"/>
+
+<rect x="34" y="218" width="332" height="40" rx="10" fill="#eceff1" stroke="#555" stroke-width="1.5"/>
+<text x="50" y="243"><tspan font-weight="700">Bootmanager bootmgr</tspan> <tspan font-size="13" fill="#444">(T07-3)</tspan></text>
+
+<line x1="200" y1="270" x2="200" y2="290" stroke="#222" stroke-width="2.5"/>
+<polygon points="193,289 207,289 200,300" fill="#222"/>
+
+<!-- Gruppe: dieses Modul -->
+<rect x="16" y="314" width="368" height="292" rx="12" fill="#fff" stroke="#222" stroke-width="2"/>
+<rect x="28" y="304" width="120" height="22" rx="11" fill="#222"/>
+<text x="88" y="320" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">dieses Modul</text>
+
+<!-- Phase 1 -->
+<rect x="34" y="336" width="332" height="96" rx="12" fill="#3a6ed8"/>
+<text x="50" y="364" font-size="16" font-weight="700" fill="#fff">Phase 1 – OS-Loader</text>
+<text x="50" y="390" fill="#fff">Windows wird</text>
+<text x="50" y="414" font-size="18" font-weight="700" fill="#fff">GELADEN</text>
+<!-- Kiste mit Pfeil hinein -->
+<g transform="translate(300,384)">
+<rect x="-26" y="-6" width="52" height="38" rx="3" fill="#d7a86e" stroke="#fff" stroke-width="2"/>
+<line x1="-26" y1="6" x2="26" y2="6" stroke="#fff" stroke-width="1.5"/>
+<line x1="0" y1="-38" x2="0" y2="-12" stroke="#fff" stroke-width="3"/>
+<polygon points="-8,-14 8,-14 0,-2" fill="#fff"/>
+</g>
+
+<!-- Übergang mit Logo-Hinweis -->
+<line x1="110" y1="432" x2="110" y2="456" stroke="#222" stroke-width="2.5"/>
+<polygon points="103,455 117,455 110,466" fill="#222"/>
+<g transform="translate(150,438)">
+<rect x="0" y="0" width="34" height="24" rx="3" fill="#fff" stroke="#555" stroke-width="2"/>
+<rect x="11" y="6" width="12" height="12" rx="2" fill="#3a6ed8"/>
+<line x1="17" y1="24" x2="17" y2="29" stroke="#555" stroke-width="2"/>
+<line x1="9" y1="30" x2="25" y2="30" stroke="#555" stroke-width="2"/>
+<text x="44" y="12" font-size="13" fill="#444">laut Unterricht etwa hier:</text>
+<text x="44" y="28" font-size="13" font-weight="700">Windows-Logo</text>
+</g>
+
+<!-- Phase 2 -->
+<rect x="34" y="474" width="332" height="96" rx="12" fill="#2e7d32"/>
+<text x="50" y="502" font-size="16" font-weight="700" fill="#fff">Phase 2 – OS-Initialisierung</text>
+<text x="50" y="528" fill="#fff">Windows wird</text>
+<text x="50" y="552" font-size="18" font-weight="700" fill="#fff">GESTARTET</text>
+<!-- Zahnräder -->
+<circle cx="290" cy="542" r="14" fill="none" stroke="#fff" stroke-width="7" stroke-dasharray="5 4"/>
+<circle cx="290" cy="542" r="11" fill="#fff"/>
+<circle cx="290" cy="542" r="4" fill="#2e7d32"/>
+<circle cx="322" cy="526" r="10" fill="none" stroke="#fff" stroke-width="6" stroke-dasharray="4 3.85"/>
+<circle cx="322" cy="526" r="8" fill="#fff"/>
+<circle cx="322" cy="526" r="3" fill="#2e7d32"/>
+
+<line x1="200" y1="606" x2="200" y2="624" stroke="#222" stroke-width="2.5"/>
+<polygon points="193,623 207,623 200,634" fill="#222"/>
+
+<!-- Anmeldebildschirm -->
+<rect x="70" y="638" width="260" height="62" rx="6" fill="#333"/>
+<rect x="78" y="646" width="244" height="46" rx="3" fill="#eceff1"/>
+<text x="200" y="665" text-anchor="middle" font-weight="700">Anmeldebildschirm</text>
+<text x="200" y="684" text-anchor="middle" font-size="13" fill="#444">(Winlogon.exe)</text>
+<rect x="188" y="700" width="24" height="10" fill="#333"/>
+<rect x="160" y="710" width="80" height="6" rx="3" fill="#333"/>
+</svg>

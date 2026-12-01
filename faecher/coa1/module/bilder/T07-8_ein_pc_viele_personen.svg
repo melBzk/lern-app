@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 540" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Ein PC, viele Personen. Oben ein PC mit Schloss. Das Betriebssystem prüft: Wer bist du? Was darfst du? Unten links ein Administrator mit Krone und großem Generalschlüssel: darf alles, unter Linux heißt er root. Unten rechts zwei Standardbenutzer mit kleinem Schlüssel: dürfen arbeiten, aber nichts am System ändern. Pfeile führen von jeder Person zum PC. Unter jeder Person liegt ein eigener Ordner Profil.</title>
+<rect width="400" height="540" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Ein PC, viele Personen</text>
+
+<!-- Prüf-Text -->
+<rect x="60" y="40" width="280" height="48" rx="10" fill="#e8f0fe" stroke="#3a6ed8" stroke-width="2"/>
+<text x="200" y="60" text-anchor="middle" font-size="13">Betriebssystem prüft:</text>
+<text x="200" y="79" text-anchor="middle" font-weight="700" fill="#3a6ed8">Wer bist du? Was darfst du?</text>
+
+<!-- PC -->
+<rect x="140" y="100" width="120" height="82" rx="6" fill="#333"/>
+<rect x="148" y="108" width="104" height="66" rx="3" fill="#e8f0fe"/>
+<rect x="190" y="182" width="20" height="14" fill="#555"/>
+<rect x="166" y="196" width="68" height="8" rx="3" fill="#555"/>
+<!-- Schloss -->
+<path d="M190,140 v-8 a10,10 0 0 1 20,0 v8" fill="none" stroke="#3a6ed8" stroke-width="4"/>
+<rect x="184" y="139" width="32" height="26" rx="4" fill="#3a6ed8"/>
+<circle cx="200" cy="150" r="4" fill="#fff"/><rect x="198.5" y="151" width="3" height="8" fill="#fff"/>
+
+<!-- Pfeile Person -> PC -->
+<g stroke="#222" stroke-width="2.5">
+<line x1="84" y1="240" x2="160" y2="212"/>
+<line x1="262" y1="240" x2="226" y2="214"/>
+<line x1="336" y1="240" x2="250" y2="210"/>
+</g>
+<g fill="#222">
+<polygon points="0,0 -13,-7 -13,7" transform="translate(166,210) rotate(-20)"/>
+<polygon points="0,0 -13,-7 -13,7" transform="translate(221,210) rotate(-144)"/>
+<polygon points="0,0 -13,-7 -13,7" transform="translate(244,208) rotate(-161)"/>
+</g>
+
+<!-- Admin -->
+<rect x="10" y="232" width="170" height="296" rx="10" fill="#fff8e1"/>
+<polygon points="64,262 68,248 75,256 80,244 85,256 92,248 96,262" fill="#F2B100" stroke="#8a6d00" stroke-width="1"/>
+<circle cx="80" cy="276" r="14" fill="#333"/>
+<path d="M58,350 L58,306 Q58,292 80,292 Q102,292 102,306 L102,350 Z" fill="#333"/>
+<!-- großer Schlüssel -->
+<circle cx="124" cy="314" r="11" fill="none" stroke="#F2B100" stroke-width="5"/>
+<line x1="135" y1="314" x2="168" y2="314" stroke="#F2B100" stroke-width="5"/>
+<line x1="158" y1="314" x2="158" y2="326" stroke="#F2B100" stroke-width="5"/>
+<line x1="166" y1="314" x2="166" y2="324" stroke="#F2B100" stroke-width="5"/>
+<text x="95" y="378" text-anchor="middle" font-size="15" font-weight="700">Administrator</text>
+<text x="95" y="398" text-anchor="middle" font-weight="700" fill="#c62828">darf alles</text>
+<text x="95" y="418" text-anchor="middle" font-size="13" fill="#444">(Linux: root)</text>
+<!-- Profil Admin -->
+<path d="M60,450 h20 l6,8 h44 v44 h-70 z" fill="#F2B100" stroke="#8a6d00" stroke-width="1.5"/>
+<text x="95" y="486" text-anchor="middle" font-size="13" font-weight="700">Profil</text>
+
+<!-- Standardbenutzer -->
+<rect x="190" y="232" width="200" height="296" rx="10" fill="#e8f5e9"/>
+<circle cx="258" cy="276" r="14" fill="#333"/>
+<path d="M236,350 L236,306 Q236,292 258,292 Q280,292 280,306 L280,350 Z" fill="#333"/>
+<circle cx="336" cy="276" r="14" fill="#555"/>
+<path d="M314,350 L314,306 Q314,292 336,292 Q358,292 358,306 L358,350 Z" fill="#555"/>
+<!-- kleine Schlüssel -->
+<g stroke="#2e7d32" stroke-width="3" fill="none">
+<circle cx="290" cy="326" r="5"/><line x1="295" y1="326" x2="308" y2="326"/><line x1="305" y1="326" x2="305" y2="331"/>
+<circle cx="366" cy="326" r="5"/><line x1="371" y1="326" x2="384" y2="326"/><line x1="381" y1="326" x2="381" y2="331"/>
+</g>
+<text x="290" y="378" text-anchor="middle" font-size="15" font-weight="700">Standardbenutzer</text>
+<text x="290" y="398" text-anchor="middle" font-size="13">darf arbeiten, aber</text>
+<text x="290" y="418" text-anchor="middle" font-size="13" font-weight="700" fill="#2e7d32">nichts am System ändern</text>
+<!-- Profile -->
+<path d="M226,450 h16 l5,7 h37 v44 h-58 z" fill="#F2B100" stroke="#8a6d00" stroke-width="1.5"/>
+<text x="255" y="486" text-anchor="middle" font-size="13" font-weight="700">Profil</text>
+<path d="M300,450 h16 l5,7 h37 v44 h-58 z" fill="#F2B100" stroke="#8a6d00" stroke-width="1.5"/>
+<text x="329" y="486" text-anchor="middle" font-size="13" font-weight="700">Profil</text>
+</svg>

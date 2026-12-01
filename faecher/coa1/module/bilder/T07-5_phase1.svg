@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Phase 1 des Windows-Starts, der OS-Loader: alles wird geladen. Eine Treppe mit vier Stufen von unten nach oben. Stufe 1: Winload.exe ausführen. Stufe 2: essenzielle System-Treiber laden. Stufe 3: Kernel laden, das ist der Betriebssystemkern. Stufe 4: relevante Teile der Registry verarbeiten. Danach geht es weiter zu Phase 2.</title>
+<rect width="400" height="560" fill="#fff"/>
+<text x="16" y="28" font-size="17" font-weight="700">Phase 1 – OS-Loader</text>
+<text x="16" y="52" font-size="16">alles wird <tspan font-weight="700" fill="#3a6ed8">GELADEN</tspan></text>
+
+<!-- weiter zu Phase 2 -->
+<rect x="236" y="66" width="154" height="36" rx="18" fill="#2e7d32"/>
+<text x="313" y="89" text-anchor="middle" font-weight="700" fill="#fff">weiter: Phase 2</text>
+<line x1="313" y1="128" x2="313" y2="114" stroke="#2e7d32" stroke-width="3"/>
+<polygon points="305,115 321,115 313,103" fill="#2e7d32"/>
+
+<!-- Stufe 4 -->
+<rect x="100" y="128" width="290" height="86" rx="10" fill="#3a6ed8"/>
+<circle cx="122" cy="171" r="13" fill="#fff"/><text x="122" y="176" text-anchor="middle" font-weight="700" fill="#3a6ed8">4</text>
+<g transform="translate(162,171)">
+<rect x="-17" y="-4" width="34" height="20" rx="2" fill="#fff"/>
+<rect x="-12" y="-16" width="10" height="14" fill="#cfd8dc" stroke="#fff" stroke-width="1.5"/>
+<rect x="-1" y="-12" width="10" height="10" fill="#cfd8dc" stroke="#fff" stroke-width="1.5"/>
+<rect x="-5" y="2" width="10" height="4" rx="1" fill="#3a6ed8"/>
+</g>
+<text x="192" y="164" fill="#fff">relevante Teile der</text>
+<text x="192" y="184" font-weight="700" fill="#fff">Registry verarbeiten</text>
+
+<line x1="120" y1="236" x2="120" y2="224" stroke="#222" stroke-width="2.5"/>
+<polygon points="113,225 127,225 120,214" fill="#222"/>
+
+<!-- Stufe 3 -->
+<rect x="70" y="236" width="290" height="86" rx="10" fill="#3a6ed8"/>
+<circle cx="92" cy="279" r="13" fill="#fff"/><text x="92" y="284" text-anchor="middle" font-weight="700" fill="#3a6ed8">3</text>
+<circle cx="132" cy="279" r="17" fill="#F2B100" stroke="#fff" stroke-width="2"/>
+<ellipse cx="132" cy="279" rx="6" ry="8" fill="#6d4c41"/>
+<text x="162" y="272" font-weight="700" fill="#fff">Kernel laden</text>
+<text x="162" y="292" fill="#fff">= Betriebssystemkern</text>
+
+<line x1="90" y1="344" x2="90" y2="332" stroke="#222" stroke-width="2.5"/>
+<polygon points="83,333 97,333 90,322" fill="#222"/>
+
+<!-- Stufe 2 -->
+<rect x="40" y="344" width="290" height="86" rx="10" fill="#3a6ed8"/>
+<circle cx="62" cy="387" r="13" fill="#fff"/><text x="62" y="392" text-anchor="middle" font-weight="700" fill="#3a6ed8">2</text>
+<g transform="translate(102,387)">
+<line x1="-11" y1="11" x2="4" y2="-4" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+<circle cx="7" cy="-7" r="9" fill="#fff"/>
+<polygon points="7,-7 18,-12 12,-18" fill="#3a6ed8"/>
+</g>
+<text x="132" y="370" fill="#fff">essenzielle</text>
+<text x="132" y="390" font-weight="700" fill="#fff">System-Treiber</text>
+<text x="132" y="410" fill="#fff">laden</text>
+
+<line x1="60" y1="452" x2="60" y2="440" stroke="#222" stroke-width="2.5"/>
+<polygon points="53,441 67,441 60,430" fill="#222"/>
+
+<!-- Stufe 1 -->
+<rect x="10" y="452" width="290" height="86" rx="10" fill="#3a6ed8"/>
+<circle cx="32" cy="495" r="13" fill="#fff"/><text x="32" y="500" text-anchor="middle" font-weight="700" fill="#3a6ed8">1</text>
+<g transform="translate(72,495)">
+<path d="M-7,-8 a11,11 0 1 0 14,0" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+<line x1="0" y1="-14" x2="0" y2="-1" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+</g>
+<text x="102" y="488" font-weight="700" fill="#fff">Winload.exe</text>
+<text x="102" y="508" fill="#fff">ausführen</text>
+<line x1="10" y1="548" x2="390" y2="548" stroke="#9aa5ad" stroke-width="2"/>
+</svg>

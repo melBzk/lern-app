@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Oben: Kontextmenü Starten einer VM mit drei Startarten. Mit GUI, grün markiert: im Fenster, wie im Unterricht. Ohne GUI: unsichtbar im Hintergrund. Abgekoppelt: Fenster lässt sich schließen, die VM läuft weiter. Pfeil nach unten zum schwarzen VM-Bildschirm mit dem Text Press any key to boot from CD or DVD. Stoppuhr: sofort eine Taste drücken. Sonst startet die VM nicht vom ISO; dann Maschine, Zurücksetzen.</title>
+<rect width="400" height="600" fill="#fff"/>
+<text x="200" y="28" text-anchor="middle" font-size="17" font-weight="700">VM starten</text>
+<text x="200" y="48" text-anchor="middle" font-size="13" fill="#555">Rechtsklick auf die VM › Starten</text>
+
+<!-- Menü -->
+<rect x="30" y="62" width="340" height="216" rx="8" fill="#fff" stroke="#555" stroke-width="2"/>
+<rect x="38" y="70" width="324" height="64" rx="6" fill="#e6f2e7" stroke="#2e7d32" stroke-width="2.5"/>
+<polygon points="52,88 52,116 74,102" fill="#2e7d32"/>
+<text x="88" y="98" font-size="15" font-weight="700" fill="#2e7d32">mit GUI</text>
+<text x="88" y="118" font-size="13" fill="#1b5e20">im Fenster – wie im Unterricht</text>
+
+<polygon points="52,156 52,184 74,170" fill="#90a4ae"/>
+<text x="88" y="166" font-size="15" font-weight="700">ohne GUI</text>
+<text x="88" y="186" font-size="13" fill="#444">unsichtbar im Hintergrund</text>
+<line x1="44" y1="204" x2="356" y2="204" stroke="#cfd8dc" stroke-width="1.5"/>
+
+<polygon points="52,224 52,252 74,238" fill="#90a4ae"/>
+<text x="88" y="234" font-size="15" font-weight="700">abgekoppelt</text>
+<text x="88" y="254" font-size="13" fill="#444">Fenster schließbar, VM läuft weiter</text>
+
+<!-- Pfeil -->
+<line x1="200" y1="284" x2="200" y2="310" stroke="#222" stroke-width="3"/>
+<polygon points="191,308 209,308 200,320" fill="#222"/>
+
+<!-- VM-Bildschirm -->
+<rect x="30" y="326" width="340" height="118" rx="8" fill="#555"/>
+<rect x="40" y="336" width="320" height="98" rx="3" fill="#111"/>
+<text x="56" y="376" font-family="ui-monospace, Consolas, monospace" font-size="15" fill="#fff">Press any key to boot</text>
+<text x="56" y="400" font-family="ui-monospace, Consolas, monospace" font-size="15" fill="#fff">from CD or DVD..._</text>
+
+<!-- Stoppuhr -->
+<circle cx="64" cy="498" r="26" fill="#fff" stroke="#c62828" stroke-width="4"/>
+<rect x="58" y="462" width="12" height="8" rx="2" fill="#c62828"/>
+<line x1="64" y1="498" x2="64" y2="480" stroke="#c62828" stroke-width="3.5"/>
+<line x1="64" y1="498" x2="77" y2="505" stroke="#c62828" stroke-width="3.5"/>
+<text x="106" y="494" font-size="17" font-weight="700" fill="#c62828">sofort eine Taste drücken!</text>
+<text x="106" y="514" font-size="13" fill="#444">sonst startet die VM nicht vom ISO</text>
+
+<rect x="30" y="540" width="340" height="40" rx="8" fill="#eceff1" stroke="#90a4ae" stroke-width="1.5"/>
+<text x="140" y="565" text-anchor="end" font-size="14">verpasst?</text><text x="146" y="565" font-size="14" font-weight="700">Maschine › Zurücksetzen</text>
+</svg>

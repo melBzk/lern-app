@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 530" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Zwei Stapel im Vergleich. Normaler Start lädt fünf Bausteine: Windows-Kern, Grundtreiber, Netzwerktreiber, Grafiktreiber vom Hersteller und Zusatzprogramme wie Virenschutz oder Tools. Der abgesicherte Modus lädt nur Windows-Kern und Grundtreiber, die oberen drei Bausteine fehlen. Das schafft Platz zum Reparieren, zum Beispiel ein Programm deinstallieren.</title>
+<rect width="400" height="530" fill="#fff"/>
+<text x="200" y="26" font-size="17" font-weight="700" text-anchor="middle">Was wird geladen?</text>
+<text x="102" y="60" text-anchor="middle" font-weight="700" font-size="15">Normaler Start</text>
+<text x="298" y="60" text-anchor="middle" font-weight="700" font-size="15" fill="#2e7d32">Abgesicherter Modus</text>
+
+<!-- Links: alle fünf -->
+<g stroke="#607d8b" stroke-width="1.5">
+<rect x="15" y="76" width="175" height="60" rx="6" fill="#eceff1"/>
+<rect x="15" y="142" width="175" height="56" rx="6" fill="#eceff1"/>
+<rect x="15" y="204" width="175" height="56" rx="6" fill="#eceff1"/>
+</g>
+<rect x="15" y="266" width="175" height="56" rx="6" fill="#3a6ed8"/>
+<rect x="15" y="328" width="175" height="56" rx="6" fill="#1f5fbf"/>
+<g text-anchor="middle" font-weight="700">
+<text x="102" y="102">Zusatzprogramme</text>
+<text x="102" y="122" font-weight="400" font-size="13">z. B. Virenschutz, Tools</text>
+<text x="102" y="166">Grafiktreiber</text>
+<text x="102" y="185" font-weight="400" font-size="13">vom Hersteller</text>
+<text x="102" y="237">Netzwerktreiber</text>
+<text x="102" y="299" fill="#fff">Grundtreiber</text>
+<text x="102" y="361" fill="#fff">Windows-Kern</text>
+</g>
+
+<!-- Rechts: nur unten zwei -->
+<g fill="none" stroke="#9aa5ad" stroke-width="2" stroke-dasharray="6 5">
+<rect x="210" y="76" width="175" height="60" rx="6"/>
+<rect x="210" y="142" width="175" height="56" rx="6"/>
+<rect x="210" y="204" width="175" height="56" rx="6"/>
+</g>
+<text x="298" y="175" text-anchor="middle" font-size="13" fill="#607d8b">nicht geladen</text>
+<rect x="210" y="266" width="175" height="56" rx="6" fill="#3a6ed8"/>
+<rect x="210" y="328" width="175" height="56" rx="6" fill="#1f5fbf"/>
+<g text-anchor="middle" font-weight="700" fill="#fff">
+<text x="298" y="299">Grundtreiber</text>
+<text x="298" y="361">Windows-Kern</text>
+</g>
+<rect x="205" y="260" width="185" height="130" rx="10" fill="none" stroke="#2e7d32" stroke-width="3"/>
+
+<!-- Reparieren -->
+<rect x="10" y="412" width="380" height="102" rx="10" fill="#e8f5e9"/>
+<g transform="translate(60 463) rotate(-45)">
+<rect x="-5" y="-4" width="40" height="10" rx="4" fill="#607d8b"/>
+<circle cx="-12" cy="1" r="13" fill="#607d8b"/>
+<rect x="-30" y="-4" width="16" height="10" fill="#e8f5e9"/>
+</g>
+<text x="104" y="455" font-weight="700" font-size="17" fill="#2e7d32">Platz zum Reparieren</text>
+<text x="104" y="480" font-size="14">z. B. Programm deinstallieren –</text>
+<text x="104" y="500" font-size="14">nichts Fremdes stört dabei</text>
+</svg>

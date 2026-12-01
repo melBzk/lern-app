@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 550" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Was ein Standardbenutzer nicht darf. Oben eine Person mit Namensschild Standardbenutzer. Darunter fünf rot durchgestrichene Kärtchen: Systemzeit ändern, Software installieren, neue Treiber einspielen (Treiber, die Windows schon mitbringt, gehen auch ohne Admin), andere Benutzer anlegen, Dateien und Profil von anderen öffnen. Ein grünes Kärtchen mit Haken: eigene Dateien und Programme benutzen ist erlaubt.</title>
+<defs>
+<g id="verbot"><circle r="27" fill="none" stroke="#c62828" stroke-width="4"/><line x1="-19" y1="-19" x2="19" y2="19" stroke="#c62828" stroke-width="4"/></g>
+</defs>
+<rect width="400" height="550" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Was ein Standardbenutzer nicht darf</text>
+
+<!-- Person -->
+<circle cx="200" cy="62" r="15" fill="#555"/>
+<path d="M176,130 L176,94 Q176,80 200,80 Q224,80 224,94 L224,130 Z" fill="#555"/>
+<rect x="125" y="126" width="150" height="30" rx="6" fill="#fff" stroke="#555" stroke-width="2"/>
+<text x="200" y="146" text-anchor="middle" font-weight="700">Standardbenutzer</text>
+
+<!-- Kacheln -->
+<g>
+<rect x="10" y="172" width="185" height="112" rx="10" fill="#fdecea"/>
+<rect x="205" y="172" width="185" height="112" rx="10" fill="#fdecea"/>
+<rect x="10" y="294" width="185" height="112" rx="10" fill="#fdecea"/>
+<rect x="205" y="294" width="185" height="112" rx="10" fill="#fdecea"/>
+<rect x="10" y="416" width="185" height="122" rx="10" fill="#fdecea"/>
+<rect x="205" y="416" width="185" height="122" rx="10" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+</g>
+
+<!-- 1 Uhr -->
+<circle cx="102" cy="214" r="17" fill="#fff" stroke="#333" stroke-width="3"/>
+<line x1="102" y1="214" x2="102" y2="203" stroke="#333" stroke-width="3" stroke-linecap="round"/>
+<line x1="102" y1="214" x2="110" y2="218" stroke="#333" stroke-width="3" stroke-linecap="round"/>
+<use href="#verbot" x="102" y="214"/>
+<text x="102" y="264" text-anchor="middle" font-weight="700">Systemzeit ändern</text>
+
+<!-- 2 Paket -->
+<rect x="281" y="200" width="34" height="28" fill="#c8a26b" stroke="#8d6e63" stroke-width="2"/>
+<line x1="298" y1="200" x2="298" y2="228" stroke="#8d6e63" stroke-width="3"/>
+<use href="#verbot" x="298" y="214"/>
+<text x="298" y="264" text-anchor="middle" font-weight="700">Software installieren</text>
+
+<!-- 3 Drucker -->
+<rect x="92" y="320" width="20" height="10" fill="#fff" stroke="#333" stroke-width="2"/>
+<rect x="84" y="329" width="36" height="18" rx="3" fill="#555"/>
+<rect x="92" y="344" width="20" height="8" fill="#fff" stroke="#333" stroke-width="2"/>
+<path d="M120,338 q10,0 10,12" fill="none" stroke="#333" stroke-width="2.5"/>
+<use href="#verbot" x="102" y="336"/>
+<text x="102" y="374" text-anchor="middle" font-weight="700">neue Treiber</text>
+<text x="102" y="390" text-anchor="middle" font-weight="700">einspielen</text>
+<text x="102" y="403" text-anchor="middle" font-size="11" fill="#555">(Windows-eigene gehen)</text>
+
+<!-- 4 Person mit Plus -->
+<circle cx="292" cy="328" r="7" fill="#333"/>
+<path d="M281,350 L281,342 Q281,336 292,336 Q303,336 303,342 L303,350 Z" fill="#333"/>
+<line x1="308" y1="326" x2="308" y2="338" stroke="#333" stroke-width="3"/>
+<line x1="302" y1="332" x2="314" y2="332" stroke="#333" stroke-width="3"/>
+<use href="#verbot" x="298" y="336"/>
+<text x="298" y="382" text-anchor="middle" font-weight="700">andere Benutzer</text>
+<text x="298" y="400" text-anchor="middle" font-weight="700">anlegen</text>
+
+<!-- 5 fremder Ordner mit Schloss -->
+<path d="M84,446 h12 l4,5 h22 v24 h-38 z" fill="#F2B100" stroke="#8a6d00" stroke-width="1.5"/>
+<path d="M98,462 v-4 a5,5 0 0 1 10,0 v4" fill="none" stroke="#333" stroke-width="2.5"/>
+<rect x="95" y="461" width="16" height="12" rx="2" fill="#333"/>
+<use href="#verbot" x="102" y="460"/>
+<text x="102" y="506" text-anchor="middle" font-weight="700">Dateien / Profil</text>
+<text x="102" y="524" text-anchor="middle" font-weight="700">von anderen öffnen</text>
+
+<!-- erlaubt -->
+<path d="M282,458 l10,11 l20,-24" fill="none" stroke="#2e7d32" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="298" y="496" text-anchor="middle" font-size="13" fill="#2e7d32" font-weight="700">ERLAUBT:</text>
+<text x="298" y="514" text-anchor="middle" font-weight="700">eigene Dateien,</text>
+<text x="298" y="530" text-anchor="middle" font-weight="700">Programme benutzen</text>
+</svg>

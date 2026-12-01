@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Schematischer Bildschirm im abgesicherten Modus, kein Screenshot. Schwarzer Hintergrund statt Hintergrundbild, in allen vier Ecken der Schriftzug Abgesicherter Modus, große grobe Symbole wegen sehr kleiner Auflösung. Hinweise: kein Hintergrundbild, Schriftzug am Rand, sehr kleine Auflösung. Der Desktop selbst ist da, nur ohne Bild. Ein grüner Pfeil normal neu starten, ohne Umschalttaste, führt zu einem normalen Bildschirm mit buntem Hintergrund: wieder normaler Modus, auch der Grafiktreiber wird wieder geladen.</title>
+<rect width="400" height="600" fill="#fff"/>
+<text x="200" y="26" font-size="17" font-weight="700" text-anchor="middle">Erkennen – und wieder raus</text>
+
+<!-- Bildschirm abgesicherter Modus -->
+<rect x="30" y="42" width="340" height="222" rx="10" fill="#333"/>
+<rect x="40" y="52" width="320" height="202" fill="#000"/>
+<g fill="#fff" font-size="13">
+<text x="46" y="70">Abgesicherter Modus</text>
+<text x="354" y="70" text-anchor="end">Abgesicherter Modus</text>
+<text x="46" y="246">Abgesicherter Modus</text>
+<text x="354" y="246" text-anchor="end">Abgesicherter Modus</text>
+</g>
+<!-- große, grobe Symbole -->
+<g fill="#9aa5ad">
+<rect x="58" y="88" width="54" height="44" rx="2"/>
+<rect x="58" y="146" width="54" height="44" rx="2"/>
+</g>
+<rect x="66" y="96" width="38" height="8" fill="#cfd8dc"/><rect x="66" y="154" width="38" height="8" fill="#cfd8dc"/>
+<!-- Lupe -->
+<circle cx="146" cy="116" r="16" fill="none" stroke="#F2B100" stroke-width="3"/>
+<line x1="157" y1="128" x2="170" y2="141" stroke="#F2B100" stroke-width="4" stroke-linecap="round"/>
+<text x="180" y="112" font-weight="700" fill="#F2B100">sehr kleine Auflösung:</text>
+<text x="180" y="130" fill="#F2B100" font-size="13">alles wirkt groß und grob</text>
+
+<!-- Hinweise -->
+<g stroke="#e65100" stroke-width="2.5">
+<line x1="200" y1="296" x2="200" y2="190"/>
+<line x1="330" y1="296" x2="330" y2="266"/>
+</g>
+<g fill="#e65100">
+<polygon points="194,190 206,190 200,178"/>
+<polygon points="324,266 336,266 330,254"/>
+</g>
+<g font-weight="700" text-anchor="middle" fill="#e65100">
+<text x="200" y="316">kein Hintergrundbild</text>
+<text x="335" y="316">Schriftzug</text><text x="335" y="334">am Rand</text>
+</g>
+
+<!-- Raus: normal neu starten -->
+<line x1="200" y1="356" x2="200" y2="408" stroke="#2e7d32" stroke-width="5"/>
+<polygon points="188,408 212,408 200,424" fill="#2e7d32"/>
+<text x="218" y="388" font-weight="700" font-size="15" fill="#2e7d32">normal neu starten</text>
+<text x="218" y="406" font-size="13" fill="#2e7d32">(ohne Umschalttaste)</text>
+
+<!-- Normaler Bildschirm -->
+<rect x="110" y="430" width="180" height="112" rx="8" fill="#333"/>
+<rect x="118" y="438" width="164" height="96" fill="#64b5f6"/>
+<circle cx="252" cy="460" r="11" fill="#ffd54f"/>
+<path d="M118,534 L118,500 Q160,470 200,500 Q240,480 282,496 L282,534 Z" fill="#66bb6a"/>
+<g fill="#fff"><rect x="124" y="444" width="12" height="10" rx="1"/><rect x="124" y="460" width="12" height="10" rx="1"/><rect x="124" y="476" width="12" height="10" rx="1"/></g>
+<text x="200" y="566" text-anchor="middle" font-weight="700" font-size="15">wieder normaler Modus</text>
+<text x="200" y="586" text-anchor="middle" font-size="13" fill="#444">auch der Grafiktreiber ist wieder da</text>
+</svg>

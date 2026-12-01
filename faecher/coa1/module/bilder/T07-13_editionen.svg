@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 450" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Die Editionen von Windows als Treppe mit vier Stufen. Stufe 1 Home, Symbol Einfamilienhaus, für zu Hause. Stufe 2 Pro, Symbol Bürogebäude, für Firmen und auch privat. Stufe 3 Enterprise, Symbol Hochhaus, für Firmen. Stufe 4 Education, Symbol Schule, für Schulen und Bildung. Über den Stufen 2 bis 4 ein Band: plus Domäne, plus Festplattenverschlüsselung, plus Hyper-V. Unten: Gleiche Grundlage – die Edition schaltet Funktionen frei.</title>
+<rect width="400" height="450" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Die Editionen von Windows</text>
+<rect x="107" y="44" width="283" height="72" rx="10" fill="#3a6ed8"/>
+<text x="248" y="66" text-anchor="middle" font-weight="700" fill="#fff">+ Domäne</text>
+<text x="248" y="86" text-anchor="middle" font-weight="700" fill="#fff">+ Festplattenverschlüsselung</text>
+<text x="248" y="106" text-anchor="middle" font-weight="700" fill="#fff">+ Hyper-V</text>
+<rect x="10" y="220" width="90" height="110" rx="8" fill="#fff" stroke="#555" stroke-width="2"/>
+<polygon points="33,256 55,236 77,256" fill="#555"/><rect x="38" y="256" width="34" height="26" fill="#fff" stroke="#555" stroke-width="2.5"/><rect x="50" y="268" width="10" height="14" fill="#555"/>
+<text x="55" y="308" text-anchor="middle" font-size="15" font-weight="700">Home</text>
+<text x="55" y="352" text-anchor="middle" font-size="13" fill="#444">zu Hause</text>
+<rect x="107" y="190" width="90" height="140" rx="8" fill="#cfe0fb" stroke="#555" stroke-width="2"/>
+<line x1="152.0" y1="118.0" x2="152.0" y2="176.0" stroke="#3a6ed8" stroke-width="2.5"/><polygon points="152.0,186.0 146.0,176.0 158.0,176.0" fill="#3a6ed8"/>
+<rect x="132.0" y="216" width="40" height="36" fill="#fff" stroke="#28407a" stroke-width="2.5"/><rect x="137.0" y="222" width="8" height="5" fill="#28407a"/><rect x="148.0" y="222" width="8" height="5" fill="#28407a"/><rect x="159.0" y="222" width="8" height="5" fill="#28407a"/><rect x="137.0" y="232" width="8" height="5" fill="#28407a"/><rect x="148.0" y="232" width="8" height="5" fill="#28407a"/><rect x="159.0" y="232" width="8" height="5" fill="#28407a"/>
+<text x="152" y="278" text-anchor="middle" font-size="15" font-weight="700">Pro</text>
+<text x="152" y="352" text-anchor="middle" font-size="13" fill="#444">Firmen</text>
+<text x="152" y="369" text-anchor="middle" font-size="13" fill="#444">(auch privat)</text>
+<rect x="204" y="160" width="90" height="170" rx="8" fill="#cfe0fb" stroke="#555" stroke-width="2"/>
+<line x1="249.0" y1="118.0" x2="249.0" y2="146.0" stroke="#3a6ed8" stroke-width="2.5"/><polygon points="249.0,156.0 243.0,146.0 255.0,146.0" fill="#3a6ed8"/>
+<rect x="229.0" y="166" width="40" height="56" fill="#fff" stroke="#28407a" stroke-width="2.5"/><rect x="234.0" y="172" width="8" height="5" fill="#28407a"/><rect x="245.0" y="172" width="8" height="5" fill="#28407a"/><rect x="256.0" y="172" width="8" height="5" fill="#28407a"/><rect x="234.0" y="182" width="8" height="5" fill="#28407a"/><rect x="245.0" y="182" width="8" height="5" fill="#28407a"/><rect x="256.0" y="182" width="8" height="5" fill="#28407a"/><rect x="234.0" y="192" width="8" height="5" fill="#28407a"/><rect x="245.0" y="192" width="8" height="5" fill="#28407a"/><rect x="256.0" y="192" width="8" height="5" fill="#28407a"/><rect x="234.0" y="202" width="8" height="5" fill="#28407a"/><rect x="245.0" y="202" width="8" height="5" fill="#28407a"/><rect x="256.0" y="202" width="8" height="5" fill="#28407a"/>
+<text x="249" y="248" text-anchor="middle" font-size="14" font-weight="700">Enterprise</text>
+<text x="249" y="352" text-anchor="middle" font-size="13" fill="#444">Firmen</text>
+<rect x="301" y="130" width="90" height="200" rx="8" fill="#cfe0fb" stroke="#555" stroke-width="2"/>
+<line x1="346.0" y1="118.0" x2="346.0" y2="116.0" stroke="#3a6ed8" stroke-width="2.5"/><polygon points="346.0,126.0 340.0,116.0 352.0,116.0" fill="#3a6ed8"/>
+<polygon points="320,166 346,152 372,166" fill="#28407a"/><rect x="323" y="166" width="46" height="26" fill="#fff" stroke="#28407a" stroke-width="2.5"/><line x1="346" y1="152" x2="346" y2="138" stroke="#28407a" stroke-width="2"/><polygon points="346,138 358,142 346,146" fill="#c62828"/><rect x="342" y="178" width="8" height="14" fill="#28407a"/><rect x="328" y="172" width="9" height="7" fill="#28407a"/><rect x="355" y="172" width="9" height="7" fill="#28407a"/>
+<text x="346" y="218" text-anchor="middle" font-size="14" font-weight="700">Education</text>
+<text x="346" y="352" text-anchor="middle" font-size="13" fill="#444">Schulen,</text>
+<text x="346" y="369" text-anchor="middle" font-size="13" fill="#444">Bildung</text>
+<rect x="10" y="392" width="380" height="46" rx="10" fill="#eceff1"/>
+<text x="200" y="412" text-anchor="middle" font-size="14" font-weight="700">Gleiche Grundlage –</text>
+<text x="200" y="430" text-anchor="middle" font-size="14" font-weight="700">die Edition schaltet Funktionen frei.</text>
+</svg>

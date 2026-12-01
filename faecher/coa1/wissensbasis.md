@@ -1444,3 +1444,18 @@ Touchscreen (und Headset) sind **Ein- und Ausgabegerät** zugleich.
 ### Offene Punkte Tag 6
 - Nicht aufgezeichnet: 08:00–09:18, 09:26–09:34, 09:41–10:24, Nachmittag ab 14:05 (Nachmittagsaufgaben unbekannt). Falls Material folgt: BIOS-Update (T06-10/11) ggf. auf kern.
 - Lösungen Übung 10/14 und „Ergänzende Lerninhalte“ des Buchs fehlen im Material.
+
+## Tag 7 · 01.12.2026 – BIOS-Update, UEFI, Systemstart, Windows installieren (Buch Kap. 14.3–14.10, 15, 16)
+- **BIOS-Update (T06-10/11, jetzt kern):** nur bei triftigem Grund (neue CPU, mehr RAM, Fehler); auch über Windows Update › Optionale Updates (T07-1). Neues Mainboard nach Absturz: CPU/RAM nur bei anderem Sockel/Speichertyp neu, Grafikkarte läuft weiter.
+- **UEFI (T07-2):** EFI = Extensible Firmware Interface, Nachfolger des BIOS; Secure Boot lässt nur signierte Startprogramme zu; TPM = Trusted Platform Module (verwahrt Schlüssel); Windows 11: UEFI, Secure Boot-fähig, TPM 2.0 (Microsoft).
+- **Booten (T07-3):** BIOS-Weg: MBR → aktive Partition → Boot-Record → bootmgr; UEFI-Weg: Firmware startet bootmgfw.efi direkt aus der EFI-Partition. MBR: 4 primäre Partitionen, GPT: 128 + Schutz-MBR. BCD bei UEFI in der EFI-Partition (\EFI\Microsoft\Boot; ⚠ Buch S. 160 „\Windows\Boot“). Bootmanager startet immer (⚠ Unterricht „nur Multiboot“).
+- **Multiboot (T07-4, gut):** erst altes, dann neues System; msconfig › Start (Standard, Timeout); heute meist Virtualisierung.
+- **Windows-Start (T07-5):** Phase 1 laden (winload, Kernel, Treiber, Registry), Phase 2 starten (Smss = Session Manager, csrss, wininit, services, winlogon). Schnellstart seit Windows 8 nur beim Herunterfahren.
+- **VirtualBox (T07-6, gut):** VDI/VHD/VMDK, feste vs. dynamische Größe, Host-Taste rechte Strg, Gasterweiterungen (USB ist keine Funktion davon).
+- **Windows installieren (T07-7):** Bootreihenfolge, Setup, Partitionieren; Server ≥ 32 GB; FAT32 Dateien < 4 GB, exFAT (seit Vista SP1), NTFS mit Rechten; Kennwort 3 von 4 Zeichengruppen.
+- **Benutzer/Gruppen (T07-8, kern):** Administrator vs. Standardbenutzer, Rechte meist über Gruppen, UAC; Treiber aus Driver Store auch ohne Admin.
+- **Aufgaben des BS (T07-9):** Vermittler Mensch–Programme–Hardware, Treiber, Schichten (Kernel, HAL).
+- **Netzbefehle (T07-10, gut):** ipconfig /all, ping, tracert (Hops); IP klappt, Name nicht → DNS.
+- **Startoptionen (T07-11/12):** Umschalt + Neu starten → Problembehandlung › Erweiterte Optionen; Starteinstellungen 4/5/6 = abgesicherter Modus (mit Netzwerk/Eingabeaufforderung); Startprotokoll = ntbtlog.txt (Treiber); Last Known Good seit Windows 8 abgeschaltet (Server-Textmenü zeigt sie noch).
+- **Updates/Editionen (T07-13):** Patchday 2. Dienstag (⚠ Unterricht „Mittwoch“), Windows 11 Funktionsupdate 1× jährlich (H2; ⚠ „halbjährlich“ = Windows 10 bis 2021), 26H2 aktuell; Home ohne Domäne/BitLocker/Hyper-V; LTSC alle 2–3 Jahre.
+- **Geschichte (T07-14, gut):** DOS/9x-Linie und NT-Linie (NT 3.1 1993) vereinen sich mit XP (2001).

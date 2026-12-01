@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Vereinfachtes Setup-Fenster: Wo möchten Sie Windows installieren? Eine Zeile: Laufwerk 0, nicht zugewiesener Speicherplatz, 50,0 GB. Darunter die Schaltflächen Löschen, Formatieren und Neu. Selbst aufteilen in drei Schritten: 1 Neu, 2 Größe eingeben, zum Beispiel 20000 MB, 3 Übernehmen. Grüner Kasten: Nichts einstellen und Weiter klicken: Die ganze Platte wird eine große Partition, dazu kleine Systempartitionen, alles automatisch formatiert.</title>
+<rect width="400" height="520" fill="#fff"/>
+
+<!-- Fenster -->
+<rect x="14" y="14" width="372" height="346" rx="8" fill="#fff" stroke="#555" stroke-width="2"/>
+<path d="M14,22 a8,8 0 0 1 8,-8 h356 a8,8 0 0 1 8,8 v20 h-372 z" fill="#555"/>
+<text x="28" y="34" font-size="13" font-weight="700" fill="#fff">Windows-Setup</text>
+<text x="28" y="70" font-size="15" font-weight="700">Wo möchten Sie Windows installieren?</text>
+
+<!-- Tabelle -->
+<rect x="28" y="84" width="344" height="24" fill="#eceff1"/>
+<text x="36" y="101" font-size="13" fill="#444">Name</text>
+<text x="364" y="101" text-anchor="end" font-size="13" fill="#444">Größe</text>
+<rect x="28" y="108" width="344" height="46" fill="#e3ecfb" stroke="#3a6ed8" stroke-width="1.5"/>
+<text x="36" y="127" font-size="14">Laufwerk 0 – nicht</text>
+<text x="36" y="145" font-size="14">zugewiesener Speicherplatz</text>
+<text x="364" y="136" text-anchor="end" font-size="14" font-weight="700">50,0 GB</text>
+
+<!-- Schaltflächen -->
+<rect x="28" y="176" width="100" height="34" rx="5" fill="#fff" stroke="#90a4ae" stroke-width="1.5"/>
+<text x="78" y="198" text-anchor="middle" font-size="14" fill="#444">Löschen</text>
+<rect x="138" y="176" width="112" height="34" rx="5" fill="#fff" stroke="#90a4ae" stroke-width="1.5"/>
+<text x="194" y="198" text-anchor="middle" font-size="14" fill="#444">Formatieren</text>
+<rect x="260" y="176" width="80" height="34" rx="5" fill="#fff" stroke="#3a6ed8" stroke-width="3"/>
+<text x="300" y="198" text-anchor="middle" font-size="15" font-weight="700" fill="#1f4fa8">Neu</text>
+<circle cx="340" cy="176" r="13" fill="#3a6ed8"/><text x="340" y="182" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">1</text>
+
+<!-- Größe + Übernehmen -->
+<text x="28" y="257" font-size="14" font-weight="700">Größe:</text>
+<rect x="84" y="236" width="86" height="32" rx="4" fill="#fff" stroke="#3a6ed8" stroke-width="3"/>
+<text x="94" y="257" font-size="15">20000</text>
+<text x="178" y="257" font-size="14">MB</text>
+<circle cx="170" cy="236" r="13" fill="#3a6ed8"/><text x="170" y="242" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">2</text>
+<rect x="232" y="236" width="122" height="32" rx="5" fill="#fff" stroke="#3a6ed8" stroke-width="3"/>
+<text x="293" y="257" text-anchor="middle" font-size="14" font-weight="700" fill="#1f4fa8">Übernehmen</text>
+<circle cx="354" cy="236" r="13" fill="#3a6ed8"/><text x="354" y="242" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">3</text>
+
+<!-- Weiter -->
+<line x1="28" y1="290" x2="372" y2="290" stroke="#cfd8dc" stroke-width="1.5"/>
+<rect x="272" y="306" width="100" height="36" rx="5" fill="#fff" stroke="#2e7d32" stroke-width="3"/>
+<text x="322" y="329" text-anchor="middle" font-size="15" font-weight="700" fill="#2e7d32">Weiter</text>
+
+<line x1="322" y1="344" x2="322" y2="376" stroke="#2e7d32" stroke-width="3"/>
+<polygon points="314,374 330,374 322,386" fill="#2e7d32"/>
+
+<!-- Grüner Kasten -->
+<rect x="14" y="390" width="372" height="106" rx="10" fill="#e6f2e7" stroke="#2e7d32" stroke-width="2.5"/>
+<text x="200" y="416" text-anchor="middle" font-size="15" font-weight="700" fill="#2e7d32">Nichts einstellen + Weiter</text>
+<text x="200" y="440" text-anchor="middle" font-size="14" fill="#1b5e20">= ganze Platte: eine große Partition,</text>
+<text x="200" y="460" text-anchor="middle" font-size="13" fill="#1b5e20">dazu kleine Systempartitionen,</text>
+<text x="200" y="482" text-anchor="middle" font-size="14" fill="#1b5e20">automatisch formatiert</text>
+<text x="200" y="512" text-anchor="middle" font-size="13" fill="#444">Größe gibst du in MB ein.</text>
+</svg>

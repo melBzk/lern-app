@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 548" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Befehl tippen heißt Programm starten, in vier Schritten von oben nach unten. 1: Du tippst in der Eingabeaufforderung ping google.com. 2: Das Betriebssystem sucht das Programm dazu, ping.exe. 3: Es liegt im Ordner C:, Windows, System32, im Explorer ist die Datei ping.exe zu sehen. 4: Das Betriebssystem startet ping.exe und gibt ihm das Ziel google.com mit, das Programm läuft. Merksatz: Befehle wie ping und tracert sind kleine Programme, die Windows mitbringt.</title>
+<rect width="400" height="548" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Befehl tippen = Programm starten</text>
+
+<!-- 1 -->
+<circle cx="24" cy="78" r="13" fill="#3a6ed8"/><text x="24" y="83" text-anchor="middle" fill="#fff" font-weight="700">1</text>
+<rect x="46" y="42" width="344" height="70" rx="4" fill="#111"/>
+<rect x="46" y="42" width="344" height="20" rx="4" fill="#555"/>
+<text x="54" y="57" fill="#fff" font-size="13">Eingabeaufforderung – du tippst:</text>
+<text x="56" y="94" fill="#fff" font-family="Consolas, monospace" font-size="16">C:\&gt; <tspan fill="#7CFC00" font-weight="700">ping google.com</tspan></text>
+<line x1="218" y1="114" x2="218" y2="128" stroke="#222" stroke-width="2.5"/>
+<polygon points="218,140 211,126 225,126" fill="#222"/>
+
+<!-- 2 -->
+<circle cx="24" cy="164" r="13" fill="#3a6ed8"/><text x="24" y="169" text-anchor="middle" fill="#fff" font-weight="700">2</text>
+<rect x="46" y="142" width="344" height="44" rx="8" fill="#e8f0fe" stroke="#3a6ed8" stroke-width="2"/>
+<text x="218" y="169" text-anchor="middle">Betriebssystem <tspan font-weight="700">sucht ping.exe</tspan></text>
+<line x1="218" y1="188" x2="218" y2="202" stroke="#222" stroke-width="2.5"/>
+<polygon points="218,214 211,200 225,200" fill="#222"/>
+
+<!-- 3 Explorer -->
+<circle cx="24" cy="276" r="13" fill="#3a6ed8"/><text x="24" y="281" text-anchor="middle" fill="#fff" font-weight="700">3</text>
+<rect x="46" y="216" width="344" height="128" rx="6" fill="#fff" stroke="#555" stroke-width="2"/>
+<rect x="54" y="224" width="328" height="26" rx="4" fill="#eceff1" stroke="#888"/>
+<path d="M62,230 h7 l2,3 h10 v11 h-19 z" fill="#F2B100"/>
+<text x="88" y="242" font-size="13">C: › Windows › <tspan font-weight="700">System32</tspan></text>
+<g fill="#bbb">
+<rect x="62" y="262" width="12" height="14" rx="1"/><rect x="82" y="266" width="140" height="7" rx="2"/>
+<rect x="62" y="318" width="12" height="14" rx="1"/><rect x="82" y="322" width="120" height="7" rx="2"/>
+</g>
+<rect x="56" y="284" width="326" height="28" rx="4" fill="#3a6ed8"/>
+<rect x="62" y="290" width="13" height="16" rx="1" fill="#fff"/><rect x="64" y="292" width="9" height="4" fill="#3a6ed8"/>
+<text x="84" y="303" fill="#fff" font-weight="700" font-family="Consolas, monospace" font-size="15">ping.exe</text>
+<line x1="218" y1="346" x2="218" y2="360" stroke="#222" stroke-width="2.5"/>
+<polygon points="218,372 211,358 225,358" fill="#222"/>
+
+<!-- 4 Programm läuft -->
+<circle cx="24" cy="414" r="13" fill="#3a6ed8"/><text x="24" y="419" text-anchor="middle" fill="#fff" font-weight="700">4</text>
+<rect x="46" y="374" width="344" height="80" rx="8" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<g transform="translate(82,414)">
+<circle r="15" fill="#2e7d32"/>
+<g fill="#2e7d32"><rect x="-4" y="-21" width="8" height="10"/><rect x="-4" y="11" width="8" height="10"/><rect x="-21" y="-4" width="10" height="8"/><rect x="11" y="-4" width="10" height="8"/>
+<rect x="-4" y="-21" width="8" height="10" transform="rotate(45)"/><rect x="-4" y="11" width="8" height="10" transform="rotate(45)"/><rect x="-21" y="-4" width="10" height="8" transform="rotate(45)"/><rect x="11" y="-4" width="10" height="8" transform="rotate(45)"/></g>
+<circle r="6" fill="#e8f5e9"/>
+</g>
+<text x="116" y="398" font-weight="700" fill="#2e7d32">Programm läuft</text>
+<text x="116" y="420" font-size="13">Das Betriebssystem startet ping.exe</text>
+<text x="116" y="440" font-size="13">und gibt ihm das Ziel google.com mit.</text>
+
+<!-- Merksatz -->
+<rect x="10" y="468" width="380" height="66" rx="10" fill="#3a6ed8"/>
+<text x="200" y="495" text-anchor="middle" fill="#fff" font-weight="700" font-size="15">ping, tracert &amp; Co. = kleine Programme,</text>
+<text x="200" y="518" text-anchor="middle" fill="#fff" font-weight="700" font-size="15">die Windows mitbringt</text>
+</svg>

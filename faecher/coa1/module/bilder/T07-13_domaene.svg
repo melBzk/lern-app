@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Domäne: ein zentral verwaltetes Firmennetz. Oben der Domänencontroller, ein Server, er verwaltet Anmeldungen und Regeln für alle PCs. Drei Laptops mit Windows Pro sind mit grünen Linien verbunden und haben je einen grünen Haken. Ein vierter Laptop mit Windows Home steht außerhalb, rote gestrichelte Linie mit Kreuz, Sprechblase: Ich kann nicht beitreten.</title>
+<rect width="400" height="480" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Domäne: Firmennetz mit Zentrale</text>
+<rect x="90" y="42" width="220" height="56" rx="10" fill="#3a6ed8"/>
+<text x="200" y="64" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Domänencontroller</text>
+<text x="200" y="86" text-anchor="middle" font-size="13" fill="#fff">Anmeldungen + Regeln für alle</text>
+<rect x="174" y="106" width="52" height="110" rx="4" fill="#333"/>
+<rect x="182" y="116" width="36" height="12" rx="2" fill="#555"/><circle cx="212" cy="122" r="2.5" fill="#7cd67f"/><rect x="182" y="138" width="36" height="12" rx="2" fill="#555"/><circle cx="212" cy="144" r="2.5" fill="#7cd67f"/><rect x="182" y="160" width="36" height="12" rx="2" fill="#555"/><circle cx="212" cy="166" r="2.5" fill="#7cd67f"/><rect x="182" y="182" width="36" height="12" rx="2" fill="#555"/><circle cx="212" cy="188" r="2.5" fill="#7cd67f"/>
+<line x1="200" y1="216" x2="60" y2="292" stroke="#2e7d32" stroke-width="4"/>
+<line x1="200" y1="216" x2="155" y2="292" stroke="#2e7d32" stroke-width="4"/>
+<line x1="200" y1="216" x2="250" y2="292" stroke="#2e7d32" stroke-width="4"/>
+<line x1="200" y1="216" x2="345" y2="292" stroke="#c62828" stroke-width="4" stroke-dasharray="9 6"/>
+<circle cx="130.0" cy="254" r="11" fill="#2e7d32"/><path d="M125.0,254 l4,4 l7,-8" stroke="#fff" stroke-width="2.4" fill="none"/>
+<circle cx="177.5" cy="254" r="11" fill="#2e7d32"/><path d="M172.5,254 l4,4 l7,-8" stroke="#fff" stroke-width="2.4" fill="none"/>
+<circle cx="225.0" cy="254" r="11" fill="#2e7d32"/><path d="M220.0,254 l4,4 l7,-8" stroke="#fff" stroke-width="2.4" fill="none"/>
+<circle cx="272.5" cy="254" r="11" fill="#c62828"/><path d="M267.5,249 l10,10 M277.5,249 l-10,10" stroke="#fff" stroke-width="2.4"/>
+<line x1="300" y1="272" x2="300" y2="372" stroke="#9aa5ad" stroke-width="2" stroke-dasharray="4 4"/>
+<rect x="26" y="296" width="68" height="44" rx="4" fill="#3a6ed8" stroke="#222" stroke-width="2"/><polygon points="18,346 102,346 96,340 24,340" fill="#9aa5ad" stroke="#222" stroke-width="1.5"/><text x="60" y="324" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Pro</text>
+<rect x="121" y="296" width="68" height="44" rx="4" fill="#3a6ed8" stroke="#222" stroke-width="2"/><polygon points="113,346 197,346 191,340 119,340" fill="#9aa5ad" stroke="#222" stroke-width="1.5"/><text x="155" y="324" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Pro</text>
+<rect x="216" y="296" width="68" height="44" rx="4" fill="#3a6ed8" stroke="#222" stroke-width="2"/><polygon points="208,346 292,346 286,340 214,340" fill="#9aa5ad" stroke="#222" stroke-width="1.5"/><text x="250" y="324" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Pro</text>
+<rect x="311" y="296" width="68" height="44" rx="4" fill="#555" stroke="#222" stroke-width="2"/><polygon points="303,346 387,346 381,340 309,340" fill="#9aa5ad" stroke="#222" stroke-width="1.5"/><text x="345" y="324" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Home</text>
+<rect x="210" y="370" width="180" height="40" rx="12" fill="#fff" stroke="#c62828" stroke-width="2"/>
+<polygon points="337,371 345,356 353,371" fill="#fff"/>
+<line x1="337" y1="371" x2="345" y2="356" stroke="#c62828" stroke-width="2"/><line x1="353" y1="371" x2="345" y2="356" stroke="#c62828" stroke-width="2"/>
+<text x="300" y="395" text-anchor="middle" font-size="14" font-weight="700" fill="#c62828">Ich kann nicht beitreten</text>
+<rect x="10" y="426" width="380" height="42" rx="10" fill="#eceff1"/>
+<text x="200" y="452" text-anchor="middle" font-size="14">Firma: <tspan font-weight="700">Pro, Enterprise oder Education</tspan></text>
+</svg>

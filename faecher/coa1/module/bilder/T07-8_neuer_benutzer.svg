@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 700" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Einen neuen Benutzer anlegen, vereinfachte Skizze in vier Schritten. Schritt 1: Im Fenster Computerverwaltung links den Baum öffnen: System, Lokale Benutzer und Gruppen, Benutzer. Rechts stehen die Konten Administrator und Gast. Schritt 2: Rechtsklick in die Liste, Neuer Benutzer. Schritt 3: Im Dialog Neuer Benutzer Benutzername, zum Beispiel Kim, vollständigen Namen, Beschreibung, zum Beispiel Buchhaltung, und zweimal das Kennwort eintragen. Schritt 4: Die vier Kästchen wählen: Benutzer muss Kennwort bei der nächsten Anmeldung ändern, Benutzer kann Kennwort nicht ändern, Kennwort läuft nie ab, Konto ist deaktiviert. Dann Erstellen.</title>
+<rect width="400" height="700" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Neuen Benutzer anlegen</text>
+
+<!-- Fenster Computerverwaltung -->
+<rect x="10" y="40" width="380" height="226" rx="8" fill="#fff" stroke="#555" stroke-width="2"/>
+<path d="M10,48 a8,8 0 0 1 8,-8 h364 a8,8 0 0 1 8,8 v18 h-380 z" fill="#555"/>
+<text x="22" y="59" fill="#fff" font-size="13" font-weight="700">Computerverwaltung</text>
+<line x1="200" y1="66" x2="200" y2="266" stroke="#bbb" stroke-width="1.5"/>
+<g font-size="13">
+<text x="20" y="88">Computerverwaltung</text>
+<text x="28" y="110">› System</text>
+<text x="40" y="132">› Lokale Benutzer</text>
+<text x="52" y="149">und Gruppen</text>
+<rect x="46" y="158" width="100" height="24" rx="4" fill="#3a6ed8"/>
+<text x="54" y="175" fill="#fff" font-weight="700">› Benutzer</text>
+<text x="54" y="202">› Gruppen</text>
+</g>
+<circle cx="164" cy="170" r="13" fill="#3a6ed8"/><text x="164" y="175" text-anchor="middle" fill="#fff" font-weight="700" font-size="14">1</text>
+
+<!-- Liste rechts -->
+<g font-size="13">
+<circle cx="220" cy="84" r="5" fill="#555"/><path d="M212,96 q0,-6 8,-6 q8,0 8,6 z" fill="#555"/>
+<text x="234" y="94">Administrator</text>
+<circle cx="220" cy="112" r="5" fill="#555"/><path d="M212,124 q0,-6 8,-6 q8,0 8,6 z" fill="#555"/>
+<text x="234" y="122">Gast</text>
+</g>
+<!-- Rechtsklick-Menü -->
+<text x="214" y="156" font-size="13" fill="#444">Rechtsklick:</text>
+<rect x="214" y="164" width="164" height="34" rx="4" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<rect x="218" y="168" width="156" height="26" rx="3" fill="#3a6ed8"/>
+<text x="226" y="186" fill="#fff" font-weight="700" font-size="13">Neuer Benutzer …</text>
+<circle cx="370" cy="150" r="13" fill="#3a6ed8"/><text x="370" y="155" text-anchor="middle" fill="#fff" font-weight="700">2</text>
+
+<!-- Pfeil nach unten -->
+<line x1="296" y1="200" x2="296" y2="284" stroke="#222" stroke-width="2.5"/>
+<polygon points="296,296 289,282 303,282" fill="#222"/>
+
+<!-- Dialog Neuer Benutzer -->
+<rect x="20" y="298" width="360" height="390" rx="8" fill="#f5f7fa" stroke="#555" stroke-width="2"/>
+<path d="M20,306 a8,8 0 0 1 8,-8 h344 a8,8 0 0 1 8,8 v18 h-360 z" fill="#555"/>
+<text x="32" y="317" fill="#fff" font-size="13" font-weight="700">Neuer Benutzer</text>
+
+<g font-size="13">
+<text x="34" y="352">Benutzername:</text>
+<rect x="186" y="336" width="180" height="24" rx="3" fill="#fff" stroke="#888"/>
+<text x="194" y="353">Kim <tspan fill="#888">(Beispiel)</tspan></text>
+<text x="34" y="384">Vollständiger Name:</text>
+<rect x="186" y="368" width="180" height="24" rx="3" fill="#fff" stroke="#888"/>
+<text x="34" y="416">Beschreibung:</text>
+<rect x="186" y="400" width="180" height="24" rx="3" fill="#fff" stroke="#888"/>
+<text x="194" y="417">Buchhaltung <tspan fill="#888">(Bsp.)</tspan></text>
+<text x="34" y="452">Kennwort:</text>
+<rect x="186" y="436" width="180" height="24" rx="3" fill="#fff" stroke="#888"/>
+<text x="194" y="453">••••••••</text>
+<text x="34" y="484">Kennwort bestätigen:</text>
+<rect x="186" y="468" width="180" height="24" rx="3" fill="#fff" stroke="#888"/>
+<text x="194" y="485">••••••••</text>
+</g>
+<circle cx="14" cy="414" r="12" fill="#3a6ed8"/><text x="14" y="419" text-anchor="middle" fill="#fff" font-weight="700">3</text>
+
+<line x1="34" y1="506" x2="366" y2="506" stroke="#ccc" stroke-width="1.5"/>
+<g font-size="13">
+<rect x="34" y="518" width="14" height="14" rx="2" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<text x="56" y="530">Benutzer muss Kennwort bei der nächsten</text>
+<text x="56" y="547">Anmeldung ändern</text>
+<rect x="34" y="558" width="14" height="14" rx="2" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<text x="56" y="570">Benutzer kann Kennwort nicht ändern</text>
+<rect x="34" y="582" width="14" height="14" rx="2" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<text x="56" y="594">Kennwort läuft nie ab</text>
+<rect x="34" y="606" width="14" height="14" rx="2" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<text x="56" y="618">Konto ist deaktiviert</text>
+</g>
+<rect x="250" y="642" width="116" height="32" rx="5" fill="#3a6ed8"/>
+<text x="308" y="663" text-anchor="middle" fill="#fff" font-weight="700">Erstellen</text>
+<circle cx="14" cy="580" r="12" fill="#3a6ed8"/><text x="14" y="585" text-anchor="middle" fill="#fff" font-weight="700">4</text>
+<text x="34" y="663" font-size="13" fill="#444">Kästchen wählen, dann</text>
+<line x1="186" y1="658" x2="236" y2="658" stroke="#222" stroke-width="2.5"/>
+<polygon points="248,658 234,651 234,665" fill="#222"/>
+</svg>

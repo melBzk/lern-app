@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 540" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Festplatte als Reihe von Sektoren. Ganz links rot der erste Sektor: der MBR. Daneben blau Partition 1, System, Laufwerk C; ihr erster Sektor ist orange: der Boot-Record, also der erste Sektor der Systempartition. Rechts grün Partition 2, Daten, Laufwerk D. Eine Lupe zeigt den Inhalt des MBR: die Partitionstabelle mit Partition 1, aktiv, mit Stern markiert, und Partition 2. Gestartet wird von der aktiven Partition. Unten: Eine DVD oder CD hat keine Partitionen, ihr erster Sektor heißt Boot-Record.</title>
+<rect width="400" height="540" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Die Festplatte, Sektor für Sektor</text>
+
+<!-- Beschriftung Partitionen -->
+<text x="152" y="54" text-anchor="middle" font-size="13" font-weight="700" fill="#3a6ed8">Partition 1</text>
+<text x="152" y="70" text-anchor="middle" font-size="13" fill="#3a6ed8">System (C:)</text>
+<text x="316" y="54" text-anchor="middle" font-size="13" font-weight="700" fill="#2e7d32">Partition 2</text>
+<text x="316" y="70" text-anchor="middle" font-size="13" fill="#2e7d32">Daten (D:)</text>
+
+<!-- Sektorreihe -->
+<rect x="10" y="78" width="380" height="52" rx="6" fill="#555"/>
+<rect x="14" y="82" width="44" height="44" rx="3" fill="#c62828"/>
+<text x="36" y="109" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">MBR</text>
+<rect x="62" y="82" width="180" height="44" rx="3" fill="#dbe7fb"/>
+<rect x="64" y="84" width="32" height="40" rx="2" fill="#e8710a"/>
+<g fill="#fff" stroke="#3a6ed8" stroke-width="1"><rect x="100" y="84" width="32" height="40" rx="2"/><rect x="136" y="84" width="32" height="40" rx="2"/><rect x="172" y="84" width="32" height="40" rx="2"/><rect x="208" y="84" width="32" height="40" rx="2"/></g>
+<rect x="246" y="82" width="140" height="44" rx="3" fill="#dcefdc"/>
+<g fill="#fff" stroke="#2e7d32" stroke-width="1"><rect x="248" y="84" width="32" height="40" rx="2"/><rect x="284" y="84" width="32" height="40" rx="2"/><rect x="320" y="84" width="32" height="40" rx="2"/><rect x="356" y="84" width="28" height="40" rx="2"/></g>
+
+<!-- Boot-Record Hinweis -->
+<path d="M80,130 V150 H124" fill="none" stroke="#e8710a" stroke-width="2"/>
+<text x="130" y="155" font-weight="700" fill="#e8710a">Boot-Record</text>
+<text x="130" y="174" font-size="13">= 1. Sektor der Systempartition</text>
+
+<!-- MBR Hinweis -->
+<line x1="36" y1="130" x2="36" y2="184" stroke="#c62828" stroke-width="2"/>
+<text x="14" y="202" font-weight="700" fill="#c62828">MBR = 1. Sektor der Platte</text>
+
+<!-- Lupe -->
+<line x1="196" y1="370" x2="236" y2="408" stroke="#555" stroke-width="12" stroke-linecap="round"/>
+<circle cx="130" cy="310" r="92" fill="#fff" stroke="#555" stroke-width="6"/>
+<text x="130" y="262" text-anchor="middle" font-size="13" font-weight="700" fill="#c62828">Blick in den MBR:</text>
+<text x="130" y="284" text-anchor="middle" font-weight="700">Partitionstabelle</text>
+<rect x="60" y="296" width="140" height="30" rx="5" fill="#dbe7fb" stroke="#3a6ed8" stroke-width="1.5"/>
+<text x="130" y="316" text-anchor="middle" font-size="13" font-weight="700" fill="#28407a">Partition 1  aktiv ★</text>
+<rect x="60" y="332" width="140" height="30" rx="5" fill="#dcefdc" stroke="#2e7d32" stroke-width="1.5"/>
+<text x="130" y="352" text-anchor="middle" font-size="13" fill="#1b5e20">Partition 2</text>
+
+<!-- Erklärung rechts -->
+<text x="250" y="270" font-size="13">Das BIOS liest</text>
+<text x="250" y="288" font-size="13">die Tabelle.</text>
+<text x="250" y="314" font-size="13">Gestartet wird</text>
+<text x="250" y="332" font-size="13">die Partition, die</text>
+<text x="250" y="350" font-size="13" font-weight="700">aktiv ★ ist.</text>
+
+<!-- DVD -->
+<rect x="10" y="420" width="380" height="104" rx="10" fill="#eceff1"/>
+<circle cx="62" cy="472" r="38" fill="#cfd8dc" stroke="#555" stroke-width="2"/>
+<circle cx="62" cy="472" r="22" fill="none" stroke="#9aa5ad" stroke-width="1.5"/>
+<circle cx="62" cy="472" r="7" fill="#fff" stroke="#555" stroke-width="2"/>
+<text x="116" y="452" font-weight="700">DVD, CD, Diskette:</text>
+<text x="116" y="474" font-size="13">keine Partitionen</text>
+<text x="116" y="496" font-size="13">→ 1. Sektor = <tspan font-weight="700" fill="#e8710a">Boot-Record</tspan></text>
+</svg>

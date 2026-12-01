@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Warum Windows 10 schneller startet, zwei Spalten. Links früher, Ruhezustand: Der gesamte Inhalt des Arbeitsspeichers, System-Teil und Benutzer-Teil, wird auf den Datenträger, zum Beispiel eine SSD, gesichert. Rechts Windows 10 mit Schnellstart: System-Teil und Benutzer-Teil sind durch eine Linie getrennt, nur der System-Teil kommt in den dauerhaften Ruhezustand, Hibernate, und wird auf den Datenträger gesichert. Unten: Beim nächsten Start muss ein großer Teil der Systemkonfiguration nicht neu geladen werden, Windows 10 startet deutlich schneller.</title>
+<rect width="400" height="520" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Warum Windows 10 schneller startet</text>
+
+<!-- ===== linke Spalte: früher ===== -->
+<rect x="10" y="40" width="185" height="46" rx="10" fill="#78909c"/>
+<text x="102.5" y="59" text-anchor="middle" font-weight="700" fill="#fff">früher:</text>
+<text x="102.5" y="77" text-anchor="middle" fill="#fff">Ruhezustand</text>
+
+<text x="102.5" y="112" text-anchor="middle" font-size="13" fill="#444">Arbeitsspeicher</text>
+<rect x="25" y="120" width="155" height="62" rx="4" fill="#546e7a"/>
+<rect x="32" y="128" width="30" height="34" rx="2" fill="#3a6ed8"/>
+<rect x="69" y="128" width="30" height="34" rx="2" fill="#3a6ed8"/>
+<rect x="106" y="128" width="30" height="34" rx="2" fill="#ef8a17"/>
+<rect x="143" y="128" width="30" height="34" rx="2" fill="#ef8a17"/>
+<g fill="#d4a017"><rect x="34" y="182" width="6" height="8"/><rect x="48" y="182" width="6" height="8"/><rect x="62" y="182" width="6" height="8"/><rect x="76" y="182" width="6" height="8"/><rect x="90" y="182" width="6" height="8"/><rect x="110" y="182" width="6" height="8"/><rect x="124" y="182" width="6" height="8"/><rect x="138" y="182" width="6" height="8"/><rect x="152" y="182" width="6" height="8"/><rect x="166" y="182" width="6" height="8"/></g>
+<text x="65" y="210" text-anchor="middle" font-size="13" font-weight="700" fill="#3a6ed8">System</text>
+<text x="140" y="210" text-anchor="middle" font-size="13" font-weight="700" fill="#c25e00">Benutzer</text>
+
+<path d="M32,220 v8 h141 v-8" fill="none" stroke="#222" stroke-width="2"/>
+<line x1="102.5" y1="228" x2="102.5" y2="296" stroke="#222" stroke-width="4"/>
+<polygon points="92,294 113,294 102.5,308" fill="#222"/>
+<text x="114" y="262" font-size="13" font-weight="700">ALLES</text>
+<text x="114" y="278" font-size="13">gesichert</text>
+
+<rect x="30" y="312" width="145" height="48" rx="8" fill="#eceff1" stroke="#555" stroke-width="1.5"/>
+<text x="102.5" y="333" text-anchor="middle" font-weight="700">Datenträger</text>
+<text x="102.5" y="351" text-anchor="middle" font-size="13" fill="#444">z. B. SSD</text>
+
+<!-- ===== rechte Spalte: Windows 10 ===== -->
+<rect x="205" y="40" width="185" height="46" rx="10" fill="#222"/>
+<text x="297.5" y="59" text-anchor="middle" font-weight="700" fill="#fff">Windows 10:</text>
+<text x="297.5" y="77" text-anchor="middle" fill="#fff">Schnellstart</text>
+
+<text x="297.5" y="112" text-anchor="middle" font-size="13" fill="#444">Arbeitsspeicher</text>
+<rect x="220" y="120" width="155" height="62" rx="4" fill="#546e7a"/>
+<rect x="227" y="128" width="30" height="34" rx="2" fill="#3a6ed8"/>
+<rect x="264" y="128" width="30" height="34" rx="2" fill="#3a6ed8"/>
+<rect x="301" y="128" width="30" height="34" rx="2" fill="#ef8a17"/>
+<rect x="338" y="128" width="30" height="34" rx="2" fill="#ef8a17"/>
+<g fill="#d4a017"><rect x="229" y="182" width="6" height="8"/><rect x="243" y="182" width="6" height="8"/><rect x="257" y="182" width="6" height="8"/><rect x="271" y="182" width="6" height="8"/><rect x="285" y="182" width="6" height="8"/><rect x="305" y="182" width="6" height="8"/><rect x="319" y="182" width="6" height="8"/><rect x="333" y="182" width="6" height="8"/><rect x="347" y="182" width="6" height="8"/><rect x="361" y="182" width="6" height="8"/></g>
+<!-- Trennlinie -->
+<line x1="297.5" y1="114" x2="297.5" y2="216" stroke="#c62828" stroke-width="3"/>
+<text x="260" y="210" text-anchor="middle" font-size="13" font-weight="700" fill="#3a6ed8">System</text>
+<text x="337" y="210" text-anchor="middle" font-size="13" font-weight="700" fill="#c25e00">Benutzer</text>
+
+<path d="M227,220 v8 h67 v-8" fill="none" stroke="#222" stroke-width="2"/>
+<line x1="260" y1="228" x2="260" y2="296" stroke="#222" stroke-width="4"/>
+<polygon points="249.5,294 270.5,294 260,308" fill="#222"/>
+<!-- Mond -->
+<path d="M232,244 a13,13 0 1 0 14,18 a10,10 0 1 1 -14,-18 z" fill="#F2B100" stroke="#555" stroke-width="1"/>
+<text x="272" y="250" font-size="13" font-weight="700">nur System:</text>
+<text x="272" y="266" font-size="13">dauerhafter</text>
+<text x="272" y="282" font-size="13">Ruhezustand</text>
+<text x="272" y="298" font-size="13" fill="#444">(Hibernate)</text>
+
+<rect x="225" y="312" width="145" height="48" rx="8" fill="#eceff1" stroke="#555" stroke-width="1.5"/>
+<text x="297.5" y="333" text-anchor="middle" font-weight="700">Datenträger</text>
+<text x="297.5" y="351" text-anchor="middle" font-size="13" fill="#444">z. B. SSD</text>
+
+<!-- ===== Ergebnis ===== -->
+<line x1="297.5" y1="360" x2="297.5" y2="384" stroke="#2e7d32" stroke-width="3"/>
+<polygon points="290.5,382 304.5,382 297.5,394" fill="#2e7d32"/>
+<rect x="10" y="396" width="380" height="112" rx="12" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<!-- Stoppuhr -->
+<g transform="translate(52,454)">
+<rect x="-5" y="-34" width="10" height="7" rx="2" fill="#555"/>
+<circle cx="0" cy="0" r="24" fill="#fff" stroke="#555" stroke-width="3"/>
+<line x1="0" y1="0" x2="0" y2="-16" stroke="#2e7d32" stroke-width="3" stroke-linecap="round"/>
+<line x1="0" y1="0" x2="11" y2="6" stroke="#2e7d32" stroke-width="3" stroke-linecap="round"/>
+<circle cx="0" cy="0" r="3" fill="#555"/>
+</g>
+<text x="92" y="420" font-weight="700">nächster Start:</text>
+<text x="92" y="440">großer Teil der</text>
+<text x="92" y="458">Systemkonfiguration muss</text>
+<text x="92" y="476">nicht neu geladen werden</text>
+<text x="92" y="498" font-size="15" font-weight="700" fill="#2e7d32">→ deutlich schneller</text>
+</svg>

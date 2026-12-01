@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Die virtuelle Festplatte ist eine Datei, hier jeweils mit 50 GB Größe. Links dynamisch wachsend, ohne Haken: Die Datei belegt nur, was drin ist, und wächst mit dem Inhalt. Rechts feste Größe, mit Haken Volle Größe im Voraus allozieren: Die Datei belegt sofort die vollen 50 GB. Unten drei Dateiformate: .vdi von VirtualBox, .vhd von Microsoft, .vmdk von VMware.</title>
+<rect width="400" height="480" fill="#fff"/>
+<text x="200" y="28" text-anchor="middle" font-size="17" font-weight="700">Festplatte = eine Datei mit 50 GB</text>
+
+<line x1="200" y1="50" x2="200" y2="370" stroke="#cfd8dc" stroke-width="2"/>
+
+<!-- Links: dynamisch -->
+<text x="100" y="66" text-anchor="middle" font-size="15" font-weight="700">dynamisch wachsend</text>
+<text x="100" y="86" text-anchor="middle" font-size="13" fill="#444">ohne Haken</text>
+<path d="M50,120 h76 l24,24 v166 h-100 z" fill="#fff" stroke="#555" stroke-width="2.5"/>
+<path d="M126,120 v24 h24" fill="none" stroke="#555" stroke-width="2"/>
+<rect x="70" y="150" width="50" height="140" fill="#fff" stroke="#90a4ae" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="70" y="250" width="50" height="40" fill="#3a6ed8"/>
+<line x1="138" y1="282" x2="138" y2="224" stroke="#3a6ed8" stroke-width="4"/>
+<polygon points="130,226 146,226 138,212" fill="#3a6ed8"/>
+<text x="100" y="336" text-anchor="middle" font-size="13">belegt nur, was drin ist</text>
+<text x="100" y="354" text-anchor="middle" font-size="13">wächst mit dem Inhalt</text>
+
+<!-- Rechts: fest -->
+<text x="300" y="66" text-anchor="middle" font-size="15" font-weight="700">feste Größe</text>
+<text x="300" y="86" text-anchor="middle" font-size="13" fill="#444">Haken „Volle Größe</text>
+<text x="300" y="102" text-anchor="middle" font-size="13" fill="#444">im Voraus allozieren“</text>
+<path d="M250,120 h76 l24,24 v166 h-100 z" fill="#fff" stroke="#555" stroke-width="2.5"/>
+<path d="M326,120 v24 h24" fill="none" stroke="#555" stroke-width="2"/>
+<rect x="270" y="150" width="50" height="140" fill="#3a6ed8" stroke="#3a6ed8" stroke-width="2"/>
+<text x="300" y="336" text-anchor="middle" font-size="13">belegt sofort</text>
+<text x="300" y="354" text-anchor="middle" font-size="13">die vollen 50 GB</text>
+
+<!-- Formate -->
+<text x="200" y="398" text-anchor="middle" font-size="13" fill="#555">Dateiformate:</text>
+<rect x="14" y="408" width="118" height="54" rx="8" fill="#eceff1" stroke="#90a4ae" stroke-width="1.5"/>
+<text x="73" y="430" text-anchor="middle" font-size="15" font-weight="700">.vdi</text>
+<text x="73" y="450" text-anchor="middle" font-size="13" fill="#444">VirtualBox</text>
+<rect x="141" y="408" width="118" height="54" rx="8" fill="#eceff1" stroke="#90a4ae" stroke-width="1.5"/>
+<text x="200" y="430" text-anchor="middle" font-size="15" font-weight="700">.vhd</text>
+<text x="200" y="450" text-anchor="middle" font-size="13" fill="#444">Microsoft</text>
+<rect x="268" y="408" width="118" height="54" rx="8" fill="#eceff1" stroke="#90a4ae" stroke-width="1.5"/>
+<text x="327" y="430" text-anchor="middle" font-size="15" font-weight="700">.vmdk</text>
+<text x="327" y="450" text-anchor="middle" font-size="13" fill="#444">VMware</text>
+</svg>

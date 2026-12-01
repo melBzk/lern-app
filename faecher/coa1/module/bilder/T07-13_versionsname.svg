@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 470" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Was steckt im Versionsnamen 25H2? Die Zahl 25 steht für das Jahr 2025. H2 steht für die zweite Jahreshälfte, H wie englisch half, Hälfte. Darunter: Windows 10 bekam bis 2021 zweimal im Jahr ein Funktionsupdate. Windows 11 bekommt es einmal im Jahr. Unten: Version prüfen mit Windows-Taste plus R und winver.</title>
+<rect width="400" height="470" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Was steckt in „25H2“?</text>
+<rect x="90" y="48" width="220" height="96" rx="12" fill="#eceff1"/>
+<text x="197" y="124" text-anchor="end" font-size="72" font-weight="800" fill="#3a6ed8">25</text>
+<text x="203" y="124" font-size="72" font-weight="800" fill="#555">H2</text>
+<line x1="156.0" y1="146.0" x2="125.0" y2="183.2" stroke="#3a6ed8" stroke-width="3"/><polygon points="116.0,194.0 118.8,178.1 131.1,188.4" fill="#3a6ed8"/>
+<line x1="244.0" y1="146.0" x2="275.0" y2="183.2" stroke="#555" stroke-width="3"/><polygon points="284.0,194.0 268.9,188.4 281.2,178.1" fill="#555"/>
+<rect x="14" y="198" width="176" height="76" rx="10" fill="#3a6ed8"/>
+<text x="102" y="230" text-anchor="middle" font-size="15" fill="#fff">Jahr</text>
+<text x="102" y="258" text-anchor="middle" font-size="22" font-weight="800" fill="#fff">2025</text>
+<rect x="210" y="198" width="176" height="76" rx="10" fill="#fff" stroke="#555" stroke-width="2"/>
+<text x="298" y="228" text-anchor="middle" font-size="15" font-weight="700">2. Jahreshälfte</text>
+<text x="298" y="252" text-anchor="middle" font-size="13" fill="#444">H = half (Hälfte)</text>
+<text x="200" y="312" text-anchor="middle" font-size="15" font-weight="700">Wie oft kommt eine neue Version?</text>
+<rect x="14" y="324" width="372" height="44" rx="8" fill="#eceff1"/>
+<text x="28" y="351"><tspan font-weight="700">Windows 10 (bis 2021):</tspan> 2× im Jahr</text>
+<rect x="14" y="376" width="372" height="44" rx="8" fill="#eceff1"/>
+<text x="28" y="403"><tspan font-weight="700">Windows 11:</tspan> 1× im Jahr</text>
+<text x="200" y="452" text-anchor="middle" font-size="14" fill="#444">Version prüfen: <tspan font-weight="700" fill="#222">Windows + R → winver</tspan></text>
+</svg>

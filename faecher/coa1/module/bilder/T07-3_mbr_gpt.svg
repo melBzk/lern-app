@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Vergleich in zwei Spalten. Links grau: älterer PC mit BIOS und MBR, höchstens vier primäre Partitionen, also Haupt-Partitionen. Rechts blau: PC mit UEFI und GPT, bis zu 128 Partitionen. Ganz vorn in der GPT steckt eine MBR-Emulation. Sie heißt auch Schutz-MBR. Ein altes Programm, das keine GPT kennt, sagt dadurch: Ich sehe eine belegte Partition über die ganze Platte. Zweck: Schutz, denn das alte Programm hält die Platte nicht für leer und überschreibt nichts.</title>
+<rect width="400" height="500" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">MBR oder GPT?</text>
+
+<!-- Linke Spalte -->
+<rect x="10" y="42" width="185" height="56" rx="10" fill="#555"/>
+<text x="102.5" y="65" text-anchor="middle" font-size="13" fill="#fff">Älterer PC:</text>
+<text x="102.5" y="86" text-anchor="middle" font-weight="700" fill="#fff">BIOS + MBR</text>
+<g fill="#eceff1" stroke="#555" stroke-width="1.5">
+<rect x="20" y="110" width="165" height="34" rx="5"/><rect x="20" y="150" width="165" height="34" rx="5"/>
+<rect x="20" y="190" width="165" height="34" rx="5"/><rect x="20" y="230" width="165" height="34" rx="5"/>
+</g>
+<g font-size="13" text-anchor="middle">
+<text x="102.5" y="132">primäre Partition 1</text><text x="102.5" y="172">primäre Partition 2</text>
+<text x="102.5" y="212">primäre Partition 3</text><text x="102.5" y="252">primäre Partition 4</text>
+</g>
+<text x="102.5" y="290" text-anchor="middle" font-weight="700">max. 4 primäre</text>
+<text x="102.5" y="312" text-anchor="middle" font-size="13" fill="#555">(Haupt-Partitionen)</text>
+
+<!-- Rechte Spalte -->
+<rect x="205" y="42" width="175" height="56" rx="10" fill="#3a6ed8"/>
+<text x="292.5" y="65" text-anchor="middle" font-size="13" fill="#fff">PC mit UEFI:</text>
+<text x="292.5" y="86" text-anchor="middle" font-weight="700" fill="#fff">GPT</text>
+<rect x="210" y="110" width="165" height="30" rx="5" fill="#cfd8dc" stroke="#555" stroke-width="1.5"/>
+<text x="292.5" y="130" text-anchor="middle" font-size="13" font-weight="700">MBR-Emulation</text>
+<g fill="#dbe7fb" stroke="#3a6ed8" stroke-width="1">
+<rect x="210" y="148" width="17" height="22" rx="2"/><rect x="231" y="148" width="17" height="22" rx="2"/><rect x="252" y="148" width="17" height="22" rx="2"/><rect x="273" y="148" width="17" height="22" rx="2"/><rect x="294" y="148" width="17" height="22" rx="2"/><rect x="315" y="148" width="17" height="22" rx="2"/><rect x="336" y="148" width="17" height="22" rx="2"/><rect x="357" y="148" width="17" height="22" rx="2"/>
+<rect x="210" y="174" width="17" height="22" rx="2"/><rect x="231" y="174" width="17" height="22" rx="2"/><rect x="252" y="174" width="17" height="22" rx="2"/><rect x="273" y="174" width="17" height="22" rx="2"/><rect x="294" y="174" width="17" height="22" rx="2"/><rect x="315" y="174" width="17" height="22" rx="2"/><rect x="336" y="174" width="17" height="22" rx="2"/><rect x="357" y="174" width="17" height="22" rx="2"/>
+<rect x="210" y="200" width="17" height="22" rx="2"/><rect x="231" y="200" width="17" height="22" rx="2"/><rect x="252" y="200" width="17" height="22" rx="2"/><rect x="273" y="200" width="17" height="22" rx="2"/><rect x="294" y="200" width="17" height="22" rx="2"/><rect x="315" y="200" width="17" height="22" rx="2"/><rect x="336" y="200" width="17" height="22" rx="2"/><rect x="357" y="200" width="17" height="22" rx="2"/>
+<rect x="210" y="226" width="17" height="22" rx="2"/><rect x="231" y="226" width="17" height="22" rx="2"/><rect x="252" y="226" width="17" height="22" rx="2"/><rect x="273" y="226" width="17" height="22" rx="2"/>
+</g>
+<text x="320" y="244" text-anchor="middle" font-weight="700" fill="#3a6ed8">…</text>
+<text x="292.5" y="290" text-anchor="middle" font-weight="700" fill="#3a6ed8">bis 128 Partitionen</text>
+
+<!-- Verbindung MBR-Emulation zum alten Programm -->
+<path d="M375,125 H390 V352" fill="none" stroke="#555" stroke-width="2" stroke-dasharray="5 4"/>
+<polygon points="383,352 397,352 390,364" fill="#555"/>
+
+<!-- altes Programm -->
+<rect x="322" y="366" width="68" height="52" rx="4" fill="#eceff1" stroke="#555" stroke-width="2"/>
+<rect x="322" y="366" width="68" height="12" rx="2" fill="#555"/>
+<g stroke="#9aa5ad" stroke-width="3"><line x1="330" y1="390" x2="380" y2="390"/><line x1="330" y1="402" x2="368" y2="402"/></g>
+<text x="356" y="436" text-anchor="middle" font-size="13">altes</text>
+<text x="356" y="452" text-anchor="middle" font-size="13">Programm</text>
+
+<!-- Sprechblase -->
+<rect x="14" y="356" width="290" height="70" rx="14" fill="#fff" stroke="#555" stroke-width="2"/>
+<polygon points="302,382 318,392 302,400" fill="#fff" stroke="#555" stroke-width="2" stroke-linejoin="round"/>
+<line x1="303" y1="384" x2="303" y2="398" stroke="#fff" stroke-width="3"/>
+<text x="158" y="384" text-anchor="middle" font-size="13">GPT kenne ich nicht.</text>
+<text x="158" y="408" text-anchor="middle" font-weight="700">Ich sehe EINE belegte Partition.</text>
+
+<text x="200" y="474" text-anchor="middle" font-size="14" font-weight="700" fill="#555">Schutz-MBR: Platte gilt nicht als leer,</text>
+<text x="200" y="494" text-anchor="middle" font-size="14" font-weight="700" fill="#555">alte Programme überschreiben nichts</text>
+</svg>

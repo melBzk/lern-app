@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 680" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Secure Boot als Schranke beim Start, von oben nach unten. 1: Das UEFI will ein Startprogramm starten. Zwei Startprogramme als Briefe: links der Windows-Start mit Siegel, unterschrieben; rechts ein unbekanntes Programm ohne Siegel, vielleicht Schadsoftware. 2: Die Schranke Secure Boot lässt nur vertrauenswürdige Startprogramme durch. 3: Links ist der Weg frei, Windows startet. Rechts ist die Schranke zu, das Programm wird gestoppt. Unten: Windows 11 verlangt UEFI mit Secure Boot und TPM 2.0.</title>
+<defs>
+<g id="brief">
+<rect x="0" y="0" width="120" height="76" rx="4" fill="#fff" stroke="#555" stroke-width="2"/>
+<polyline points="0,0 60,40 120,0" fill="none" stroke="#555" stroke-width="2"/>
+</g>
+</defs>
+<rect width="400" height="680" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Secure Boot – die Schranke beim Start</text>
+
+<!-- 1 UEFI -->
+<circle cx="30" cy="66" r="13" fill="#3a6ed8"/><text x="30" y="71" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">1</text>
+<rect x="120" y="44" width="160" height="44" rx="10" fill="#3a6ed8"/>
+<text x="200" y="72" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">UEFI</text>
+<g stroke="#222" stroke-width="2.5"><line x1="170" y1="88" x2="104" y2="112"/><line x1="230" y1="88" x2="296" y2="112"/></g>
+<g fill="#222"><polygon points="101,104 92,116 107,118"/><polygon points="299,104 308,116 293,118"/></g>
+
+<!-- Briefe -->
+<g transform="translate(36,120)"><use href="#brief"/></g>
+<circle cx="138" cy="186" r="15" fill="#2e7d32"/>
+<path d="M131,186 l5,6 l10,-12" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="96" y="222" text-anchor="middle" font-weight="700">Windows-Start</text>
+<text x="96" y="240" text-anchor="middle" font-size="13" fill="#2e7d32">unterschrieben</text>
+
+<g transform="translate(244,120)"><use href="#brief"/></g>
+<text x="304" y="186" text-anchor="middle" font-size="22" font-weight="700" fill="#c62828">?</text>
+<text x="304" y="222" text-anchor="middle" font-weight="700">unbekannt</text>
+<text x="304" y="240" text-anchor="middle" font-size="13" fill="#c62828">z. B. Schadsoftware</text>
+
+<!-- Pfeile durch die Schranke -->
+<line x1="96" y1="248" x2="96" y2="440" stroke="#2e7d32" stroke-width="4"/>
+<polygon points="86,438 106,438 96,456" fill="#2e7d32"/>
+<line x1="304" y1="248" x2="304" y2="336" stroke="#c62828" stroke-width="4"/>
+<polygon points="294,334 314,334 304,348" fill="#c62828"/>
+<text x="110" y="380" font-size="13" font-weight="700" fill="#2e7d32">frei</text>
+<!-- 2 Schranke -->
+<circle cx="30" cy="284" r="13" fill="#e67e00"/><text x="30" y="289" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">2</text>
+<rect x="56" y="262" width="288" height="46" rx="10" fill="#e67e00"/>
+<text x="200" y="282" text-anchor="middle" font-weight="700" fill="#fff">Secure Boot: nur vertrauens-</text>
+<text x="200" y="300" text-anchor="middle" font-weight="700" fill="#fff">würdige Startprogramme</text>
+<!-- Pfosten -->
+<rect x="190" y="316" width="20" height="96" fill="#555"/>
+<!-- rechts zu -->
+<rect x="210" y="350" width="140" height="12" fill="#fff" stroke="#c62828" stroke-width="2"/>
+<g fill="#c62828"><rect x="222" y="350" width="14" height="12"/><rect x="250" y="350" width="14" height="12"/><rect x="278" y="350" width="14" height="12"/><rect x="306" y="350" width="14" height="12"/><rect x="334" y="350" width="14" height="12"/></g>
+
+<!-- 3 Ergebnis -->
+<circle cx="30" cy="490" r="13" fill="#3a6ed8"/><text x="30" y="495" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">3</text>
+<rect x="50" y="462" width="136" height="56" rx="10" fill="#2e7d32"/>
+<text x="118" y="496" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Windows startet</text>
+<rect x="234" y="380" width="140" height="56" rx="10" fill="#fdecea" stroke="#c62828" stroke-width="2.5"/>
+<text x="304" y="404" text-anchor="middle" font-size="15" font-weight="700" fill="#c62828">gestoppt</text>
+<text x="304" y="424" text-anchor="middle" font-size="13" fill="#c62828">startet nicht</text>
+
+<!-- Windows 11 -->
+<rect x="10" y="560" width="380" height="96" rx="10" fill="#333"/>
+<text x="200" y="590" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Windows 11 verlangt:</text>
+<text x="200" y="616" text-anchor="middle" font-size="15" fill="#fff">UEFI mit Secure Boot</text>
+<text x="200" y="640" text-anchor="middle" font-size="15" fill="#fff">+ TPM 2.0</text>
+</svg>

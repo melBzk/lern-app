@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Im Alltag ohne Admin-Rechte arbeiten. Oben: Eine Person mit dem Namensschild Standardbenutzer will am PC ein Programm installieren. Darüber öffnet sich die Benutzerkontensteuerung und verlangt Name und Kennwort eines Administrator-Kontos. Unten: Ein Angreifer läuft gegen eine Wand mit dem Schild nur Benutzerrechte. Er bekommt nur die eingeschränkten Rechte statt Admin-Rechten. Merksatz: Admin nur, wenn Windows fragt.</title>
+<rect width="400" height="560" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Im Alltag ohne Admin-Rechte</text>
+
+<!-- Oben: Installation + UAC -->
+<rect x="10" y="40" width="380" height="250" rx="10" fill="#e8f0fe"/>
+<circle cx="46" cy="122" r="14" fill="#555"/>
+<path d="M24,200 L24,152 Q24,138 46,138 Q68,138 68,152 L68,200 Z" fill="#555"/>
+<rect x="16" y="208" width="96" height="40" rx="6" fill="#fff" stroke="#555" stroke-width="2"/>
+<text x="64" y="224" text-anchor="middle" font-size="13" font-weight="700">Standard-</text>
+<text x="64" y="241" text-anchor="middle" font-size="13" font-weight="700">benutzer</text>
+
+<!-- Monitor -->
+<rect x="96" y="52" width="286" height="176" rx="6" fill="#333"/>
+<rect x="104" y="60" width="270" height="160" fill="#cfd8dc"/>
+<!-- Installationsfenster -->
+<rect x="112" y="68" width="200" height="70" rx="4" fill="#fff" stroke="#888"/>
+<rect x="112" y="68" width="200" height="18" rx="4" fill="#888"/>
+<text x="120" y="82" font-size="13" fill="#fff">Setup</text>
+<text x="120" y="106" font-size="13">Programm installieren …</text>
+<!-- UAC-Dialog -->
+<rect x="166" y="116" width="202" height="100" rx="5" fill="#fff" stroke="#3a6ed8" stroke-width="2.5"/>
+<rect x="166" y="116" width="202" height="22" rx="5" fill="#3a6ed8"/>
+<text x="173" y="132" font-size="13" fill="#fff" font-weight="700">Benutzerkontensteuerung</text>
+<text x="174" y="153" font-size="13">Administrator-Name und</text>
+<text x="174" y="168" font-size="13">Kennwort eingeben:</text>
+<rect x="174" y="174" width="186" height="17" rx="2" fill="#fff" stroke="#888"/>
+<text x="180" y="187" font-size="13" fill="#888">Name</text>
+<rect x="174" y="195" width="186" height="17" rx="2" fill="#fff" stroke="#888"/>
+<text x="180" y="208" font-size="13" fill="#888">Kennwort</text>
+<rect x="225" y="228" width="28" height="12" fill="#555"/>
+<text x="248" y="268" text-anchor="middle" font-size="13">Braucht es mehr Rechte,</text>
+<text x="248" y="284" text-anchor="middle" font-size="13" font-weight="700">fragt Windows nach einem Admin-Konto.</text>
+
+<!-- Unten: Angreifer gegen Wand -->
+<rect x="10" y="300" width="380" height="180" rx="10" fill="#fdecea"/>
+<!-- Angreifer -->
+<path d="M56,346 a18,18 0 0 1 36,0 v8 h-36 z" fill="#222"/>
+<circle cx="74" cy="352" r="14" fill="#222"/>
+<rect x="62" y="346" width="24" height="7" fill="#fff"/>
+<circle cx="69" cy="349.5" r="2" fill="#222"/><circle cx="79" cy="349.5" r="2" fill="#222"/>
+<path d="M52,430 L52,384 Q52,370 74,370 Q96,370 96,384 L96,430 Z" fill="#222"/>
+<g stroke="#888" stroke-width="3" stroke-linecap="round"><line x1="22" y1="370" x2="40" y2="370"/><line x1="16" y1="390" x2="40" y2="390"/><line x1="22" y1="410" x2="40" y2="410"/></g>
+<text x="74" y="458" text-anchor="middle" font-size="13" font-weight="700">Angreifer</text>
+<!-- Aufprall -->
+<g stroke="#c62828" stroke-width="3" stroke-linecap="round"><line x1="110" y1="356" x2="122" y2="346"/><line x1="112" y1="378" x2="126" y2="378"/><line x1="110" y1="400" x2="122" y2="410"/></g>
+<!-- Wand -->
+<rect x="130" y="314" width="40" height="154" fill="#b0503c"/>
+<g stroke="#fdecea" stroke-width="2">
+<line x1="130" y1="340" x2="170" y2="340"/><line x1="130" y1="366" x2="170" y2="366"/><line x1="130" y1="392" x2="170" y2="392"/><line x1="130" y1="418" x2="170" y2="418"/><line x1="130" y1="444" x2="170" y2="444"/>
+<line x1="150" y1="314" x2="150" y2="340"/><line x1="140" y1="340" x2="140" y2="366"/><line x1="160" y1="340" x2="160" y2="366"/><line x1="150" y1="366" x2="150" y2="392"/><line x1="140" y1="392" x2="140" y2="418"/><line x1="160" y1="392" x2="160" y2="418"/><line x1="150" y1="418" x2="150" y2="444"/>
+</g>
+<rect x="180" y="330" width="200" height="46" rx="6" fill="#fff" stroke="#c62828" stroke-width="2.5"/>
+<text x="280" y="359" text-anchor="middle" font-size="16" font-weight="700" fill="#c62828">nur Benutzerrechte</text>
+<text x="190" y="404" font-size="13">Wirst du gehackt, hat der</text>
+<text x="190" y="422" font-size="13">Angreifer nur <tspan font-weight="700">deine</tspan> Rechte –</text>
+<text x="190" y="440" font-size="13">nicht die eines Admins.</text>
+
+<!-- Merksatz -->
+<rect x="10" y="494" width="380" height="52" rx="10" fill="#3a6ed8"/>
+<text x="200" y="527" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">Admin nur, wenn Windows fragt</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Bootreihenfolge im BIOS, zwei Listen. Links zum Installieren: 1 USB-Stick oder DVD, grün markiert, 2 Festplatte. Pfeil nach rechts. Rechts danach wieder: 1 Festplatte, grün markiert, 2 USB-Stick oder DVD; das schützt vor Schadcode von fremden Medien und der PC startet schneller. Darunter ein dritter Weg: Taste beim Start drücken, dann im Bootmenü das Startgerät einmalig auswählen. Welche Taste, ist je nach Hersteller verschieden.</title>
+<rect width="400" height="500" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Bootreihenfolge im BIOS</text>
+
+<!-- Links -->
+<text x="98" y="60" text-anchor="middle" font-size="15" font-weight="700">zum Installieren</text>
+<rect x="14" y="72" width="168" height="48" rx="8" fill="#e6f2e7" stroke="#2e7d32" stroke-width="2.5"/>
+<circle cx="36" cy="96" r="12" fill="#2e7d32"/><text x="36" y="101" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">1</text>
+<text x="56" y="92" font-size="14" font-weight="700">USB-Stick</text>
+<text x="56" y="110" font-size="13" fill="#444">oder DVD</text>
+<rect x="14" y="128" width="168" height="48" rx="8" fill="#eceff1" stroke="#90a4ae" stroke-width="1.5"/>
+<circle cx="36" cy="152" r="12" fill="#78909c"/><text x="36" y="157" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">2</text>
+<text x="56" y="157" font-size="14">Festplatte</text>
+
+<!-- Pfeil -->
+<line x1="186" y1="124" x2="204" y2="124" stroke="#222" stroke-width="3"/>
+<polygon points="202,116 202,132 214,124" fill="#222"/>
+
+<!-- Rechts -->
+<text x="302" y="60" text-anchor="middle" font-size="15" font-weight="700">danach wieder</text>
+<rect x="218" y="72" width="168" height="48" rx="8" fill="#e6f2e7" stroke="#2e7d32" stroke-width="2.5"/>
+<circle cx="240" cy="96" r="12" fill="#2e7d32"/><text x="240" y="101" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">1</text>
+<text x="260" y="101" font-size="14" font-weight="700">Festplatte</text>
+<rect x="218" y="128" width="168" height="48" rx="8" fill="#eceff1" stroke="#90a4ae" stroke-width="1.5"/>
+<circle cx="240" cy="152" r="12" fill="#78909c"/><text x="240" y="157" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">2</text>
+<text x="260" y="148" font-size="14">USB-Stick</text>
+<text x="260" y="166" font-size="13" fill="#444">oder DVD</text>
+
+<!-- Schild -->
+<rect x="218" y="190" width="168" height="74" rx="8" fill="#3a6ed8"/>
+<path d="M236,206 l12,-5 l12,5 v10 q0,12 -12,17 q-12,-5 -12,-17 z" fill="#fff"/>
+<text x="270" y="214" font-size="13" font-weight="700" fill="#fff">schützt vor</text>
+<text x="270" y="231" font-size="13" font-weight="700" fill="#fff">Schadcode</text>
+<text x="302" y="254" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">+ startet schneller</text>
+
+<!-- dritter Weg -->
+<line x1="14" y1="292" x2="386" y2="292" stroke="#cfd8dc" stroke-width="2"/>
+<text x="200" y="320" text-anchor="middle" font-size="15" font-weight="700">oder: Bootmenü</text>
+<rect x="30" y="340" width="70" height="52" rx="8" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<text x="65" y="372" text-anchor="middle" font-size="15" font-weight="700">Taste</text>
+<line x1="108" y1="366" x2="136" y2="366" stroke="#222" stroke-width="3"/>
+<polygon points="134,358 134,374 146,366" fill="#222"/>
+<rect x="152" y="330" width="226" height="72" rx="8" fill="#eceff1" stroke="#555" stroke-width="1.5"/>
+<text x="166" y="352" font-size="13" fill="#444">Bootmenü – einmal auswählen:</text>
+<rect x="166" y="360" width="198" height="18" rx="3" fill="#2e7d32"/>
+<text x="174" y="374" font-size="13" font-weight="700" fill="#fff">USB-Stick</text>
+<text x="174" y="394" font-size="13" fill="#444">Festplatte</text>
+<text x="65" y="412" text-anchor="middle" font-size="13" fill="#444">beim Start</text>
+
+<rect x="14" y="434" width="372" height="44" rx="8" fill="#fff" stroke="#9aa5ad" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="196" y="461" text-anchor="end" font-size="14">Welche Taste?</text><text x="202" y="461" font-size="14" font-weight="700">je nach Hersteller</text>
+</svg>

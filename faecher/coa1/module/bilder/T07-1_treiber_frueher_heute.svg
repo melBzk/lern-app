@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 700" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Woher kommen Treiber? Früher: der Gerätehersteller stellt den Treiber auf seine eigene Webseite, du lädst ihn selbst herunter und fragst dich: Welche Version? Heute: der Gerätehersteller liefert den Treiber an Microsoft, Microsoft gibt ihn frei, und Windows Update verteilt ihn an viele PCs. Unten: Die meisten Treiber kommen automatisch.</title>
+<defs>
+<g id="pc">
+<rect x="0" y="0" width="56" height="38" rx="4" fill="#333"/>
+<rect x="5" y="5" width="46" height="28" fill="#cfe0fb"/>
+<rect x="22" y="38" width="12" height="8" fill="#555"/>
+<rect x="12" y="46" width="32" height="5" rx="2" fill="#555"/>
+</g>
+<g id="fabrik">
+<path d="M0,40 v-24 l14,-10 v10 l14,-10 v10 l14,-10 v34 z" fill="#90a4ae"/>
+<rect x="30" y="-6" width="8" height="16" fill="#90a4ae"/>
+</g>
+</defs>
+<rect width="400" height="700" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Woher kommen Treiber?</text>
+
+<!-- Früher -->
+<rect x="10" y="42" width="380" height="210" rx="12" fill="#eceff1"/>
+<text x="24" y="68" font-size="16" font-weight="700" fill="#555">Früher</text>
+<!-- Hersteller -->
+<g transform="translate(34,104)"><use href="#fabrik"/></g>
+<text x="55" y="170" text-anchor="middle" font-size="13" font-weight="700">Hersteller</text>
+<line x1="88" y1="128" x2="132" y2="128" stroke="#222" stroke-width="2.5"/>
+<polygon points="130,120 144,128 130,136" fill="#222"/>
+<!-- Webseite -->
+<rect x="148" y="98" width="92" height="62" rx="5" fill="#fff" stroke="#555" stroke-width="2"/>
+<rect x="148" y="98" width="92" height="14" rx="5" fill="#90a4ae"/>
+<rect x="160" y="124" width="68" height="6" fill="#cfd8dc"/><rect x="160" y="138" width="50" height="6" fill="#cfd8dc"/>
+<text x="194" y="180" text-anchor="middle" font-size="13" font-weight="700">eigene Webseite</text>
+<line x1="244" y1="128" x2="282" y2="128" stroke="#222" stroke-width="2.5"/>
+<polygon points="280,120 294,128 280,136" fill="#222"/>
+<!-- Nutzerin -->
+<circle cx="330" cy="112" r="12" fill="#555"/>
+<path d="M310,160 q0,-34 20,-34 q20,0 20,34 z" fill="#555"/>
+<text x="330" y="180" text-anchor="middle" font-size="13" font-weight="700">du lädst selbst</text>
+<!-- Frage -->
+<rect x="196" y="198" width="180" height="38" rx="19" fill="#fff" stroke="#c62828" stroke-width="2"/>
+<text x="286" y="222" text-anchor="middle" font-weight="700" fill="#c62828">? Welche Version?</text>
+
+<!-- Heute -->
+<rect x="10" y="266" width="380" height="350" rx="12" fill="#e8f0fd"/>
+<text x="24" y="292" font-size="16" font-weight="700" fill="#3a6ed8">Heute</text>
+<g transform="translate(40,316)"><use href="#fabrik"/></g>
+<text x="96" y="350" font-weight="700">Gerätehersteller</text>
+<line x1="62" y1="364" x2="62" y2="396" stroke="#3a6ed8" stroke-width="3"/>
+<polygon points="54,394 70,394 62,408" fill="#3a6ed8"/>
+<text x="82" y="390" font-size="13" font-weight="700" fill="#3a6ed8">liefert Treiber</text>
+<!-- Microsoft -->
+<rect x="24" y="410" width="250" height="52" rx="10" fill="#fff" stroke="#3a6ed8" stroke-width="2.5"/>
+<text x="40" y="442" font-weight="700">Microsoft</text>
+<circle cx="150" cy="436" r="13" fill="#2e7d32"/>
+<path d="M143,436 l5,6 l10,-12" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="170" y="442" font-weight="700" fill="#2e7d32">gibt frei</text>
+<line x1="62" y1="462" x2="62" y2="494" stroke="#3a6ed8" stroke-width="3"/>
+<polygon points="54,492 70,492 62,506" fill="#3a6ed8"/>
+<text x="82" y="488" font-size="13" font-weight="700" fill="#3a6ed8">Windows Update</text>
+<!-- viele PCs -->
+<g transform="translate(34,516)"><use href="#pc"/></g>
+<g transform="translate(110,516)"><use href="#pc"/></g>
+<g transform="translate(186,516)"><use href="#pc"/></g>
+<g transform="translate(262,516)"><use href="#pc"/></g>
+<text x="200" y="596" text-anchor="middle" font-size="13" font-weight="700">viele PCs</text>
+
+<rect x="10" y="630" width="380" height="52" rx="10" fill="#e67e00"/>
+<text x="200" y="662" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Die meisten Treiber kommen automatisch.</text>
+</svg>

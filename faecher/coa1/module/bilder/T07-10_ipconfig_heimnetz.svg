@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 580" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Dein PC im Heimnetz, als Heimnetz-Skizze von oben nach unten. Der PC hat eine private IP-Adresse, Beispiel 192.168.178.20. Ein Kabel führt zum Router, er ist das Standardgateway, Beispiel 192.168.178.1, das Tor ins Internet. Nach außen zum Internet zeigt sich eine öffentliche IP-Adresse. Unten: IPv4 wird in Dezimalzahlen mit Punkten geschrieben, IPv6 lang und hexadezimal, intern ist beides binär. Alle Zahlen sind ausgedachte Beispiele.</title>
+<rect width="400" height="580" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Dein PC im Heimnetz</text>
+
+<!-- Heimnetz -->
+<rect x="10" y="40" width="380" height="232" rx="10" fill="#e8f0fe"/>
+<text x="24" y="62" font-size="13" font-weight="700" fill="#3a6ed8">Dein Heimnetz</text>
+
+<!-- PC -->
+<rect x="30" y="74" width="84" height="58" rx="4" fill="#333"/><rect x="36" y="80" width="72" height="46" fill="#9fb3cf"/>
+<rect x="64" y="132" width="16" height="10" fill="#555"/><rect x="52" y="142" width="40" height="6" rx="2" fill="#555"/>
+<text x="72" y="166" text-anchor="middle" font-weight="700">PC</text>
+<rect x="134" y="80" width="246" height="60" rx="6" fill="#fff" stroke="#3a6ed8" stroke-width="2"/>
+<text x="144" y="102" font-weight="700">IP-Adresse (privat)</text>
+<text x="144" y="126" font-family="Consolas, monospace" font-size="14">192.168.178.20</text>
+<text x="370" y="126" text-anchor="end" font-size="13" fill="#888">Beispiel</text>
+
+<!-- Kabel -->
+<line x1="72" y1="172" x2="72" y2="204" stroke="#555" stroke-width="4"/>
+
+<!-- Router -->
+<rect x="30" y="206" width="84" height="34" rx="6" fill="#555"/>
+<line x1="48" y1="206" x2="40" y2="186" stroke="#555" stroke-width="3"/><line x1="96" y1="206" x2="104" y2="186" stroke="#555" stroke-width="3"/>
+<g fill="#7CFC00"><circle cx="48" cy="223" r="3"/><circle cx="60" cy="223" r="3"/><circle cx="72" cy="223" r="3"/></g>
+<text x="72" y="260" text-anchor="middle" font-weight="700">Router</text>
+<rect x="134" y="186" width="246" height="72" rx="6" fill="#fff" stroke="#c62828" stroke-width="2.5"/>
+<text x="144" y="208" font-weight="700" fill="#c62828">Standardgateway</text>
+<text x="144" y="228" font-size="13">= Tor ins Internet</text>
+<text x="144" y="250" font-family="Consolas, monospace" font-size="14">192.168.178.1</text>
+<text x="370" y="250" text-anchor="end" font-size="13" fill="#888">Beispiel</text>
+
+<!-- Leitung zum Internet -->
+<line x1="72" y1="272" x2="72" y2="318" stroke="#555" stroke-width="4"/>
+<rect x="134" y="284" width="246" height="32" rx="6" fill="#fff8e1" stroke="#8a6d00" stroke-width="2"/>
+<text x="144" y="305" font-weight="700">öffentliche IP-Adresse</text>
+<line x1="76" y1="296" x2="130" y2="300" stroke="#8a6d00" stroke-width="1.5" stroke-dasharray="3 3"/>
+<text x="144" y="334" font-size="13" fill="#444">So sieht dich das Internet.</text>
+
+<!-- Wolke -->
+<path d="M40,388 a24,24 0 0 1 10,-44 a30,30 0 0 1 52,-10 a22,22 0 0 1 36,16 a20,20 0 0 1 -4,38 z" fill="#eceff1" stroke="#555" stroke-width="2"/>
+<text x="88" y="374" text-anchor="middle" font-weight="700">Internet</text>
+
+<!-- Schreibweisen -->
+<rect x="10" y="408" width="380" height="160" rx="10" fill="#f5f7fa" stroke="#888" stroke-width="1.5"/>
+<text x="24" y="434" font-weight="700">IPv4</text>
+<text x="74" y="434" font-size="13">Dezimalzahlen mit Punkten</text>
+<text x="74" y="454" font-family="Consolas, monospace" font-size="14">192.168.178.20</text>
+<text x="24" y="488" font-weight="700">IPv6</text>
+<text x="74" y="488" font-size="13">lang, hexadezimal</text>
+<text x="74" y="508" font-family="Consolas, monospace" font-size="14">fe80::1a2b:3c4d:5e6f:7a8b</text>
+<line x1="24" y1="524" x2="376" y2="524" stroke="#ccc"/>
+<text x="24" y="550" font-size="13">Intern ist <tspan font-weight="700">beides binär</tspan> (nur 0 und 1).</text>
+<text x="376" y="550" text-anchor="end" font-size="13" fill="#888">Werte = Beispiele</text>
+</svg>

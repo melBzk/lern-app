@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 550"font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 550" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
 <title>Rechtsklick-Menü der Datenträgerverwaltung mit fünf Einträgen, daneben je ein Mini-Bild. Neues einfaches Volume: nur eine Platte. Neues übergreifendes Volume: Platte A wird gefüllt, danach Platte B, kein RAID. Neues Stripesetvolume: Blöcke 1 und 3 auf Platte A, 2 und 4 auf Platte B, gleich RAID 0. Neues gespiegeltes Volume: dieselben Blöcke 1 und 2 auf A und auf B, gleich RAID 1. Neues RAID-5-Volume: drei Platten A, B, C, gleich RAID 5, mindestens 3 Platten, laut Microsoft nur in Windows-Server-Versionen.</title>
 <defs>
 <marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>

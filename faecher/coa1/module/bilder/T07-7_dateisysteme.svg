@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 490" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Drei Dateisysteme als Karten. FAT32, Symbol zwei Computer mit Austauschpfeilen: für den Austausch zwischen verschiedenen Betriebssystemen und für Boot-Sticks, ohne Journal, eine Datei höchstens knapp 4 GB. exFAT, Symbol USB-Stick und Speicherkarte: für Flash-Speicher, auch Dateien über 4 GB. NTFS, hervorgehoben, Symbol PC mit Schloss und Notizbuch: Standard für Windows, Rechte je Benutzer, Journal, Verschlüsselung außer in Home. Hinweis: NTFS können nicht alle Betriebssysteme lesen.</title>
+<rect width="400" height="490" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Welches Dateisystem wofür?</text>
+
+<!-- FAT32 -->
+<rect x="14" y="42" width="372" height="114" rx="10" fill="#eceff1" stroke="#90a4ae" stroke-width="1.5"/>
+<rect x="26" y="70" width="30" height="22" rx="2" fill="#fff" stroke="#555" stroke-width="2"/><rect x="36" y="92" width="10" height="5" fill="#555"/>
+<rect x="66" y="70" width="30" height="22" rx="2" fill="#fff" stroke="#555" stroke-width="2"/><rect x="76" y="92" width="10" height="5" fill="#555"/>
+<line x1="34" y1="110" x2="80" y2="110" stroke="#555" stroke-width="2.5"/>
+<polygon points="78,104 78,116 88,110" fill="#555"/>
+<line x1="44" y1="124" x2="88" y2="124" stroke="#555" stroke-width="2.5"/>
+<polygon points="46,118 46,130 36,124" fill="#555"/>
+<text x="110" y="70" font-size="18" font-weight="700">FAT32</text>
+<text x="110" y="92" font-size="13">Austausch zwischen</text>
+<text x="110" y="109" font-size="13">verschiedenen Betriebssystemen</text>
+<text x="110" y="126" font-size="13">ohne Journal</text>
+<text x="110" y="145" font-size="13" fill="#555">eine Datei höchstens knapp 4 GB</text>
+
+<!-- exFAT -->
+<rect x="14" y="166" width="372" height="96" rx="10" fill="#eceff1" stroke="#90a4ae" stroke-width="1.5"/>
+<rect x="28" y="200" width="40" height="18" rx="4" fill="#3a6ed8"/>
+<rect x="18" y="204" width="11" height="10" fill="#90a4ae"/>
+<path d="M76,192 h16 l6,6 v28 h-22 z" fill="#555"/>
+<rect x="80" y="196" width="3" height="6" fill="#F2B100"/><rect x="85" y="196" width="3" height="6" fill="#F2B100"/>
+<text x="110" y="194" font-size="18" font-weight="700">exFAT</text>
+<text x="110" y="216" font-size="13">für Flash-Speicher,</text>
+<text x="110" y="233" font-size="13">z. B. USB-Stick</text>
+<text x="110" y="250" font-size="13" fill="#555">auch Dateien über 4 GB</text>
+
+<!-- NTFS -->
+<rect x="14" y="272" width="372" height="122" rx="10" fill="#e3ecfb" stroke="#3a6ed8" stroke-width="3"/>
+<rect x="24" y="300" width="50" height="36" rx="3" fill="#fff" stroke="#1f4fa8" stroke-width="2.5"/>
+<rect x="42" y="336" width="14" height="6" fill="#1f4fa8"/>
+<path d="M42,312 v-5 a7,7 0 0 1 14,0 v5" fill="none" stroke="#1f4fa8" stroke-width="2.5"/>
+<rect x="39" y="312" width="20" height="14" rx="2" fill="#1f4fa8"/>
+<rect x="78" y="306" width="22" height="30" rx="2" fill="#fff" stroke="#1f4fa8" stroke-width="2"/>
+<line x1="83" y1="314" x2="95" y2="314" stroke="#1f4fa8" stroke-width="1.5"/>
+<line x1="83" y1="320" x2="95" y2="320" stroke="#1f4fa8" stroke-width="1.5"/>
+<line x1="83" y1="326" x2="95" y2="326" stroke="#1f4fa8" stroke-width="1.5"/>
+<text x="110" y="300" font-size="18" font-weight="700" fill="#1f4fa8">NTFS</text>
+<text x="110" y="322" font-size="14" font-weight="700">Standard für Windows</text>
+<text x="110" y="342" font-size="13">Rechte je Benutzer · Journal</text>
+<text x="110" y="359" font-size="13">Verschlüsselung (nicht in Home)</text>
+<text x="110" y="379" font-size="13" fill="#444">Windows wird auf NTFS installiert</text>
+
+<!-- Hinweis -->
+<rect x="14" y="410" width="372" height="62" rx="10" fill="#fff" stroke="#c62828" stroke-width="2"/>
+<text x="200" y="436" text-anchor="middle" font-size="14" font-weight="700" fill="#c62828">Achtung: NTFS können nicht alle</text>
+<text x="200" y="456" text-anchor="middle" font-size="14" font-weight="700" fill="#c62828">Betriebssysteme lesen</text>
+</svg>

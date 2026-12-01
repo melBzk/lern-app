@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 540" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Gruppen sind Rechte im Paket. Zwei Kisten: Gruppe Benutzer mit dem Etikett Rechte: arbeiten, nichts am System ändern, und Gruppe Administratoren mit dem Etikett Rechte: alles. Der Benutzer Kim, ein Beispielname, steckt in der Gruppe Benutzer und wird mit dem Pfeil Hinzufügen zusätzlich in die Gruppe Administratoren gelegt. Wer Mitglied ist, bekommt die Rechte der Gruppe. Unten die Kontrolle: Auf der Registerkarte Mitglied von stehen bei Kim jetzt Administratoren und Benutzer.</title>
+<rect width="400" height="540" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Gruppen: Rechte im Paket</text>
+
+<!-- Etiketten -->
+<rect x="20" y="42" width="160" height="58" rx="6" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<text x="100" y="64" text-anchor="middle" font-size="13">Rechte: arbeiten,</text>
+<text x="100" y="84" text-anchor="middle" font-size="13" font-weight="700">nichts am System ändern</text>
+<rect x="220" y="42" width="160" height="58" rx="6" fill="#fdecea" stroke="#c62828" stroke-width="2"/>
+<text x="300" y="64" text-anchor="middle" font-size="13">Rechte:</text>
+<text x="300" y="86" text-anchor="middle" font-size="16" font-weight="700" fill="#c62828">alles</text>
+<line x1="100" y1="100" x2="100" y2="112" stroke="#2e7d32" stroke-width="2"/>
+<line x1="300" y1="100" x2="300" y2="112" stroke="#c62828" stroke-width="2"/>
+
+<!-- Kisten -->
+<rect x="10" y="112" width="180" height="210" rx="8" fill="#f1f8f1" stroke="#2e7d32" stroke-width="3"/>
+<rect x="210" y="112" width="180" height="210" rx="8" fill="#fff5f5" stroke="#c62828" stroke-width="3"/>
+<text x="100" y="312" text-anchor="middle" font-weight="700">Gruppe Benutzer</text>
+<text x="300" y="312" text-anchor="middle" font-weight="700">Gruppe Administratoren</text>
+
+<!-- Personen links -->
+<circle cx="50" cy="206" r="12" fill="#888"/>
+<path d="M32,262 L32,232 Q32,220 50,220 Q68,220 68,232 L68,262 Z" fill="#888"/>
+<circle cx="140" cy="206" r="12" fill="#3a6ed8"/>
+<path d="M122,262 L122,232 Q122,220 140,220 Q158,220 158,232 L158,262 Z" fill="#3a6ed8"/>
+<text x="140" y="284" text-anchor="middle" font-weight="700" fill="#3a6ed8">Kim</text>
+
+<!-- Personen rechts -->
+<circle cx="260" cy="206" r="12" fill="#3a6ed8"/>
+<path d="M242,262 L242,232 Q242,220 260,220 Q278,220 278,232 L278,262 Z" fill="#3a6ed8"/>
+<text x="260" y="284" text-anchor="middle" font-weight="700" fill="#3a6ed8">Kim</text>
+<circle cx="345" cy="206" r="12" fill="#333"/>
+<path d="M327,262 L327,232 Q327,220 345,220 Q363,220 363,232 L363,262 Z" fill="#333"/>
+<text x="345" y="284" text-anchor="middle" font-size="13">Administrator</text>
+
+<!-- Pfeil Hinzufügen -->
+<rect x="146" y="124" width="108" height="26" rx="13" fill="#3a6ed8"/>
+<text x="200" y="142" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">Hinzufügen</text>
+<line x1="158" y1="172" x2="232" y2="172" stroke="#3a6ed8" stroke-width="3.5"/>
+<polygon points="246,172 230,163 230,181" fill="#3a6ed8"/>
+<text x="200" y="354" text-anchor="middle" font-size="13">Kim steckt jetzt in <tspan font-weight="700">beiden</tspan> Gruppen</text>
+<text x="200" y="374" text-anchor="middle" font-size="13">und bekommt deren Rechte. <tspan fill="#888">(Name = Beispiel)</tspan></text>
+
+<!-- Registerkarte Mitglied von -->
+<text x="20" y="410" font-size="13" fill="#444">Kontrolle beim Benutzer Kim:</text>
+<path d="M20,448 v-24 a4,4 0 0 1 4,-4 h120 a4,4 0 0 1 4,4 v24" fill="#fff" stroke="#555" stroke-width="2"/>
+<text x="84" y="440" text-anchor="middle" font-weight="700">Mitglied von</text>
+<rect x="20" y="448" width="360" height="80" rx="4" fill="#fff" stroke="#555" stroke-width="2"/>
+<line x1="22" y1="448" x2="146" y2="448" stroke="#fff" stroke-width="3"/>
+<g font-size="14">
+<circle cx="44" cy="474" r="5" fill="#c62828"/><circle cx="54" cy="474" r="5" fill="#c62828"/>
+<text x="68" y="479">Administratoren</text>
+<circle cx="44" cy="504" r="5" fill="#2e7d32"/><circle cx="54" cy="504" r="5" fill="#2e7d32"/>
+<text x="68" y="509">Benutzer</text>
+</g>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Vergleich in zwei Spalten. Links Multiboot: ein PC, darauf läuft Windows oder Linux, zum Wechseln ist ein Neustart nötig. Balken: Arbeitsspeicher und Prozessor ganz für das laufende System. Rechts Virtualisierung: ein PC mit Windows als Host, darin ein Fenster mit einer Linux-VM, beide laufen gleichzeitig. Balken: Arbeitsspeicher und Prozessor geteilt zwischen Host und VM.</title>
+<rect width="400" height="440" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Multiboot oder Virtualisierung?</text>
+
+<!-- Kopf -->
+<rect x="10" y="40" width="185" height="36" rx="8" fill="#555"/>
+<text x="102.5" y="64" text-anchor="middle" font-weight="700" fill="#fff">Multiboot</text>
+<rect x="205" y="40" width="185" height="36" rx="8" fill="#555"/>
+<text x="297.5" y="64" text-anchor="middle" font-weight="700" fill="#fff">Virtualisierung</text>
+
+<!-- Links: Monitor mit Windows ODER Linux -->
+<rect x="20" y="92" width="165" height="120" rx="6" fill="#555"/>
+<rect x="28" y="100" width="149" height="104" rx="2" fill="#fff"/>
+<rect x="38" y="108" width="96" height="34" rx="6" fill="#3a6ed8"/>
+<text x="86" y="130" text-anchor="middle" font-weight="700" fill="#fff">Windows</text>
+<text x="86" y="160" text-anchor="middle" font-size="13" font-weight="700">ODER</text>
+<rect x="38" y="166" width="96" height="32" rx="6" fill="#2e7d32"/>
+<text x="86" y="187" text-anchor="middle" font-weight="700" fill="#fff">Linux</text>
+<path d="M138,125 Q170,153 138,180" fill="none" stroke="#e8710a" stroke-width="2.5"/>
+<polygon points="146,176 136,188 134,173" fill="#e8710a"/>
+<rect x="90" y="212" width="25" height="14" fill="#555"/><rect x="66" y="226" width="73" height="6" rx="2" fill="#555"/>
+<text x="102.5" y="254" text-anchor="middle" font-weight="700" fill="#e8710a">Wechsel = Neustart</text>
+
+<!-- Rechts: Host mit VM-Fenster -->
+<rect x="215" y="92" width="165" height="120" rx="6" fill="#555"/>
+<rect x="223" y="100" width="149" height="104" rx="2" fill="#dbe7fb"/>
+<text x="231" y="118" font-size="13" font-weight="700" fill="#28407a">Windows (Host)</text>
+<rect x="238" y="128" width="120" height="68" rx="3" fill="#fff" stroke="#2e7d32" stroke-width="2"/>
+<rect x="238" y="128" width="120" height="18" rx="3" fill="#2e7d32"/>
+<text x="298" y="142" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Linux-VM</text>
+<g stroke="#9aa5ad" stroke-width="3"><line x1="248" y1="160" x2="340" y2="160"/><line x1="248" y1="172" x2="318" y2="172"/><line x1="248" y1="184" x2="330" y2="184"/></g>
+<rect x="285" y="212" width="25" height="14" fill="#555"/><rect x="261" y="226" width="73" height="6" rx="2" fill="#555"/>
+<text x="297.5" y="254" text-anchor="middle" font-weight="700" fill="#e8710a">beide gleichzeitig</text>
+
+<!-- Ressourcen-Balken -->
+<text x="200" y="292" text-anchor="middle" font-size="13" font-weight="700" fill="#555">Arbeitsspeicher (RAM) und Prozessor (CPU)</text>
+<rect x="20" y="304" width="165" height="36" rx="6" fill="#3a6ed8"/>
+<text x="102.5" y="327" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">RAM / CPU</text>
+<text x="102.5" y="362" text-anchor="middle" font-size="13">alles für das</text>
+<text x="102.5" y="380" text-anchor="middle" font-size="13">laufende System</text>
+
+<rect x="215" y="304" width="96" height="36" rx="6" fill="#3a6ed8"/>
+<rect x="305" y="304" width="75" height="36" rx="6" fill="#2e7d32"/>
+<rect x="305" y="304" width="8" height="36" fill="#2e7d32"/>
+<line x1="309" y1="304" x2="309" y2="340" stroke="#fff" stroke-width="2"/>
+<text x="262" y="327" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Host</text>
+<text x="345" y="327" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">VM</text>
+<text x="297.5" y="362" text-anchor="middle" font-size="13">geteilt:</text>
+<text x="297.5" y="380" text-anchor="middle" font-size="13">Host + VM</text>
+
+<rect x="10" y="398" width="380" height="32" rx="8" fill="#eceff1"/>
+<text x="200" y="419" text-anchor="middle" font-size="13">Heute meist: Virtualisierung (einfacher zum Testen)</text>
+</svg>

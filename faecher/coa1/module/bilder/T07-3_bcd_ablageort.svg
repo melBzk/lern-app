@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 530" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Der Bootmanager bootmgr, gezeichnet als Sekretärin mit Brille, liest in einem Buch mit Nullen und Einsen auf dem Umschlag: dem BCD-Store mit der Startkonfiguration. Ein Schloss daneben: Binärdatei, keine Textdatei, im Editor nicht lesbar. Darunter zwei Wegweiser zur Frage, wo die Datei BCD liegt. Grau: PC ohne EFI, also mit BIOS: auf der Systempartition, Ordner Boot, oft eine kleine versteckte Partition. Blau: PC mit EFI: in der EFI-Systempartition, Ordner EFI, Microsoft, Boot. Unten: Für die Klausur reicht: in der EFI-Partition.</title>
+<rect width="400" height="530" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">bootmgr liest den BCD-Store</text>
+
+<!-- Sekretärin bootmgr -->
+<g transform="translate(80,236)">
+<path d="M-22,0 L-15,-36 H15 L22,0 Z" fill="#555"/>
+<rect x="-18" y="-84" width="36" height="52" rx="10" fill="#3a6ed8"/>
+<circle cx="0" cy="-102" r="16" fill="#f1c9a5" stroke="#555" stroke-width="1.2"/>
+<path d="M-17,-104 a17,17 0 0 1 34,0 v6 h-5 v-5 a12,8 0 0 0 -24,0 v5 h-5 z" fill="#6d4c41"/>
+<circle cx="0" cy="-122" r="7" fill="#6d4c41"/>
+<g fill="none" stroke="#222" stroke-width="1.8"><circle cx="-6" cy="-100" r="5"/><circle cx="7" cy="-100" r="5"/><line x1="-1" y1="-100" x2="2" y2="-100"/></g>
+<line x1="12" y1="-72" x2="44" y2="-80" stroke="#3a6ed8" stroke-width="8" stroke-linecap="round"/>
+</g>
+<rect x="24" y="250" width="112" height="30" rx="15" fill="#3a6ed8"/>
+<text x="80" y="270" text-anchor="middle" font-weight="700" fill="#fff">bootmgr</text>
+
+<!-- Buch BCD-Store -->
+<rect x="128" y="96" width="124" height="150" rx="6" fill="#28407a" stroke="#222" stroke-width="2"/>
+<rect x="128" y="96" width="14" height="150" rx="3" fill="#1b2d57"/>
+<text x="197" y="128" text-anchor="middle" font-weight="700" fill="#fff">BCD-Store</text>
+<g font-family="ui-monospace, Consolas, monospace" font-size="13" fill="#9fc0ff" text-anchor="middle">
+<text x="197" y="160">0101 1100</text><text x="197" y="180">1001 0110</text><text x="197" y="200">0011 1010</text>
+</g>
+<text x="197" y="232" text-anchor="middle" font-size="13" fill="#fff">Startkonfiguration</text>
+
+<!-- Schloss -->
+<g transform="translate(296,146)">
+<path d="M-12,0 v-12 a12,12 0 0 1 24,0 v12" fill="none" stroke="#c62828" stroke-width="4"/>
+<rect x="-18" y="0" width="36" height="28" rx="4" fill="#c62828"/>
+<circle cx="0" cy="12" r="4" fill="#fff"/><rect x="-1.5" y="12" width="3" height="9" fill="#fff"/>
+</g>
+<text x="322" y="196" text-anchor="middle" font-weight="700" fill="#c62828">Binärdatei</text>
+<text x="322" y="216" text-anchor="middle" font-size="13" fill="#c62828">keine Textdatei</text>
+
+<!-- Frage -->
+<text x="200" y="320" text-anchor="middle" font-size="16" font-weight="700">Wo liegt die Datei BCD?</text>
+
+<!-- Wegweiser -->
+<rect x="22" y="334" width="8" height="160" fill="#795548"/>
+<polygon points="30,344 360,344 386,376 360,408 30,408" fill="#eceff1" stroke="#555" stroke-width="2"/>
+<text x="44" y="368" font-weight="700">PC ohne EFI (BIOS)</text>
+<text x="44" y="394" font-size="13">→ Systempartition, Ordner \Boot</text>
+<polygon points="30,424 360,424 386,456 360,488 30,488" fill="#3a6ed8" stroke="#28407a" stroke-width="2"/>
+<text x="44" y="448" font-weight="700" fill="#fff">PC mit EFI</text>
+<text x="44" y="474" font-size="13" fill="#fff">→ EFI-Partition, \EFI\Microsoft\Boot</text>
+<rect x="40" y="500" width="320" height="24" rx="12" fill="#fff3e0" stroke="#e8710a" stroke-width="1.5"/>
+<text x="200" y="517" text-anchor="middle" font-size="13" font-weight="700" fill="#c25e00">Klausur: „in der EFI-Partition“</text>
+</svg>

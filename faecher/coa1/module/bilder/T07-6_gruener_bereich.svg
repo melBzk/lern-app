@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Zwei Schieberegler, Beispiel für einen Laptop mit 16 GB RAM und 8 Kernen. Arbeitsspeicher von 0 bis 16 GB, Regler steht im grünen Bereich bei 4 GB. Prozessoren von 1 bis 8, Regler steht im grünen Bereich bei 2. Links ist die Skala grün: sicher, der Host hat noch genug. Rechts ist sie rot: zu viel, dem Host fehlen RAM und Rechenleistung. Für die Installation reichen 2 bis 4 GB RAM und 1 bis 2 Kerne. Mehrere VMs gleichzeitig: Werte zusammenrechnen.</title>
+<rect width="400" height="500" fill="#fff"/>
+<text x="200" y="28" text-anchor="middle" font-size="17" font-weight="700">Im grünen Bereich bleiben</text>
+<text x="200" y="48" text-anchor="middle" font-size="13" fill="#555">Beispiel: Laptop mit 16 GB RAM und 8 Kernen</text>
+
+<!-- RAM -->
+<text x="30" y="88" font-size="15" font-weight="700">Arbeitsspeicher (RAM)</text>
+<rect x="30" y="102" width="210" height="14" rx="7" fill="#2e7d32"/>
+<rect x="234" y="102" width="136" height="14" rx="7" fill="#c62828"/>
+<rect x="234" y="102" width="8" height="14" fill="#c62828"/>
+<circle cx="115" cy="109" r="12" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="30" y="140" font-size="13" fill="#555">0</text>
+<text x="370" y="140" text-anchor="end" font-size="13" fill="#555">16 GB</text>
+<text x="115" y="142" text-anchor="middle" font-size="15" font-weight="700">4 GB</text>
+
+<!-- Kerne -->
+<text x="30" y="190" font-size="15" font-weight="700">Prozessoren (Kerne)</text>
+<rect x="30" y="204" width="210" height="14" rx="7" fill="#2e7d32"/>
+<rect x="234" y="204" width="136" height="14" rx="7" fill="#c62828"/>
+<rect x="234" y="204" width="8" height="14" fill="#c62828"/>
+<circle cx="79" cy="211" r="12" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="30" y="242" font-size="13" fill="#555">1</text>
+<text x="370" y="242" text-anchor="end" font-size="13" fill="#555">8</text>
+<text x="79" y="244" text-anchor="middle" font-size="15" font-weight="700">2</text>
+
+<!-- Bedeutung -->
+<rect x="20" y="270" width="176" height="74" rx="8" fill="#e6f2e7" stroke="#2e7d32" stroke-width="2"/>
+<text x="108" y="294" text-anchor="middle" font-size="14" font-weight="700" fill="#2e7d32">grün = sicher</text>
+<text x="108" y="314" text-anchor="middle" font-size="13" fill="#1b5e20">der Host hat</text>
+<text x="108" y="331" text-anchor="middle" font-size="13" fill="#1b5e20">noch genug</text>
+<rect x="204" y="270" width="176" height="74" rx="8" fill="#fdecea" stroke="#c62828" stroke-width="2"/>
+<text x="292" y="294" text-anchor="middle" font-size="14" font-weight="700" fill="#c62828">rot = zu viel</text>
+<text x="292" y="314" text-anchor="middle" font-size="13" fill="#b71c1c">dem Host fehlen RAM</text>
+<text x="292" y="331" text-anchor="middle" font-size="13" fill="#b71c1c">und Rechenleistung</text>
+
+<!-- Installation -->
+<rect x="20" y="362" width="360" height="46" rx="8" fill="#eceff1" stroke="#90a4ae" stroke-width="1.5"/>
+<text x="200" y="381" text-anchor="middle" font-size="13" fill="#444">für die Installation reichen</text>
+<text x="200" y="399" text-anchor="middle" font-size="14" font-weight="700">2–4 GB RAM · 1–2 Kerne</text>
+
+<!-- Mehrere VMs -->
+<rect x="20" y="424" width="360" height="56" rx="10" fill="#3a6ed8"/>
+<rect x="38" y="438" width="22" height="16" rx="2" fill="#fff"/><rect x="48" y="446" width="22" height="16" rx="2" fill="#a9c4f5" stroke="#fff" stroke-width="1.5"/>
+<text x="84" y="447" font-size="14" font-weight="700" fill="#fff">Mehrere VMs gleichzeitig?</text>
+<text x="84" y="467" font-size="14" font-weight="700" fill="#fff">Werte zusammenrechnen!</text>
+</svg>

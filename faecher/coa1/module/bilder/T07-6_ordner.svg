@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Ordnerbaum: Ordner Virtualisierung mit zwei Unterordnern. VMs: hier liegen die VMs. Festplatten: hier liegen die Festplatten-Dateien. Grüner Haken: alles an einem Ort. Darunter rot durchgestrichen: versteckter Windows-Systemordner, dort bleiben beim Löschen Reste.</title>
+<rect width="400" height="440" fill="#fff"/>
+<text x="200" y="28" text-anchor="middle" font-size="17" font-weight="700">Zuerst eigene Ordner anlegen</text>
+
+<!-- Baum -->
+<line x1="44" y1="84" x2="44" y2="200" stroke="#90a4ae" stroke-width="3"/>
+<line x1="44" y1="128" x2="66" y2="128" stroke="#90a4ae" stroke-width="3"/>
+<line x1="44" y1="200" x2="66" y2="200" stroke="#90a4ae" stroke-width="3"/>
+
+<path d="M24,52 h14 l5,6 h27 v30 h-46 z" fill="#f0a868" stroke="#8a6d00" stroke-width="1.5"/>
+<text x="82" y="78" font-size="17" font-weight="700">Virtualisierung</text>
+
+<!-- VMs -->
+<path d="M68,112 h11 l4,5 h22 v25 h-37 z" fill="#ffe0b2" stroke="#8a6d00" stroke-width="1.5"/>
+<text x="118" y="128" font-size="16" font-weight="700">VMs</text>
+<text x="118" y="148" font-size="13" fill="#444">hier liegen die VMs</text>
+<rect x="300" y="108" width="44" height="30" rx="3" fill="#fff" stroke="#3a6ed8" stroke-width="2.5"/>
+<rect x="306" y="114" width="32" height="18" fill="#a9c4f5"/>
+<line x1="322" y1="138" x2="322" y2="146" stroke="#3a6ed8" stroke-width="3"/>
+<line x1="310" y1="147" x2="334" y2="147" stroke="#3a6ed8" stroke-width="3"/>
+
+<!-- Festplatten -->
+<path d="M68,184 h11 l4,5 h22 v25 h-37 z" fill="#ffe0b2" stroke="#8a6d00" stroke-width="1.5"/>
+<text x="118" y="200" font-size="16" font-weight="700">Festplatten</text>
+<text x="118" y="220" font-size="13" fill="#444">hier liegen die Festplatten-Dateien</text>
+<rect x="300" y="178" width="44" height="28" rx="4" fill="#cfd8dc" stroke="#555" stroke-width="2"/>
+<circle cx="316" cy="192" r="8" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<circle cx="335" cy="199" r="2.5" fill="#2e7d32"/>
+
+<!-- Ergebnis gut -->
+<rect x="20" y="244" width="360" height="40" rx="8" fill="#e6f2e7" stroke="#2e7d32" stroke-width="2"/>
+<path d="M36,264 l7,8 l14,-16" fill="none" stroke="#2e7d32" stroke-width="4"/>
+<text x="68" y="270" font-weight="700" fill="#2e7d32">alles an einem Ort</text>
+
+<!-- Schlecht -->
+<text x="200" y="320" text-anchor="middle" font-size="14" fill="#555">ohne eigene Ordner:</text>
+<rect x="20" y="334" width="360" height="84" rx="8" fill="#fff" stroke="#9aa5ad" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M36,352 h11 l4,5 h22 v25 h-37 z" fill="#dfe5e8" stroke="#90a4ae" stroke-width="1.5"/>
+<text x="86" y="370" font-size="15" fill="#455a64">versteckter Systemordner</text>
+<line x1="82" y1="365" x2="270" y2="365" stroke="#c62828" stroke-width="2.5"/>
+<circle cx="340" cy="376" r="20" fill="#c62828"/>
+<line x1="331" y1="367" x2="349" y2="385" stroke="#fff" stroke-width="4"/>
+<line x1="349" y1="367" x2="331" y2="385" stroke="#fff" stroke-width="4"/>
+<text x="86" y="406" font-size="14" font-weight="700" fill="#c62828">beim Löschen bleiben Reste</text>
+</svg>

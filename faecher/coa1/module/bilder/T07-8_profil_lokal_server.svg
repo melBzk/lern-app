@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Das Benutzerprofil. Oben lokal auf dem PC: Im Explorer unter Dieser PC, C:, Benutzer, englisch Users, liegen die Profilordner, zum Beispiel Administrator und Kim. Im Ordner Kim steckt alles Persönliche: Desktop-Hintergrund, Dokumente, E-Mail-Einstellungen, Internetverlauf. Unten in Firmen: Ein Server speichert das Profil und gibt es an drei PCs weiter. Servergespeichertes Profil: An jedem PC hast du deine Arbeitsumgebung.</title>
+<rect width="400" height="600" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Das Benutzerprofil</text>
+
+<!-- lokal -->
+<text x="14" y="54" font-weight="700" fill="#3a6ed8">Lokal auf dem PC</text>
+<rect x="10" y="64" width="380" height="30" rx="5" fill="#eceff1" stroke="#888"/>
+<text x="20" y="84" font-size="13">Dieser PC › C: › <tspan font-weight="700">Benutzer</tspan> (Users)</text>
+
+<path d="M24,110 h22 l6,8 h52 v40 h-80 z" fill="#F2B100" stroke="#8a6d00" stroke-width="1.5"/>
+<text x="64" y="178" text-anchor="middle" font-size="13">Administrator</text>
+<path d="M150,110 h22 l6,8 h52 v40 h-80 z" fill="#F2B100" stroke="#3a6ed8" stroke-width="3"/>
+<text x="190" y="178" text-anchor="middle" font-weight="700" fill="#3a6ed8">Kim <tspan font-weight="400" fill="#888" font-size="13">(Beispiel)</tspan></text>
+<text x="330" y="132" text-anchor="middle" font-size="13" fill="#444">C:\Users\Kim</text>
+
+<line x1="190" y1="186" x2="190" y2="196" stroke="#3a6ed8" stroke-width="2.5"/>
+<rect x="60" y="198" width="320" height="118" rx="8" fill="#e8f0fe" stroke="#3a6ed8" stroke-width="2"/>
+<g font-size="14">
+<rect x="74" y="210" width="20" height="14" rx="2" fill="#3a6ed8"/><path d="M76,222 l6,-6 l4,4 l3,-3 l3,5 z" fill="#fff"/>
+<text x="104" y="222">Desktop-Hintergrund</text>
+<path d="M76,236 h12 l4,4 v14 h-16 z" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<text x="104" y="250">Dokumente</text>
+<rect x="74" y="264" width="20" height="14" rx="1" fill="#fff" stroke="#555" stroke-width="1.5"/><path d="M74,264 l10,8 l10,-8" fill="none" stroke="#555" stroke-width="1.5"/>
+<text x="104" y="277">E-Mail-Einstellungen</text>
+<circle cx="84" cy="298" r="8" fill="none" stroke="#555" stroke-width="1.5"/><line x1="84" y1="298" x2="84" y2="293" stroke="#555" stroke-width="1.5"/><line x1="84" y1="298" x2="88" y2="300" stroke="#555" stroke-width="1.5"/>
+<text x="104" y="303">Internetverlauf</text>
+</g>
+
+<!-- Server -->
+<rect x="10" y="334" width="380" height="256" rx="10" fill="#f5f7fa"/>
+<text x="20" y="358" font-weight="700" fill="#3a6ed8">In Firmen: servergespeichertes Profil</text>
+<rect x="176" y="372" width="48" height="66" rx="4" fill="#333"/>
+<rect x="182" y="380" width="36" height="8" rx="2" fill="#666"/>
+<rect x="182" y="394" width="36" height="8" rx="2" fill="#666"/>
+<rect x="182" y="408" width="36" height="8" rx="2" fill="#666"/>
+<circle cx="212" cy="428" r="3" fill="#2e7d32"/>
+<text x="236" y="400" font-size="13" font-weight="700">Server</text>
+<text x="236" y="418" font-size="13">mit deinem Profil</text>
+
+<g stroke="#3a6ed8" stroke-width="3">
+<line x1="176" y1="440" x2="94" y2="470"/>
+<line x1="200" y1="440" x2="200" y2="464"/>
+<line x1="224" y1="440" x2="306" y2="470"/>
+</g>
+<g fill="#3a6ed8">
+<polygon points="0,0 -13,-7 -13,7" transform="translate(84,474) rotate(160)"/>
+<polygon points="0,0 -13,-7 -13,7" transform="translate(200,476) rotate(90)"/>
+<polygon points="0,0 -13,-7 -13,7" transform="translate(316,474) rotate(20)"/>
+</g>
+
+<!-- drei PCs -->
+<g>
+<rect x="40" y="480" width="64" height="46" rx="4" fill="#333"/><rect x="45" y="485" width="54" height="36" fill="#3a6ed8"/><path d="M48,518 l14,-14 l9,9 l7,-7 l18,12 z" fill="#fff" opacity=".8"/><rect x="66" y="526" width="12" height="8" fill="#555"/>
+<rect x="168" y="480" width="64" height="46" rx="4" fill="#333"/><rect x="173" y="485" width="54" height="36" fill="#3a6ed8"/><path d="M176,518 l14,-14 l9,9 l7,-7 l18,12 z" fill="#fff" opacity=".8"/><rect x="194" y="526" width="12" height="8" fill="#555"/>
+<rect x="296" y="480" width="64" height="46" rx="4" fill="#333"/><rect x="301" y="485" width="54" height="36" fill="#3a6ed8"/><path d="M304,518 l14,-14 l9,9 l7,-7 l18,12 z" fill="#fff" opacity=".8"/><rect x="322" y="526" width="12" height="8" fill="#555"/>
+</g>
+<text x="200" y="560" text-anchor="middle" font-weight="700">An jedem PC deine Arbeitsumgebung</text>
+<text x="200" y="579" text-anchor="middle" font-size="13" fill="#444">(gleicher Desktop, gleiche Dateien)</text>
+</svg>

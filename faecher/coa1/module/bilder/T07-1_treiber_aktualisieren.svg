@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 640" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Treiber aktualisieren. Oben der Weg: Geräte-Manager, Rechtsklick auf das Gerät, Treiber aktualisieren. Darunter ein vereinfachtes Fenster mit der Frage: Wie möchten Sie nach Treibern suchen? Zwei große Knöpfe. Knopf 1: Automatisch nach Treibern suchen, mit Lupe über PC und Wolke: Windows sucht selbst. Knopf 2: Auf meinem Computer nach Treibern suchen, mit USB-Stick und Ordner: du gibst den Ort an, also manuell.</title>
+<rect width="400" height="640" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Treiber aktualisieren</text>
+
+<!-- Weg -->
+<rect x="10" y="42" width="380" height="58" rx="10" fill="#eceff1"/>
+<text x="200" y="65" text-anchor="middle" font-size="13">Geräte-Manager → Rechtsklick auf Gerät →</text>
+<text x="200" y="87" text-anchor="middle" font-weight="700">Treiber aktualisieren</text>
+<line x1="200" y1="100" x2="200" y2="114" stroke="#222" stroke-width="2.5"/>
+<polygon points="192,112 208,112 200,126" fill="#222"/>
+
+<!-- Fenster -->
+<rect x="10" y="128" width="380" height="496" rx="8" fill="#fff" stroke="#555" stroke-width="2"/>
+<rect x="10" y="128" width="380" height="64" rx="8" fill="#cfd8dc"/>
+<rect x="10" y="180" width="380" height="12" fill="#cfd8dc"/>
+<text x="200" y="156" text-anchor="middle" font-size="15" font-weight="700">Wie möchten Sie nach</text>
+<text x="200" y="178" text-anchor="middle" font-size="15" font-weight="700">Treibern suchen?</text>
+
+<!-- Knopf 1 -->
+<rect x="26" y="206" width="348" height="196" rx="12" fill="#e8f0fd" stroke="#3a6ed8" stroke-width="2.5"/>
+<circle cx="50" cy="232" r="13" fill="#3a6ed8"/><text x="50" y="237" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">1</text>
+<text x="72" y="230" font-weight="700">Automatisch nach</text>
+<text x="72" y="250" font-weight="700">Treibern suchen</text>
+<!-- Wolke -->
+<path d="M210,300 a16,16 0 0 1 4,-31 a22,22 0 0 1 42,-6 a16,16 0 0 1 20,37 z" fill="#fff" stroke="#3a6ed8" stroke-width="2.5"/>
+<!-- PC -->
+<rect x="96" y="276" width="70" height="46" rx="4" fill="#333"/>
+<rect x="101" y="281" width="60" height="36" fill="#cfe0fb"/>
+<rect x="124" y="322" width="14" height="8" fill="#555"/><rect x="112" y="330" width="38" height="5" rx="2" fill="#555"/>
+<line x1="172" y1="298" x2="196" y2="298" stroke="#3a6ed8" stroke-width="2.5"/>
+<!-- Lupe -->
+<circle cx="146" cy="282" r="17" fill="#fff" fill-opacity="0.7" stroke="#e67e00" stroke-width="4"/>
+<line x1="158" y1="294" x2="170" y2="306" stroke="#e67e00" stroke-width="6" stroke-linecap="round"/>
+<text x="200" y="380" text-anchor="middle" font-weight="700" fill="#3a6ed8">Windows sucht selbst</text>
+
+<!-- Knopf 2 -->
+<rect x="26" y="414" width="348" height="196" rx="12" fill="#fff" stroke="#555" stroke-width="2.5"/>
+<circle cx="50" cy="440" r="13" fill="#555"/><text x="50" y="445" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">2</text>
+<text x="72" y="438" font-weight="700">Auf meinem Computer</text>
+<text x="72" y="458" font-weight="700">nach Treibern suchen</text>
+<!-- USB-Stick -->
+<rect x="104" y="492" width="34" height="56" rx="5" fill="#3a6ed8"/>
+<rect x="110" y="478" width="22" height="16" fill="#cfd8dc" stroke="#555" stroke-width="1.5"/>
+<rect x="115" y="482" width="4" height="4" fill="#555"/><rect x="123" y="482" width="4" height="4" fill="#555"/>
+<line x1="150" y1="514" x2="186" y2="514" stroke="#222" stroke-width="2.5"/>
+<polygon points="184,506 198,514 184,522" fill="#222"/>
+<!-- Ordner -->
+<path d="M206,484 h28 l8,8 h50 v60 h-86 z" fill="#F2B100" stroke="#8a6d00" stroke-width="2"/>
+<text x="200" y="586" text-anchor="middle" font-weight="700">du gibst den Ort an (manuell)</text>
+</svg>

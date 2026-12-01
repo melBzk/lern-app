@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Schwarzer Startbildschirm eines Multiboot-PCs mit der Überschrift: Betriebssystem auswählen. Liste: Windows 11, hervorgehoben, Windows 10 und Linux. Darunter: Das Auswahlmenü wählt das Betriebssystem. Unten ein grauer Kasten zum Vergleich: Nicht verwechseln, die Bootauswahl im BIOS wählt das Gerät, zum Beispiel einen USB-Stick.</title>
+<rect width="400" height="500" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Das Auswahlmenü beim Start</text>
+
+<!-- Bildschirm -->
+<rect x="14" y="42" width="372" height="226" rx="12" fill="#555"/>
+<rect x="24" y="52" width="352" height="206" rx="4" fill="#111"/>
+<text x="44" y="88" font-size="16" font-weight="700" fill="#fff">Betriebssystem auswählen</text>
+<line x1="44" y1="100" x2="356" y2="100" stroke="#555" stroke-width="1.5"/>
+<rect x="44" y="114" width="312" height="36" rx="3" fill="#fff"/>
+<text x="58" y="138" font-weight="700" fill="#111">▸ Windows 11</text>
+<text x="74" y="184" fill="#fff">Windows 10</text>
+<text x="74" y="226" fill="#fff">Linux</text>
+
+<!-- Aussage -->
+<rect x="14" y="284" width="372" height="56" rx="10" fill="#e8710a"/>
+<text x="200" y="308" text-anchor="middle" font-weight="700" fill="#fff">wählt das BETRIEBSSYSTEM</text>
+<text x="200" y="328" text-anchor="middle" font-size="13" fill="#fff">angezeigt vom Bootmanager / Bootloader</text>
+
+<!-- Nicht verwechseln -->
+<rect x="14" y="362" width="372" height="124" rx="10" fill="#eceff1" stroke="#9e9e9e" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="30" y="390" font-weight="700" fill="#c62828">Nicht verwechseln:</text>
+<text x="30" y="416" font-weight="700">Bootauswahl im BIOS</text>
+<text x="30" y="440" font-size="13">wählt das <tspan font-weight="700">GERÄT</tspan>,</text>
+<text x="30" y="462" font-size="13">z. B. einen USB-Stick</text>
+<!-- USB-Stick -->
+<g transform="translate(290,402)">
+<rect x="0" y="16" width="70" height="34" rx="6" fill="#3a6ed8"/>
+<rect x="70" y="22" width="22" height="22" fill="#cfd8dc" stroke="#555" stroke-width="1.5"/>
+<rect x="76" y="28" width="5" height="4" fill="#555"/><rect x="83" y="28" width="5" height="4" fill="#555"/>
+</g>
+</svg>

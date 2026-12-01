@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Mit dem PC sprechen: tippen oder klicken. Oben eine Person: Du gibst Befehle. Zwei Pfeile führen zu zwei Hälften. Links die Eingabeaufforderung cmd, ein schwarzes Fenster mit dem getippten Befehl ipconfig und Textausgabe, darunter eine Tastatur: Befehle als Text tippen. Rechts die GUI, ein Desktop mit Ordner-Symbolen, einem Fenster und dem Mauszeiger, darunter eine Maus: klicken. Unten der Hinweis: Beides erledigt das Betriebssystem.</title>
+<rect width="400" height="500" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Tippen oder klicken</text>
+
+<!-- Person -->
+<circle cx="200" cy="52" r="12" fill="#555"/>
+<path d="M182,98 L182,76 Q182,66 200,66 Q218,66 218,76 L218,98 Z" fill="#555"/>
+<text x="232" y="84" font-weight="700">Du gibst Befehle</text>
+<g stroke="#222" stroke-width="2.5"><line x1="180" y1="102" x2="112" y2="128"/><line x1="220" y1="102" x2="288" y2="128"/></g>
+<g fill="#222">
+<polygon points="0,0 -13,-7 -13,7" transform="translate(102,132) rotate(159)"/>
+<polygon points="0,0 -13,-7 -13,7" transform="translate(298,132) rotate(21)"/>
+</g>
+
+<!-- Links: cmd -->
+<rect x="10" y="140" width="185" height="282" rx="10" fill="#eceff1"/>
+<rect x="20" y="152" width="165" height="124" rx="4" fill="#111"/>
+<rect x="20" y="152" width="165" height="20" rx="4" fill="#555"/>
+<text x="28" y="167" fill="#fff" font-size="13">Eingabeaufforderung</text>
+<text x="28" y="194" fill="#fff" font-family="Consolas, monospace" font-size="14">C:\&gt; <tspan fill="#7CFC00" font-weight="700">ipconfig</tspan></text>
+<g fill="#888"><rect x="28" y="206" width="120" height="6"/><rect x="28" y="220" width="140" height="6"/><rect x="28" y="234" width="100" height="6"/><rect x="28" y="248" width="130" height="6"/></g>
+<!-- Tastatur -->
+<rect x="30" y="292" width="146" height="44" rx="5" fill="#555"/>
+<g fill="#ddd">
+<rect x="36" y="298" width="14" height="10" rx="2"/><rect x="54" y="298" width="14" height="10" rx="2"/><rect x="72" y="298" width="14" height="10" rx="2"/><rect x="90" y="298" width="14" height="10" rx="2"/><rect x="108" y="298" width="14" height="10" rx="2"/><rect x="126" y="298" width="14" height="10" rx="2"/><rect x="144" y="298" width="26" height="10" rx="2"/>
+<rect x="36" y="312" width="14" height="10" rx="2"/><rect x="54" y="312" width="14" height="10" rx="2"/><rect x="72" y="312" width="14" height="10" rx="2"/><rect x="90" y="312" width="14" height="10" rx="2"/><rect x="108" y="312" width="14" height="10" rx="2"/><rect x="126" y="312" width="44" height="10" rx="2"/>
+<rect x="62" y="326" width="80" height="6" rx="2"/>
+</g>
+<text x="102" y="364" text-anchor="middle" font-weight="700" font-size="15">Eingabeaufforderung</text>
+<text x="102" y="384" text-anchor="middle" font-weight="700" font-size="15">(cmd)</text>
+<text x="102" y="408" text-anchor="middle" font-size="13">Befehle als Text tippen</text>
+
+<!-- Rechts: GUI -->
+<rect x="205" y="140" width="185" height="282" rx="10" fill="#eceff1"/>
+<rect x="215" y="152" width="165" height="124" rx="4" fill="#3a6ed8"/>
+<path d="M226,164 h10 l3,4 h15 v16 h-28 z" fill="#F2B100"/>
+<path d="M226,194 h10 l3,4 h15 v16 h-28 z" fill="#F2B100"/>
+<path d="M226,224 h10 l3,4 h15 v16 h-28 z" fill="#F2B100"/>
+<rect x="268" y="176" width="100" height="72" rx="3" fill="#fff"/>
+<rect x="268" y="176" width="100" height="14" rx="3" fill="#555"/>
+<g fill="#9fb3cf"><rect x="276" y="198" width="70" height="6"/><rect x="276" y="210" width="84" height="6"/><rect x="276" y="222" width="60" height="6"/></g>
+<rect x="215" y="262" width="165" height="14" fill="#1e3f8a"/>
+<path d="M330,226 v26 l7,-6 l5,11 l5,-2 l-5,-11 l9,0 z" fill="#fff" stroke="#111" stroke-width="1.5"/>
+<!-- Maus -->
+<rect x="282" y="290" width="30" height="46" rx="15" fill="#555"/>
+<line x1="297" y1="290" x2="297" y2="308" stroke="#ddd" stroke-width="2"/>
+<text x="297" y="364" text-anchor="middle" font-weight="700" font-size="15">GUI</text>
+<text x="297" y="384" text-anchor="middle" font-size="13">(grafische Oberfläche)</text>
+<text x="297" y="408" text-anchor="middle" font-size="13">Symbole anklicken</text>
+
+<!-- Hinweis -->
+<rect x="10" y="436" width="380" height="50" rx="10" fill="#3a6ed8"/>
+<text x="200" y="467" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">Beides erledigt das Betriebssystem.</text>
+</svg>

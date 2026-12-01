@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>tracert zeigt den Weg der Daten als Hops, von oben nach unten. Vom PC geht es zu Hop 1, dem Heimrouter, dann zu Hop 2, dem Eingang beim Provider. Danach trennen sich die Wege: Links tracert 8.8.8.8 über die Verteilstationen Hop 3 bis 5 zum Ziel 8.8.8.8, Hop 6. Rechts tracert 1.1.1.1 von Cloudflare über andere Verteilstationen zum Ziel 1.1.1.1. Die ersten Hops sind gleich, danach geht es anders weiter. Die Zahl der Hops ist ein Beispiel.</title>
+<rect width="400" height="600" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">tracert: der Weg in Hops</text>
+
+<!-- PC -->
+<rect x="170" y="40" width="60" height="40" rx="3" fill="#333"/><rect x="175" y="45" width="50" height="30" fill="#9fb3cf"/>
+<text x="242" y="66" font-weight="700">dein PC</text>
+
+<rect x="10" y="98" width="380" height="118" rx="10" fill="#e8f0fe"/>
+<!-- gemeinsame Linie -->
+<g stroke="#555" stroke-width="3" fill="none">
+<line x1="200" y1="82" x2="200" y2="216"/>
+<path d="M200,216 Q200,236 160,240 L120,244 Q90,248 90,270"/>
+<path d="M200,216 Q200,236 240,240 L270,244 Q300,248 300,270"/>
+<line x1="90" y1="270" x2="90" y2="470"/>
+<line x1="300" y1="270" x2="300" y2="470"/>
+</g>
+
+<!-- gemeinsame Hops -->
+<text x="24" y="120" font-size="13" font-weight="700" fill="#3a6ed8">bei beiden gleich</text>
+<g font-size="13" font-weight="700">
+<circle cx="200" cy="140" r="14" fill="#3a6ed8"/><text x="200" y="145" text-anchor="middle" fill="#fff">1</text>
+<circle cx="200" cy="190" r="14" fill="#3a6ed8"/><text x="200" y="195" text-anchor="middle" fill="#fff">2</text>
+</g>
+<text x="222" y="137" font-weight="700">Hop 1</text><text x="222" y="155" font-size="13">Heimrouter</text>
+<text x="222" y="187" font-weight="700">Hop 2</text><text x="222" y="205" font-size="13">Provider (Eingang)</text>
+
+<!-- links: 8.8.8.8 -->
+<g font-size="13" font-weight="700">
+<circle cx="90" cy="300" r="13" fill="#F2B100" stroke="#8a6d00" stroke-width="1.5"/><text x="90" y="305" text-anchor="middle">3</text>
+<circle cx="90" cy="350" r="13" fill="#F2B100" stroke="#8a6d00" stroke-width="1.5"/><text x="90" y="355" text-anchor="middle">4</text>
+<circle cx="90" cy="400" r="13" fill="#F2B100" stroke="#8a6d00" stroke-width="1.5"/><text x="90" y="405" text-anchor="middle">5</text>
+</g>
+<text x="110" y="297" font-weight="700">Hop 3</text><text x="110" y="313" font-size="13">Verteilstation</text>
+<text x="110" y="347" font-weight="700">Hop 4</text><text x="110" y="363" font-size="13">Verteilstation</text>
+<text x="110" y="397" font-weight="700">Hop 5</text><text x="110" y="413" font-size="13">Verteilstation</text>
+
+<!-- rechts: 1.1.1.1 -->
+<g font-size="13" font-weight="700">
+<circle cx="300" cy="300" r="13" fill="#fff" stroke="#8a6d00" stroke-width="2.5"/><text x="300" y="305" text-anchor="middle">3</text>
+<circle cx="300" cy="350" r="13" fill="#fff" stroke="#8a6d00" stroke-width="2.5"/><text x="300" y="355" text-anchor="middle">4</text>
+<circle cx="300" cy="400" r="13" fill="#fff" stroke="#8a6d00" stroke-width="2.5"/><text x="300" y="405" text-anchor="middle">5</text>
+</g>
+<text x="320" y="297" font-weight="700">Hop 3</text><text x="320" y="313" font-size="13">andere</text>
+<text x="320" y="347" font-weight="700">Hop 4</text><text x="320" y="363" font-size="13">andere</text>
+<text x="320" y="397" font-weight="700">Hop 5</text><text x="320" y="413" font-size="13">andere</text>
+
+<!-- Ziele -->
+<polygon points="90,482 82,466 98,466" fill="#555"/>
+<polygon points="300,482 292,466 308,466" fill="#555"/>
+<rect x="14" y="484" width="160" height="56" rx="8" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2.5"/>
+<text x="94" y="506" text-anchor="middle" font-weight="700">Hop 6: Ziel</text>
+<text x="94" y="528" text-anchor="middle" font-family="Consolas, monospace" font-weight="700">8.8.8.8</text>
+<rect x="222" y="484" width="168" height="56" rx="8" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2.5"/>
+<text x="306" y="506" text-anchor="middle" font-weight="700">Ziel <tspan font-family="Consolas, monospace">1.1.1.1</tspan></text>
+<text x="306" y="528" text-anchor="middle" font-size="13">(Cloudflare)</text>
+
+<text x="200" y="566" text-anchor="middle" font-weight="700" fill="#3a6ed8">Erst gleich, dann trennen sich die Wege.</text>
+<text x="200" y="588" text-anchor="middle" font-size="13" fill="#888">Anzahl der Hops = Beispiel</text>
+</svg>

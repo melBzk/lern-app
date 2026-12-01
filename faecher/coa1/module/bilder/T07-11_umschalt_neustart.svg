@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 640" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Weg 1 ins Notfall-Menü in vier Schritten. 1 Windows-Taste drücken. 2 Ein/Aus wählen. 3 Umschalttaste, also Shift, gedrückt halten. 4 Auf Neu starten klicken und die Umschalttaste dabei weiter halten. Danach erscheint der blaue Bildschirm Option auswählen. Unten durchgestrichen: F8 beim Start geht ab Windows 10 nicht mehr.</title>
+<rect width="400" height="640" fill="#fff"/>
+<text x="200" y="26" font-size="17" font-weight="700" text-anchor="middle">Weg 1: Umschalttaste + Neu starten</text>
+
+<!-- Verbindungslinie der Schritte -->
+<line x1="28" y1="84" x2="28" y2="372" stroke="#9aa5ad" stroke-width="2"/>
+
+<!-- 1 Windows-Taste -->
+<circle cx="28" cy="84" r="13" fill="#3a6ed8"/><text x="28" y="89" text-anchor="middle" fill="#fff" font-weight="700">1</text>
+<rect x="56" y="60" width="56" height="48" rx="7" fill="#eceff1" stroke="#555" stroke-width="2"/>
+<rect x="60" y="62" width="48" height="38" rx="5" fill="#fff"/>
+<text x="84" y="87" text-anchor="middle" font-weight="700">Win</text>
+<text x="130" y="90" font-weight="700" font-size="15">Windows-Taste drücken</text>
+
+<!-- 2 Ein/Aus -->
+<circle cx="28" cy="164" r="13" fill="#3a6ed8"/><text x="28" y="169" text-anchor="middle" fill="#fff" font-weight="700">2</text>
+<path d="M75,147 A19,19 0 1 0 93,147" fill="none" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<line x1="84" y1="138" x2="84" y2="162" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<text x="130" y="170" font-weight="700" font-size="15">„Ein/Aus“ wählen</text>
+
+<!-- 3 Umschalttaste halten (Signal) -->
+<rect x="44" y="208" width="346" height="104" rx="10" fill="#fff3e0" stroke="#e65100" stroke-width="2.5"/>
+<circle cx="28" cy="270" r="13" fill="#e65100"/><text x="28" y="275" text-anchor="middle" fill="#fff" font-weight="700">3</text>
+<rect x="56" y="250" width="100" height="46" rx="7" fill="#eceff1" stroke="#555" stroke-width="2"/>
+<rect x="60" y="252" width="92" height="36" rx="5" fill="#fff"/>
+<polygon points="106,256 120,272 113,272 113,283 99,283 99,272 92,272" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<!-- Finger drückt -->
+<path d="M96,212 L96,246 Q106,258 116,246 L116,212" fill="#d7a77c" stroke="#8d6e63" stroke-width="1.5"/>
+<line x1="100" y1="238" x2="112" y2="238" stroke="#8d6e63" stroke-width="1.5"/>
+<text x="172" y="250" font-weight="700" font-size="15">Umschalttaste (Shift)</text>
+<text x="172" y="276" font-weight="700" font-size="17" fill="#e65100">GEDRÜCKT HALTEN</text>
+<text x="172" y="298" font-size="13" fill="#444">Taste mit Pfeil nach oben</text>
+
+<!-- 4 Neu starten -->
+<circle cx="28" cy="372" r="13" fill="#3a6ed8"/><text x="28" y="377" text-anchor="middle" fill="#fff" font-weight="700">4</text>
+<rect x="56" y="334" width="130" height="84" rx="6" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<rect x="66" y="344" width="80" height="10" rx="3" fill="#cfd8dc"/>
+<rect x="60" y="362" width="122" height="26" rx="4" fill="#3a6ed8"/>
+<text x="70" y="380" fill="#fff" font-weight="700">Neu starten</text>
+<rect x="66" y="398" width="70" height="10" rx="3" fill="#cfd8dc"/>
+<polygon points="160,370 160,394 166,388 171,398 175,396 170,386 178,386" fill="#fff" stroke="#222" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="200" y="368" font-weight="700" font-size="15">auf „Neu starten“</text>
+<text x="200" y="388" font-weight="700" font-size="15">klicken</text>
+<text x="200" y="410" font-size="13" fill="#e65100" font-weight="700">Umschalttaste dabei halten</text>
+
+<!-- Ergebnis -->
+<line x1="200" y1="430" x2="200" y2="458" stroke="#222" stroke-width="3"/>
+<polygon points="191,458 209,458 200,470" fill="#222"/>
+<rect x="90" y="474" width="220" height="70" rx="8" fill="#1f5fbf"/>
+<text x="200" y="506" text-anchor="middle" fill="#fff" font-weight="700" font-size="17">Option auswählen</text>
+<text x="200" y="528" text-anchor="middle" fill="#fff" font-size="13">blaues Notfall-Menü</text>
+
+<!-- F8 geht nicht -->
+<rect x="10" y="562" width="380" height="64" rx="10" fill="#eceff1"/>
+<rect x="24" y="574" width="40" height="38" rx="6" fill="#fff" stroke="#9aa5ad" stroke-width="2"/>
+<text x="44" y="599" text-anchor="middle" font-weight="700" fill="#777">F8</text>
+<line x1="20" y1="616" x2="68" y2="570" stroke="#c62828" stroke-width="3"/>
+<text x="80" y="589" font-weight="700" fill="#777" font-size="15">F8 beim Start</text>
+<line x1="78" y1="584" x2="186" y2="584" stroke="#777" stroke-width="2"/>
+<text x="80" y="610" fill="#444">geht ab Windows 10 nicht mehr</text>
+</svg>

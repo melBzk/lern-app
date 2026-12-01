@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Vergleich aus dem Alltag: Armaturenbrett eines Autos im Notlauf. Eine gelbe Warnleuchte leuchtet, im Display steht Notlauf, nur Grundfunktionen. Der Drehzahlmesser ist schon bei niedriger Drehzahl im roten Bereich. Radio und Klimaanlage sind ausgegraut und durchgestrichen. Ein Schild zeigt: Werkstatt 2 km.</title>
+<rect width="400" height="500" fill="#fff"/>
+<text x="200" y="26" font-size="17" font-weight="700" text-anchor="middle">Notlauf: nur das Nötigste</text>
+
+<!-- Armaturenbrett -->
+<rect x="10" y="42" width="380" height="212" rx="20" fill="#263238"/>
+<!-- Drehzahlmesser -->
+<circle cx="110" cy="160" r="72" fill="#37474f"/>
+<path d="M56.3,191 A62,62 0 0 1 79,106.3" fill="none" stroke="#cfd8dc" stroke-width="10"/>
+<path d="M79,106.3 A62,62 0 0 1 163.7,191" fill="none" stroke="#e53935" stroke-width="10"/>
+<line x1="110" y1="160" x2="78" y2="128" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+<circle cx="110" cy="160" r="7" fill="#fff"/>
+<text x="110" y="206" text-anchor="middle" fill="#fff" font-size="13">Drehzahl</text>
+<text x="110" y="244" text-anchor="middle" fill="#ffab91" font-size="13" font-weight="700">früh im roten Bereich</text>
+<!-- Warnleuchte -->
+<circle cx="236" cy="80" r="22" fill="#F2B100" opacity="0.3"/>
+<circle cx="236" cy="80" r="15" fill="#F2B100"/>
+<text x="236" y="86" text-anchor="middle" font-weight="700" font-size="17" fill="#263238">!</text>
+<text x="266" y="85" fill="#fff" font-size="13">Warnleuchte</text>
+<!-- Display -->
+<rect x="204" y="118" width="176" height="76" rx="8" fill="#102a43" stroke="#F2B100" stroke-width="2"/>
+<text x="292" y="148" text-anchor="middle" font-weight="700" font-size="17" fill="#F2B100">Notlauf –</text>
+<text x="292" y="174" text-anchor="middle" fill="#fff">nur Grundfunktionen</text>
+
+<!-- Extras ausgegraut -->
+<rect x="20" y="272" width="170" height="50" rx="8" fill="#eceff1" stroke="#cfd8dc" stroke-width="1.5"/>
+<text x="105" y="302" text-anchor="middle" font-weight="700" fill="#607d8b" font-size="15">Radio</text>
+<line x1="30" y1="316" x2="180" y2="278" stroke="#777" stroke-width="3"/>
+<rect x="210" y="272" width="170" height="50" rx="8" fill="#eceff1" stroke="#cfd8dc" stroke-width="1.5"/>
+<text x="295" y="302" text-anchor="middle" font-weight="700" fill="#607d8b" font-size="15">Klimaanlage</text>
+<line x1="220" y1="316" x2="370" y2="278" stroke="#777" stroke-width="3"/>
+<text x="200" y="346" text-anchor="middle" font-size="13" fill="#444">Extras sind jetzt egal</text>
+
+<!-- Schild -->
+<rect x="196" y="420" width="8" height="70" fill="#9aa5ad"/>
+<rect x="80" y="368" width="240" height="56" rx="6" fill="#1f5fbf" stroke="#fff" stroke-width="3"/>
+<rect x="80" y="368" width="240" height="56" rx="6" fill="none" stroke="#1f5fbf" stroke-width="1"/>
+<text x="168" y="403" text-anchor="middle" fill="#fff" font-weight="700" font-size="17">Werkstatt 2 km</text>
+<polygon points="262,388 288,388 288,378 308,396 288,414 288,404 262,404" fill="#fff"/>
+</svg>

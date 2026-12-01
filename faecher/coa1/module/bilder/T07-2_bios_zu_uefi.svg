@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 740" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Zeitstrahl von oben nach unten. 1: das BIOS, ein grauer Textbildschirm, rund 40 Jahre alt. Zwei Gewitterwolken als Probleme: jeder Hersteller baute es anders, Wildwuchs; die Einstellungen wurden immer komplizierter. 2: Glühbirne, kurz vor 2000 startet Intel EFI, auch für 64 Bit. 3: später UEFI, ein grafischer Bildschirm mit Mauszeiger, der gemeinsame Standard von Intel, AMD, Microsoft, Apple sowie PC- und BIOS-Herstellern. Unten: heute haben die meisten PCs UEFI.</title>
+<defs>
+<g id="wolke">
+<path d="M14,40 a12,12 0 0 1 2,-24 a16,16 0 0 1 30,-6 a13,13 0 0 1 14,30 z" fill="#78909c"/>
+<polygon points="30,40 24,54 31,54 27,66 40,48 33,48 37,40" fill="#F2B100"/>
+</g>
+</defs>
+<rect width="400" height="740" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Vom BIOS zum UEFI</text>
+<!-- Zeitlinie -->
+<line x1="30" y1="60" x2="30" y2="560" stroke="#cfd8dc" stroke-width="4"/>
+
+<!-- 1 BIOS -->
+<circle cx="30" cy="60" r="14" fill="#555"/><text x="30" y="65" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">1</text>
+<rect x="56" y="44" width="150" height="100" rx="6" fill="#333"/>
+<rect x="63" y="51" width="136" height="86" fill="#607d8b"/>
+<g fill="#cfd8dc"><rect x="72" y="62" width="70" height="7"/><rect x="72" y="78" width="100" height="7"/><rect x="72" y="94" width="56" height="7"/><rect x="72" y="110" width="84" height="7"/></g>
+<text x="218" y="78" font-size="16" font-weight="700">BIOS</text>
+<text x="218" y="100" font-size="14">ca. 40 Jahre alt</text>
+<!-- Wolken -->
+<g transform="translate(56,158)"><use href="#wolke"/></g>
+<text x="128" y="182" font-size="13" font-weight="700">jeder Hersteller anders</text>
+<text x="128" y="200" font-size="13">(„Wildwuchs“)</text>
+<g transform="translate(56,236)"><use href="#wolke"/></g>
+<text x="128" y="260" font-size="13" font-weight="700">immer kompliziertere</text>
+<text x="128" y="278" font-size="13">Einstellungen</text>
+
+<!-- 2 EFI -->
+<circle cx="30" cy="348" r="14" fill="#e67e00"/><text x="30" y="353" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">2</text>
+<g transform="translate(80,322)">
+<circle cx="0" cy="18" r="18" fill="#F2B100" stroke="#8a6d00" stroke-width="2"/>
+<rect x="-8" y="34" width="16" height="12" rx="2" fill="#90a4ae"/>
+</g>
+<text x="112" y="336" font-weight="700" fill="#e67e00">kurz vor 2000:</text>
+<text x="112" y="356" font-weight="700">Intel startet EFI</text>
+<text x="112" y="376" font-size="13">auch für 64 Bit</text>
+
+<!-- 3 UEFI -->
+<circle cx="30" cy="430" r="14" fill="#3a6ed8"/><text x="30" y="435" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">3</text>
+<text x="56" y="426" font-size="13" fill="#444">später</text>
+<rect x="56" y="436" width="170" height="110" rx="6" fill="#333"/>
+<rect x="63" y="443" width="156" height="96" fill="#eef3fb"/>
+<rect x="72" y="452" width="62" height="36" rx="5" fill="#3a6ed8"/>
+<rect x="142" y="452" width="68" height="36" rx="5" fill="#2e7d32"/>
+<rect x="72" y="496" width="138" height="34" rx="5" fill="#e67e00"/>
+<path d="M170,498 v24 l6,-5 l5,11 l4,-2 l-5,-11 h8 z" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<text x="236" y="470" font-size="16" font-weight="700" fill="#3a6ed8">UEFI</text>
+<text x="236" y="492" font-size="13">gemeinsamer</text>
+<text x="236" y="510" font-size="13">Standard</text>
+<line x1="30" y1="444" x2="30" y2="560" stroke="#3a6ed8" stroke-width="4"/>
+
+<!-- Firmen -->
+<text x="56" y="574" font-size="13" font-weight="700">gemeinsam von:</text>
+<g font-size="13" font-weight="700" text-anchor="middle">
+<rect x="56" y="584" width="70" height="32" rx="6" fill="#fff" stroke="#555" stroke-width="1.5"/><text x="91" y="605">Intel</text>
+<rect x="134" y="584" width="70" height="32" rx="6" fill="#fff" stroke="#555" stroke-width="1.5"/><text x="169" y="605">AMD</text>
+<rect x="212" y="584" width="100" height="32" rx="6" fill="#fff" stroke="#555" stroke-width="1.5"/><text x="262" y="605">Microsoft</text>
+<rect x="320" y="584" width="66" height="32" rx="6" fill="#fff" stroke="#555" stroke-width="1.5"/><text x="353" y="605">Apple</text>
+<rect x="56" y="624" width="330" height="32" rx="6" fill="#fff" stroke="#555" stroke-width="1.5"/><text x="221" y="645">PC- und BIOS-Hersteller</text>
+</g>
+
+<rect x="10" y="672" width="380" height="50" rx="10" fill="#3a6ed8"/>
+<text x="200" y="703" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">heute: die meisten PCs haben UEFI</text>
+</svg>

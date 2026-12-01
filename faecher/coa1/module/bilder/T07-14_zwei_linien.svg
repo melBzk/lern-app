@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 800" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Zwei Windows-Linien werden eine, von oben nach unten. Links die Heimlinie ohne Benutzerrechte: MS-DOS mit Windows 1.0 bis 3.11, dann 95, 98, 98 SE und ME. Rechts die NT-Linie für Firmen mit Benutzern und Rechten: Windows NT, dann 2000. Beide Linien münden in Windows XP: eine Linie für alle, eine Grundlage mit Editionen. Danach geht es in einer Linie weiter: Vista, 7, 8, 8.1, 10 aus dem Jahr 2015 und 11, die aktuelle Version.</title>
+<rect width="400" height="800" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Zwei Linien werden eine</text>
+<text x="200" y="48" text-anchor="middle" font-size="13" fill="#444">bis etwa 2000: zwei Familien</text>
+<rect x="10" y="60" width="185" height="56" rx="10" fill="#cfe0fb"/><polygon points="19,84 32,72 45,84" fill="#28407a"/><rect x="22" y="84" width="20" height="14" fill="none" stroke="#28407a" stroke-width="2.5"/>
+<text x="54" y="83" font-size="16" font-weight="700">Heimlinie</text><text x="54" y="104" font-size="13" fill="#333">ohne Benutzerrechte</text>
+<rect x="205" y="60" width="185" height="56" rx="10" fill="#28407a"/><rect x="217" y="74" width="22" height="28" fill="none" stroke="#fff" stroke-width="2.5"/><rect x="222" y="79" width="4" height="3" fill="#fff"/><rect x="230" y="79" width="4" height="3" fill="#fff"/><rect x="222" y="86" width="4" height="3" fill="#fff"/><rect x="230" y="86" width="4" height="3" fill="#fff"/><rect x="222" y="93" width="4" height="3" fill="#fff"/><rect x="230" y="93" width="4" height="3" fill="#fff"/>
+<text x="250" y="83" font-size="16" font-weight="700" fill="#fff">NT-Linie</text><text x="250" y="104" font-size="13" fill="#fff">Benutzer + Rechte</text>
+<rect x="27" y="132" width="150" height="44" rx="8" fill="#fff" stroke="#555" stroke-width="2"/><text x="102" y="151" text-anchor="middle" font-size="13" font-weight="700">MS-DOS +</text><text x="102" y="168" text-anchor="middle" font-size="13" font-weight="700">Windows 1.0–3.11</text>
+<line x1="102.0" y1="177.0" x2="102.0" y2="185.0" stroke="#222" stroke-width="2.5"/><polygon points="102.0,195.0 96.0,185.0 108.0,185.0" fill="#222"/>
+<rect x="27" y="196" width="150" height="32" rx="8" fill="#cfe0fb" stroke="#555" stroke-width="2"/><text x="102.0" y="217.0" text-anchor="middle" font-size="15" font-weight="700" fill="#222">95</text>
+<line x1="102.0" y1="229.0" x2="102.0" y2="235.0" stroke="#222" stroke-width="2.5"/><polygon points="102.0,245.0 96.0,235.0 108.0,235.0" fill="#222"/>
+<rect x="27" y="246" width="150" height="32" rx="8" fill="#cfe0fb" stroke="#555" stroke-width="2"/><text x="102.0" y="267.0" text-anchor="middle" font-size="15" font-weight="700" fill="#222">98</text>
+<line x1="102.0" y1="279.0" x2="102.0" y2="285.0" stroke="#222" stroke-width="2.5"/><polygon points="102.0,295.0 96.0,285.0 108.0,285.0" fill="#222"/>
+<rect x="27" y="296" width="150" height="32" rx="8" fill="#cfe0fb" stroke="#555" stroke-width="2"/><text x="102.0" y="317.0" text-anchor="middle" font-size="15" font-weight="700" fill="#222">98 SE</text>
+<line x1="102.0" y1="329.0" x2="102.0" y2="335.0" stroke="#222" stroke-width="2.5"/><polygon points="102.0,345.0 96.0,335.0 108.0,335.0" fill="#222"/>
+<rect x="27" y="346" width="150" height="32" rx="8" fill="#cfe0fb" stroke="#555" stroke-width="2"/><text x="102.0" y="367.0" text-anchor="middle" font-size="15" font-weight="700" fill="#222">ME</text>
+<rect x="222" y="196" width="150" height="32" rx="8" fill="#28407a" stroke="#28407a" stroke-width="2"/><text x="297.0" y="217.0" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Windows NT</text>
+<line x1="297.0" y1="229.0" x2="297.0" y2="285.0" stroke="#222" stroke-width="2.5"/><polygon points="297.0,295.0 291.0,285.0 303.0,285.0" fill="#222"/>
+<rect x="222" y="296" width="150" height="32" rx="8" fill="#28407a" stroke="#28407a" stroke-width="2"/><text x="297.0" y="317.0" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">2000</text>
+<line x1="102.0" y1="379.0" x2="140.7" y2="410.4" stroke="#222" stroke-width="3"/><polygon points="150.0,418.0 136.3,415.9 145.1,405.0" fill="#222"/>
+<line x1="297.0" y1="329.0" x2="255.6" y2="407.4" stroke="#222" stroke-width="3"/><polygon points="250.0,418.0 249.4,404.1 261.8,410.7" fill="#222"/>
+<rect x="80" y="420" width="240" height="62" rx="12" fill="#F2B100" stroke="#222" stroke-width="2"/>
+<text x="200" y="446" text-anchor="middle" font-size="18" font-weight="800">XP: eine Linie für alle</text>
+<text x="200" y="469" text-anchor="middle" font-size="13">eine Grundlage + Editionen</text>
+<line x1="200.0" y1="483.0" x2="200.0" y2="495.0" stroke="#222" stroke-width="2.5"/><polygon points="200.0,505.0 194.0,495.0 206.0,495.0" fill="#222"/>
+<rect x="130" y="506" width="140" height="32" rx="8" fill="#fff" stroke="#555" stroke-width="2"/><text x="200.0" y="527.0" text-anchor="middle" font-size="15" font-weight="700" fill="#222">Vista</text>
+<line x1="200.0" y1="539.0" x2="200.0" y2="543.0" stroke="#222" stroke-width="2.5"/><polygon points="200.0,553.0 194.0,543.0 206.0,543.0" fill="#222"/>
+<rect x="130" y="554" width="140" height="32" rx="8" fill="#fff" stroke="#555" stroke-width="2"/><text x="200.0" y="575.0" text-anchor="middle" font-size="15" font-weight="700" fill="#222">7</text>
+<line x1="200.0" y1="587.0" x2="200.0" y2="591.0" stroke="#222" stroke-width="2.5"/><polygon points="200.0,601.0 194.0,591.0 206.0,591.0" fill="#222"/>
+<rect x="130" y="602" width="140" height="32" rx="8" fill="#fff" stroke="#555" stroke-width="2"/><text x="200.0" y="623.0" text-anchor="middle" font-size="15" font-weight="700" fill="#222">8</text>
+<line x1="200.0" y1="635.0" x2="200.0" y2="639.0" stroke="#222" stroke-width="2.5"/><polygon points="200.0,649.0 194.0,639.0 206.0,639.0" fill="#222"/>
+<rect x="130" y="650" width="140" height="32" rx="8" fill="#fff" stroke="#555" stroke-width="2"/><text x="200.0" y="671.0" text-anchor="middle" font-size="15" font-weight="700" fill="#222">8.1</text>
+<line x1="200.0" y1="683.0" x2="200.0" y2="687.0" stroke="#222" stroke-width="2.5"/><polygon points="200.0,697.0 194.0,687.0 206.0,687.0" fill="#222"/>
+<rect x="130" y="698" width="140" height="32" rx="8" fill="#fff" stroke="#555" stroke-width="2"/><text x="200.0" y="719.0" text-anchor="middle" font-size="15" font-weight="700" fill="#222">10 (2015)</text>
+<line x1="200.0" y1="731.0" x2="200.0" y2="735.0" stroke="#222" stroke-width="2.5"/><polygon points="200.0,745.0 194.0,735.0 206.0,735.0" fill="#222"/>
+<rect x="130" y="746" width="140" height="32" rx="8" fill="#3a6ed8" stroke="#3a6ed8" stroke-width="2"/><text x="200.0" y="767.0" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">11 (aktuell)</text>
+</svg>

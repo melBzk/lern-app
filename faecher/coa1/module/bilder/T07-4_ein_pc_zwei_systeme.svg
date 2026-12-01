@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 590" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Ein Laptop. Seine SSD ist in zwei Partitionen geteilt: Partition 1 mit Windows, blau, und Partition 2 mit Linux, grün. Pfeil zum Auswahlmenü beim Start mit Windows und Linux; Windows ist ausgewählt. Ergebnis: Windows läuft, Linux schläft. Unten das Banner: Immer nur EIN System läuft, wechseln heißt neu starten.</title>
+<rect width="400" height="590" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Ein PC, zwei Systeme</text>
+
+<!-- Laptop -->
+<rect x="140" y="42" width="120" height="74" rx="6" fill="#555"/>
+<rect x="148" y="50" width="104" height="58" rx="2" fill="#cfd8dc"/>
+<path d="M124,116 H276 L286,128 H114 Z" fill="#9aa5ad" stroke="#555" stroke-width="1.5"/>
+<line x1="200" y1="128" x2="200" y2="142" stroke="#222" stroke-width="2.5"/>
+<polygon points="193,142 207,142 200,154" fill="#222"/>
+
+<!-- SSD -->
+<text x="20" y="150" font-weight="700">SSD</text>
+<rect x="14" y="156" width="372" height="68" rx="8" fill="#555"/>
+<rect x="20" y="162" width="178" height="56" rx="4" fill="#3a6ed8"/>
+<rect x="202" y="162" width="178" height="56" rx="4" fill="#2e7d32"/>
+<text x="109" y="185" text-anchor="middle" font-size="13" fill="#fff">Partition 1</text>
+<text x="109" y="206" text-anchor="middle" font-weight="700" fill="#fff">Windows</text>
+<text x="291" y="185" text-anchor="middle" font-size="13" fill="#fff">Partition 2</text>
+<text x="291" y="206" text-anchor="middle" font-weight="700" fill="#fff">Linux</text>
+<line x1="200" y1="224" x2="200" y2="242" stroke="#222" stroke-width="2.5"/>
+<polygon points="193,242 207,242 200,254" fill="#222"/>
+
+<!-- Auswahlmenü -->
+<rect x="70" y="254" width="260" height="118" rx="8" fill="#111"/>
+<text x="200" y="280" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Auswahlmenü beim Start</text>
+<rect x="90" y="292" width="220" height="30" rx="3" fill="#fff"/>
+<text x="104" y="313" font-weight="700" fill="#111">▸ Windows</text>
+<text x="120" y="355" fill="#fff">Linux</text>
+
+<!-- Ergebnisse -->
+<path d="M150,372 V400" stroke="#222" stroke-width="2.5"/>
+<polygon points="143,400 157,400 150,412" fill="#222"/>
+<path d="M250,372 V400" stroke="#9aa5ad" stroke-width="2.5" stroke-dasharray="5 4"/>
+<rect x="20" y="412" width="175" height="70" rx="10" fill="#dbe7fb" stroke="#3a6ed8" stroke-width="2.5"/>
+<text x="107.5" y="453" text-anchor="middle" font-size="16" font-weight="700" fill="#28407a">Windows läuft</text>
+<rect x="205" y="412" width="175" height="70" rx="10" fill="#e0e0e0" stroke="#9e9e9e" stroke-width="2"/>
+<text x="292.5" y="453" text-anchor="middle" font-size="16" font-weight="700" fill="#757575">Linux schläft</text>
+<text x="360" y="434" text-anchor="middle" font-size="13" font-weight="700" fill="#9e9e9e">Zzz</text>
+
+<!-- Banner -->
+<rect x="14" y="504" width="372" height="70" rx="12" fill="#e8710a"/>
+<text x="200" y="533" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">Immer nur EIN System läuft</text>
+<text x="200" y="557" text-anchor="middle" fill="#fff">wechseln = neu starten</text>
+</svg>

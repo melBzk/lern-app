@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Drei große Änderungen nach Windows XP, von oben nach unten: Windows Vista brachte die Benutzerkontensteuerung (UAC), ein Abfragefenster mit Schild-Symbol und den Knöpfen Ja und Nein. Windows 8 und 8.1 zeigten die Kacheloberfläche Modern UI für Touch, ohne Startmenü. Windows 10, erste Version 2015, brachte das Startmenü zurück, gemischt mit Kacheln. Unten ein Zeitpfeil: Vista, 7, 8/8.1, 10, 11.</title>
+<rect width="400" height="600" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Nach XP: drei große Änderungen</text>
+<rect x="10" y="46" width="380" height="140" rx="10" fill="#eceff1"/>
+<rect x="22" y="60" width="170" height="112" rx="4" fill="#546e7a" stroke="#333" stroke-width="2"/>
+<rect x="38" y="74" width="138" height="84" rx="3" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<path d="M60,82 L48,86 V96 C48,102 54,106 60,108 Z" fill="#f5c518" stroke="#333" stroke-width="1"/>
+<path d="M60,82 L72,86 V96 C72,102 66,106 60,108 Z" fill="#3a6ed8" stroke="#333" stroke-width="1"/>
+<text x="80" y="100" font-size="13" font-weight="700">Zulassen?</text>
+<rect x="56" y="124" width="46" height="24" rx="3" fill="#e3e8ec" stroke="#555" stroke-width="1.5"/>
+<text x="79" y="141" text-anchor="middle" font-size="13">Ja</text>
+<rect x="110" y="124" width="54" height="24" rx="3" fill="#e3e8ec" stroke="#555" stroke-width="1.5"/>
+<text x="137" y="141" text-anchor="middle" font-size="13">Nein</text>
+<text x="206" y="84" font-size="16" font-weight="700">Vista</text>
+<text x="206" y="110">Benutzerkonten-</text>
+<text x="206" y="128">steuerung (UAC)</text>
+<text x="206" y="154" font-size="13" fill="#444">neuer Sicherheits-</text>
+<text x="206" y="170" font-size="13" fill="#444">aufbau</text>
+<line x1="200" y1="188" x2="200" y2="198" stroke="#222" stroke-width="2.5"/><polygon points="200,208 194,198 206,198" fill="#222"/>
+<rect x="10" y="210" width="380" height="140" rx="10" fill="#eceff1"/>
+<rect x="22" y="224" width="170" height="112" rx="4" fill="#263238" stroke="#333" stroke-width="2"/>
+<rect x="30" y="232" width="74" height="28" fill="#3a6ed8"/><rect x="110" y="232" width="34" height="28" fill="#2e9e6b"/><rect x="150" y="232" width="34" height="28" fill="#e08a1e"/>
+<rect x="30" y="266" width="34" height="28" fill="#2e9e6b"/><rect x="70" y="266" width="34" height="28" fill="#e08a1e"/><rect x="110" y="266" width="74" height="28" fill="#5b8be0"/>
+<rect x="30" y="300" width="34" height="28" fill="#5b8be0"/><rect x="70" y="300" width="74" height="28" fill="#2e9e6b"/><rect x="150" y="300" width="34" height="28" fill="#3a6ed8"/>
+<text x="206" y="248" font-size="16" font-weight="700">Windows 8 / 8.1</text>
+<text x="206" y="274" font-weight="700">Modern UI:</text>
+<text x="206" y="292">Kacheln statt</text>
+<text x="206" y="310">Desktop, für Touch</text>
+<text x="206" y="334" font-size="13" fill="#444">kein Startmenü</text>
+<line x1="200" y1="352" x2="200" y2="362" stroke="#222" stroke-width="2.5"/><polygon points="200,372 194,362 206,362" fill="#222"/>
+<rect x="10" y="374" width="380" height="140" rx="10" fill="#cfe0fb" stroke="#3a6ed8" stroke-width="2.5"/>
+<rect x="22" y="388" width="170" height="112" rx="4" fill="#b0bec5" stroke="#333" stroke-width="2"/>
+<rect x="23" y="486" width="168" height="13" fill="#333"/><rect x="27" y="488" width="9" height="9" fill="#fff"/>
+<rect x="24" y="412" width="110" height="72" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<rect x="30" y="422" width="34" height="5" fill="#9aa5ad"/><rect x="30" y="434" width="30" height="5" fill="#9aa5ad"/><rect x="30" y="446" width="34" height="5" fill="#9aa5ad"/><rect x="30" y="458" width="28" height="5" fill="#9aa5ad"/><rect x="30" y="470" width="32" height="5" fill="#9aa5ad"/>
+<rect x="72" y="418" width="26" height="26" fill="#3a6ed8"/><rect x="102" y="418" width="26" height="26" fill="#5b8be0"/><rect x="72" y="450" width="26" height="26" fill="#5b8be0"/><rect x="102" y="450" width="26" height="26" fill="#3a6ed8"/>
+<text x="206" y="412" font-size="16" font-weight="700">Windows 10</text>
+<text x="206" y="432" font-size="13" fill="#444">erste Version 2015</text>
+<text x="206" y="458" font-weight="700" fill="#28407a">Startmenü</text>
+<text x="206" y="476" font-weight="700" fill="#28407a">wieder da,</text>
+<text x="206" y="494">mit Kacheln</text>
+<text x="200" y="544" text-anchor="middle" font-size="13" fill="#444">Reihenfolge</text>
+<line x1="20" y1="560" x2="378" y2="560" stroke="#222" stroke-width="2.5"/><polygon points="390,560 378,554 378,566" fill="#222"/>
+<circle cx="50" cy="560" r="5" fill="#222"/><circle cx="120" cy="560" r="5" fill="#222"/><circle cx="195" cy="560" r="5" fill="#222"/><circle cx="270" cy="560" r="6" fill="#3a6ed8"/><circle cx="340" cy="560" r="5" fill="#222"/>
+<text x="50" y="586" text-anchor="middle" font-size="13">Vista</text><text x="120" y="586" text-anchor="middle" font-size="13">7</text><text x="195" y="586" text-anchor="middle" font-size="13">8 / 8.1</text><text x="270" y="586" text-anchor="middle" font-size="13" font-weight="700" fill="#28407a">10</text><text x="340" y="586" text-anchor="middle" font-size="13">11</text>
+</svg>

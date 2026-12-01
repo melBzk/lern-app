@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 598" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Phase 2 des Windows-Starts, die OS-Initialisierung: alles wird gestartet. Eine Treppe mit sieben Stufen von unten nach oben, die Stufen 1 bis 3 sind hervorgehoben. Stufe 1: Kernel initialisieren, er übernimmt den Start. Stufe 2: Plug and Play, die Startgeräte werden initialisiert. Stufe 3: Der Kernel übergibt die Kontrolle an Smss.exe. Etwa hier erscheint das Windows-Logo. Die Stufen 4 bis 7 sind blass, sie kommen auf der nächsten Karte: Subsystem-Prozesse, nicht nötige Geräte wie Drucker, Dienste und Treiber aus der Registry, Winlogon.exe mit der Anmeldung.</title>
+<rect width="400" height="598" fill="#fff"/>
+<text x="16" y="28" font-size="17" font-weight="700">Phase 2 – OS-Initialisierung</text>
+<text x="16" y="52" font-size="16">alles wird <tspan font-weight="700" fill="#2e7d32">GESTARTET</tspan></text>
+
+<rect x="94" y="70" width="296" height="40" rx="10" fill="#eef6ee" stroke="#a5d6a7" stroke-width="1.5"/><circle cx="114" cy="90.0" r="11" fill="#a5d6a7"/><text x="114" y="95.0" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">7</text><text x="136" y="95.0" font-size="13" fill="#6b8f6e">Winlogon.exe – Anmeldung</text>
+<rect x="80" y="126" width="296" height="40" rx="10" fill="#eef6ee" stroke="#a5d6a7" stroke-width="1.5"/><circle cx="100" cy="146.0" r="11" fill="#a5d6a7"/><text x="100" y="151.0" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">6</text><text x="122" y="151.0" font-size="13" fill="#6b8f6e">Dienste + Treiber (Registry)</text>
+<rect x="66" y="182" width="296" height="40" rx="10" fill="#eef6ee" stroke="#a5d6a7" stroke-width="1.5"/><circle cx="86" cy="202.0" r="11" fill="#a5d6a7"/><text x="86" y="207.0" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">5</text><text x="108" y="207.0" font-size="13" fill="#6b8f6e">nicht nötige Geräte, z. B. Drucker</text>
+<rect x="52" y="238" width="296" height="40" rx="10" fill="#eef6ee" stroke="#a5d6a7" stroke-width="1.5"/><circle cx="72" cy="258.0" r="11" fill="#a5d6a7"/><text x="72" y="263.0" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">4</text><text x="94" y="263.0" font-size="13" fill="#6b8f6e">Subsystem-Prozesse starten</text>
+<rect x="38" y="294" width="296" height="92" rx="10" fill="#2e7d32"/>
+<circle cx="58" cy="340.0" r="13" fill="#fff"/><text x="58" y="345.0" text-anchor="middle" font-weight="700" fill="#2e7d32">3</text>
+
+<text x="122" y="322" font-size="14" font-weight="700" fill="#fff">Kontrolle übergeben</text>
+<rect x="82" y="338" width="74" height="30" rx="15" fill="#fff"/><text x="119" y="358" text-anchor="middle" font-weight="700" fill="#2e7d32">Kernel</text><rect x="168" y="349" width="36" height="9" rx="4.5" fill="#F2B100" stroke="#fff" stroke-width="1.5" transform="rotate(-15 186 353)"/><line x1="206" y1="353" x2="218" y2="353" stroke="#fff" stroke-width="3"/><polygon points="217,346 217,360 228,353" fill="#fff"/><rect x="234" y="338" width="90" height="30" rx="15" fill="#fff"/><text x="279" y="358" text-anchor="middle" font-weight="700" fill="#2e7d32">Smss.exe</text>
+<rect x="24" y="402" width="296" height="80" rx="10" fill="#2e7d32"/>
+<circle cx="44" cy="442.0" r="13" fill="#fff"/><text x="44" y="447.0" text-anchor="middle" font-weight="700" fill="#2e7d32">2</text>
+<rect x="71" y="436.0" width="22" height="18" rx="4" fill="#fff"/><rect x="75" y="425.0" width="4" height="12" fill="#fff"/><rect x="85" y="425.0" width="4" height="12" fill="#fff"/><path d="M82,454.0 v6 q0,6 -8,6" stroke="#fff" stroke-width="3" fill="none"/>
+<text x="108" y="436" font-size="14" font-weight="700" fill="#fff">Plug &amp; Play:</text>
+<text x="108" y="456" font-size="14" fill="#fff">Startgeräte initialisieren</text>
+<rect x="10" y="498" width="296" height="80" rx="10" fill="#2e7d32"/>
+<circle cx="30" cy="538.0" r="13" fill="#fff"/><text x="30" y="543.0" text-anchor="middle" font-weight="700" fill="#2e7d32">1</text>
+<circle cx="68" cy="542.0" r="15" fill="#F2B100" stroke="#fff" stroke-width="2"/><ellipse cx="68" cy="542.0" rx="5" ry="7" fill="#6d4c41"/><polygon points="57,528.0 57,516.0 63,523.0 68,514.0 73,523.0 79,516.0 79,528.0" fill="#fff"/>
+<text x="94" y="532" font-size="14" font-weight="700" fill="#fff">Kernel initialisieren</text>
+<text x="94" y="552" font-size="14" fill="#fff">er übernimmt den Start</text>
+<line x1="40" y1="498" x2="40" y2="492" stroke="#222" stroke-width="2.5"/><polygon points="33,493 47,493 40,482" fill="#222"/>
+<line x1="54" y1="402" x2="54" y2="396" stroke="#222" stroke-width="2.5"/><polygon points="47,397 61,397 54,386" fill="#222"/>
+<line x1="68" y1="294" x2="68" y2="288" stroke="#a5d6a7" stroke-width="2.5"/><polygon points="61,289 75,289 68,278" fill="#a5d6a7"/>
+<line x1="82" y1="238" x2="82" y2="232" stroke="#a5d6a7" stroke-width="2.5"/><polygon points="75,233 89,233 82,222" fill="#a5d6a7"/>
+<line x1="96" y1="182" x2="96" y2="176" stroke="#a5d6a7" stroke-width="2.5"/><polygon points="89,177 103,177 96,166" fill="#a5d6a7"/>
+<line x1="110" y1="126" x2="110" y2="120" stroke="#a5d6a7" stroke-width="2.5"/><polygon points="103,121 117,121 110,110" fill="#a5d6a7"/>
+<g transform="translate(316,506)"><rect x="12" y="0" width="38" height="28" rx="3" fill="#fff" stroke="#555" stroke-width="2"/><rect x="24" y="7" width="14" height="14" rx="2" fill="#3a6ed8"/><line x1="31" y1="28" x2="31" y2="33" stroke="#555" stroke-width="2"/><line x1="22" y1="34" x2="40" y2="34" stroke="#555" stroke-width="2"/><text x="31" y="52" text-anchor="middle" font-size="13" font-weight="700">Logo</text><text x="31" y="68" text-anchor="middle" font-size="13">erscheint</text></g>
+</svg>

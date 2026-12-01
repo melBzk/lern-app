@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 690" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Gasterweiterungen installieren, nach der Windows-Installation, in vier Schritten von oben nach unten. 1 Geräte, Optische Laufwerke, Plattenabbild auswählen. 2 Im Programmordner von VirtualBox die Datei VBoxGuestAdditions.iso wählen. 3 Im Gast das CD-Laufwerk öffnen, VBoxWindowsAdditions doppelklicken, Weiter bis Installieren. 4 Neu starten. Vorher: kleines Bild im großen Fenster. Nachher: Das Bild passt sich an das Fenster an. Unten: Strg plus Alt plus Entf in der VM ist Host-Taste, die rechte Strg-Taste, plus Entf, oder Eingabe, Tastatur, Strg-Alt-Entf.</title>
+<rect width="400" height="690" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Gasterweiterungen installieren</text>
+<text x="200" y="46" text-anchor="middle" font-size="13" fill="#555">nach der Windows-Installation</text>
+
+<!-- 1 -->
+<rect x="20" y="60" width="360" height="56" rx="8" fill="#eceff1" stroke="#3a6ed8" stroke-width="2"/>
+<circle cx="44" cy="88" r="14" fill="#3a6ed8"/><text x="44" y="94" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">1</text>
+<text x="68" y="84" font-size="14" font-weight="700">Geräte › Optische Laufwerke</text>
+<text x="68" y="104" font-size="14" font-weight="700">› Plattenabbild auswählen</text>
+<line x1="200" y1="116" x2="200" y2="126" stroke="#555" stroke-width="3"/>
+<polygon points="192,125 208,125 200,135" fill="#555"/>
+
+<!-- 2 -->
+<rect x="20" y="136" width="360" height="56" rx="8" fill="#eceff1" stroke="#3a6ed8" stroke-width="2"/>
+<circle cx="44" cy="164" r="14" fill="#3a6ed8"/><text x="44" y="170" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">2</text>
+<text x="68" y="160" font-size="13" fill="#444">im Programmordner von VirtualBox:</text>
+<text x="68" y="180" font-size="14" font-weight="700">VBoxGuestAdditions.iso</text>
+<line x1="200" y1="192" x2="200" y2="202" stroke="#555" stroke-width="3"/>
+<polygon points="192,201 208,201 200,211" fill="#555"/>
+
+<!-- 3 -->
+<rect x="20" y="212" width="360" height="74" rx="8" fill="#eceff1" stroke="#3a6ed8" stroke-width="2"/>
+<circle cx="44" cy="249" r="14" fill="#3a6ed8"/><text x="44" y="255" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">3</text>
+<text x="68" y="234" font-size="13" fill="#444">im Gast: CD-Laufwerk öffnen</text>
+<text x="68" y="254" font-size="14" font-weight="700">VBoxWindowsAdditions</text>
+<text x="68" y="274" font-size="13" fill="#444">doppelklicken › Weiter … Installieren</text>
+<line x1="200" y1="286" x2="200" y2="296" stroke="#555" stroke-width="3"/>
+<polygon points="192,295 208,295 200,305" fill="#555"/>
+
+<!-- 4 -->
+<rect x="20" y="306" width="360" height="42" rx="8" fill="#eceff1" stroke="#3a6ed8" stroke-width="2"/>
+<circle cx="44" cy="327" r="14" fill="#3a6ed8"/><text x="44" y="333" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">4</text>
+<text x="68" y="332" font-size="14" font-weight="700">Neu starten</text>
+
+<!-- Vorher / Nachher -->
+<text x="95" y="380" text-anchor="middle" font-size="14" font-weight="700" fill="#555">vorher</text>
+<rect x="20" y="390" width="150" height="96" rx="4" fill="#fff" stroke="#555" stroke-width="2"/>
+<rect x="20" y="390" width="150" height="14" fill="#555"/>
+<rect x="66" y="428" width="58" height="38" fill="#90a4ae"/>
+<line x1="180" y1="438" x2="212" y2="438" stroke="#2e7d32" stroke-width="4"/>
+<polygon points="210,429 210,447 224,438" fill="#2e7d32"/>
+<text x="305" y="380" text-anchor="middle" font-size="14" font-weight="700" fill="#2e7d32">nachher</text>
+<rect x="230" y="390" width="150" height="96" rx="4" fill="#fff" stroke="#2e7d32" stroke-width="2.5"/>
+<rect x="230" y="390" width="150" height="14" fill="#2e7d32"/>
+<rect x="234" y="408" width="142" height="74" fill="#a9c4f5"/>
+<text x="200" y="510" text-anchor="middle" font-size="14" font-weight="700" fill="#2e7d32">Bild passt sich dem Fenster an</text>
+
+<!-- Host-Taste -->
+<line x1="20" y1="530" x2="380" y2="530" stroke="#cfd8dc" stroke-width="2"/>
+<text x="200" y="556" text-anchor="middle" font-size="15" font-weight="700">Strg + Alt + Entf in der VM:</text>
+<rect x="70" y="570" width="96" height="46" rx="6" fill="#3a6ed8" stroke="#1f4fa8" stroke-width="2"/>
+<text x="118" y="599" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">Strg</text>
+<text x="200" y="601" text-anchor="middle" font-size="22" font-weight="700">+</text>
+<rect x="234" y="570" width="96" height="46" rx="6" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="282" y="599" text-anchor="middle" font-size="16" font-weight="700">Entf</text>
+<text x="118" y="636" text-anchor="middle" font-size="13" font-weight="700" fill="#1f4fa8">Host-Taste</text>
+<text x="118" y="652" text-anchor="middle" font-size="13" fill="#1f4fa8">= rechte Strg</text>
+<text x="200" y="678" text-anchor="middle" font-size="13" fill="#444">oder: Eingabe › Tastatur › Strg-Alt-Entf</text>
+</svg>

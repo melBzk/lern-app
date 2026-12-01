@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 610" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Vergleich aus dem Alltag in vier Bildern: Ein Kaufhaus öffnet am Morgen. Phase 1: Bild 1, der Pförtner schließt auf und holt die Chefin, das ist Winload.exe, das den Kernel lädt. Bild 2, die Chefin liest den Ordner mit den Hausregeln, das ist die Registry. Phase 2: Bild 3, der Schichtleiter öffnet die Abteilungen, die Kasse geht an, der Kaffeeautomat erst später, das sind Smss.exe, die Subsysteme und später der Drucker. Bild 4, die Tür geht auf und die Kundschaft kommt herein, das ist Winlogon.exe, die Anmeldung.</title>
+<defs>
+<g id="pf"><!-- Pförtner mit Mütze -->
+<rect x="-14" y="-28" width="11" height="28" rx="2" fill="#28407a"/>
+<rect x="3" y="-28" width="11" height="28" rx="2" fill="#28407a"/>
+<rect x="-17" y="-70" width="34" height="46" rx="9" fill="#3a6ed8"/>
+<circle cx="0" cy="-84" r="13" fill="#f1c9a5" stroke="#555" stroke-width="1.2"/>
+<path d="M-13,-88 a13,11 0 0 1 26,0 z" fill="#28407a"/>
+<rect x="-13" y="-90" width="32" height="4" rx="2" fill="#28407a"/>
+</g>
+<g id="ch"><!-- Chefin -->
+<path d="M-18,0 L-12,-30 H12 L18,0 Z" fill="#555"/>
+<rect x="-15" y="-70" width="30" height="44" rx="9" fill="#555"/>
+<circle cx="0" cy="-84" r="13" fill="#f1c9a5" stroke="#555" stroke-width="1.2"/>
+<path d="M-14,-84 a14,14 0 0 1 28,0 v10 h-5 v-8 a9,6 0 0 0 -18,0 v8 h-5 z" fill="#6d4c41"/>
+</g>
+<g id="sl"><!-- Schichtleiter -->
+<rect x="-14" y="-28" width="11" height="28" rx="2" fill="#1b5e20"/>
+<rect x="3" y="-28" width="11" height="28" rx="2" fill="#1b5e20"/>
+<rect x="-17" y="-70" width="34" height="46" rx="9" fill="#2e7d32"/>
+<circle cx="0" cy="-84" r="13" fill="#f1c9a5" stroke="#555" stroke-width="1.2"/>
+<path d="M-13,-88 a13,12 0 0 1 26,0 z" fill="#333"/>
+</g>
+<g id="ku"><!-- Kundschaft -->
+<rect x="-10" y="-22" width="8" height="22" rx="2" fill="#78909c"/>
+<rect x="2" y="-22" width="8" height="22" rx="2" fill="#78909c"/>
+<rect x="-12" y="-54" width="24" height="35" rx="7" fill="#9aa5ad"/>
+<circle cx="0" cy="-64" r="10" fill="#f1c9a5" stroke="#555" stroke-width="1.2"/>
+</g>
+<g id="key"><circle cx="0" cy="0" r="6" fill="none" stroke="#b58900" stroke-width="3"/><path d="M6,0 h16 M16,0 v6 M21,0 v5" stroke="#b58900" stroke-width="3" fill="none"/></g>
+</defs>
+<rect width="400" height="610" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Ein Kaufhaus öffnet am Morgen</text>
+
+<!-- Band Phase 1 -->
+<rect x="10" y="38" width="380" height="26" rx="6" fill="#3a6ed8"/>
+<text x="200" y="56" text-anchor="middle" font-weight="700" fill="#fff">Phase 1</text>
+
+<!-- Feld 1 -->
+<g transform="translate(10,70)">
+<rect width="185" height="235" rx="10" fill="#eceff1"/>
+<circle cx="16" cy="18" r="11" fill="#222"/><text x="16" y="23" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">1</text>
+<text x="34" y="23" font-size="13">Pförtner schließt</text>
+<text x="34" y="40" font-size="13">auf, holt die Chefin</text>
+<!-- Tür -->
+<rect x="112" y="60" width="62" height="112" rx="3" fill="#a1887f" stroke="#555" stroke-width="1.5"/>
+<circle cx="122" cy="118" r="3" fill="#555"/>
+<use xlink:href="#ch" href="#ch" transform="translate(146,172)"/>
+<use xlink:href="#pf" href="#pf" transform="translate(52,172)"/>
+<line x1="66" y1="128" x2="82" y2="120" stroke="#3a6ed8" stroke-width="7" stroke-linecap="round"/>
+<use xlink:href="#key" href="#key" transform="translate(88,120)"/>
+<rect x="8" y="182" width="169" height="46" rx="12" fill="#3a6ed8"/>
+<text x="92.5" y="201" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Winload.exe</text>
+<text x="92.5" y="219" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">lädt den Kernel</text>
+</g>
+
+<!-- Feld 2 -->
+<g transform="translate(205,70)">
+<rect width="185" height="235" rx="10" fill="#eceff1"/>
+<circle cx="16" cy="18" r="11" fill="#222"/><text x="16" y="23" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">2</text>
+<text x="34" y="23" font-size="13">Chefin liest die</text>
+<text x="34" y="40" font-size="13">Hausregeln</text>
+<!-- Ordner -->
+<rect x="88" y="66" width="74" height="88" rx="4" fill="#F2B100" stroke="#555" stroke-width="2"/>
+<rect x="88" y="66" width="14" height="88" fill="#c99300" stroke="#555" stroke-width="2"/>
+<rect x="110" y="82" width="44" height="40" rx="3" fill="#fff" stroke="#555" stroke-width="1"/>
+<g stroke="#9aa5ad" stroke-width="2"><line x1="116" y1="92" x2="148" y2="92"/><line x1="116" y1="102" x2="148" y2="102"/><line x1="116" y1="112" x2="140" y2="112"/></g>
+<use xlink:href="#ch" href="#ch" transform="translate(48,172)"/>
+<line x1="62" y1="128" x2="86" y2="122" stroke="#555" stroke-width="7" stroke-linecap="round"/>
+<rect x="8" y="182" width="169" height="46" rx="12" fill="#3a6ed8"/>
+<text x="92.5" y="210" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Registry</text>
+</g>
+
+<!-- Band Phase 2 -->
+<rect x="10" y="316" width="380" height="26" rx="6" fill="#2e7d32"/>
+<text x="200" y="334" text-anchor="middle" font-weight="700" fill="#fff">Phase 2</text>
+
+<!-- Feld 3 -->
+<g transform="translate(10,348)">
+<rect width="185" height="235" rx="10" fill="#eceff1"/>
+<circle cx="16" cy="18" r="11" fill="#222"/><text x="16" y="23" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">3</text>
+<text x="34" y="23" font-size="13">Abteilungen öffnen,</text>
+<text x="34" y="40" font-size="13">Kaffee erst später</text>
+<!-- Kasse -->
+<rect x="76" y="118" width="48" height="34" rx="3" fill="#555"/>
+<rect x="84" y="100" width="32" height="20" rx="2" fill="#a5d6a7" stroke="#555" stroke-width="2"/>
+<text x="100" y="115" text-anchor="middle" font-size="13" font-weight="700" fill="#1b5e20">an</text>
+<!-- Kaffeeautomat -->
+<rect x="134" y="86" width="40" height="66" rx="4" fill="#9aa5ad" stroke="#555" stroke-width="1.5"/>
+<rect x="144" y="122" width="20" height="18" fill="#fff" stroke="#555" stroke-width="1"/>
+<circle cx="154" cy="68" r="11" fill="#fff" stroke="#555" stroke-width="2"/>
+<path d="M154,61 v7 h5" stroke="#555" stroke-width="2" fill="none" stroke-linecap="round"/>
+<use xlink:href="#sl" href="#sl" transform="translate(40,172)"/>
+<rect x="8" y="182" width="169" height="46" rx="12" fill="#2e7d32"/>
+<text x="92.5" y="201" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Smss.exe, Subsysteme</text>
+<text x="92.5" y="219" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">später: Drucker</text>
+</g>
+
+<!-- Feld 4 -->
+<g transform="translate(205,348)">
+<rect width="185" height="235" rx="10" fill="#eceff1"/>
+<circle cx="16" cy="18" r="11" fill="#222"/><text x="16" y="23" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">4</text>
+<text x="34" y="23" font-size="13">Tür auf, Kundschaft</text>
+<text x="34" y="40" font-size="13">kommt herein</text>
+<!-- offene Tür -->
+<rect x="14" y="60" width="54" height="112" fill="#fff" stroke="#555" stroke-width="2"/>
+<path d="M14,60 L36,70 L36,166 L14,172 Z" fill="#a1887f" stroke="#555" stroke-width="1.5"/>
+<!-- Pfeil hinein -->
+<line x1="170" y1="66" x2="96" y2="66" stroke="#2e7d32" stroke-width="3"/>
+<polygon points="98,58 98,74 84,66" fill="#2e7d32"/>
+<use xlink:href="#ku" href="#ku" transform="translate(92,172)"/>
+<use xlink:href="#ku" href="#ku" transform="translate(126,172)"/>
+<use xlink:href="#ku" href="#ku" transform="translate(160,172)"/>
+<rect x="8" y="182" width="169" height="46" rx="12" fill="#2e7d32"/>
+<text x="92.5" y="201" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Winlogon.exe</text>
+<text x="92.5" y="219" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">= Anmeldung</text>
+</g>
+</svg>

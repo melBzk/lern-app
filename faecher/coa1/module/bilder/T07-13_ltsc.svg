@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Zwei Straßen von links nach rechts, die Zeit läuft nach rechts. Oben der normale Kanal: viele Schilder mit neuen Funktionen dicht hintereinander, neue Funktionen kommen oft. Unten LTSC, der Langzeit-Kanal: nur zwei Schilder mit neuen Funktionen weit auseinander, nur alle 2 bis 3 Jahre. Daneben eine Maschine mit Zahnrad: LTSC ist für geschäftskritische Systeme, zum Beispiel eine Maschinensteuerung.</title>
+<rect width="400" height="440" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Wie oft kommt Neues?</text>
+<text x="14" y="62" font-size="16" font-weight="700">normaler Kanal</text>
+<text x="386" y="62" text-anchor="end" font-size="13" fill="#444">Zeit →</text>
+<text x="14" y="82" font-size="13" fill="#444">neue Funktionen kommen oft</text>
+<line x1="40" y1="134" x2="40" y2="116" stroke="#555" stroke-width="3"/><rect x="21" y="96" width="38" height="22" rx="4" fill="#2e7d32"/><text x="40" y="112" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">neu</text>
+<line x1="98" y1="134" x2="98" y2="116" stroke="#555" stroke-width="3"/><rect x="79" y="96" width="38" height="22" rx="4" fill="#2e7d32"/><text x="98" y="112" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">neu</text>
+<line x1="156" y1="134" x2="156" y2="116" stroke="#555" stroke-width="3"/><rect x="137" y="96" width="38" height="22" rx="4" fill="#2e7d32"/><text x="156" y="112" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">neu</text>
+<line x1="214" y1="134" x2="214" y2="116" stroke="#555" stroke-width="3"/><rect x="195" y="96" width="38" height="22" rx="4" fill="#2e7d32"/><text x="214" y="112" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">neu</text>
+<line x1="272" y1="134" x2="272" y2="116" stroke="#555" stroke-width="3"/><rect x="253" y="96" width="38" height="22" rx="4" fill="#2e7d32"/><text x="272" y="112" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">neu</text>
+<line x1="330" y1="134" x2="330" y2="116" stroke="#555" stroke-width="3"/><rect x="311" y="96" width="38" height="22" rx="4" fill="#2e7d32"/><text x="330" y="112" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">neu</text>
+<rect x="14" y="134" width="336" height="36" fill="#78909c"/><polygon points="348,126 388,152 348,178" fill="#78909c"/><line x1="22" y1="152" x2="340" y2="152" stroke="#fff" stroke-width="3" stroke-dasharray="14 10"/>
+<text x="14" y="216" font-size="16" font-weight="700" fill="#3a6ed8">LTSC (Langzeit-Kanal)</text>
+<text x="14" y="236" font-size="13" fill="#444">neue Funktionen nur alle 2–3 Jahre</text>
+<line x1="40" y1="288" x2="40" y2="270" stroke="#555" stroke-width="3"/><rect x="21" y="250" width="38" height="22" rx="4" fill="#2e7d32"/><text x="40" y="266" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">neu</text>
+<line x1="330" y1="288" x2="330" y2="270" stroke="#555" stroke-width="3"/><rect x="311" y="250" width="38" height="22" rx="4" fill="#2e7d32"/><text x="330" y="266" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">neu</text>
+<rect x="14" y="288" width="336" height="36" fill="#78909c"/><polygon points="348,280 388,306 348,332" fill="#78909c"/><line x1="22" y1="306" x2="340" y2="306" stroke="#fff" stroke-width="3" stroke-dasharray="14 10"/>
+<line x1="190.0" y1="340.0" x2="70.0" y2="340.0" stroke="#3a6ed8" stroke-width="2.5"/><polygon points="60.0,340.0 70.0,334.0 70.0,346.0" fill="#3a6ed8"/>
+<line x1="190.0" y1="340.0" x2="306.0" y2="340.0" stroke="#3a6ed8" stroke-width="2.5"/><polygon points="316.0,340.0 306.0,346.0 306.0,334.0" fill="#3a6ed8"/>
+<rect x="146" y="330" width="88" height="22" fill="#fff"/><text x="190" y="346" text-anchor="middle" font-size="14" font-weight="700" fill="#3a6ed8">2–3 Jahre</text>
+<rect x="10" y="366" width="380" height="64" rx="10" fill="#eceff1"/>
+<rect x="22" y="378" width="56" height="42" rx="4" fill="#fff" stroke="#555" stroke-width="2"/>
+<g transform="translate(50,399)"><rect x="-4" y="-17" width="8" height="8" fill="#555" transform="rotate(0)"/><rect x="-4" y="-17" width="8" height="8" fill="#555" transform="rotate(45)"/><rect x="-4" y="-17" width="8" height="8" fill="#555" transform="rotate(90)"/><rect x="-4" y="-17" width="8" height="8" fill="#555" transform="rotate(135)"/><rect x="-4" y="-17" width="8" height="8" fill="#555" transform="rotate(180)"/><rect x="-4" y="-17" width="8" height="8" fill="#555" transform="rotate(225)"/><rect x="-4" y="-17" width="8" height="8" fill="#555" transform="rotate(270)"/><rect x="-4" y="-17" width="8" height="8" fill="#555" transform="rotate(315)"/><circle r="11" fill="#555"/><circle r="4" fill="#fff"/></g>
+<text x="90" y="394" font-size="14" font-weight="700">für geschäftskritische Systeme,</text>
+<text x="90" y="414" font-size="14">z. B. eine Maschinensteuerung</text>
+</svg>

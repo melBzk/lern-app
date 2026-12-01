@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Prüfen, ob der PC UEFI und Secure Boot nutzt. Oben: Windows + R drücken, msinfo32 eingeben. Darunter ein vereinfachtes Fenster Systeminformationen, Bereich Systemübersicht, mit drei Zeilen: BIOS-Version und Datum mit Hersteller, Version und Datum; BIOS-Modus: UEFI, grün umrandet, Sprechblase UEFI ja; Sicherer Startzustand: Ein, grün umrandet, Sprechblase Secure Boot an.</title>
+<rect width="400" height="600" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Hat mein PC UEFI und Secure Boot?</text>
+
+<!-- Start -->
+<rect x="70" y="42" width="260" height="44" rx="10" fill="#eceff1" stroke="#555" stroke-width="1.5"/>
+<text x="200" y="70" text-anchor="middle" font-weight="700">Windows + R → msinfo32</text>
+<line x1="200" y1="86" x2="200" y2="100" stroke="#222" stroke-width="2.5"/>
+<polygon points="192,98 208,98 200,112" fill="#222"/>
+
+<!-- Fenster -->
+<rect x="10" y="114" width="380" height="470" rx="8" fill="#fff" stroke="#555" stroke-width="2"/>
+<rect x="10" y="114" width="380" height="34" rx="8" fill="#cfd8dc"/>
+<rect x="10" y="136" width="380" height="12" fill="#cfd8dc"/>
+<text x="24" y="137" font-weight="700">Systeminformationen</text>
+<rect x="24" y="158" width="150" height="28" rx="4" fill="#e8f0fd" stroke="#3a6ed8" stroke-width="1.5"/>
+<text x="99" y="177" text-anchor="middle" font-size="13" font-weight="700">Systemübersicht</text>
+
+<!-- Kopfzeile Tabelle -->
+<text x="28" y="214" font-size="13" fill="#555">Element</text>
+<text x="210" y="214" font-size="13" fill="#555">Wert</text>
+<line x1="24" y1="222" x2="376" y2="222" stroke="#cfd8dc" stroke-width="1.5"/>
+
+<!-- Zeile 1 -->
+<text x="28" y="248" font-size="14">BIOS-Version/-Datum</text>
+<text x="210" y="248" font-size="13" fill="#444">Hersteller, Version,</text>
+<text x="210" y="266" font-size="13" fill="#444">Datum</text>
+<line x1="24" y1="280" x2="376" y2="280" stroke="#cfd8dc" stroke-width="1.5"/>
+
+<!-- Zeile 2 -->
+<rect x="20" y="290" width="360" height="40" rx="6" fill="#e8f5e9" stroke="#2e7d32" stroke-width="3"/>
+<text x="32" y="316" font-weight="700">BIOS-Modus</text>
+<text x="210" y="316" font-weight="700" fill="#2e7d32">UEFI</text>
+<polygon points="228,342 244,330 252,342" fill="#2e7d32"/>
+<rect x="196" y="342" width="180" height="40" rx="20" fill="#2e7d32"/>
+<text x="286" y="368" text-anchor="middle" font-weight="700" fill="#fff">UEFI ✓</text>
+
+<!-- Zeile 3 -->
+<rect x="20" y="400" width="360" height="40" rx="6" fill="#e8f5e9" stroke="#2e7d32" stroke-width="3"/>
+<text x="32" y="426" font-weight="700">Sicherer Startzustand</text>
+<text x="210" y="426" font-weight="700" fill="#2e7d32">Ein</text>
+<polygon points="228,452 244,440 252,452" fill="#2e7d32"/>
+<rect x="196" y="452" width="180" height="40" rx="20" fill="#2e7d32"/>
+<text x="286" y="478" text-anchor="middle" font-weight="700" fill="#fff">Secure Boot an ✓</text>
+
+<line x1="24" y1="510" x2="376" y2="510" stroke="#cfd8dc" stroke-width="1.5"/>
+<g fill="#cfd8dc"><rect x="28" y="526" width="120" height="8"/><rect x="210" y="526" width="90" height="8"/><rect x="28" y="550" width="100" height="8"/><rect x="210" y="550" width="120" height="8"/></g>
+</svg>

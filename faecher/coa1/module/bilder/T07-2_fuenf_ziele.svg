@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 640" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Die fünf Ziele von EFI, untereinander als Zielscheiben. 1, Daumen hoch: einfacher bedienen als das BIOS. 2, Chip mit 64: aktuelle Hardware unterstützen, 64 Bit. 3, Netzwerkstecker mit Schraubenschlüssel: Fernwartung, zum Beispiel über den LAN-Anschluss. 4, Bildschirm mit scharfem Bild: hohe Grafikauflösung schon vor dem Betriebssystem. 5, durchgestrichener Kasten Bootloader: kein vorgeschalteter Bootloader mehr nötig.</title>
+<defs>
+<g id="ziel">
+<circle r="22" fill="#fff" stroke="#3a6ed8" stroke-width="3"/>
+<circle r="15" fill="#fff" stroke="#3a6ed8" stroke-width="3"/>
+<circle r="9" fill="#3a6ed8"/>
+</g>
+</defs>
+<rect width="400" height="640" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Ziele von EFI</text>
+
+<g font-size="14">
+<!-- 1 -->
+<rect x="10" y="44" width="380" height="106" rx="12" fill="#eceff1"/>
+<use href="#ziel" x="40" y="97"/><text x="40" y="102" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">1</text>
+<g transform="translate(80,74)">
+<path d="M4,22 h10 v24 h-10 z" fill="#3a6ed8"/>
+<path d="M16,24 l10,-18 q4,-6 8,0 l-2,14 h14 q6,0 5,6 l-4,18 q-1,4 -6,4 h-25 z" fill="#3a6ed8"/>
+</g>
+<text x="148" y="92" font-weight="700">einfacher bedienen</text>
+<text x="148" y="112">als das BIOS</text>
+
+<!-- 2 -->
+<rect x="10" y="160" width="380" height="106" rx="12" fill="#eceff1"/>
+<use href="#ziel" x="40" y="213"/><text x="40" y="218" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">2</text>
+<g transform="translate(84,191)">
+<g stroke="#555" stroke-width="3"><line x1="10" y1="0" x2="10" y2="44"/><line x1="22" y1="0" x2="22" y2="44"/><line x1="34" y1="0" x2="34" y2="44"/><line x1="0" y1="10" x2="44" y2="10"/><line x1="0" y1="22" x2="44" y2="22"/><line x1="0" y1="34" x2="44" y2="34"/></g>
+<rect x="5" y="5" width="34" height="34" rx="3" fill="#333"/>
+<text x="22" y="28" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">64</text>
+</g>
+<text x="148" y="208" font-weight="700">aktuelle Hardware</text>
+<text x="148" y="228">unterstützen (64 Bit)</text>
+
+<!-- 3 -->
+<rect x="10" y="276" width="380" height="106" rx="12" fill="#eceff1"/>
+<use href="#ziel" x="40" y="329"/><text x="40" y="334" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">3</text>
+<g transform="translate(78,306)">
+<path d="M0,40 q20,0 20,-14" fill="none" stroke="#3a6ed8" stroke-width="4"/>
+<rect x="12" y="8" width="18" height="20" rx="2" fill="#3a6ed8"/>
+<rect x="15" y="2" width="12" height="8" fill="#90a4ae"/>
+<g transform="translate(36,4) rotate(45 12 18)">
+<rect x="9" y="10" width="6" height="26" rx="2" fill="#555"/>
+<path d="M4,0 v8 a8,8 0 0 0 16,0 v-8 l-4,0 v6 h-8 v-6 z" fill="#555"/>
+</g>
+</g>
+<text x="148" y="324" font-weight="700">Fernwartung, z. B. über</text>
+<text x="148" y="344">den LAN-Anschluss</text>
+
+<!-- 4 -->
+<rect x="10" y="392" width="380" height="106" rx="12" fill="#eceff1"/>
+<use href="#ziel" x="40" y="445"/><text x="40" y="450" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">4</text>
+<g transform="translate(76,422)">
+<rect x="0" y="0" width="60" height="40" rx="3" fill="#333"/>
+<rect x="4" y="4" width="52" height="32" fill="#eef3fb"/>
+<polygon points="8,32 22,16 32,26 40,18 52,32" fill="#2e7d32"/>
+<circle cx="44" cy="12" r="4" fill="#F2B100"/>
+<rect x="24" y="40" width="12" height="6" fill="#555"/>
+</g>
+<text x="148" y="440" font-weight="700">hohe Grafikauflösung</text>
+<text x="148" y="460">schon vor dem Betriebssystem</text>
+
+<!-- 5 -->
+<rect x="10" y="508" width="380" height="106" rx="12" fill="#fdecea"/>
+<use href="#ziel" x="40" y="561"/><text x="40" y="566" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">5</text>
+<g transform="translate(76,540)">
+<rect x="0" y="0" width="62" height="40" rx="5" fill="#fff" stroke="#555" stroke-width="2" stroke-dasharray="5 3"/>
+<line x1="-4" y1="44" x2="66" y2="-4" stroke="#c62828" stroke-width="4" stroke-linecap="round"/>
+</g>
+<text x="148" y="556" font-weight="700">kein vorgeschalteter</text>
+<text x="148" y="576">Bootloader mehr nötig</text>
+</g>
+</svg>

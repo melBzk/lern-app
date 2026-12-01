@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 800" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Der Menübaum der erweiterten Startoptionen als eigenes Schema. Ebene 1, Option auswählen, mit vier Punkten: Fortsetzen, Ein Gerät verwenden zum Beispiel USB-Stick, Problembehandlung (wichtig) und PC ausschalten. In der Problembehandlung liegt Ebene 2, Erweiterte Optionen, mit den Werkzeugen aus Buch und Unterricht: Starthilfe, Systemwiederherstellung, Systemimage-Wiederherstellung, Eingabeaufforderung, UEFI-Firmwareeinstellungen und Starteinstellungen, mehr dazu in T07-12. Unten der Hinweis: Die Liste ist nicht vollständig, unter Windows 10 und 11 gibt es zum Beispiel auch Updates deinstallieren.</title>
+<rect width="400" height="800" fill="#fff"/>
+<text x="200" y="26" font-size="17" font-weight="700" text-anchor="middle">Der Menübaum</text>
+
+<!-- Ebene 1 -->
+<rect x="10" y="42" width="380" height="42" rx="8" fill="#1f5fbf"/>
+<circle cx="32" cy="63" r="11" fill="#fff"/><text x="32" y="68" text-anchor="middle" font-weight="700" font-size="13" fill="#1f5fbf">1</text>
+<text x="54" y="69" fill="#fff" font-weight="700" font-size="16">Option auswählen</text>
+
+<g stroke="#1f5fbf" stroke-width="2.5">
+<line x1="30" y1="84" x2="30" y2="275"/>
+<line x1="30" y1="115" x2="50" y2="115"/><line x1="30" y1="167" x2="50" y2="167"/><line x1="30" y1="223" x2="50" y2="223"/><line x1="30" y1="275" x2="50" y2="275"/>
+</g>
+<g fill="#e8f0fe" stroke="#1f5fbf" stroke-width="1.5">
+<rect x="50" y="96" width="270" height="38" rx="6"/>
+<rect x="50" y="144" width="270" height="46" rx="6"/>
+<rect x="50" y="256" width="270" height="38" rx="6"/>
+</g>
+<text x="62" y="120" font-weight="700">Fortsetzen</text>
+<text x="62" y="163" font-weight="700">Ein Gerät verwenden</text>
+<text x="62" y="181" font-size="13" fill="#444">z. B. USB-Stick</text>
+<text x="62" y="280" font-weight="700">PC ausschalten</text>
+<!-- Problembehandlung hervorgehoben -->
+<rect x="50" y="200" width="270" height="46" rx="6" fill="#fff8e1" stroke="#F2B100" stroke-width="4"/>
+<text x="62" y="228" font-weight="700" font-size="15">Problembehandlung</text>
+<polygon points="236,212 239.5,220 248,220.5 241.5,226 243.5,234.5 236,230 228.5,234.5 230.5,226 224,220.5 232.5,220" fill="#F2B100" stroke="#b07f00" stroke-width="1"/>
+<text x="254" y="228" font-weight="700" font-size="13" fill="#8a5a00">wichtig!</text>
+
+<!-- Pfeil zu Ebene 2 -->
+<polyline points="320,223 372,223 372,318" fill="none" stroke="#1f5fbf" stroke-width="3"/>
+<polygon points="363,318 381,318 372,330" fill="#1f5fbf"/>
+<text x="346" y="214" text-anchor="middle" font-size="13" font-weight="700" fill="#1f5fbf">darin</text>
+
+<!-- Ebene 2 -->
+<rect x="10" y="332" width="380" height="42" rx="8" fill="#1f5fbf"/>
+<circle cx="32" cy="353" r="11" fill="#fff"/><text x="32" y="358" text-anchor="middle" font-weight="700" font-size="13" fill="#1f5fbf">2</text>
+<text x="54" y="359" fill="#fff" font-weight="700" font-size="16">Erweiterte Optionen</text>
+
+<g stroke="#1f5fbf" stroke-width="2.5">
+<line x1="30" y1="374" x2="30" y2="712"/>
+<line x1="30" y1="412" x2="50" y2="412"/><line x1="30" y1="472" x2="50" y2="472"/><line x1="30" y1="532" x2="50" y2="532"/>
+<line x1="30" y1="592" x2="50" y2="592"/><line x1="30" y1="652" x2="50" y2="652"/><line x1="30" y1="712" x2="50" y2="712"/>
+</g>
+<g fill="#f5f7fa" stroke="#9aa5ad" stroke-width="1.5">
+<rect x="50" y="386" width="340" height="52" rx="6"/>
+<rect x="50" y="446" width="340" height="52" rx="6"/>
+<rect x="50" y="506" width="340" height="52" rx="6"/>
+<rect x="50" y="566" width="340" height="52" rx="6"/>
+<rect x="50" y="626" width="340" height="52" rx="6"/>
+<rect x="50" y="686" width="340" height="52" rx="6"/>
+</g>
+
+<!-- Symbole -->
+<!-- Starthilfe: Zahnrad mit Pfeilen -->
+<g transform="translate(76 412)" stroke="#1f5fbf" fill="none">
+<circle r="8" stroke-width="5" stroke-dasharray="3.5 2.8"/><circle r="4" stroke-width="2"/>
+<polyline points="-12,-6 -17,0 -12,6" stroke-width="2.5"/><polyline points="12,-6 17,0 12,6" stroke-width="2.5"/>
+</g>
+<!-- Systemwiederherstellung: Uhr mit Rückwärtspfeil -->
+<g transform="translate(76 472)" stroke="#1f5fbf" fill="none" stroke-width="2.5">
+<circle r="11"/><polyline points="0,-6 0,0 5,3"/>
+<path d="M-15,-4 A15,15 0 0 1 4,-14.5"/>
+</g>
+<polygon points="58,476 66,470 57,465" fill="#1f5fbf"/>
+<!-- Systemimage: Festplatte mit Kopie -->
+<g transform="translate(76 532)" stroke="#1f5fbf" stroke-width="2">
+<rect x="-15" y="-12" width="24" height="15" rx="3" fill="#fff"/>
+<rect x="-8" y="-4" width="24" height="15" rx="3" fill="#cfe0fb"/>
+<circle cx="11" cy="4" r="1.5" fill="#1f5fbf"/>
+</g>
+<!-- Eingabeaufforderung -->
+<rect x="60" y="580" width="34" height="24" rx="2" fill="#111"/>
+<text x="77" y="597" text-anchor="middle" font-size="12" fill="#fff" font-family="Consolas, monospace">C:\</text>
+<!-- UEFI: Chip -->
+<g transform="translate(77 652)">
+<g stroke="#1f5fbf" stroke-width="2"><line x1="-14" y1="-5" x2="14" y2="-5"/><line x1="-14" y1="5" x2="14" y2="5"/><line x1="-5" y1="-14" x2="-5" y2="14"/><line x1="5" y1="-14" x2="5" y2="14"/></g>
+<rect x="-10" y="-10" width="20" height="20" rx="2" fill="#1f5fbf"/>
+</g>
+<!-- Starteinstellungen: Schieberegler -->
+<g transform="translate(77 712)" stroke="#1f5fbf" stroke-width="2.5">
+<line x1="-14" y1="-6" x2="14" y2="-6"/><line x1="-14" y1="6" x2="14" y2="6"/>
+<circle cx="-5" cy="-6" r="4.5" fill="#fff"/><circle cx="7" cy="6" r="4.5" fill="#fff"/>
+</g>
+
+<!-- Beschriftungen -->
+<g font-weight="700" font-size="15">
+<text x="104" y="407">Starthilfe</text>
+<text x="104" y="467">Systemwiederherstellung</text>
+<text x="104" y="527">Systemimage-Wiederherstellung</text>
+<text x="104" y="587">Eingabeaufforderung</text>
+<text x="104" y="647">UEFI-Firmwareeinstellungen</text>
+<text x="104" y="707">Starteinstellungen</text>
+</g>
+<g font-size="13" fill="#444">
+<text x="104" y="427">Startprobleme beheben</text>
+<text x="104" y="487">zurück zum Wiederherstellungspunkt</text>
+<text x="104" y="547">aus einer Imagedatei zurückspielen</text>
+<text x="104" y="607">schwarzes Befehlsfenster</text>
+<text x="104" y="667">direkt ins UEFI-Setup</text>
+<text x="104" y="727">anders starten, z. B. abgesichert</text>
+</g>
+<rect x="318" y="692" width="64" height="24" rx="12" fill="#e65100"/>
+<text x="350" y="709" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">→ T07-12</text>
+<text x="50" y="762" font-size="13" font-style="italic" fill="#555">… u. a. – unter Windows 10/11 z. B. auch</text>
+<text x="50" y="780" font-size="13" font-style="italic" fill="#555">„Updates deinstallieren“ (Extra)</text>
+</svg>

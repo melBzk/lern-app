@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Installationsreihenfolge bei Multiboot. Richtig, mit grünem Haken: 1. Windows 7, 2. Windows 10, 3. Windows 11, immer von alt nach neu. Richtig, mit grünem Haken: 1. Windows, 2. Linux. Falsch, mit rotem Kreuz: 1. Windows 11, 2. Windows 10. Das ältere Windows 10 erkennt den neueren Bootsektor nicht und überschreibt ihn ungefragt. Ergebnis: Nur noch Windows 10 startet.</title>
+<rect width="400" height="600" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Was installiere ich zuerst?</text>
+
+<!-- Zeile 1 -->
+<circle cx="28" cy="56" r="13" fill="#2e7d32"/><path d="M21,56 l5,5 l9,-10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="50" y="61" font-weight="700" fill="#2e7d32">Mehrere Windows: von alt nach neu</text>
+<g text-anchor="middle">
+<rect x="14" y="74" width="100" height="52" rx="8" fill="#dcefdc" stroke="#2e7d32" stroke-width="2"/>
+<text x="64" y="94" font-size="13" font-weight="700" fill="#2e7d32">1.</text><text x="64" y="114" font-weight="700">Windows 7</text>
+<rect x="150" y="74" width="100" height="52" rx="8" fill="#dcefdc" stroke="#2e7d32" stroke-width="2"/>
+<text x="200" y="94" font-size="13" font-weight="700" fill="#2e7d32">2.</text><text x="200" y="114" font-weight="700">Windows 10</text>
+<rect x="286" y="74" width="100" height="52" rx="8" fill="#dcefdc" stroke="#2e7d32" stroke-width="2"/>
+<text x="336" y="94" font-size="13" font-weight="700" fill="#2e7d32">3.</text><text x="336" y="114" font-weight="700">Windows 11</text>
+</g>
+<line x1="116" y1="100" x2="136" y2="100" stroke="#222" stroke-width="2.5"/><polygon points="136,93 136,107 148,100" fill="#222"/>
+<line x1="252" y1="100" x2="272" y2="100" stroke="#222" stroke-width="2.5"/><polygon points="272,93 272,107 284,100" fill="#222"/>
+
+<!-- Zeile 2 -->
+<circle cx="28" cy="164" r="13" fill="#2e7d32"/><path d="M21,164 l5,5 l9,-10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="50" y="169" font-weight="700" fill="#2e7d32">Windows und Linux</text>
+<g text-anchor="middle">
+<rect x="14" y="182" width="150" height="52" rx="8" fill="#dcefdc" stroke="#2e7d32" stroke-width="2"/>
+<text x="89" y="202" font-size="13" font-weight="700" fill="#2e7d32">1.</text><text x="89" y="222" font-weight="700">Windows</text>
+<rect x="236" y="182" width="150" height="52" rx="8" fill="#dcefdc" stroke="#2e7d32" stroke-width="2"/>
+<text x="311" y="202" font-size="13" font-weight="700" fill="#2e7d32">2.</text><text x="311" y="222" font-weight="700">Linux</text>
+</g>
+<line x1="168" y1="208" x2="220" y2="208" stroke="#222" stroke-width="2.5"/><polygon points="220,201 220,215 232,208" fill="#222"/>
+
+<line x1="14" y1="258" x2="386" y2="258" stroke="#cfd8dc" stroke-width="2"/>
+
+<!-- Zeile 3: falsch -->
+<circle cx="28" cy="288" r="13" fill="#c62828"/><path d="M22,282 l12,12 M34,282 l-12,12" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+<text x="50" y="293" font-weight="700" fill="#c62828">Falsch: neu vor alt</text>
+<g text-anchor="middle">
+<rect x="14" y="306" width="150" height="52" rx="8" fill="#fdecea" stroke="#c62828" stroke-width="2"/>
+<text x="89" y="326" font-size="13" font-weight="700" fill="#c62828">1.</text><text x="89" y="346" font-weight="700">Windows 11</text>
+<rect x="236" y="306" width="150" height="52" rx="8" fill="#fdecea" stroke="#c62828" stroke-width="2"/>
+<text x="311" y="326" font-size="13" font-weight="700" fill="#c62828">2.</text><text x="311" y="346" font-weight="700">Windows 10</text>
+</g>
+<line x1="168" y1="332" x2="220" y2="332" stroke="#222" stroke-width="2.5"/><polygon points="220,325 220,339 232,332" fill="#222"/>
+
+<!-- Szene: Bootsektor wird überschrieben -->
+<rect x="34" y="392" width="170" height="52" rx="6" fill="#fff" stroke="#555" stroke-width="2"/>
+<line x1="40" y1="440" x2="198" y2="396" stroke="#c62828" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+<text x="119" y="424" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Bootsektor (neu)</text>
+<!-- Radiergummi -->
+<g transform="translate(196,364) rotate(-30)">
+<rect x="0" y="0" width="44" height="22" rx="4" fill="#f48fb1" stroke="#555" stroke-width="1.5"/>
+<rect x="30" y="0" width="14" height="22" rx="3" fill="#3a6ed8"/>
+</g>
+<path d="M311,358 V380 Q311,416 262,418" fill="none" stroke="#c62828" stroke-width="2.5"/>
+<polygon points="262,411 262,425 250,418" fill="#c62828"/>
+<text x="290" y="448" font-size="13" fill="#c62828">überschreibt</text>
+<text x="290" y="466" font-size="13" fill="#c62828">ungefragt</text>
+
+<text x="200" y="500" text-anchor="middle" font-size="13">Windows 10 ist älter und erkennt den</text>
+<text x="200" y="518" text-anchor="middle" font-size="13">neueren Bootsektor nicht.</text>
+
+<rect x="14" y="534" width="372" height="50" rx="10" fill="#c62828"/>
+<text x="200" y="565" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Nur noch Windows 10 startet</text>
+</svg>

@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 740" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Fahrplan als Treppe in sechs Stufen von oben nach unten. Vorbereiten: 1 Herunterladen: VirtualBox und Windows Server 2022 als ISO-Datei, mehrere GB. 2 Ordner anlegen: Virtualisierung mit den Unterordnern VMs und Festplatten. 3 VirtualBox installieren, dann den Expertenmodus einschalten. VM bauen: 4 Neue VM: Name und ISO-Datei wählen, Haken bei unbeaufsichtigter Installation raus. 5 Virtuelle Hardware: Arbeitsspeicher, Kerne und virtuelle Festplatte, Regler im grünen Bereich. Benutzen: 6 Starten, Windows installieren (in T07-7), danach Gasterweiterungen. Merkzettel: Host-Taste ist die rechte Strg-Taste.</title>
+<rect width="400" height="740" fill="#fff"/>
+<text x="200" y="28" text-anchor="middle" font-size="17" font-weight="700">Vom Download zur fertigen VM</text>
+
+<!-- Phase Vorbereiten -->
+<rect x="16" y="44" width="112" height="22" rx="11" fill="#78909c"/>
+<text x="72" y="60" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Vorbereiten</text>
+
+<!-- 1 -->
+<rect x="16" y="72" width="300" height="74" rx="8" fill="#eceff1" stroke="#78909c" stroke-width="2"/>
+<circle cx="40" cy="96" r="15" fill="#78909c"/><text x="40" y="103" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">1</text>
+<text x="62" y="101" font-size="15" font-weight="700">Herunterladen</text>
+<text x="62" y="121" font-size="13" fill="#444">VirtualBox + Windows</text>
+<text x="62" y="137" font-size="13" fill="#444">Server 2022 als ISO-Datei</text>
+<!-- Download-Symbol -->
+<line x1="262" y1="80" x2="262" y2="96" stroke="#3a6ed8" stroke-width="4"/>
+<polygon points="252,94 272,94 262,106" fill="#3a6ed8"/>
+<path d="M248,102 v8 h28 v-8" fill="none" stroke="#3a6ed8" stroke-width="3"/>
+<!-- DVD -->
+<circle cx="296" cy="122" r="14" fill="#dfe5e8" stroke="#555" stroke-width="1.5"/>
+<circle cx="296" cy="122" r="4" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<text x="296" y="99" text-anchor="middle" font-size="13" font-weight="700" fill="#555">ISO</text>
+
+<line x1="166" y1="146" x2="166" y2="159" stroke="#555" stroke-width="3"/>
+<polygon points="158,158 174,158 166,168" fill="#555"/>
+
+<!-- 2 -->
+<rect x="26" y="168" width="300" height="74" rx="8" fill="#eceff1" stroke="#78909c" stroke-width="2"/>
+<circle cx="50" cy="192" r="15" fill="#78909c"/><text x="50" y="199" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">2</text>
+<text x="72" y="197" font-size="15" font-weight="700">Ordner anlegen</text>
+<text x="72" y="217" font-size="13" fill="#444">Virtualisierung › VMs</text>
+<text x="72" y="233" font-size="13" fill="#444">Virtualisierung › Festplatten</text>
+<path d="M272,186 h12 l4,5 h22 v26 h-38 z" fill="#f0a868" stroke="#8a6d00" stroke-width="1.5"/>
+<path d="M284,206 h10 l3,4 h15 v18 h-28 z" fill="#ffe0b2" stroke="#8a6d00" stroke-width="1.2"/>
+
+<line x1="176" y1="242" x2="176" y2="255" stroke="#555" stroke-width="3"/>
+<polygon points="168,254 184,254 176,264" fill="#555"/>
+
+<!-- 3 -->
+<rect x="36" y="264" width="300" height="74" rx="8" fill="#eceff1" stroke="#78909c" stroke-width="2"/>
+<circle cx="60" cy="288" r="15" fill="#78909c"/><text x="60" y="295" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">3</text>
+<text x="82" y="293" font-size="15" font-weight="700">VirtualBox installieren</text>
+<text x="82" y="313" font-size="13" fill="#444">dann Expertenmodus</text>
+<text x="82" y="329" font-size="13" fill="#444">einschalten (alle Einstellungen)</text>
+
+<!-- Phase VM bauen -->
+<line x1="186" y1="338" x2="186" y2="369" stroke="#555" stroke-width="3"/>
+<polygon points="178,368 194,368 186,378" fill="#555"/>
+<rect x="46" y="348" width="104" height="22" rx="11" fill="#3a6ed8"/>
+<text x="98" y="364" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">VM bauen</text>
+
+<!-- 4 -->
+<rect x="46" y="380" width="300" height="74" rx="8" fill="#e3ecfb" stroke="#3a6ed8" stroke-width="2"/>
+<circle cx="70" cy="404" r="15" fill="#3a6ed8"/><text x="70" y="411" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">4</text>
+<text x="92" y="409" font-size="15" font-weight="700">Neue VM</text>
+<text x="92" y="429" font-size="13" fill="#444">Name + ISO-Datei wählen</text>
+<text x="92" y="445" font-size="13" fill="#444">Haken „unbeaufsichtigt“ raus</text>
+<rect x="306" y="392" width="22" height="22" rx="3" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<path d="M310,403 l5,6 l9,-12" fill="none" stroke="#555" stroke-width="2.5"/>
+<line x1="302" y1="418" x2="332" y2="388" stroke="#c62828" stroke-width="3"/>
+
+<line x1="196" y1="454" x2="196" y2="467" stroke="#555" stroke-width="3"/>
+<polygon points="188,466 204,466 196,476" fill="#555"/>
+
+<!-- 5 -->
+<rect x="56" y="476" width="300" height="74" rx="8" fill="#e3ecfb" stroke="#3a6ed8" stroke-width="2"/>
+<circle cx="80" cy="500" r="15" fill="#3a6ed8"/><text x="80" y="507" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">5</text>
+<text x="102" y="505" font-size="15" font-weight="700">Virtuelle Hardware</text>
+<text x="102" y="525" font-size="13" fill="#444">RAM + Kerne · Festplatte</text>
+<!-- Mini-Regler -->
+<rect x="102" y="534" width="70" height="7" rx="3" fill="#2e7d32"/>
+<rect x="172" y="534" width="50" height="7" rx="3" fill="#c62828"/>
+<circle cx="140" cy="537" r="7" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="230" y="543" font-size="13" font-weight="700" fill="#2e7d32">grün bleiben</text>
+
+<!-- Phase Benutzen -->
+<line x1="206" y1="550" x2="206" y2="581" stroke="#555" stroke-width="3"/>
+<polygon points="198,580 214,580 206,590" fill="#555"/>
+<rect x="66" y="560" width="104" height="22" rx="11" fill="#2e7d32"/>
+<text x="118" y="576" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Benutzen</text>
+
+<!-- 6 -->
+<rect x="66" y="592" width="300" height="74" rx="8" fill="#e6f2e7" stroke="#2e7d32" stroke-width="2"/>
+<circle cx="90" cy="616" r="15" fill="#2e7d32"/><text x="90" y="623" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">6</text>
+<text x="112" y="621" font-size="15" font-weight="700">Starten</text>
+<text x="112" y="641" font-size="13" fill="#444">→ Windows installieren (T07-7)</text>
+<text x="112" y="657" font-size="13" fill="#444">→ danach Gasterweiterungen</text>
+
+<!-- Merkzettel -->
+<rect x="66" y="682" width="300" height="44" rx="6" fill="#ffe0b2" stroke="#ef8a17" stroke-width="1.5"/>
+<rect x="80" y="692" width="48" height="24" rx="4" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="104" y="709" text-anchor="middle" font-size="13" font-weight="700">Strg</text>
+<text x="140" y="709" font-size="14" font-weight="700">Host-Taste = rechte Strg</text>
+</svg>

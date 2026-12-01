@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 700" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Fahrplan der Windows-Installation in 8 Schritten von oben nach unten. Vorher: 1 PC vorbereiten, Medium und Bootreihenfolge. Setup: 2 Einstellungen: Sprache, Zeit, Tastatur. 3 Jetzt installieren; Seitenweg: Computerreparaturoptionen. 4 Edition wählen: Desktopdarstellung oder Core. 5 Lizenz akzeptieren. 6 Benutzerdefiniert, also Neuinstallation; Seitenweg: Upgrade, nur mit altem Windows. Festplatte: 7 Partitionieren und Formatieren mit NTFS. Abschluss: 8 Dateien kopieren, Neustart, Administrator-Kennwort.</title>
+<rect width="400" height="700" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Windows installieren – der Fahrplan</text>
+
+<!-- vorher -->
+<rect x="16" y="44" width="90" height="20" rx="10" fill="#78909c"/>
+<text x="61" y="59" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">vorher</text>
+<rect x="16" y="68" width="236" height="54" rx="8" fill="#eceff1" stroke="#78909c" stroke-width="2"/>
+<circle cx="38" cy="95" r="14" fill="#78909c"/><text x="38" y="102" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">1</text>
+<text x="60" y="90" font-size="15" font-weight="700">PC vorbereiten</text>
+<text x="60" y="110" font-size="13" fill="#444">Medium + Bootreihenfolge</text>
+
+<line x1="134" y1="122" x2="134" y2="147" stroke="#555" stroke-width="3"/>
+<polygon points="126,146 142,146 134,156" fill="#555"/>
+
+<!-- Setup -->
+<rect x="16" y="132" width="90" height="20" rx="10" fill="#3a6ed8"/>
+<text x="61" y="147" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Setup</text>
+<rect x="16" y="158" width="236" height="54" rx="8" fill="#e3ecfb" stroke="#3a6ed8" stroke-width="2"/>
+<circle cx="38" cy="185" r="14" fill="#3a6ed8"/><text x="38" y="192" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">2</text>
+<text x="60" y="180" font-size="15" font-weight="700">Einstellungen</text>
+<text x="60" y="200" font-size="13" fill="#444">Sprache, Zeit, Tastatur</text>
+
+<line x1="134" y1="212" x2="134" y2="215" stroke="#555" stroke-width="3"/>
+<polygon points="126,214 142,214 134,225" fill="#555"/>
+
+<rect x="16" y="226" width="236" height="40" rx="8" fill="#e3ecfb" stroke="#3a6ed8" stroke-width="2"/>
+<circle cx="38" cy="246" r="14" fill="#3a6ed8"/><text x="38" y="253" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">3</text>
+<text x="60" y="251" font-size="15" font-weight="700">Jetzt installieren</text>
+<!-- Seitenweg Reparatur -->
+<line x1="252" y1="246" x2="262" y2="246" stroke="#90a4ae" stroke-width="3"/>
+<polygon points="260,239 260,253 271,246" fill="#90a4ae"/>
+<rect x="272" y="212" width="116" height="68" rx="8" fill="#fff" stroke="#90a4ae" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="330" y="236" text-anchor="middle" font-size="13" fill="#455a64">Computer-</text>
+<text x="330" y="252" text-anchor="middle" font-size="13" fill="#455a64">reparatur-</text>
+<text x="330" y="268" text-anchor="middle" font-size="13" fill="#455a64">optionen</text>
+
+<line x1="134" y1="266" x2="134" y2="269" stroke="#555" stroke-width="3"/>
+<polygon points="126,268 142,268 134,279" fill="#555"/>
+
+<rect x="16" y="280" width="236" height="70" rx="8" fill="#e3ecfb" stroke="#3a6ed8" stroke-width="2"/>
+<circle cx="38" cy="308" r="14" fill="#3a6ed8"/><text x="38" y="315" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">4</text>
+<text x="60" y="302" font-size="15" font-weight="700">Edition wählen</text>
+<text x="60" y="322" font-size="13" fill="#444">Desktopdarstellung</text>
+<text x="60" y="339" font-size="13" fill="#444">oder Core</text>
+
+<line x1="134" y1="350" x2="134" y2="353" stroke="#555" stroke-width="3"/>
+<polygon points="126,352 142,352 134,363" fill="#555"/>
+
+<rect x="16" y="364" width="236" height="54" rx="8" fill="#e3ecfb" stroke="#3a6ed8" stroke-width="2"/>
+<circle cx="38" cy="391" r="14" fill="#3a6ed8"/><text x="38" y="398" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">5</text>
+<text x="60" y="386" font-size="15" font-weight="700">Lizenz akzeptieren</text>
+<text x="60" y="406" font-size="13" fill="#444">Haken „Ich akzeptiere“</text>
+
+<line x1="134" y1="418" x2="134" y2="421" stroke="#555" stroke-width="3"/>
+<polygon points="126,420 142,420 134,431" fill="#555"/>
+
+<rect x="16" y="432" width="236" height="54" rx="8" fill="#e3ecfb" stroke="#3a6ed8" stroke-width="2"/>
+<circle cx="38" cy="459" r="14" fill="#3a6ed8"/><text x="38" y="466" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">6</text>
+<text x="60" y="454" font-size="15" font-weight="700">Benutzerdefiniert</text>
+<text x="60" y="474" font-size="13" fill="#444">= Neuinstallation</text>
+<!-- Seitenweg Upgrade -->
+<line x1="252" y1="459" x2="262" y2="459" stroke="#90a4ae" stroke-width="3"/>
+<polygon points="260,452 260,466 271,459" fill="#90a4ae"/>
+<rect x="272" y="425" width="116" height="68" rx="8" fill="#fff" stroke="#90a4ae" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="330" y="449" text-anchor="middle" font-size="14" font-weight="700" fill="#455a64">Upgrade</text>
+<text x="330" y="466" text-anchor="middle" font-size="13" fill="#455a64">nur mit altem</text>
+<text x="330" y="482" text-anchor="middle" font-size="13" fill="#455a64">Windows</text>
+
+<line x1="134" y1="486" x2="134" y2="511" stroke="#555" stroke-width="3"/>
+<polygon points="126,510 142,510 134,521" fill="#555"/>
+
+<!-- Festplatte -->
+<rect x="16" y="496" width="100" height="20" rx="10" fill="#ef8a17"/>
+<text x="66" y="511" text-anchor="middle" font-size="13" font-weight="700" fill="#222">Festplatte</text>
+<rect x="16" y="522" width="236" height="54" rx="8" fill="#ffe0b2" stroke="#ef8a17" stroke-width="2"/>
+<circle cx="38" cy="549" r="14" fill="#ef8a17"/><text x="38" y="556" text-anchor="middle" font-size="18" font-weight="700" fill="#222">7</text>
+<text x="60" y="544" font-size="15" font-weight="700">Partitionieren</text>
+<text x="60" y="564" font-size="13" fill="#444">+ Formatieren (NTFS)</text>
+
+<line x1="134" y1="576" x2="134" y2="601" stroke="#555" stroke-width="3"/>
+<polygon points="126,600 142,600 134,611" fill="#555"/>
+
+<!-- Abschluss -->
+<rect x="16" y="586" width="100" height="20" rx="10" fill="#2e7d32"/>
+<text x="66" y="601" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Abschluss</text>
+<rect x="16" y="612" width="236" height="72" rx="8" fill="#e6f2e7" stroke="#2e7d32" stroke-width="2"/>
+<circle cx="38" cy="640" r="14" fill="#2e7d32"/><text x="38" y="647" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">8</text>
+<text x="60" y="634" font-size="15" font-weight="700">Dateien kopieren</text>
+<text x="60" y="654" font-size="13" fill="#444">→ Neustart</text>
+<text x="60" y="672" font-size="13" fill="#444">→ Administrator-Kennwort</text>
+</svg>

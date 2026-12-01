@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Vereinfachtes Fenster Geräte-Manager mit einer Baumliste: Akkus; Firmware, aufgeklappt mit System Firmware; Grafikkarten, aufgeklappt mit Grafikkarte; Netzwerkadapter, aufgeklappt mit einer Netzwerkkarte, die ein gelbes Warndreieck mit Ausrufezeichen trägt; Prozessoren, aufgeklappt mit vielen gleichen Zeilen. Beschriftungen: Rechtsklick auf die Grafikkarte, dann Treiber aktualisieren. Ausrufezeichen bedeutet Problem. Eine Klammer neben den Prozessor-Zeilen: eine Zeile ist ein logischer Prozessor. Unten: Öffnen mit Rechtsklick auf Start, Geräte-Manager. Ansehen kann jedes Konto, Ändern geht nur mit Administratorrechten.</title>
+<defs>
+<g id="kat"><rect x="0" y="-11" width="14" height="11" rx="2" fill="#90a4ae"/></g>
+<g id="zu"><polygon points="0,-11 7,-6 0,-1" fill="#555"/></g>
+<g id="auf"><polygon points="-1,-9 9,-9 4,-2" fill="#555"/></g>
+<g id="cpu"><rect x="0" y="-12" width="12" height="12" rx="1" fill="#3a6ed8"/><rect x="3" y="-9" width="6" height="6" fill="#fff"/></g>
+</defs>
+<rect width="400" height="600" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Der Geräte-Manager</text>
+
+<!-- Fenster -->
+<rect x="10" y="44" width="236" height="452" rx="8" fill="#fff" stroke="#555" stroke-width="2"/>
+<rect x="10" y="44" width="236" height="34" rx="8" fill="#cfd8dc"/>
+<rect x="10" y="66" width="236" height="12" fill="#cfd8dc"/>
+<text x="24" y="67" font-weight="700">Geräte-Manager</text>
+
+<g font-size="14">
+<use href="#zu" x="22" y="104"/><use href="#kat" x="36" y="104"/><text x="56" y="104">Akkus</text>
+<use href="#auf" x="22" y="130"/><use href="#kat" x="36" y="130"/><text x="56" y="130">Firmware</text>
+<text x="76" y="156">System Firmware</text>
+<use href="#auf" x="22" y="182"/><use href="#kat" x="36" y="182"/><text x="56" y="182">Grafikkarten</text>
+<rect x="68" y="190" width="170" height="24" rx="4" fill="#e8f0fd" stroke="#3a6ed8" stroke-width="2"/>
+<text x="76" y="208" font-weight="700">Grafikkarte</text>
+<use href="#auf" x="22" y="236"/><use href="#kat" x="36" y="236"/><text x="56" y="236">Netzwerkadapter</text>
+<polygon points="84,246 96,268 72,268" fill="#F2B100" stroke="#8a6d00" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="84" y="266" text-anchor="middle" font-size="13" font-weight="700">!</text>
+<text x="100" y="264">Netzwerkkarte</text>
+<use href="#auf" x="22" y="290"/><use href="#kat" x="36" y="290"/><text x="56" y="290">Prozessoren</text>
+<use href="#cpu" x="76" y="316"/><text x="96" y="316">Prozessor</text>
+<use href="#cpu" x="76" y="342"/><text x="96" y="342">Prozessor</text>
+<use href="#cpu" x="76" y="368"/><text x="96" y="368">Prozessor</text>
+<use href="#cpu" x="76" y="394"/><text x="96" y="394">Prozessor</text>
+<use href="#cpu" x="76" y="420"/><text x="96" y="420">Prozessor</text>
+<use href="#cpu" x="76" y="446"/><text x="96" y="446">Prozessor</text>
+<text x="96" y="474" font-weight="700">…</text>
+</g>
+
+<!-- Beschriftung Grafikkarte -->
+<line x1="258" y1="202" x2="252" y2="202" stroke="#3a6ed8" stroke-width="2.5"/>
+<polygon points="254,195 240,202 254,209" fill="#3a6ed8"/>
+<rect x="258" y="170" width="134" height="64" rx="8" fill="#3a6ed8"/>
+<text x="325" y="192" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Rechtsklick →</text>
+<text x="325" y="210" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Treiber</text>
+<text x="325" y="227" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">aktualisieren</text>
+
+<!-- Beschriftung Ausrufezeichen -->
+<line x1="258" y1="259" x2="210" y2="259" stroke="#e67e00" stroke-width="2.5"/>
+<polygon points="212,252 198,259 212,266" fill="#e67e00"/>
+<rect x="258" y="242" width="134" height="48" rx="8" fill="#fff" stroke="#e67e00" stroke-width="2.5"/>
+<text x="325" y="262" text-anchor="middle" font-size="13" font-weight="700" fill="#e67e00">Ausrufezeichen</text>
+<text x="325" y="280" text-anchor="middle" font-size="13" font-weight="700" fill="#e67e00">= Problem</text>
+
+<!-- Klammer Prozessoren -->
+<path d="M222,302 h10 v176 h-10 M232,390 h20" fill="none" stroke="#222" stroke-width="2.5"/>
+<text x="260" y="378" font-size="13" font-weight="700">1 Zeile =</text>
+<text x="260" y="396" font-size="13" font-weight="700">1 logischer</text>
+<text x="260" y="414" font-size="13" font-weight="700">Prozessor</text>
+
+<!-- Öffnen -->
+<rect x="10" y="512" width="380" height="80" rx="10" fill="#eceff1"/>
+<text x="200" y="540" text-anchor="middle" font-weight="700">Öffnen: Rechtsklick auf Start ›</text>
+<text x="200" y="558" text-anchor="middle" font-weight="700">Geräte-Manager</text>
+<text x="200" y="580" text-anchor="middle" font-size="13">Ansehen: jedes Konto · Ändern: nur als Administrator</text>
+</svg>

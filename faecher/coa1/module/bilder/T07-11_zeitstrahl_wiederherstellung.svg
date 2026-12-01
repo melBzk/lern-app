@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Zeitstrahl der Systemwiederherstellung von oben nach unten. Montag: Wiederherstellungspunkt, automatisch angelegt. Dienstag: Wiederherstellungspunkt vor der Installation von Programm X. Danach: Fehler seit Programm X. Heute führt die Systemwiederherstellung zurück zum Punkt vom Dienstag. Ergebnis: Deine Dateien wie Fotos und Briefe bleiben. Programm X und Einstellungen nach dem Punkt sind weg.</title>
+<rect width="400" height="560" fill="#fff"/>
+<text x="200" y="26" font-size="17" font-weight="700" text-anchor="middle">Zurück zum Wiederherstellungspunkt</text>
+
+<!-- Zeitachse -->
+<line x1="60" y1="56" x2="60" y2="322" stroke="#9aa5ad" stroke-width="3"/>
+<polygon points="52,322 68,322 60,334" fill="#9aa5ad"/>
+<g font-weight="700" text-anchor="end"><text x="46" y="86">Mo</text><text x="46" y="166">Di</text><text x="46" y="296" fill="#1f5fbf">heute</text></g>
+
+<!-- Montag -->
+<circle cx="60" cy="81" r="7" fill="#3a6ed8"/>
+<line x1="60" y1="81" x2="84" y2="81" stroke="#3a6ed8" stroke-width="2"/>
+<rect x="84" y="60" width="250" height="44" rx="6" fill="#e8f0fe" stroke="#3a6ed8" stroke-width="1.5"/>
+<g transform="translate(103 82)" stroke="#3a6ed8" stroke-width="2" fill="none"><circle r="9"/><polyline points="0,-5 0,0 4,3"/></g>
+<text x="120" y="79" font-weight="700">Wiederherstellungspunkt</text>
+<text x="120" y="97" font-size="13" fill="#444">automatisch</text>
+
+<!-- Dienstag -->
+<circle cx="60" cy="161" r="7" fill="#1f5fbf"/>
+<line x1="60" y1="161" x2="84" y2="161" stroke="#1f5fbf" stroke-width="2"/>
+<rect x="84" y="138" width="250" height="46" rx="6" fill="#e8f0fe" stroke="#1f5fbf" stroke-width="3.5"/>
+<g transform="translate(103 161)" stroke="#1f5fbf" stroke-width="2" fill="none"><circle r="9"/><polyline points="0,-5 0,0 4,3"/></g>
+<text x="120" y="158" font-weight="700">Wiederherstellungspunkt</text>
+<text x="120" y="176" font-size="13" fill="#444">vor Installation Programm X</text>
+
+<!-- Fehler -->
+<polygon points="64,220 50,242 59,242 54,262 72,236 63,236 69,220" fill="#c62828"/>
+<text x="84" y="246" font-weight="700" fill="#c62828">Fehler seit Programm X</text>
+
+<!-- heute -->
+<circle cx="60" cy="291" r="7" fill="#1f5fbf"/>
+<text x="84" y="297" font-weight="700" font-size="15" fill="#1f5fbf">Systemwiederherstellung</text>
+<path d="M276,291 C392,291 392,161 348,161" fill="none" stroke="#1f5fbf" stroke-width="3.5"/>
+<polygon points="348,152 348,170 335,161" fill="#1f5fbf"/>
+
+<!-- Ergebnis -->
+<rect x="10" y="356" width="380" height="76" rx="10" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<circle cx="40" cy="394" r="15" fill="#2e7d32"/><path d="M32,394 L38,401 L49,387" fill="none" stroke="#fff" stroke-width="3.5"/>
+<text x="68" y="386" font-weight="700" font-size="15" fill="#2e7d32">bleibt:</text>
+<text x="68" y="410">deine Dateien (Fotos, Briefe)</text>
+
+<rect x="10" y="446" width="380" height="96" rx="10" fill="#fdecea" stroke="#c62828" stroke-width="2"/>
+<circle cx="40" cy="494" r="15" fill="#c62828"/><g stroke="#fff" stroke-width="3.5"><line x1="33" y1="487" x2="47" y2="501"/><line x1="47" y1="487" x2="33" y2="501"/></g>
+<text x="68" y="476" font-weight="700" font-size="15" fill="#c62828">ist weg:</text>
+<text x="68" y="500">Programm X und Einstellungen,</text>
+<text x="68" y="520">die nach dem Punkt dazukamen</text>
+</svg>

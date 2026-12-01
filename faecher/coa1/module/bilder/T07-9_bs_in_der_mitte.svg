@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 640" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Das Betriebssystem in der Mitte. Oben der Mensch, links die Programme, rechts die Hardware wie Tastatur, Maus, Drucker und Festplatte. Alle drei sind mit Doppelpfeilen mit dem Betriebssystem in der Mitte verbunden. Darunter die sieben Aufgaben des Betriebssystems: 1 Nutzerverwaltung, 2 Dateiverwaltung, 3 Kommunikation Mensch und Maschine, 4 Programme aufrufen, 5 grafische Oberfläche GUI bereitstellen, 6 Kommunikation Hardware und Software mit Treibern, 7 Kommunikation Hardware mit Hardware und Software mit Software.</title>
+<rect width="400" height="640" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Das Betriebssystem in der Mitte</text>
+
+<!-- Mensch -->
+<circle cx="200" cy="56" r="13" fill="#555"/>
+<path d="M180,108 L180,82 Q180,70 200,70 Q220,70 220,82 L220,108 Z" fill="#555"/>
+<text x="232" y="94" font-weight="700">Mensch</text>
+
+<!-- Kreis BS -->
+<circle cx="200" cy="208" r="60" fill="#3a6ed8"/>
+<text x="200" y="204" text-anchor="middle" fill="#fff" font-weight="700" font-size="15">Betriebs-</text>
+<text x="200" y="224" text-anchor="middle" fill="#fff" font-weight="700" font-size="15">system</text>
+
+<!-- Doppelpfeile -->
+<g stroke="#222" stroke-width="2.5">
+<line x1="200" y1="124" x2="200" y2="136"/>
+<line x1="110" y1="208" x2="128" y2="208"/>
+<line x1="272" y1="208" x2="290" y2="208"/>
+</g>
+<g fill="#222">
+<polygon points="200,112 193,125 207,125"/><polygon points="200,147 193,134 207,134"/>
+<polygon points="98,208 111,201 111,215"/><polygon points="139,208 126,201 126,215"/>
+<polygon points="261,208 274,201 274,215"/><polygon points="302,208 289,201 289,215"/>
+</g>
+
+<!-- Programme -->
+<rect x="14" y="168" width="64" height="46" rx="3" fill="#fff" stroke="#555" stroke-width="2"/>
+<rect x="22" y="178" width="64" height="46" rx="3" fill="#fff" stroke="#555" stroke-width="2"/>
+<rect x="30" y="188" width="64" height="46" rx="3" fill="#e8f0fe" stroke="#3a6ed8" stroke-width="2"/>
+<rect x="30" y="188" width="64" height="10" rx="3" fill="#3a6ed8"/>
+<text x="54" y="258" text-anchor="middle" font-weight="700">Programme</text>
+
+<!-- Hardware -->
+<rect x="306" y="160" width="56" height="20" rx="3" fill="#555"/>
+<g fill="#ddd"><rect x="310" y="164" width="6" height="5"/><rect x="319" y="164" width="6" height="5"/><rect x="328" y="164" width="6" height="5"/><rect x="337" y="164" width="6" height="5"/><rect x="346" y="164" width="6" height="5"/><rect x="315" y="172" width="38" height="4"/></g>
+<rect x="370" y="160" width="16" height="24" rx="8" fill="#555"/><line x1="378" y1="160" x2="378" y2="170" stroke="#ddd" stroke-width="1.5"/>
+<rect x="314" y="196" width="10" height="8" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<rect x="306" y="203" width="28" height="16" rx="2" fill="#555"/>
+<rect x="314" y="217" width="12" height="6" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<rect x="344" y="198" width="40" height="26" rx="3" fill="#888"/><circle cx="358" cy="211" r="8" fill="#ccc"/><circle cx="358" cy="211" r="2" fill="#555"/>
+<text x="346" y="258" text-anchor="middle" font-weight="700">Hardware</text>
+
+<!-- Sieben Aufgaben -->
+<text x="200" y="300" text-anchor="middle" font-size="15" font-weight="700" fill="#3a6ed8">Seine sieben Aufgaben</text>
+<g font-size="14">
+<rect x="10" y="312" width="380" height="38" rx="8" fill="#e8f0fe"/>
+<circle cx="32" cy="331" r="12" fill="#3a6ed8"/><text x="32" y="336" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">1</text>
+<text x="54" y="336"><tspan font-weight="700">Nutzerverwaltung</tspan> – wer darf was?</text>
+
+<rect x="10" y="356" width="380" height="38" rx="8" fill="#e8f0fe"/>
+<circle cx="32" cy="375" r="12" fill="#3a6ed8"/><text x="32" y="380" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">2</text>
+<text x="54" y="380"><tspan font-weight="700">Dateiverwaltung</tspan></text>
+
+<rect x="10" y="400" width="380" height="38" rx="8" fill="#e8f0fe"/>
+<circle cx="32" cy="419" r="12" fill="#3a6ed8"/><text x="32" y="424" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">3</text>
+<text x="54" y="424">Kommunikation <tspan font-weight="700">Mensch ↔ Maschine</tspan></text>
+
+<rect x="10" y="444" width="380" height="38" rx="8" fill="#e8f0fe"/>
+<circle cx="32" cy="463" r="12" fill="#3a6ed8"/><text x="32" y="468" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">4</text>
+<text x="54" y="468"><tspan font-weight="700">Programme aufrufen</tspan></text>
+
+<rect x="10" y="488" width="380" height="38" rx="8" fill="#e8f0fe"/>
+<circle cx="32" cy="507" r="12" fill="#3a6ed8"/><text x="32" y="512" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">5</text>
+<text x="54" y="512"><tspan font-weight="700">GUI</tspan> (grafische Oberfläche) bereitstellen</text>
+
+<rect x="10" y="532" width="380" height="38" rx="8" fill="#e8f0fe"/>
+<circle cx="32" cy="551" r="12" fill="#3a6ed8"/><text x="32" y="556" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">6</text>
+<text x="54" y="556">Kommunikation <tspan font-weight="700">Hardware ↔ Software</tspan> (Treiber)</text>
+
+<rect x="10" y="576" width="380" height="54" rx="8" fill="#e8f0fe"/>
+<circle cx="32" cy="603" r="12" fill="#3a6ed8"/><text x="32" y="608" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">7</text>
+<text x="54" y="598">Kommunikation <tspan font-weight="700">Hardware ↔ Hardware</tspan></text>
+<text x="54" y="618">und <tspan font-weight="700">Software ↔ Software</tspan></text>
+</g>
+</svg>

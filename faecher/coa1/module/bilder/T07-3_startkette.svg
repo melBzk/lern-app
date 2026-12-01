@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 790" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Startkette von oben nach unten. Grau, bekannt aus T06-8: 1 Einschalten. 2 BIOS oder UEFI macht den POST, den Selbsttest. 3 Bootreihenfolge: das erste bootfähige Medium wird gesucht; wird keins gefunden, erscheint eine Fehlermeldung. Danach teilt sich der Weg in zwei Spalten. Links, PC mit BIOS und MBR-Platte: 4 MBR, der erste Sektor der Platte mit der Partitionstabelle, zeigt die aktive Partition. 5 Boot-Record, der erste Sektor der Systempartition, lädt den Startcode. Rechts, PC mit UEFI und GPT-Platte: Das UEFI liest die EFI-Partition und startet den Bootmanager direkt, ohne MBR-Code und ohne Boot-Record. Beide Wege treffen sich bei 6: Der Bootmanager, beim BIOS die Datei bootmgr, beim UEFI die Datei bootmgfw.efi, liest den BCD-Store. 7 gestrichelt: Windows lädt, weiter in T07-5.</title>
+<rect width="400" height="790" fill="#fff"/>
+<text x="200" y="28" text-anchor="middle" font-size="17" font-weight="700">Vom Einschalten zum Bootmanager</text>
+
+<!-- Klammern -->
+<path d="M36,50 H28 V266 H36" fill="none" stroke="#777" stroke-width="2.5"/>
+<text transform="translate(20,158) rotate(-90)" text-anchor="middle" font-size="13" font-weight="700" fill="#666">kennst du aus T06-8</text>
+<path d="M36,300 H28 V640 H36" fill="none" stroke="#e8710a" stroke-width="2.5"/>
+<text transform="translate(20,470) rotate(-90)" text-anchor="middle" font-size="13" font-weight="700" fill="#e8710a">neu in T07-3</text>
+
+<!-- 1 Einschalten -->
+<rect x="44" y="50" width="346" height="52" rx="10" fill="#eceff1" stroke="#555" stroke-width="1.5"/>
+<circle cx="68" cy="76" r="13" fill="#fff" stroke="#222" stroke-width="2"/>
+<path d="M63,70 a7.5,7.5 0 1 0 10,0" fill="none" stroke="#222" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="68" y1="65" x2="68" y2="75" stroke="#222" stroke-width="2.2" stroke-linecap="round"/>
+<text x="92" y="81" font-weight="700">1  Einschalten</text>
+<line x1="150" y1="102" x2="150" y2="116" stroke="#222" stroke-width="2.5"/>
+<polygon points="143,116 157,116 150,128" fill="#222"/>
+
+<!-- 2 POST -->
+<rect x="44" y="128" width="346" height="56" rx="10" fill="#eceff1" stroke="#555" stroke-width="1.5"/>
+<circle cx="68" cy="156" r="12" fill="#555"/><text x="68" y="161" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">2</text>
+<text x="92" y="152" font-weight="700">BIOS/UEFI: POST</text>
+<text x="92" y="171" font-size="13">Selbsttest</text>
+<line x1="150" y1="184" x2="150" y2="198" stroke="#222" stroke-width="2.5"/>
+<polygon points="143,198 157,198 150,210" fill="#222"/>
+
+<!-- 3 Bootreihenfolge -->
+<rect x="44" y="210" width="252" height="56" rx="10" fill="#eceff1" stroke="#555" stroke-width="1.5"/>
+<circle cx="68" cy="238" r="12" fill="#555"/><text x="68" y="243" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">3</text>
+<text x="92" y="234" font-weight="700">Bootreihenfolge</text>
+<text x="92" y="253" font-size="13">erstes bootfähiges Medium</text>
+<line x1="296" y1="238" x2="300" y2="238" stroke="#c62828" stroke-width="2.5"/>
+<polygon points="300,231 300,245 310,238" fill="#c62828"/>
+<rect x="310" y="204" width="80" height="68" rx="8" fill="#fdecea" stroke="#c62828" stroke-width="2"/>
+<text x="350" y="222" text-anchor="middle" font-size="13" font-weight="700" fill="#c62828">keins</text>
+<text x="350" y="238" text-anchor="middle" font-size="13" font-weight="700" fill="#c62828">gefunden?</text>
+<text x="350" y="256" text-anchor="middle" font-size="13" fill="#c62828">→ Fehler-</text>
+<text x="350" y="269" text-anchor="middle" font-size="13" fill="#c62828">meldung</text>
+
+<!-- Verzweigung -->
+<line x1="170" y1="266" x2="170" y2="282" stroke="#222" stroke-width="2.5"/>
+<line x1="129" y1="282" x2="307" y2="282" stroke="#222" stroke-width="2.5"/>
+<line x1="129" y1="281" x2="129" y2="292" stroke="#222" stroke-width="2.5"/>
+<polygon points="122,292 136,292 129,302" fill="#222"/>
+<line x1="307" y1="281" x2="307" y2="292" stroke="#222" stroke-width="2.5"/>
+<polygon points="300,292 314,292 307,302" fill="#222"/>
+
+<!-- Spaltenköpfe -->
+<rect x="44" y="302" width="170" height="30" rx="8" fill="#555"/>
+<text x="129" y="322" text-anchor="middle" font-weight="700" fill="#fff">PC mit BIOS</text>
+<rect x="224" y="302" width="166" height="30" rx="8" fill="#3a6ed8"/>
+<text x="307" y="322" text-anchor="middle" font-weight="700" fill="#fff">PC mit UEFI</text>
+
+<!-- 4 MBR (links) -->
+<rect x="44" y="342" width="170" height="86" rx="10" fill="#fff3e0" stroke="#e8710a" stroke-width="2"/>
+<circle cx="64" cy="364" r="12" fill="#e8710a"/><text x="64" y="369" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">4</text>
+<text x="84" y="369" font-weight="700">MBR</text>
+<text x="54" y="392" font-size="13">1. Sektor der Platte,</text>
+<text x="54" y="410" font-size="13">Partitionstabelle:</text>
+<text x="54" y="424" font-size="13" font-weight="700">welche ist aktiv?</text>
+<line x1="129" y1="428" x2="129" y2="440" stroke="#222" stroke-width="2.5"/>
+<polygon points="122,440 136,440 129,450" fill="#222"/>
+
+<!-- 5 Boot-Record (links) -->
+<rect x="44" y="450" width="170" height="104" rx="10" fill="#fff3e0" stroke="#e8710a" stroke-width="2"/>
+<circle cx="64" cy="472" r="12" fill="#e8710a"/><text x="64" y="477" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">5</text>
+<text x="84" y="477" font-weight="700">Boot-Record</text>
+<text x="54" y="500" font-size="13">1. Sektor der</text>
+<text x="54" y="518" font-size="13">Systempartition</text>
+<text x="54" y="542" font-size="13">→ lädt den <tspan font-weight="700">Startcode</tspan></text>
+
+<!-- UEFI (rechts) -->
+<rect x="224" y="342" width="166" height="212" rx="10" fill="#e8f0fd" stroke="#3a6ed8" stroke-width="2"/>
+<text x="236" y="368" font-size="13">UEFI liest die</text>
+<text x="236" y="390" font-weight="700" fill="#28407a">EFI-Partition</text>
+<text x="236" y="420" font-size="13" fill="#c62828">kein MBR-Code,</text>
+<text x="236" y="438" font-size="13" fill="#c62828">kein Boot-Record</text>
+<line x1="307" y1="452" x2="307" y2="480" stroke="#3a6ed8" stroke-width="3"/>
+<polygon points="299,478 315,478 307,490" fill="#3a6ed8"/>
+<text x="236" y="514" font-size="13">startet direkt den</text>
+<text x="236" y="534" font-size="13" font-weight="700">Bootmanager</text>
+
+<!-- Zusammenführung -->
+<line x1="129" y1="554" x2="129" y2="566" stroke="#222" stroke-width="2.5"/>
+<line x1="307" y1="554" x2="307" y2="566" stroke="#222" stroke-width="2.5"/>
+<line x1="128" y1="566" x2="308" y2="566" stroke="#222" stroke-width="2.5"/>
+<line x1="217" y1="566" x2="217" y2="574" stroke="#222" stroke-width="2.5"/>
+<polygon points="210,574 224,574 217,584" fill="#222"/>
+
+<!-- 6 Bootmanager -->
+<rect x="44" y="584" width="346" height="86" rx="10" fill="#fff3e0" stroke="#e8710a" stroke-width="2"/>
+<circle cx="68" cy="610" r="12" fill="#e8710a"/><text x="68" y="615" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">6</text>
+<text x="92" y="615" font-weight="700">Bootmanager</text>
+<text x="92" y="638" font-size="13">BIOS: bootmgr · UEFI: bootmgfw.efi</text>
+<text x="92" y="658" font-size="13">liest den <tspan font-weight="700">BCD-Store</tspan></text>
+<line x1="217" y1="670" x2="217" y2="684" stroke="#222" stroke-width="2.5"/>
+<polygon points="210,684 224,684 217,696" fill="#222"/>
+
+<!-- 7 Windows -->
+<rect x="44" y="696" width="346" height="50" rx="10" fill="#fff" stroke="#888" stroke-width="2" stroke-dasharray="6 4"/>
+<circle cx="68" cy="721" r="12" fill="#888"/><text x="68" y="726" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">7</text>
+<text x="92" y="726" fill="#555">Windows lädt  <tspan font-size="13">(→ T07-5)</tspan></text>
+
+<text x="200" y="776" text-anchor="middle" font-size="15" font-weight="700" fill="#e8710a">Beide Wege enden beim Bootmanager</text>
+</svg>

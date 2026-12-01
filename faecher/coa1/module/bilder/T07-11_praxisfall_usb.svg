@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 470" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Praxisfall am Arbeitsplatz. Der Monitor zeigt nur einen Lade-Kreis und ein Warnzeichen: Windows startet nicht bis zur Anmeldung. Neben der Tastatur liegt ein USB-Stick mit der Aufschrift Windows-Installation. Eine Person hält einen Notizzettel: Gestern neues Programm installiert.</title>
+<rect width="400" height="470" fill="#fff"/>
+<text x="200" y="26" font-size="17" font-weight="700" text-anchor="middle">Praxisfall: Der Start hängt</text>
+
+<!-- Monitor -->
+<rect x="40" y="42" width="320" height="182" rx="10" fill="#333"/>
+<rect x="50" y="52" width="300" height="162" rx="4" fill="#1b2430"/>
+<g fill="#fff">
+<circle cx="200" cy="80" r="3.5" opacity="1"/><circle cx="211.3" cy="84.7" r="3.5" opacity="0.85"/>
+<circle cx="216" cy="96" r="3.5" opacity="0.7"/><circle cx="211.3" cy="107.3" r="3.5" opacity="0.55"/>
+<circle cx="200" cy="112" r="3.5" opacity="0.4"/><circle cx="188.7" cy="107.3" r="3.5" opacity="0.3"/>
+<circle cx="184" cy="96" r="3.5" opacity="0.2"/><circle cx="188.7" cy="84.7" r="3.5" opacity="0.12"/>
+</g>
+<polygon points="200,126 220,160 180,160" fill="#F2B100"/>
+<text x="200" y="156" text-anchor="middle" font-weight="700" font-size="17" fill="#1b2430">!</text>
+<text x="200" y="183" text-anchor="middle" fill="#fff" font-weight="700">Windows startet nicht</text>
+<text x="200" y="202" text-anchor="middle" fill="#fff" font-weight="700">bis zur Anmeldung</text>
+<rect x="186" y="224" width="28" height="16" fill="#555"/>
+<rect x="150" y="240" width="100" height="7" rx="3" fill="#555"/>
+
+<!-- Tastatur -->
+<rect x="20" y="262" width="220" height="40" rx="6" fill="#eceff1" stroke="#9aa5ad" stroke-width="1.5"/>
+<g stroke="#9aa5ad" stroke-width="1"><line x1="28" y1="275" x2="232" y2="275"/><line x1="28" y1="289" x2="232" y2="289"/>
+<line x1="60" y1="266" x2="60" y2="298"/><line x1="100" y1="266" x2="100" y2="298"/><line x1="140" y1="266" x2="140" y2="298"/><line x1="180" y1="266" x2="180" y2="298"/><line x1="214" y1="266" x2="214" y2="298"/></g>
+
+<!-- USB-Stick -->
+<rect x="262" y="268" width="88" height="26" rx="5" fill="#3a6ed8"/>
+<rect x="350" y="273" width="20" height="16" fill="#9aa5ad"/>
+<rect x="272" y="274" width="68" height="14" rx="2" fill="#fff"/>
+<text x="316" y="318" text-anchor="middle" font-size="13" font-weight="700" fill="#1f5fbf">Windows-Installation</text>
+
+<!-- Person mit Notizzettel -->
+<circle cx="52" cy="360" r="14" fill="#333"/>
+<path d="M38,378 L66,378 L72,446 L32,446 Z" fill="#2e7d32"/>
+<line x1="64" y1="388" x2="104" y2="384" stroke="#333" stroke-width="5" stroke-linecap="round"/>
+<rect x="104" y="346" width="276" height="88" rx="4" fill="#fff8c4" stroke="#c9b458" stroke-width="1.5" transform="rotate(-2 242 390)"/>
+<text x="242" y="382" text-anchor="middle" font-weight="700" font-size="16" transform="rotate(-2 242 390)">Gestern neues Programm</text>
+<text x="242" y="408" text-anchor="middle" font-weight="700" font-size="16" transform="rotate(-2 242 390)">installiert</text>
+</svg>

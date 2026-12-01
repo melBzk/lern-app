@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Zwei Wege, Windows zu installieren. Oben lokal: Ein PC startet von einem eingesteckten USB-Stick oder einer eingelegten DVD, ein PC, der Normalfall. Unten übers Netzwerk: Ein Server mit einem freigegebenen Ordner Image verteilt die Installation über Pfeile an fünf gleiche PCs: viele PCs, alle gleich bespielt.</title>
+<rect width="400" height="560" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Lokal oder übers Netzwerk?</text>
+
+<!-- Lokal -->
+<rect x="14" y="42" width="372" height="168" rx="10" fill="#eceff1" stroke="#90a4ae" stroke-width="1.5"/>
+<text x="30" y="68" font-size="16" font-weight="700">Lokal</text>
+<rect x="40" y="82" width="70" height="112" rx="5" fill="#fff" stroke="#555" stroke-width="2.5"/>
+<rect x="50" y="96" width="50" height="8" rx="2" fill="#cfd8dc" stroke="#555" stroke-width="1.2"/>
+<rect x="110" y="140" width="34" height="14" rx="3" fill="#3a6ed8"/>
+<rect x="104" y="143" width="8" height="8" fill="#90a4ae"/>
+<circle cx="75" cy="100" r="16" fill="#dfe5e8" stroke="#555" stroke-width="1.5" opacity="0.95"/>
+<circle cx="75" cy="100" r="4" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<circle cx="75" cy="176" r="5" fill="#2e7d32"/>
+<text x="168" y="104" font-size="14">PC startet vom</text>
+<text x="168" y="122" font-size="14">USB-Stick oder von DVD</text>
+<text x="168" y="164" font-size="16" font-weight="700" fill="#2e7d32">1 PC – Normalfall</text>
+
+<!-- Netzwerk -->
+<rect x="14" y="226" width="372" height="318" rx="10" fill="#fff" stroke="#3a6ed8" stroke-width="2"/>
+<text x="30" y="252" font-size="16" font-weight="700" fill="#1f4fa8">Übers Netzwerk</text>
+<rect x="30" y="300" width="80" height="100" rx="5" fill="#555"/>
+<rect x="38" y="310" width="64" height="12" rx="2" fill="#90a4ae"/>
+<rect x="38" y="328" width="64" height="12" rx="2" fill="#90a4ae"/>
+<rect x="38" y="346" width="64" height="12" rx="2" fill="#90a4ae"/>
+<circle cx="94" cy="388" r="4" fill="#9cc3e6"/>
+<path d="M40,412 h18 l6,7 h36 v34 h-60 z" fill="#F2B100" stroke="#8a6d00" stroke-width="1.5"/>
+<text x="70" y="444" text-anchor="middle" font-size="14" font-weight="700">Image</text>
+<text x="70" y="290" text-anchor="middle" font-size="13" fill="#444">Server</text>
+<line x1="118" y1="372" x2="273.5" y2="277.2" stroke="#3a6ed8" stroke-width="3"/>
+<line x1="118" y1="372" x2="272.4" y2="324.9" stroke="#3a6ed8" stroke-width="3"/>
+<line x1="118" y1="372" x2="272.0" y2="372.0" stroke="#3a6ed8" stroke-width="3"/>
+<line x1="118" y1="372" x2="272.4" y2="419.1" stroke="#3a6ed8" stroke-width="3"/>
+<line x1="118" y1="372" x2="273.5" y2="466.8" stroke="#3a6ed8" stroke-width="3"/>
+<polygon points="282,272 275.4,284.2 268.1,272.3" fill="#3a6ed8"/>
+<polygon points="282,322 272.6,332.2 268.5,318.8" fill="#3a6ed8"/>
+<polygon points="282,372 270.0,379.0 270.0,365.0" fill="#3a6ed8"/>
+<polygon points="282,422 268.5,425.2 272.6,411.8" fill="#3a6ed8"/>
+<polygon points="282,472 268.1,471.7 275.4,459.8" fill="#3a6ed8"/>
+<rect x="288" y="256" width="52" height="30" rx="3" fill="#fff" stroke="#555" stroke-width="2"/><rect x="293" y="261" width="42" height="20" fill="#a9c4f5"/><rect x="308" y="286" width="12" height="5" fill="#555"/>
+<rect x="288" y="306" width="52" height="30" rx="3" fill="#fff" stroke="#555" stroke-width="2"/><rect x="293" y="311" width="42" height="20" fill="#a9c4f5"/><rect x="308" y="336" width="12" height="5" fill="#555"/>
+<rect x="288" y="356" width="52" height="30" rx="3" fill="#fff" stroke="#555" stroke-width="2"/><rect x="293" y="361" width="42" height="20" fill="#a9c4f5"/><rect x="308" y="386" width="12" height="5" fill="#555"/>
+<rect x="288" y="406" width="52" height="30" rx="3" fill="#fff" stroke="#555" stroke-width="2"/><rect x="293" y="411" width="42" height="20" fill="#a9c4f5"/><rect x="308" y="436" width="12" height="5" fill="#555"/>
+<rect x="288" y="456" width="52" height="30" rx="3" fill="#fff" stroke="#555" stroke-width="2"/><rect x="293" y="461" width="42" height="20" fill="#a9c4f5"/><rect x="308" y="486" width="12" height="5" fill="#555"/>
+<text x="200" y="518" text-anchor="middle" font-size="16" font-weight="700" fill="#1f4fa8">viele PCs – alle gleich bespielt</text>
+</svg>

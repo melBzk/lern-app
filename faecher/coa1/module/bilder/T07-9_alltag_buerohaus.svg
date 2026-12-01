@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 580" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Alltagsvergleich Bürohaus. Die Hausverwaltung entspricht dem Betriebssystem. Sechs Räume: Der Empfang prüft Ausweise, das ist die Nutzerverwaltung. Das Archiv mit Regalen ist die Dateiverwaltung. Die Infotafel mit Symbolen ist die GUI. Die Telefonistin verbindet und holt den passenden Fachmann, das ist Programme aufrufen. Der Dolmetscher zwischen Lieferant und Büro ist der Treiber. Die Hauspost zwischen zwei Abteilungen ist Software mit Software.</title>
+<rect width="400" height="580" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Die Verwaltung eines Bürohauses</text>
+
+<!-- Haus -->
+<polygon points="10,104 200,40 390,104" fill="#3a6ed8"/>
+<text x="200" y="88" text-anchor="middle" fill="#fff" font-weight="700" font-size="14">Hausverwaltung = Betriebssystem</text>
+<rect x="10" y="104" width="380" height="460" fill="#eceff1" stroke="#555" stroke-width="2"/>
+<line x1="200" y1="104" x2="200" y2="564" stroke="#555" stroke-width="2"/>
+<line x1="10" y1="257" x2="390" y2="257" stroke="#555" stroke-width="2"/>
+<line x1="10" y1="410" x2="390" y2="410" stroke="#555" stroke-width="2"/>
+
+<g font-size="13" text-anchor="middle">
+<!-- 1 Empfang -->
+<rect x="18" y="112" width="174" height="137" rx="6" fill="#fff"/>
+<text x="105" y="130" fill="#444">Empfang prüft Ausweise</text>
+<circle cx="80" cy="160" r="11" fill="#555"/>
+<path d="M64,206 L64,184 Q64,174 80,174 Q96,174 96,184 L96,206 Z" fill="#555"/>
+<rect x="104" y="166" width="40" height="28" rx="3" fill="#fff" stroke="#3a6ed8" stroke-width="2"/>
+<circle cx="115" cy="180" r="5" fill="#9fb3cf"/><line x1="124" y1="176" x2="138" y2="176" stroke="#555" stroke-width="2"/><line x1="124" y1="184" x2="136" y2="184" stroke="#555" stroke-width="2"/>
+<rect x="40" y="206" width="130" height="8" fill="#8d6e63"/>
+<text x="105" y="238" font-size="15" font-weight="700" fill="#3a6ed8">Nutzerverwaltung</text>
+
+<!-- 2 Archiv -->
+<rect x="208" y="112" width="174" height="137" rx="6" fill="#fff"/>
+<text x="295" y="130" fill="#444">Archiv mit Regalen</text>
+<rect x="250" y="140" width="90" height="74" fill="none" stroke="#8d6e63" stroke-width="3"/>
+<line x1="250" y1="165" x2="340" y2="165" stroke="#8d6e63" stroke-width="3"/>
+<line x1="250" y1="190" x2="340" y2="190" stroke="#8d6e63" stroke-width="3"/>
+<g><rect x="256" y="145" width="10" height="19" fill="#3a6ed8"/><rect x="268" y="145" width="10" height="19" fill="#F2B100"/><rect x="280" y="145" width="10" height="19" fill="#2e7d32"/><rect x="300" y="145" width="10" height="19" fill="#888"/>
+<rect x="256" y="170" width="10" height="19" fill="#F2B100"/><rect x="270" y="170" width="10" height="19" fill="#888"/><rect x="290" y="170" width="10" height="19" fill="#3a6ed8"/><rect x="302" y="170" width="10" height="19" fill="#3a6ed8"/>
+<rect x="256" y="195" width="10" height="18" fill="#2e7d32"/><rect x="268" y="195" width="10" height="18" fill="#3a6ed8"/><rect x="318" y="195" width="10" height="18" fill="#F2B100"/></g>
+<text x="295" y="238" font-size="15" font-weight="700" fill="#3a6ed8">Dateiverwaltung</text>
+
+<!-- 3 Infotafel -->
+<rect x="18" y="265" width="174" height="137" rx="6" fill="#fff"/>
+<text x="105" y="283" fill="#444">Infotafel mit Symbolen</text>
+<rect x="50" y="292" width="110" height="64" rx="4" fill="#e8f0fe" stroke="#555" stroke-width="2"/>
+<line x1="105" y1="356" x2="105" y2="372" stroke="#555" stroke-width="3"/>
+<path d="M60,306 h10 l3,4 h17 v18 h-30 z" fill="#F2B100"/>
+<line x1="100" y1="318" x2="118" y2="318" stroke="#222" stroke-width="3"/><polygon points="126,318 116,312 116,324" fill="#222"/>
+<rect x="132" y="306" width="18" height="22" rx="2" fill="#2e7d32"/>
+<circle cx="72" cy="344" r="6" fill="#c62828"/><rect x="88" y="338" width="60" height="10" rx="3" fill="#9fb3cf"/>
+<text x="105" y="391" font-size="15" font-weight="700" fill="#3a6ed8">GUI</text>
+
+<!-- 4 Telefonistin -->
+<rect x="208" y="265" width="174" height="137" rx="6" fill="#fff"/>
+<text x="295" y="283" fill="#444">Telefonistin verbindet</text>
+<circle cx="250" cy="314" r="11" fill="#555"/>
+<path d="M238,312 a12,12 0 0 1 24,0" fill="none" stroke="#3a6ed8" stroke-width="3"/>
+<circle cx="238" cy="314" r="3" fill="#3a6ed8"/>
+<path d="M234,360 L234,338 Q234,328 250,328 Q266,328 266,338 L266,360 Z" fill="#555"/>
+<line x1="270" y1="330" x2="314" y2="314" stroke="#222" stroke-width="2.5"/>
+<polygon points="0,0 -12,-6 -12,6" fill="#222" transform="translate(324,311) rotate(-20)"/>
+<circle cx="344" cy="308" r="9" fill="#2e7d32"/>
+<path d="M330,346 L330,328 Q330,320 344,320 Q358,320 358,328 L358,346 Z" fill="#2e7d32"/>
+<text x="344" y="362" font-size="13" fill="#444">Fachmann</text>
+<text x="295" y="391" font-size="15" font-weight="700" fill="#3a6ed8">Programme aufrufen</text>
+
+<!-- 5 Dolmetscher -->
+<rect x="18" y="418" width="174" height="137" rx="6" fill="#fff"/>
+<text x="105" y="436" fill="#444">Dolmetscher</text>
+<circle cx="44" cy="468" r="9" fill="#888"/><path d="M32,506 L32,488 Q32,480 44,480 Q56,480 56,488 L56,506 Z" fill="#888"/>
+<circle cx="105" cy="468" r="10" fill="#3a6ed8"/><path d="M91,508 L91,488 Q91,480 105,480 Q119,480 119,488 L119,508 Z" fill="#3a6ed8"/>
+<circle cx="166" cy="468" r="9" fill="#555"/><path d="M154,506 L154,488 Q154,480 166,480 Q178,480 178,488 L178,506 Z" fill="#555"/>
+<g stroke="#222" stroke-width="2"><line x1="60" y1="494" x2="80" y2="494"/><line x1="130" y1="494" x2="150" y2="494"/></g>
+<polygon points="88,494 78,489 78,499" fill="#222"/>
+<polygon points="158,494 148,489 148,499" fill="#222"/>
+<text x="44" y="522" font-size="13" fill="#444">Lieferant</text>
+<text x="166" y="522" font-size="13" fill="#444">Büro</text>
+<text x="105" y="545" font-size="15" font-weight="700" fill="#3a6ed8">Treiber</text>
+
+<!-- 6 Hauspost -->
+<rect x="208" y="418" width="174" height="137" rx="6" fill="#fff"/>
+<text x="295" y="436" fill="#444">Hauspost</text>
+<rect x="220" y="452" width="52" height="56" rx="4" fill="#e8f0fe" stroke="#555" stroke-width="2"/>
+<text x="246" y="485" font-size="13">Abt. A</text>
+<rect x="318" y="452" width="52" height="56" rx="4" fill="#e8f0fe" stroke="#555" stroke-width="2"/>
+<text x="344" y="485" font-size="13">Abt. B</text>
+<rect x="282" y="462" width="26" height="18" fill="#fff" stroke="#555" stroke-width="1.5"/><path d="M282,462 l13,10 l13,-10" fill="none" stroke="#555" stroke-width="1.5"/>
+<line x1="282" y1="494" x2="308" y2="494" stroke="#222" stroke-width="2"/>
+<polygon points="314,494 304,489 304,499" fill="#222"/><polygon points="276,494 286,489 286,499" fill="#222"/>
+<text x="295" y="545" font-size="15" font-weight="700" fill="#3a6ed8">Software ↔ Software</text>
+</g>
+</svg>

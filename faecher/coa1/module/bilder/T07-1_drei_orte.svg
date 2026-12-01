@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 690" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Drei Orte in Windows für Treiber und Firmware. Oben zuerst nachsehen: Windows + R, msinfo32 eingeben, dort steht die BIOS-Version. Darunter drei Kacheln untereinander. Kachel 1 mit Zahnrad, Aufgabe holen: Optionale Updates unter Einstellungen, Windows Update, Erweiterte Optionen, Optionale Updates; dort holst du Treiber und Firmware. Kachel 2 mit Liste, Aufgabe gezielt ändern: Geräte-Manager über Rechtsklick auf Start; für ein einzelnes Gerät Treiber aktualisieren oder Vorheriger Treiber. Kachel 3 mit Uhr, Aufgabe kontrollieren und zurück: Updateverlauf unter Einstellungen, Windows Update, Updateverlauf; nachsehen, was installiert wurde, und Updates deinstallieren.</title>
+<rect width="400" height="690" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Drei Orte für Treiber und Firmware</text>
+
+<!-- Erst nachsehen -->
+<rect x="40" y="44" width="320" height="58" rx="10" fill="#eceff1" stroke="#555" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="200" y="67" text-anchor="middle" font-weight="700">Erst nachsehen:</text>
+<text x="200" y="89" text-anchor="middle" font-size="14">Windows + R → msinfo32 → BIOS-Version</text>
+<line x1="200" y1="102" x2="200" y2="118" stroke="#222" stroke-width="2.5"/>
+<polygon points="193,116 207,116 200,128" fill="#222"/>
+
+<!-- Kachel 1: Optionale Updates -->
+<rect x="14" y="136" width="372" height="160" rx="12" fill="#fff" stroke="#3a6ed8" stroke-width="2.5"/>
+<rect x="14" y="136" width="372" height="44" rx="12" fill="#3a6ed8"/>
+<rect x="14" y="164" width="372" height="16" fill="#3a6ed8"/>
+<g transform="translate(40,158)">
+<circle r="12" fill="none" stroke="#fff" stroke-width="6" stroke-dasharray="4.7 4.7"/>
+<circle r="9" fill="#fff"/><circle r="4" fill="#3a6ed8"/>
+</g>
+<text x="66" y="164" font-size="16" font-weight="700" fill="#fff">1 Optionale Updates</text>
+<text x="28" y="204" font-size="13" fill="#444">Einstellungen › Windows Update ›</text>
+<text x="28" y="222" font-size="13" fill="#444">Erweiterte Optionen › Optionale Updates</text>
+<rect x="28" y="238" width="96" height="40" rx="20" fill="#e67e00"/>
+<text x="76" y="263" text-anchor="middle" font-weight="700" fill="#fff">holen</text>
+<text x="136" y="263" font-weight="700">Treiber, Firmware</text>
+
+<!-- Kachel 2: Geräte-Manager -->
+<rect x="14" y="310" width="372" height="170" rx="12" fill="#fff" stroke="#3a6ed8" stroke-width="2.5"/>
+<rect x="14" y="310" width="372" height="44" rx="12" fill="#3a6ed8"/>
+<rect x="14" y="338" width="372" height="16" fill="#3a6ed8"/>
+<g fill="#fff"><rect x="28" y="321" width="5" height="5"/><rect x="37" y="321" width="18" height="5"/><rect x="28" y="330" width="5" height="5"/><rect x="37" y="330" width="18" height="5"/><rect x="28" y="339" width="5" height="5"/><rect x="37" y="339" width="18" height="5"/></g>
+<text x="66" y="338" font-size="16" font-weight="700" fill="#fff">2 Geräte-Manager</text>
+<text x="28" y="378" font-size="13" fill="#444">Rechtsklick auf Start › Geräte-Manager</text>
+<rect x="28" y="394" width="150" height="40" rx="20" fill="#e67e00"/>
+<text x="103" y="419" text-anchor="middle" font-weight="700" fill="#fff">gezielt ändern</text>
+<text x="190" y="419" font-weight="700">ein Gerät:</text>
+<text x="28" y="456" font-size="14">Treiber aktualisieren / Vorheriger Treiber</text>
+
+<!-- Kachel 3: Updateverlauf -->
+<rect x="14" y="494" width="372" height="170" rx="12" fill="#fff" stroke="#3a6ed8" stroke-width="2.5"/>
+<rect x="14" y="494" width="372" height="44" rx="12" fill="#3a6ed8"/>
+<rect x="14" y="522" width="372" height="16" fill="#3a6ed8"/>
+<g transform="translate(40,516)">
+<circle r="12" fill="#fff"/>
+<line x1="0" y1="0" x2="0" y2="-8" stroke="#3a6ed8" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="0" y1="0" x2="6" y2="3" stroke="#3a6ed8" stroke-width="2.5" stroke-linecap="round"/>
+</g>
+<text x="66" y="522" font-size="16" font-weight="700" fill="#fff">3 Updateverlauf</text>
+<text x="28" y="562" font-size="13" fill="#444">Einstellungen › Windows Update › Updateverlauf</text>
+<rect x="28" y="578" width="200" height="40" rx="20" fill="#e67e00"/>
+<text x="128" y="603" text-anchor="middle" font-weight="700" fill="#fff">kontrollieren / zurück</text>
+<text x="28" y="642" font-size="14">nachsehen und Updates deinstallieren</text>
+</svg>

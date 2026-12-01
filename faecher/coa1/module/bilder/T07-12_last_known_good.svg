@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 564" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Letzte als funktionierend bekannte Konfiguration, Last Known Good, in vier Stationen laut Buch. 1 Die Anmeldung klappt, Windows speichert die Start- und Treiberkonfiguration in der Registry. 2 Ein neuer Treiber wird installiert. 3 Der nächste Start scheitert. 4 Zurück zur letzten als funktionierend bekannten Konfiguration. Hinweis: setzt nur Start- und Treibereinstellungen zurück, keine Dateien, keine Updates. Hinweis unten: Laut Microsoft ist dieser Mechanismus seit Windows 8 abgeschaltet; in der blauen Liste 1 bis 9 von Windows 10 und 11 fehlt er. Im schwarzen Textmenü der Unterrichts-VM mit Windows Server 2022 stand der Eintrag noch. Für die Klausur die Bedeutung lernen.</title>
+<rect width="400" height="564" fill="#fff"/>
+<text x="200" y="26" font-size="17" font-weight="700" text-anchor="middle">Letzte als funktionierend</text>
+<text x="200" y="48" font-size="17" font-weight="700" text-anchor="middle">bekannte Konfiguration</text>
+
+<!-- Achse -->
+<line x1="30" y1="84" x2="30" y2="352" stroke="#9aa5ad" stroke-width="2"/>
+
+<!-- 1 -->
+<circle cx="30" cy="84" r="12" fill="#3a6ed8"/><text x="30" y="89" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">1</text>
+<circle cx="70" cy="84" r="13" fill="#2e7d32"/><path d="M63,84 L68,90 L78,78" fill="none" stroke="#fff" stroke-width="3"/>
+<text x="94" y="90" font-weight="700" font-size="15" fill="#2e7d32">Anmeldung klappt</text>
+<!-- Tresor -->
+<rect x="56" y="104" width="276" height="92" rx="10" fill="#e8f0fe" stroke="#1f5fbf" stroke-width="2.5"/>
+<rect x="66" y="128" width="44" height="44" rx="5" fill="#607d8b"/>
+<circle cx="88" cy="150" r="11" fill="none" stroke="#fff" stroke-width="2.5"/>
+<line x1="88" y1="150" x2="94" y2="144" stroke="#fff" stroke-width="2.5"/>
+<text x="122" y="126" font-weight="700">Windows speichert</text>
+<text x="122" y="145" font-size="13">Start- und Treiber-</text>
+<text x="122" y="162" font-size="13">konfiguration in der Registry</text>
+<text x="122" y="184" font-weight="700" fill="#1f5fbf">= Last Known Good</text>
+
+<!-- 2 -->
+<circle cx="30" cy="232" r="12" fill="#3a6ed8"/><text x="30" y="237" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">2</text>
+<g transform="translate(70 232)"><circle r="9" fill="none" stroke="#555" stroke-width="5" stroke-dasharray="3.5 2.8"/><circle r="4" fill="#555"/></g>
+<text x="94" y="238" font-weight="700">neuer Treiber installiert</text>
+
+<!-- 3 -->
+<circle cx="30" cy="292" r="12" fill="#3a6ed8"/><text x="30" y="297" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">3</text>
+<polygon points="74,276 61,296 69,296 65,310 81,290 73,290 79,276" fill="#c62828"/>
+<text x="94" y="298" font-weight="700" fill="#c62828">nächster Start scheitert</text>
+
+<!-- 4 -->
+<circle cx="30" cy="352" r="12" fill="#1f5fbf"/><text x="30" y="357" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">4</text>
+<text x="56" y="348" font-weight="700" fill="#1f5fbf">zurück: Letzte als funktionierend</text>
+<text x="56" y="366" font-weight="700" fill="#1f5fbf">bekannte Konfiguration</text>
+<path d="M232,364 C392,364 392,150 346,150" fill="none" stroke="#1f5fbf" stroke-width="3.5"/>
+<polygon points="346,141 346,159 333,150" fill="#1f5fbf"/>
+
+<!-- Hinweis -->
+<rect x="10" y="390" width="380" height="58" rx="10" fill="#eceff1"/>
+<text x="24" y="414" font-size="13" font-weight="700">setzt nur Start- und Treibereinstellungen zurück –</text>
+<text x="24" y="434" font-size="13">keine Dateien, keine Updates</text>
+
+<!-- Heute -->
+<rect x="10" y="462" width="380" height="86" rx="10" fill="#fff3e0" stroke="#e65100" stroke-width="1.5"/>
+<polygon points="36,478 52,506 20,506" fill="#e65100"/>
+<text x="36" y="503" text-anchor="middle" fill="#fff" font-weight="700" font-size="15">!</text>
+<text x="64" y="484" font-size="13" font-weight="700">Seit Windows 8 abgeschaltet (Microsoft).</text>
+<text x="64" y="503" font-size="13">Fehlt in der blauen Liste 1–9 (Win 10/11);</text>
+<text x="64" y="521" font-size="13">im schwarzen Textmenü der Unterrichts-VM</text>
+<text x="64" y="539" font-size="13">stand es noch. Klausur: Bedeutung lernen.</text>
+</svg>

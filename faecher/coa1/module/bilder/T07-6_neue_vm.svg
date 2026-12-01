@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 494" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Vereinfachtes Fenster Neue virtuelle Maschine mit vier nummerierten Stellen. 1 Name: Windows Server 2022. 2 Ordner: Virtualisierung, VMs, kommt automatisch aus der Einstellung Standard-Maschinenordner. 3 ISO-Abbild: die heruntergeladene ISO-Datei, wirkt wie eine eingelegte DVD. 4 Kästchen Mit unbeaufsichtigter Installation fortfahren: Haken rot durchgestrichen, Haken raus, wir installieren selbst.</title>
+<rect width="400" height="494" fill="#fff"/>
+
+<!-- Fenster -->
+<rect x="46" y="16" width="340" height="410" rx="8" fill="#fff" stroke="#555" stroke-width="2"/>
+<path d="M46,24 a8,8 0 0 1 8,-8 h324 a8,8 0 0 1 8,8 v22 h-340 z" fill="#555"/>
+<text x="60" y="38" font-size="14" font-weight="700" fill="#fff">Neue virtuelle Maschine</text>
+
+<!-- 1 Name -->
+<circle cx="22" cy="96" r="14" fill="#3a6ed8"/><text x="22" y="102" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">1</text>
+<line x1="36" y1="96" x2="52" y2="96" stroke="#3a6ed8" stroke-width="3"/>
+<polygon points="50,89 50,103 60,96" fill="#3a6ed8"/>
+<text x="64" y="74" font-size="13" font-weight="700" fill="#555">Name:</text>
+<rect x="64" y="80" width="306" height="32" rx="4" fill="#fff" stroke="#3a6ed8" stroke-width="2"/>
+<text x="74" y="101">Windows Server 2022</text>
+
+<!-- 2 Ordner -->
+<circle cx="22" cy="164" r="14" fill="#3a6ed8"/><text x="22" y="170" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">2</text>
+<line x1="36" y1="164" x2="52" y2="164" stroke="#3a6ed8" stroke-width="3"/>
+<polygon points="50,157 50,171 60,164" fill="#3a6ed8"/>
+<text x="64" y="142" font-size="13" font-weight="700" fill="#555">Ordner:</text>
+<rect x="64" y="148" width="306" height="32" rx="4" fill="#eceff1" stroke="#90a4ae" stroke-width="1.5"/>
+<text x="74" y="169" fill="#444">…\Virtualisierung\VMs</text>
+<text x="64" y="198" font-size="13" fill="#546e7a">kommt automatisch (Standard-Maschinenordner)</text>
+
+<!-- 3 ISO -->
+<circle cx="22" cy="248" r="14" fill="#3a6ed8"/><text x="22" y="254" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">3</text>
+<line x1="36" y1="248" x2="52" y2="248" stroke="#3a6ed8" stroke-width="3"/>
+<polygon points="50,241 50,255 60,248" fill="#3a6ed8"/>
+<text x="64" y="226" font-size="13" font-weight="700" fill="#555">ISO-Abbild:</text>
+<rect x="64" y="232" width="306" height="32" rx="4" fill="#fff" stroke="#3a6ed8" stroke-width="2"/>
+<circle cx="84" cy="248" r="11" fill="#dfe5e8" stroke="#555" stroke-width="1.5"/>
+<circle cx="84" cy="248" r="3" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<text x="102" y="253">heruntergeladene .iso-Datei</text>
+<text x="64" y="282" font-size="13" fill="#546e7a">wirkt wie eine eingelegte DVD</text>
+
+<!-- 4 Haken -->
+<circle cx="22" cy="330" r="14" fill="#c62828"/><text x="22" y="336" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">4</text>
+<line x1="36" y1="330" x2="52" y2="330" stroke="#c62828" stroke-width="3"/>
+<polygon points="50,323 50,337 60,330" fill="#c62828"/>
+<rect x="66" y="318" width="24" height="24" rx="3" fill="#fff" stroke="#555" stroke-width="2"/>
+<path d="M70,330 l6,7 l10,-14" fill="none" stroke="#555" stroke-width="3"/>
+<line x1="62" y1="346" x2="94" y2="314" stroke="#c62828" stroke-width="4"/>
+<text x="102" y="326" font-size="14">Mit unbeaufsichtigter</text>
+<text x="102" y="344" font-size="14">Installation fortfahren</text>
+
+<rect x="64" y="362" width="306" height="48" rx="8" fill="#fdecea" stroke="#c62828" stroke-width="2"/>
+<text x="217" y="383" text-anchor="middle" font-size="14" font-weight="700" fill="#c62828">Haken raus:</text>
+<text x="217" y="401" text-anchor="middle" font-size="14" font-weight="700" fill="#c62828">wir installieren selbst</text>
+
+<!-- Hinweis Antwortdatei -->
+<text x="200" y="458" text-anchor="middle" font-size="13" fill="#555">Mit Haken installiert VirtualBox Windows</text>
+<text x="200" y="476" text-anchor="middle" font-size="13" fill="#555">selbstständig – du siehst die Schritte nicht.</text>
+</svg>
