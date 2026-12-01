@@ -264,7 +264,7 @@ const FRAGEN_A = [
   { d:9, q:"Das Windows-Setup zeigt keine Festplatte an. Was ist eine mögliche Lösung?",
     o:["Den passenden Speicher-Controller-Treiber (z. B. RAID/NVMe) im Setup laden","Die Tastatur wechseln","Den Monitor an einen anderen Anschluss stecken","Windows sofort aktivieren"],
     e:"Auch den SATA-Modus (AHCI/RAID) im BIOS prüfen. Die Fehlertabelle im Buch (S. 182–183) nennt diesen Fall nicht.", s:"Einheit 9 · Ergänzung (nicht im Buch)" },
-  { d:9, q:"Wie kann Windows auf neuen Komplett-PCs ohne Schlüsseleingabe aktiviert werden?",
+  { d:9, m:"T07-15", q:"Wie kann Windows auf neuen Komplett-PCs ohne Schlüsseleingabe aktiviert werden?",
     o:["Über einen im BIOS/UEFI hinterlegten Lizenzschlüssel (OEM)","Über die CMOS-Batterie","Durch einen Neustart im abgesicherten Modus","Gar nicht – Aktivierung ist nur telefonisch möglich"],
     e:"Die Edition muss zur im BIOS gespeicherten Lizenz passen. Sonst: Internet oder Telefon.", s:"Einheit 9 · Buch S. 182" },
   { d:9, q:"Wo findest du Protokolldateien, wenn die Windows-Installation fehlschlägt?",
@@ -5161,8 +5161,8 @@ const FRAGEN_T6 = [
 ];
 
 // =================== Lernmodule Tag 7 (01.12.) ===================
-// Aufgaben zu den Lernmodulen T07-1 … T07-14 (Gerüst Tag07.md).
-// d = 700 + Modulnummer (701 … 714), m = Modulkennung, lv = Stufe (1 Kennen · 2 Verstehen · 3 Anwenden).
+// Aufgaben zu den Lernmodulen T07-1 … T07-15 (Gerüst Tag07.md).
+// d = 700 + Modulnummer (701 … 715), m = Modulkennung, lv = Stufe (1 Kennen · 2 Verstehen · 3 Anwenden).
 // Klausur Fr 04.12. = Multiple Choice mit 50 Fragen: Kern-Module (T07-2, -3, -5, -7, -9, -11, -12, -13) mit vielen MC-Fragen.
 // Fehler aus dem Unterricht (Gerüst F7-*) sind als „Stimmt das?“-Aufgaben bzw. Ablenker abgefragt; ⚠ Ungeklärtes und unbelegte 💡-Punkte werden nicht abgefragt.
 const FRAGEN_T7 = [
@@ -5266,8 +5266,8 @@ const FRAGEN_T7 = [
     o:["Ob der PC UEFI mit Secure Boot und TPM 2.0 hat – z. B. BIOS-Modus in msinfo32","Ob genug Druckertreiber installiert sind","Ob die Bootreihenfolge mit dem Netzwerk beginnt","Ob der Updateverlauf leer ist"],
     e:"Windows 11 verlangt UEFI mit Secure Boot und TPM 2.0. Steht in msinfo32 bei BIOS-Modus „Legacy“, ist die Voraussetzung so nicht erfüllt – oft lässt sich der PC im Firmware-Setup aber auf UEFI umstellen und Secure Boot einschalten.", s:"Ergänzung (Microsoft) · Unterricht 01.12." },
   { d:702, m:"T07-2", lv:3, q:"Du legst in VirtualBox eine VM für Windows 11 an. Was schaltest du in den Einstellungen der VM ein?",
-    o:["EFI (UEFI) und Secure Boot","Multiboot mit einer zweiten VM","Die unbeaufsichtigte Installation","Nichts – eine VM braucht kein UEFI"],
-    e:"Auch virtuelle Maschinen bekommen auf Wunsch UEFI und Secure Boot – per Haken in den Einstellungen. Windows 11 braucht beides.", s:"Unterricht 01.12." },
+    o:["UEFI, Secure Boot und TPM 2.0","Multiboot mit einer zweiten VM","Die unbeaufsichtigte Installation","Nichts – eine VM braucht kein UEFI"],
+    e:"Auch virtuelle Maschinen bekommen auf Wunsch UEFI, Secure Boot und ein virtuelles TPM 2.0 – unter Ändern › System › Hauptplatine: Haken bei „UEFI“ und „Secure Boot“, „TPM-Version“ 2.0. Windows 11 braucht alle drei, auch in einer VM.", s:"Unterricht 01.12. · Ergänzung (Microsoft, Windows-11-Anforderungen für VMs; VirtualBox-Handbuch)" },
 
   // ---------- T07-3 · Vom Einschalten zum Bootmanager – MBR, GPT und Boot-Record ----------
   { d:703, m:"T07-3", lv:1, t:"text", q:"Wofür steht MBR?",
@@ -5774,7 +5774,7 @@ const FRAGEN_T7 = [
     e:"Für Strg + Alt + Entf in der VM drückst du rechte Strg + Entf oder wählst Eingabe › Tastatur › Strg-Alt-Entf.", s:"Unterricht 01.12." },
   { d:706, m:"T07-6", lv:2, q:"Warum bleibst du beim Einstellen von RAM und Prozessorkernen im grünen Bereich?",
     o:["Was die VM bekommt, fehlt dem Host – sonst hat der echte Rechner keinen RAM und keine Rechenleistung mehr","Weil die VM sonst nicht bootfähig ist","Weil der rote Bereich nur für Linux gilt","Weil VirtualBox sonst die Lizenz sperrt"],
-    e:"Laufen mehrere VMs gleichzeitig, rechnest du ihre Werte zusammen. Für die Installation genügen 2–4 GB RAM und 1–2 Kerne.", s:"Unterricht 01.12." },
+    e:"Laufen mehrere VMs gleichzeitig, rechnest du ihre Werte zusammen. Für die Installation von Windows Server genügen 2–4 GB RAM und 1–2 Kerne; Windows 11 braucht mindestens 4 GB und 2 Kerne.", s:"Unterricht 01.12. · Ergänzung (Microsoft, Windows-11-Anforderungen)" },
   { d:706, m:"T07-6", lv:2, q:"Warum nimmst du beim Anlegen der VM den Haken bei „unbeaufsichtigte Installation“ heraus?",
     o:["Sonst installiert VirtualBox Windows selbstständig – du willst jeden Schritt selbst sehen","Sonst startet die VM nie","Sonst wird die ISO-Datei gelöscht","Sonst bekommt die VM kein Netzwerk"],
     e:"Unbeaufsichtigt heißt: ohne Rückfragen. Automatisch installieren geht mit einer Antwortdatei, die alle Fragen des Setups im Voraus beantwortet.", s:"Unterricht 01.12." },
@@ -5798,12 +5798,12 @@ const FRAGEN_T7 = [
     e:"Danach neu starten. Dann passt sich das Bild der Fenstergröße an.", s:"Unterricht 01.12." },
   { d:706, m:"T07-6", lv:3, t:"calc", q:"Dein Laptop hat 16 GB RAM. Etwa die Hälfte braucht der Host selbst. Du willst zwei VMs gleichzeitig betreiben, beide gleich groß. Wie viel GB RAM bekommt jede VM höchstens?",
     a:4, tol:0, unit:"GB",
-    e:"16 GB ÷ 2 = 8 GB frei für VMs. Zwei VMs gleichzeitig → zusammenrechnen: 8 GB ÷ 2 = 4 GB je VM. Für die Installation reichen 2–4 GB – passt.", s:"Unterricht 01.12. · Unterricht 25.11. (T03-9)" },
+    e:"16 GB ÷ 2 = 8 GB frei für VMs. Zwei VMs gleichzeitig → zusammenrechnen: 8 GB ÷ 2 = 4 GB je VM. Für die Installation von Windows Server reichen 2–4 GB – passt; 4 GB ist auch das Minimum für Windows 11.", s:"Unterricht 01.12. · Unterricht 25.11. (T03-9) · Ergänzung (Microsoft, Windows-11-Anforderungen)" },
   { d:706, m:"T07-6", lv:3, q:"Eine Mitlernende startet ihre neue VM. Statt des Windows-Setups sieht sie nur einen Boot-Manager. Was prüfst du?",
     o:["Ob die ISO-Datei eingelegt ist – dann neu starten und bei „Press any key“ sofort eine Taste drücken","Ob die Gasterweiterungen installiert sind","Ob der Host genug Festplattenplatz für Fotos hat","Ob der Drucker angeschlossen ist"],
-    e:"Ohne Tastendruck bei „Press any key“ startet die VM nicht vom ISO. Dann Maschine › Zurücksetzen und neu versuchen. Im Unterricht half in einem Fall auch, den Haken bei EFI zu entfernen.", s:"Unterricht 01.12." },
+    e:"Ohne Tastendruck bei „Press any key“ startet die VM nicht vom ISO. Dann Maschine › Zurücksetzen und neu versuchen. Im Unterricht (Windows Server) half in einem Fall auch, den Haken bei UEFI zu entfernen – nicht bei Windows 11: Das braucht UEFI mit Secure Boot und TPM 2.0.", s:"Unterricht 01.12. · Ergänzung (Microsoft, Windows-11-Anforderungen)" },
   { d:706, m:"T07-6", lv:3, q:"Ein Kollege gibt seiner VM 15 von 16 GB RAM, „damit sie richtig schnell ist“. Was sagst du?",
-    o:["Dann fehlt dem Host der Arbeitsspeicher – im grünen Bereich bleiben, für die Installation reichen 2–4 GB","Gute Idee – je mehr, desto besser für alle","Kein Problem, der Host braucht keinen RAM","Er sollte lieber 16 GB geben"],
+    o:["Dann fehlt dem Host der Arbeitsspeicher – im grünen Bereich bleiben, für die Installation von Windows Server reichen 2–4 GB","Gute Idee – je mehr, desto besser für alle","Kein Problem, der Host braucht keinen RAM","Er sollte lieber 16 GB geben"],
     e:"Was die VM bekommt, fehlt dem Host. Nach der Installation darfst du die Werte auch wieder anpassen.", s:"Unterricht 01.12." },
 
   // ---------- T07-8 · Wer darf was? Benutzer, Gruppen und das Administrator-Konto ----------
@@ -5928,6 +5928,62 @@ const FRAGEN_T7 = [
   { d:714, m:"T07-14", lv:1, q:"In welchem Jahr erschien Windows XP?",
     o:["2001","1995","2007","2015"],
     e:"XP erschien 2001 als Home und Professional und führte Heimlinie und NT-Linie zusammen (im Unterricht hieß es 2002).", s:"Microsoft News 25.10.2001 · Unterricht 01.12." },
+
+  // ---------- T07-15 · Windows 11 in VirtualBox installieren und aktivieren – die richtigen Maschineneinstellungen ----------
+  { d:715, m:"T07-15", lv:1, t:"multi", q:"Welche Mindestwerte verlangt Windows 11?",
+    o:["Mindestens 4 GB Arbeitsspeicher (RAM)","Mindestens 64 GB Speicherplatz","64-Bit-Prozessor mit mindestens 2 Kernen","2 GB Arbeitsspeicher genügen","32 GB Speicherplatz genügen"], k:[0,1,2],
+    e:"Windows 11 braucht mindestens 4 GB RAM, 64 GB Speicher und einen 64-Bit-Prozessor mit 2 Kernen – dazu UEFI mit Secure Boot und TPM 2.0. 2 GB RAM war der Wert der Server-VM im Unterricht, 32 GB ist das Minimum für Windows Server.", s:"Ergänzung (Microsoft, Windows-11-Anforderungen) · Unterricht 01.12." },
+  { d:715, m:"T07-15", lv:1, q:"Woher lädst du die ISO-Datei für Windows 11?",
+    o:["Nur von der offiziellen Microsoft-Seite (microsoft.com/de-de/software-download/windows11)","Von einem Download-Portal, das am schnellsten lädt","Von einer beliebigen Seite – Hauptsache, die Datei endet auf .iso","Aus einem Forum, in dem andere ihre ISO teilen"],
+    e:"Nur die offizielle Seite liefert eine unveränderte Datei. Dort wählst du im Bereich „Windows 11 Laufwerkimage (ISO) für x64-Geräte herunterladen“ die „Windows 11 (Multi-Edition-ISO für x64-Geräte)“, dann die Sprache und „Deutsch 64-bit“.", s:"Nachmittagsaufgabe 01.12. · Ergänzung (Microsoft, Downloadseite)" },
+  { d:715, m:"T07-15", lv:1, t:"text", q:"Ein echter PC hat für Windows 11 einen TPM-Chip. Was bekommt die VM stattdessen – per Einstellung eingeschaltet? (zwei Wörter)",
+    accept:["virtuelles tpm","virtuelles tpm 2.0","virtuelles tpm2.0","virtuelles tpm 2","vtpm","v-tpm","virtual tpm","virtual tpm 2.0","virtueller tpm","virtueller tpm-chip","virtueller tpm chip","virtuelles trusted platform module","nachgebildetes tpm","nachgebildeter tpm-chip","tpm 2.0","tpm2.0","tpm"], loesung:"ein virtuelles TPM (2.0)",
+    e:"Das virtuelle TPM ist ein nachgebildeter TPM-Chip. Windows 11 verlangt auch in einer VM ein eingeschaltetes virtuelles TPM – in VirtualBox wählst du unter System › Hauptplatine in der Liste „TPM-Version“ den Wert 2.0.", s:"Ergänzung (Microsoft, Windows-11-Anforderungen für VMs; VirtualBox-Handbuch)" },
+  { d:715, m:"T07-15", lv:1, q:"Was bedeutet „Windows aktivieren“?",
+    o:["Windows wird von Microsoft für die dauerhafte Nutzung freigeschaltet","Du meldest dich freiwillig als Kundin bei Microsoft an (Registrierung)","Windows lädt die neuesten Updates herunter","Du schaltest Windows zum ersten Mal ein"],
+    e:"Die Aktivierung schaltet Windows dauerhaft frei. Sie ist keine Registrierung – also kein freiwilliges Anmelden als Kundin.", s:"Buch Kap. 16 (S. 181)" },
+  { d:715, m:"T07-15", lv:1, q:"In welcher Reihenfolge richtest du Windows nach dem Neustart des Setups ein?",
+    o:["Grundlagen → Konto → Dienste","Konto → Grundlagen → Dienste","Dienste → Konto → Grundlagen","Partitionieren → Konto → Aktivieren"],
+    e:"Grundlagen: Region und Tastatur. Konto: Netzwerk verbinden, Microsoft-Konto, PIN. Dienste: Datenschutz-Fragen wie Standort, Diagnosedaten, Werbe-ID. Partitioniert wird schon vor dem Neustart.", s:"Buch Kap. 16 (S. 181)" },
+  { d:715, m:"T07-15", lv:1, t:"text", q:"Wie heißt der Server, über den Firmen mit Volumenlizenz ihre PCs im eigenen Netz aktivieren? (Abkürzung, 3 Buchstaben)",
+    accept:["kms","kms-server","kms server","key management server","key-management-server","key management service","key management services","schlüsselverwaltungsdienst","schluesselverwaltungsdienst","schlüsselverwaltungs-server","schlüsselverwaltungsserver","schluesselverwaltungsserver","schluesselverwaltungs-server"], loesung:"KMS (Key Management Service)",
+    e:"KMS heißt bei Microsoft Key Management Service, „Schlüsselverwaltungsdienst“ (im Buch: Key Management Server). Ein Server im Firmennetz aktiviert die Firmen-PCs. Statt über KMS geht es in Firmen auch über Active Directory.", s:"Buch Kap. 16 (S. 181) · Ergänzung (Microsoft, KMS-Aktivierung)" },
+  { d:715, m:"T07-15", lv:2, q:"Bei der Server-VM half es im Unterricht, den UEFI-Haken zu entfernen. Warum darfst du das bei Windows 11 nicht?",
+    o:["Ohne UEFI gibt es kein Secure Boot – und Windows 11 verlangt es, das Setup bricht ab","Ohne UEFI startet VirtualBox überhaupt nicht","Ohne UEFI lässt sich Windows nicht aktivieren","Ohne UEFI bekommt die VM keinen Arbeitsspeicher"],
+    e:"Secure Boot ist eine Funktion des UEFI (T07-2). Nimmst du den UEFI-Haken raus, fehlt Secure Boot – eine Mindestanforderung von Windows 11.", s:"Unterricht 01.12. · Ergänzung (Microsoft, Windows-11-Anforderungen)" },
+  { d:715, m:"T07-15", lv:2, q:"Stimmt das? Eine Mitlernende sagt: „Die VM ist ja nur ein Programm – die Anforderungen von Windows 11 gelten da nicht.“",
+    o:["Falsch – die Mindestwerte gelten auch in der VM, dazu muss sie Secure-Boot-fähig sein und ein eingeschaltetes virtuelles TPM haben","Stimmt – in einer VM prüft das Setup nichts","Stimmt teilweise – in der VM wird nur der Arbeitsspeicher geprüft","Falsch – in einer VM braucht Windows 11 sogar doppelt so viel"],
+    e:"Microsoft verlangt für VMs dieselben Mindestwerte (4 GB RAM, 2 virtuelle Prozessoren, 64 GB): Secure-Boot-fähig, virtuelles TPM eingeschaltet. In VirtualBox setzt du dafür die Haken „UEFI“ und „Secure Boot“ und wählst „TPM-Version“ 2.0.", s:"Ergänzung (Microsoft, Windows-11-Anforderungen für VMs; VirtualBox-Handbuch)" },
+  { d:715, m:"T07-15", lv:2, q:"Warum verlangt Microsoft, dass Windows aktiviert wird?",
+    o:["Damit keine unrechtmäßigen Kopien (Raubkopien) laufen","Damit Windows schneller startet","Damit die Treiber automatisch installiert werden","Damit das Setup die Festplatte partitionieren kann"],
+    e:"Mit der Aktivierung prüft Microsoft, ob die Lizenz rechtmäßig genutzt wird.", s:"Buch Kap. 16 (S. 181)" },
+  { d:715, m:"T07-15", lv:2, q:"Woraus entsteht bei der Aktivierung die eindeutige Kennung, die an Microsoft geht?",
+    o:["Aus dem Product Key und der Hardware des PCs","Aus Benutzername und Kennwort","Aus der PIN, die du beim Einrichten festlegst","Aus der Uhrzeit der Installation"],
+    e:"Product Key + Hardware ergeben eine Kennung. Microsoft prüft sie und schaltet Windows frei.", s:"Buch Kap. 16 (S. 181)" },
+  { d:715, m:"T07-15", lv:2, q:"Du installierst Windows auf einem PC neu, der schon einmal aktiviert war. Musst du wieder aktivieren?",
+    o:["Ja – die Aktivierung ist bei jeder Neuinstallation nötig","Nein – einmal aktiviert gilt für immer, auch nach einer Neuinstallation","Nur, wenn du ein neues Microsoft-Konto anlegst","Nur, wenn du die Festplatte tauschst"],
+    e:"Bei jeder Neuinstallation entsteht die Kennung neu und muss wieder an Microsoft gehen.", s:"Buch Kap. 16 (S. 181)" },
+  { d:715, m:"T07-15", lv:2, t:"multi", q:"Wie lässt sich Windows auf einem einzelnen PC laut Buch aktivieren?",
+    o:["Automatisch – wenn der Product Key beim Setup eingegeben wurde oder die Lizenz im BIOS steckt","Nachträglich übers Internet (Buch, Windows 10: Windows-Taste + Pause › Windows aktivieren)","Per Telefon über eine gebührenfreie Nummer mit Tonwahl","Per SMS vom Handy","Per Brief an Microsoft"], k:[0,1,2],
+    e:"Drei Wege: automatisch, nachträglich übers Internet oder per Telefon. Beim Telefon ausdrücklich nicht übers Handy. In Windows 11 findest du die Aktivierung unter Einstellungen › System › Aktivierung.", s:"Buch Kap. 16 (S. 182) · Ergänzung (Microsoft Support, Windows aktivieren)" },
+  { d:715, m:"T07-15", lv:2, q:"Was unterscheidet das Microsoft-Konto vom lokalen Konto?",
+    o:["Das Microsoft-Konto ist eine Anmeldung mit E-Mail-Adresse bei Microsoft und braucht Internet; ein lokales Konto gilt nur auf diesem PC","Das Microsoft-Konto gilt nur auf diesem PC, das lokale Konto braucht Internet","Beide sind dasselbe – nur der Name ist anders","Das Microsoft-Konto ersetzt den Product Key"],
+    e:"Für das Microsoft-Konto musst du mit dem Netzwerk verbunden sein. Laut Microsoft brauchen Windows 11 Home und Windows 11 Pro für den Privatgebrauch beim ersten Einrichten Internet und ein Microsoft-Konto.", s:"Buch Kap. 16 (S. 181) · Unterricht 01.12. · Ergänzung (Microsoft, Windows-11-Anforderungen)" },
+  { d:715, m:"T07-15", lv:3, t:"calc", q:"Die Server-VM aus dem Unterricht hat eine 50-GB-Platte. Wie viele GB fehlen bis zum Minimum für Windows 11?",
+    a:14, tol:0, unit:"GB",
+    e:"Windows 11 braucht mindestens 64 GB. 64 − 50 = 14 GB zu wenig. Die Windows-11-VM bekommt also gleich 64 GB oder mehr.", s:"Unterricht 01.12. · Ergänzung (Microsoft, Windows-11-Anforderungen)" },
+  { d:715, m:"T07-15", lv:3, t:"calc", q:"Dein Laptop hat 8 Prozessorkerne. Die Windows-11-VM bekommt genau die Mindestzahl an Kernen. Wie viele Kerne behält der Host?",
+    a:6, tol:0, unit:"Kerne",
+    e:"Windows 11 braucht mindestens 2 Kerne. 8 − 2 = 6 Kerne bleiben dem Host.", s:"Ergänzung (Microsoft, Windows-11-Anforderungen für VMs)" },
+  { d:715, m:"T07-15", lv:3, q:"Du legst die Windows-11-VM wie die Server-VM an: 2 GB RAM, 1 Kern, 50 GB, UEFI-Haken raus. Das Setup meldet, der PC erfülle die Anforderungen nicht. Was tust du?",
+    o:["RAM auf 4 GB, 2 Kerne, Haken bei UEFI und Secure Boot, TPM-Version 2.0 wählen – und die Platte auf mindestens 64 GB bringen","Nur den Arbeitsspeicher auf 4 GB erhöhen","Den Product Key noch einmal eingeben","Die unbeaufsichtigte Installation einschalten"],
+    e:"Alle Werte sind zu klein: 2 < 4 GB, 1 < 2 Kerne, 50 < 64 GB. Dazu fehlen unter Ändern › System › Hauptplatine die Haken „UEFI“ und „Secure Boot“ sowie „TPM-Version“ 2.0 – das ist die „Maschineneinstellung“ der Nachmittagsaufgabe.", s:"Nachmittagsaufgabe 01.12. · Unterricht 01.12. · Ergänzung (Microsoft, Windows-11-Anforderungen; VirtualBox-Handbuch)" },
+  { d:715, m:"T07-15", lv:3, q:"Ein Kunde installiert auf seinem neuen Komplett-PC (Lizenz im BIOS) eine andere Windows-Edition als vorher. Die automatische Aktivierung klappt nicht. Warum?",
+    o:["Die Windows-Edition muss zur Lizenz im BIOS passen","Die Lizenz im BIOS gilt nur für das erste Einschalten","Die CMOS-Batterie ist leer","Er hat noch keine PIN festgelegt"],
+    e:"Mit Lizenz im BIOS aktiviert sich Windows automatisch – aber nur, wenn die Edition zur Lizenz passt. Also die passende Edition installieren.", s:"Buch Kap. 16 (S. 180, 182)" },
+  { d:715, m:"T07-15", lv:3, q:"Ein Firmen-Laptop mit Volumenlizenz war ein halbes Jahr nicht im Firmennetz. Windows meldet, es sei nicht mehr aktiviert. Was ist passiert?",
+    o:["Die Aktivierung ist verfallen – die PCs müssen sich regelmäßig beim Firmenserver (KMS oder Active Directory) melden","Nichts Besonderes – eine Aktivierung gilt immer für ewig, das ist ein Anzeigefehler","Der Product Key wurde durch ein Update gelöscht","Windows wurde automatisch auf die Home-Edition umgestellt"],
+    e:"Bei der Volumenlizenz gilt die Aktivierung über den Firmenserver nur eine bestimmte Zeit. Ohne regelmäßigen Kontakt verfällt sie.", s:"Buch Kap. 16 (S. 181)" },
 ];
 
 // =================== Zusammenführen für die App: Themen = Buchkapitel ===================
@@ -5939,7 +5995,7 @@ const FRAGEN_T7 = [
 // 401–411 = Lernmodule Tag 4 (T04-1 … T04-11), Themen-Nummer = 400 + Modulnummer.
 // 501–508 = Lernmodule Tag 5 (T05-1 … T05-8), Themen-Nummer = 500 + Modulnummer.
 // 601–612 = Lernmodule Tag 6 (T06-1 … T06-12), Themen-Nummer = 600 + Modulnummer.
-// 701–714 = Lernmodule Tag 7 (T07-1 … T07-14), Themen-Nummer = 700 + Modulnummer.
+// 701–715 = Lernmodule Tag 7 (T07-1 … T07-15), Themen-Nummer = 700 + Modulnummer.
 const themen = {
   2: "Kap. 2 · Hauptplatine, Netzteil und Gehäuse",
   3: "Kap. 3 · Prozessor (CPU)",
@@ -6054,7 +6110,8 @@ const themen = {
   711: "6. Wenn Windows nicht startet (1) – die erweiterten Startoptionen aufrufen",
   712: "7. Wenn Windows nicht startet (2) – abgesicherter Modus, Last Known Good und andere Starteinstellungen",
   713: "13. Windows aktuell halten – Patches, Patchday, Funktionsupdates – und welche Edition?",
-  714: "14. Von Windows 1.0 bis Windows 11 – zwei Linien werden eine"
+  714: "14. Von Windows 1.0 bis Windows 11 – zwei Linien werden eine",
+  715: "15. Windows 11 in VirtualBox installieren und aktivieren – die richtigen Maschineneinstellungen"
 };
 // Reihenfolge = Lernreihenfolge (siehe Gerüst Tag01.md); T01-16 setzt T02-11/T02-12 voraus
 const LM_TAG1 = [101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116];
@@ -6069,7 +6126,7 @@ const LM_TAG5 = [501, 502, 503, 504, 505, 506, 507, 508];
 // Reihenfolge = Lernreihenfolge (siehe Gerüst Tag06.md); T06-12 (Extra) zuletzt
 const LM_TAG6 = [601, 602, 603, 604, 605, 606, 607, 608, 609, 610, 611, 612];
 // Reihenfolge = Lernreihenfolge (siehe Gerüst Tag07.md, reihenfolge: im Modulkopf)
-const LM_TAG7 = [701, 702, 703, 704, 705, 711, 712, 709, 706, 707, 708, 710, 713, 714];
+const LM_TAG7 = [701, 702, 703, 704, 705, 711, 712, 709, 706, 707, 708, 710, 713, 714, 715];
 // Buchseiten → Kapitel (Startseite je Kapitel laut Inhaltsverzeichnis)
 const KAP_START = [[2,5],[3,31],[4,48],[5,55],[6,65],[7,71],[8,84],[9,94],[10,101],[11,112],[12,125],
   [13,136],[14,146],[15,166],[16,178],[17,184],[18,195],[19,205],[20,218],[21,225],[22,234]];

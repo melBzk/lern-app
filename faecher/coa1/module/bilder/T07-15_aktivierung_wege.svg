@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 700" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Wege zur Windows-Aktivierung. Oben Zuhause, ein einzelner PC, drei Wege zu Microsoft: 1 automatisch, wenn der Key beim Setup eingegeben wurde oder die Lizenz im BIOS steckt, dann übers Internet. 2 nachträglich übers Internet mit Windows aktivieren. 3 per Telefon, gebührenfrei, mit Tonwahl, nicht übers Handy. Unten die Firma mit Volumenlizenz: viele PCs melden sich bei einem eigenen Server, KMS oder Active Directory, der Server gibt die Lizenzinfos an Microsoft weiter. Die PCs müssen sich regelmäßig melden, sonst verfällt die Aktivierung.</title>
+<rect width="400" height="700" fill="#fff"/>
+<text x="200" y="28" text-anchor="middle" font-size="17" font-weight="700">Wie Windows aktiviert wird</text>
+
+<!-- Zuhause -->
+<rect x="16" y="42" width="160" height="24" rx="12" fill="#78909c"/>
+<text x="96" y="59" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Zuhause · ein PC</text>
+
+<!-- Ziel Microsoft -->
+<rect x="310" y="120" width="76" height="110" rx="8" fill="#e6f2e7" stroke="#2e7d32" stroke-width="2.5"/>
+<circle cx="335" cy="156" r="10" fill="none" stroke="#8a6d00" stroke-width="4"/>
+<line x1="345" y1="156" x2="370" y2="156" stroke="#8a6d00" stroke-width="5"/>
+<line x1="362" y1="156" x2="362" y2="165" stroke="#8a6d00" stroke-width="4"/>
+<line x1="369" y1="156" x2="369" y2="163" stroke="#8a6d00" stroke-width="4"/>
+<text x="348" y="196" text-anchor="middle" font-size="13" font-weight="700">Microsoft</text>
+<text x="348" y="216" text-anchor="middle" font-size="13" fill="#2e7d32" font-weight="700">frei!</text>
+
+<!-- 1 automatisch -->
+<rect x="16" y="76" width="266" height="66" rx="8" fill="#eceff1" stroke="#78909c" stroke-width="2"/>
+<rect x="26" y="94" width="30" height="30" rx="3" fill="#78909c"/>
+<rect x="33" y="101" width="16" height="16" fill="#cfd8dc"/>
+<line x1="32" y1="89" x2="32" y2="94" stroke="#555" stroke-width="2"/><line x1="41" y1="89" x2="41" y2="94" stroke="#555" stroke-width="2"/><line x1="50" y1="89" x2="50" y2="94" stroke="#555" stroke-width="2"/>
+<line x1="32" y1="124" x2="32" y2="129" stroke="#555" stroke-width="2"/><line x1="41" y1="124" x2="41" y2="129" stroke="#555" stroke-width="2"/><line x1="50" y1="124" x2="50" y2="129" stroke="#555" stroke-width="2"/>
+<text x="66" y="96" font-size="15" font-weight="700">1 Automatisch</text>
+<text x="66" y="115" font-size="13" fill="#444">Key beim Setup oder</text>
+<text x="66" y="132" font-size="13" fill="#444">Lizenz im BIOS → übers Internet</text>
+<line x1="282" y1="109" x2="300" y2="135" stroke="#2e7d32" stroke-width="3"/>
+<polygon points="306,144 295,138 303,132" fill="#2e7d32"/>
+
+<!-- 2 Internet -->
+<rect x="16" y="150" width="266" height="58" rx="8" fill="#eceff1" stroke="#78909c" stroke-width="2"/>
+<circle cx="41" cy="179" r="15" fill="#e3ecfb" stroke="#3a6ed8" stroke-width="2"/>
+<ellipse cx="41" cy="179" rx="6" ry="15" fill="none" stroke="#3a6ed8" stroke-width="1.5"/>
+<line x1="26" y1="179" x2="56" y2="179" stroke="#3a6ed8" stroke-width="1.5"/>
+<text x="66" y="173" font-size="15" font-weight="700">2 Übers Internet</text>
+<text x="66" y="194" font-size="13" fill="#444">später: „Windows aktivieren“</text>
+<line x1="282" y1="179" x2="298" y2="179" stroke="#2e7d32" stroke-width="3"/>
+<polygon points="297,172 308,179 297,186" fill="#2e7d32"/>
+
+<!-- 3 Telefon -->
+<rect x="16" y="216" width="266" height="66" rx="8" fill="#eceff1" stroke="#78909c" stroke-width="2"/>
+<rect x="24" y="242" width="34" height="24" rx="4" fill="#37474f"/>
+<path d="M24,240 c0,-12 34,-12 34,0 l-6,4 h-22 z" fill="#555"/>
+<circle cx="41" cy="254" r="6" fill="#cfd8dc"/>
+<text x="66" y="238" font-size="15" font-weight="700">3 Telefon</text>
+<text x="66" y="257" font-size="13" fill="#444">gebührenfrei, Tonwahl</text>
+<text x="66" y="274" font-size="13" font-weight="700" fill="#c62828">kein Handy</text>
+<rect x="232" y="232" width="20" height="34" rx="4" fill="#fff" stroke="#555" stroke-width="2"/>
+<line x1="226" y1="270" x2="258" y2="228" stroke="#c62828" stroke-width="3"/>
+<line x1="282" y1="249" x2="300" y2="223" stroke="#2e7d32" stroke-width="3"/>
+<polygon points="306,214 303,227 295,221" fill="#2e7d32"/>
+
+<!-- Trenner -->
+<line x1="16" y1="302" x2="384" y2="302" stroke="#b0bec5" stroke-width="2" stroke-dasharray="6 5"/>
+
+<!-- Firma -->
+<rect x="16" y="318" width="200" height="24" rx="12" fill="#3a6ed8"/>
+<text x="116" y="335" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Firma · Volumenlizenz</text>
+
+<!-- viele PCs -->
+<rect x="60" y="356" width="52" height="34" rx="3" fill="#fff" stroke="#555" stroke-width="2"/><rect x="66" y="362" width="40" height="22" fill="#e3ecfb"/><line x1="86" y1="390" x2="86" y2="398" stroke="#555" stroke-width="3"/>
+<rect x="174" y="356" width="52" height="34" rx="3" fill="#fff" stroke="#555" stroke-width="2"/><rect x="180" y="362" width="40" height="22" fill="#e3ecfb"/><line x1="200" y1="390" x2="200" y2="398" stroke="#555" stroke-width="3"/>
+<rect x="288" y="356" width="52" height="34" rx="3" fill="#fff" stroke="#555" stroke-width="2"/><rect x="294" y="362" width="40" height="22" fill="#e3ecfb"/><line x1="314" y1="390" x2="314" y2="398" stroke="#555" stroke-width="3"/>
+<text x="356" y="378" font-size="14" font-weight="700" fill="#555">…</text>
+
+<line x1="96" y1="402" x2="158" y2="432" stroke="#555" stroke-width="3"/>
+<polygon points="168,437 155,437 160,427" fill="#555"/>
+<line x1="200" y1="402" x2="200" y2="424" stroke="#555" stroke-width="3"/>
+<polygon points="193,423 207,423 200,435" fill="#555"/>
+<line x1="304" y1="402" x2="242" y2="432" stroke="#555" stroke-width="3"/>
+<polygon points="232,437 240,427 245,437" fill="#555"/>
+
+<!-- Server -->
+<rect x="80" y="440" width="240" height="62" rx="8" fill="#e3ecfb" stroke="#3a6ed8" stroke-width="2"/>
+<rect x="92" y="450" width="30" height="12" rx="2" fill="#37474f"/>
+<rect x="92" y="465" width="30" height="12" rx="2" fill="#37474f"/>
+<rect x="92" y="480" width="30" height="12" rx="2" fill="#37474f"/>
+<circle cx="116" cy="456" r="2" fill="#7bd17f"/><circle cx="116" cy="471" r="2" fill="#7bd17f"/><circle cx="116" cy="486" r="2" fill="#7bd17f"/>
+<text x="134" y="466" font-size="14" font-weight="700">eigener Server:</text>
+<text x="134" y="488" font-size="14" font-weight="700">KMS / Active Directory</text>
+
+<line x1="200" y1="502" x2="200" y2="526" stroke="#555" stroke-width="3"/>
+<polygon points="193,525 207,525 200,537" fill="#555"/>
+<text x="212" y="524" font-size="13" fill="#444">Lizenzinfos automatisch</text>
+
+<!-- Microsoft -->
+<rect x="130" y="540" width="140" height="40" rx="8" fill="#e6f2e7" stroke="#2e7d32" stroke-width="2.5"/>
+<circle cx="152" cy="560" r="8" fill="none" stroke="#8a6d00" stroke-width="3.5"/>
+<line x1="160" y1="560" x2="178" y2="560" stroke="#8a6d00" stroke-width="4"/>
+<line x1="173" y1="560" x2="173" y2="567" stroke="#8a6d00" stroke-width="3"/>
+<text x="188" y="565" font-size="14" font-weight="700">Microsoft</text>
+
+<!-- Uhr-Hinweis -->
+<rect x="16" y="600" width="368" height="80" rx="8" fill="#ffe0b2" stroke="#ef8a17" stroke-width="1.5"/>
+<circle cx="52" cy="640" r="22" fill="#fff" stroke="#222" stroke-width="3"/>
+<line x1="52" y1="640" x2="52" y2="626" stroke="#222" stroke-width="3"/>
+<line x1="52" y1="640" x2="63" y2="646" stroke="#222" stroke-width="3"/>
+<text x="88" y="634" font-size="15" font-weight="700">PCs regelmäßig beim Server</text>
+<text x="88" y="654" font-size="15" font-weight="700">melden – sonst <tspan fill="#c62828">verfällt</tspan></text>
+<text x="88" y="672" font-size="15" font-weight="700" fill="#c62828">die Aktivierung</text>
+</svg>

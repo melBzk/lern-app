@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 700" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Nach dem Neustart richtest du Windows in drei Phasen ein, von oben nach unten. 1 Grundlagen mit Weltkugel und Tastatur: Region und Tastatur bestätigen, zusätzliches Layout meist überspringen. 2 Konto mit WLAN-Zeichen und Person: mit dem Netzwerk verbinden, Microsoft-Konto braucht Internet, PIN festlegen. 3 Dienste mit Schiebereglern für Datenschutz: Standort, Diagnosedaten, Werbe-ID, OneDrive. Dann ein Fortschrittsbalken mit dem Hinweis PC nicht ausschalten und am Ende der Desktop.</title>
+<rect width="400" height="700" fill="#fff"/>
+<text x="200" y="28" text-anchor="middle" font-size="17" font-weight="700">Nach dem Neustart: 3 Phasen</text>
+
+<!-- 1 Grundlagen -->
+<rect x="16" y="44" width="368" height="118" rx="8" fill="#eceff1" stroke="#78909c" stroke-width="2"/>
+<circle cx="42" cy="70" r="15" fill="#78909c"/><text x="42" y="77" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">1</text>
+<text x="66" y="76" font-size="16" font-weight="700">Grundlagen</text>
+<text x="30" y="112" font-size="14">Region + Tastatur bestätigen</text>
+<text x="30" y="136" font-size="14">Zusätzliches Layout?</text>
+<text x="180" y="136" font-size="14" font-weight="700" fill="#3a6ed8">Überspringen</text>
+<!-- Weltkugel -->
+<circle cx="292" cy="72" r="18" fill="#e3ecfb" stroke="#3a6ed8" stroke-width="2"/>
+<ellipse cx="292" cy="72" rx="8" ry="18" fill="none" stroke="#3a6ed8" stroke-width="1.5"/>
+<line x1="274" y1="72" x2="310" y2="72" stroke="#3a6ed8" stroke-width="1.5"/>
+<!-- Tastatur -->
+<rect x="320" y="58" width="54" height="30" rx="4" fill="#fff" stroke="#555" stroke-width="2"/>
+<rect x="325" y="63" width="8" height="7" fill="#90a4ae"/><rect x="336" y="63" width="8" height="7" fill="#90a4ae"/><rect x="347" y="63" width="8" height="7" fill="#90a4ae"/><rect x="358" y="63" width="10" height="7" fill="#90a4ae"/>
+<rect x="325" y="74" width="8" height="7" fill="#90a4ae"/><rect x="336" y="74" width="22" height="7" fill="#90a4ae"/><rect x="361" y="74" width="7" height="7" fill="#90a4ae"/>
+
+<line x1="200" y1="162" x2="200" y2="174" stroke="#555" stroke-width="3"/>
+<polygon points="192,173 208,173 200,184" fill="#555"/>
+
+<!-- 2 Konto -->
+<rect x="16" y="186" width="368" height="140" rx="8" fill="#e3ecfb" stroke="#3a6ed8" stroke-width="2"/>
+<circle cx="42" cy="212" r="15" fill="#3a6ed8"/><text x="42" y="219" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">2</text>
+<text x="66" y="218" font-size="16" font-weight="700">Konto</text>
+<text x="30" y="254" font-size="14">Mit dem Netzwerk verbinden</text>
+<text x="30" y="280" font-size="14" font-weight="700">Microsoft-Konto</text>
+<text x="152" y="280" font-size="14" font-weight="700" fill="#c62828">(Internet!)</text>
+<text x="30" y="306" font-size="14">PIN festlegen</text>
+<!-- WLAN -->
+<path d="M268,218 a28,28 0 0 1 40,0" fill="none" stroke="#3a6ed8" stroke-width="4"/>
+<path d="M276,226 a17,17 0 0 1 24,0" fill="none" stroke="#3a6ed8" stroke-width="4"/>
+<circle cx="288" cy="234" r="4" fill="#3a6ed8"/>
+<!-- Person mit @ -->
+<circle cx="344" cy="212" r="11" fill="#fff" stroke="#37474f" stroke-width="3"/>
+<path d="M324,248 c0,-16 40,-16 40,0 z" fill="#37474f"/>
+<circle cx="366" cy="244" r="12" fill="#fff" stroke="#3a6ed8" stroke-width="2"/>
+<text x="366" y="249" text-anchor="middle" font-size="14" font-weight="700" fill="#3a6ed8">@</text>
+
+<line x1="200" y1="326" x2="200" y2="338" stroke="#555" stroke-width="3"/>
+<polygon points="192,337 208,337 200,348" fill="#555"/>
+
+<!-- 3 Dienste -->
+<rect x="16" y="350" width="368" height="150" rx="8" fill="#eceff1" stroke="#78909c" stroke-width="2"/>
+<circle cx="42" cy="376" r="15" fill="#78909c"/><text x="42" y="383" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">3</text>
+<text x="66" y="382" font-size="16" font-weight="700">Dienste</text>
+<text x="140" y="382" font-size="14" fill="#444">= Datenschutz-Fragen</text>
+<!-- Regler: Standort -->
+<rect x="30" y="404" width="36" height="20" rx="10" fill="#b0bec5"/>
+<circle cx="40" cy="414" r="8" fill="#fff"/>
+<text x="74" y="419" font-size="14">Standort</text>
+<!-- Diagnosedaten -->
+<rect x="200" y="404" width="36" height="20" rx="10" fill="#b0bec5"/>
+<circle cx="210" cy="414" r="8" fill="#fff"/>
+<text x="244" y="419" font-size="14">Diagnosedaten</text>
+<!-- Werbe-ID -->
+<rect x="30" y="440" width="36" height="20" rx="10" fill="#b0bec5"/>
+<circle cx="40" cy="450" r="8" fill="#fff"/>
+<text x="74" y="455" font-size="14">Werbe-ID</text>
+<!-- OneDrive -->
+<rect x="200" y="440" width="36" height="20" rx="10" fill="#b0bec5"/>
+<circle cx="210" cy="450" r="8" fill="#fff"/>
+<text x="244" y="455" font-size="14">OneDrive</text>
+<text x="30" y="486" font-size="13" fill="#444">… und weitere: du entscheidest je Frage</text>
+
+<line x1="200" y1="500" x2="200" y2="512" stroke="#555" stroke-width="3"/>
+<polygon points="192,511 208,511 200,522" fill="#555"/>
+
+<!-- Fortschritt -->
+<rect x="30" y="532" width="340" height="16" rx="8" fill="#dfe5e8"/>
+<rect x="30" y="532" width="230" height="16" rx="8" fill="#3a6ed8"/>
+<text x="200" y="572" text-anchor="middle" font-size="15" font-weight="700" fill="#c62828">PC nicht ausschalten – warten</text>
+
+<line x1="200" y1="580" x2="200" y2="592" stroke="#555" stroke-width="3"/>
+<polygon points="192,591 208,591 200,602" fill="#555"/>
+
+<!-- Desktop -->
+<rect x="150" y="606" width="100" height="62" rx="4" fill="#3a6ed8" stroke="#555" stroke-width="2"/>
+<rect x="158" y="614" width="12" height="10" fill="#e3ecfb"/>
+<rect x="158" y="630" width="12" height="10" fill="#e3ecfb"/>
+<rect x="150" y="656" width="100" height="12" fill="#28407a"/>
+<line x1="200" y1="668" x2="200" y2="678" stroke="#555" stroke-width="3"/>
+<line x1="184" y1="680" x2="216" y2="680" stroke="#555" stroke-width="3"/>
+<text x="262" y="642" font-size="15" font-weight="700">Desktop!</text>
+</svg>

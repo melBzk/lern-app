@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 530" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Vergleich aus dem Alltag: Am Eingang einer Achterbahn steht eine Messlatte mit der Mindestgröße. Ein Kind ist knapp zu klein, ein Schild sagt Leider nein. Ein Kontrolleur mit Klemmbrett prüft, das ist das Setup. Darunter die Messlatte für Windows 11: 4 GB RAM, 2 Kerne, 64 GB Speicher, UEFI mit Secure Boot, TPM 2.0. Fehlt eins, bricht das Setup ab.</title>
+<rect width="400" height="530" fill="#fff"/>
+<text x="200" y="28" text-anchor="middle" font-size="17" font-weight="700">Die Messlatte am Eingang</text>
+
+<!-- Achterbahn im Hintergrund -->
+<path d="M150,104 C190,44 230,44 260,80 S330,120 384,50" fill="none" stroke="#b0bec5" stroke-width="6"/>
+<line x1="200" y1="58" x2="200" y2="104" stroke="#cfd8dc" stroke-width="3"/>
+<line x1="300" y1="96" x2="300" y2="104" stroke="#cfd8dc" stroke-width="3"/>
+<line x1="360" y1="66" x2="360" y2="104" stroke="#cfd8dc" stroke-width="3"/>
+
+<!-- Messlatte -->
+<rect x="40" y="124" width="14" height="176" fill="#ffe0b2" stroke="#ef8a17" stroke-width="1.5"/>
+<line x1="40" y1="170" x2="48" y2="170" stroke="#ef8a17" stroke-width="2"/>
+<line x1="40" y1="200" x2="48" y2="200" stroke="#ef8a17" stroke-width="2"/>
+<line x1="40" y1="230" x2="48" y2="230" stroke="#ef8a17" stroke-width="2"/>
+<line x1="40" y1="260" x2="48" y2="260" stroke="#ef8a17" stroke-width="2"/>
+<rect x="40" y="146" width="76" height="7" fill="#c62828"/>
+<text x="22" y="138" font-size="14" font-weight="700" fill="#c62828">Mindestgröße</text>
+
+<!-- Kind, knapp zu klein -->
+<circle cx="92" cy="174" r="11" fill="#fff" stroke="#3a6ed8" stroke-width="4"/>
+<line x1="92" y1="186" x2="92" y2="244" stroke="#3a6ed8" stroke-width="5"/>
+<line x1="92" y1="200" x2="76" y2="226" stroke="#3a6ed8" stroke-width="5"/>
+<line x1="92" y1="200" x2="108" y2="226" stroke="#3a6ed8" stroke-width="5"/>
+<line x1="92" y1="244" x2="80" y2="298" stroke="#3a6ed8" stroke-width="5"/>
+<line x1="92" y1="244" x2="104" y2="298" stroke="#3a6ed8" stroke-width="5"/>
+
+<!-- Schild Leider nein -->
+<line x1="182" y1="204" x2="182" y2="300" stroke="#555" stroke-width="4"/>
+<rect x="130" y="172" width="104" height="34" rx="4" fill="#fff" stroke="#c62828" stroke-width="2.5"/>
+<text x="182" y="195" text-anchor="middle" font-size="15" font-weight="700" fill="#c62828">Leider nein</text>
+
+<!-- Kontrolleur mit Klemmbrett -->
+<rect x="296" y="132" width="30" height="8" rx="2" fill="#37474f"/>
+<circle cx="311" cy="152" r="13" fill="#fff" stroke="#37474f" stroke-width="4"/>
+<line x1="311" y1="166" x2="311" y2="240" stroke="#37474f" stroke-width="6"/>
+<line x1="311" y1="186" x2="288" y2="204" stroke="#37474f" stroke-width="5"/>
+<line x1="311" y1="186" x2="332" y2="214" stroke="#37474f" stroke-width="5"/>
+<line x1="311" y1="240" x2="298" y2="298" stroke="#37474f" stroke-width="6"/>
+<line x1="311" y1="240" x2="324" y2="298" stroke="#37474f" stroke-width="6"/>
+<rect x="258" y="182" width="32" height="42" rx="2" fill="#ffe0b2" stroke="#8a6d00" stroke-width="1.5"/>
+<rect x="267" y="178" width="14" height="7" rx="1" fill="#8a6d00"/>
+<line x1="264" y1="195" x2="284" y2="195" stroke="#8a6d00" stroke-width="1.5"/>
+<line x1="264" y1="204" x2="284" y2="204" stroke="#8a6d00" stroke-width="1.5"/>
+<line x1="264" y1="213" x2="284" y2="213" stroke="#8a6d00" stroke-width="1.5"/>
+
+<line x1="16" y1="300" x2="384" y2="300" stroke="#555" stroke-width="2"/>
+<rect x="250" y="310" width="122" height="26" rx="13" fill="#3a6ed8"/>
+<text x="311" y="328" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">= Setup prüft</text>
+
+<!-- Messlatte fuer Windows 11 -->
+<text x="16" y="370" font-size="15" font-weight="700">Die Messlatte für Windows 11:</text>
+<rect x="24" y="382" width="14" height="136" fill="#ffe0b2" stroke="#ef8a17" stroke-width="1.5"/>
+<line x1="38" y1="394" x2="54" y2="394" stroke="#ef8a17" stroke-width="2.5"/>
+<text x="62" y="399" font-size="14" font-weight="700">4 GB RAM</text>
+<line x1="38" y1="420" x2="54" y2="420" stroke="#ef8a17" stroke-width="2.5"/>
+<text x="62" y="425" font-size="14" font-weight="700">2 Kerne</text>
+<line x1="38" y1="446" x2="54" y2="446" stroke="#ef8a17" stroke-width="2.5"/>
+<text x="62" y="451" font-size="14" font-weight="700">64 GB Speicher</text>
+<line x1="38" y1="472" x2="54" y2="472" stroke="#ef8a17" stroke-width="2.5"/>
+<text x="62" y="477" font-size="14" font-weight="700">UEFI + Secure Boot</text>
+<line x1="38" y1="498" x2="54" y2="498" stroke="#ef8a17" stroke-width="2.5"/>
+<text x="62" y="503" font-size="14" font-weight="700">TPM 2.0</text>
+
+<rect x="236" y="420" width="148" height="56" rx="6" fill="#fdecea" stroke="#c62828" stroke-width="2"/>
+<text x="310" y="443" text-anchor="middle" font-size="14" font-weight="700" fill="#c62828">Fehlt eins?</text>
+<text x="310" y="463" text-anchor="middle" font-size="14" font-weight="700" fill="#c62828">Setup bricht ab</text>
+</svg>
