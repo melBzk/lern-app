@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 620" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Alltagsvergleich Empfangsbereich, als Grundriss einer Firma. Oben die Haustür mit Pförtner, das ist die äußere Firewall. Dahinter der Empfangsraum mit Postfächern und Prospektständer, das ist die DMZ. Ein Vertreter mit Koffer vom Außendienst steht am Postfach. Hinten eine zweite Tür mit Kartenleser, das ist die innere Firewall. Dahinter die Büros, das LAN. Ein Mitarbeiter kommt aus den Büros durch die Kartenleser-Tür zum Prospektständer.</title>
+<rect width="400" height="620" fill="#fff"/>
+<text x="20" y="34" font-size="13" fill="#555">draußen</text>
+
+<!-- Gebaeude -->
+<rect x="20" y="64" width="360" height="540" fill="#f5f7fa"/>
+<rect x="20" y="64" width="360" height="270" fill="#ffebee"/>
+<!-- Waende -->
+<path d="M170,64 H20 V604 H380 V64 H230" fill="none" stroke="#333" stroke-width="5"/>
+<path d="M20,334 H170 M230,334 H380" fill="none" stroke="#333" stroke-width="5"/>
+<path d="M200,334 V604 M20,470 H200" fill="none" stroke="#333" stroke-width="3"/>
+
+<!-- Haustuer + Pfoertner -->
+<path d="M170,64 a30,30 0 0 1 30,30" fill="none" stroke="#777" stroke-width="2"/>
+<circle cx="256" cy="92" r="10" fill="#555"/><path d="M240,124 v-10 a16,14 0 0 1 32,0 v10 z" fill="#555"/>
+<text x="282" y="92" font-size="13" font-weight="700">Pförtner =</text>
+<text x="282" y="110" font-size="13" font-weight="700">äußere Firewall</text>
+<text x="120" y="56" text-anchor="middle" font-size="13">Haustür</text>
+
+<!-- Empfang DMZ -->
+<text x="300" y="152" text-anchor="middle" font-size="16" font-weight="700" fill="#c62828">Empfang = DMZ</text>
+<!-- Postfaecher -->
+<g fill="#fff" stroke="#555" stroke-width="1.5">
+<rect x="34" y="180" width="26" height="22"/><rect x="60" y="180" width="26" height="22"/><rect x="86" y="180" width="26" height="22"/>
+<rect x="34" y="202" width="26" height="22"/><rect x="60" y="202" width="26" height="22"/><rect x="86" y="202" width="26" height="22"/>
+</g>
+<text x="73" y="242" text-anchor="middle" font-size="13">Postfächer</text>
+<!-- Prospektstaender -->
+<rect x="296" y="180" width="70" height="46" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<rect x="304" y="186" width="16" height="34" fill="#F2B100"/><rect x="324" y="186" width="16" height="34" fill="#9fb3cf"/><rect x="344" y="186" width="16" height="34" fill="#F2B100"/>
+<text x="331" y="244" text-anchor="middle" font-size="13">Prospekte</text>
+<!-- Vertreter -->
+<circle cx="140" cy="196" r="10" fill="#333"/><path d="M124,228 v-10 a16,14 0 0 1 32,0 v10 z" fill="#333"/>
+<rect x="150" y="222" width="20" height="14" rx="2" fill="#8d6e63"/><path d="M155,222 v-4 h10 v4" fill="none" stroke="#8d6e63" stroke-width="2"/>
+<text x="140" y="262" font-size="13" font-weight="700">Vertreter</text>
+<text x="140" y="280" font-size="13">(Außendienst)</text>
+
+<!-- innere Tuer + Kartenleser -->
+<path d="M230,334 a30,30 0 0 0 -30,-30" fill="none" stroke="#777" stroke-width="2"/>
+<rect x="236" y="314" width="14" height="18" rx="2" fill="#c62828"/><rect x="239" y="318" width="8" height="3" fill="#fff"/>
+<text x="258" y="306" font-size="13" font-weight="700">Kartenleser =</text>
+<text x="258" y="324" font-size="13" font-weight="700">innere Firewall</text>
+
+<!-- Bueros LAN -->
+<text x="290" y="410" text-anchor="middle" font-size="16" font-weight="700">Büros = LAN</text>
+<rect x="250" y="430" width="80" height="36" fill="#fff" stroke="#555"/><rect x="276" y="436" width="28" height="20" fill="#333"/>
+<rect x="60" y="520" width="80" height="36" fill="#fff" stroke="#555"/><rect x="86" y="526" width="28" height="20" fill="#333"/>
+<rect x="250" y="520" width="80" height="36" fill="#fff" stroke="#555"/><rect x="276" y="526" width="28" height="20" fill="#333"/>
+<!-- Mitarbeiter -->
+<circle cx="100" cy="384" r="10" fill="#1565c0"/><path d="M84,416 v-10 a16,14 0 0 1 32,0 v10 z" fill="#1565c0"/>
+<text x="100" y="440" text-anchor="middle" font-size="13" font-weight="700">Mitarbeiter</text>
+
+<!-- Wege -->
+<line x1="200" y1="20" x2="200" y2="40" stroke="#222" stroke-width="2.5"/>
+<path d="M200,40 C200,120 170,150 160,184" fill="none" stroke="#222" stroke-width="2.5"/><polygon points="157,194 154,180 167,183" fill="#222"/>
+<path d="M120,392 C200,392 215,360 215,300 C215,250 260,236 286,212" fill="none" stroke="#1565c0" stroke-width="2.5"/><polygon points="294,204 289,218 280,208" fill="#1565c0"/>
+</svg>

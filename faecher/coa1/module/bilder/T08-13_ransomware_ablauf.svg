@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 630" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Ablauf eines Ransomware-Angriffs in vier Schritten. 1: Klick auf einen Mail-Anhang Rechnung.pdf. 2: Ordner und Dateien bekommen Schlösser, alles ist verschlüsselt, auch im Netzwerk. 3: Der Bildschirm zeigt eine gefälschte Behördenmeldung: PC gesperrt. 4: Forderung: Zahle in Bitcoin oder mit Gutscheincode. Rettungsweg in Grün: ein Backup auf einer externen Festplatte, die nur zum Sichern angeschlossen wird, der Stecker ist gezogen.</title>
+<rect width="400" height="630" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">So läuft Ransomware ab</text>
+
+<rect x="10" y="40" width="380" height="88" rx="10" fill="#f5f7fa"/>
+<rect x="10" y="146" width="380" height="88" rx="10" fill="#f5f7fa"/>
+<rect x="10" y="252" width="380" height="88" rx="10" fill="#f5f7fa"/>
+<rect x="10" y="358" width="380" height="88" rx="10" fill="#f5f7fa"/>
+
+<!-- 1 Anhang -->
+<circle cx="28" cy="58" r="11" fill="#c62828"/><text x="28" y="63" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">1</text>
+<rect x="50" y="62" width="168" height="40" rx="5" fill="#fff" stroke="#555" stroke-width="2"/>
+<path d="M62,92 v-18 a5,5 0 0 1 10,0 v16 a3,3 0 0 1 -6,0 v-12" fill="none" stroke="#555" stroke-width="2"/>
+<text x="84" y="88" font-size="14" font-weight="700">Rechnung.pdf</text>
+<!-- Mauszeiger-Hand -->
+<path d="M196,96 v-14 a4,4 0 0 1 8,0 v10 l14,3 a5,5 0 0 1 4,6 l-3,14 h-18 l-9,-12 a4,4 0 0 1 4,-6 z" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="240" y="80" font-size="14" font-weight="700">Klick auf den</text>
+<text x="240" y="100" font-size="14" font-weight="700">Mail-Anhang</text>
+
+<!-- 2 verschluesselt -->
+<circle cx="28" cy="164" r="11" fill="#c62828"/><text x="28" y="169" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">2</text>
+<path d="M48,172 h22 l6,6 h36 v44 h-64 z" fill="#F2B100" stroke="#b58500" stroke-width="1.5"/>
+<path d="M128,170 h28 l10,10 v42 h-38 z" fill="#fff" stroke="#555" stroke-width="2"/>
+<path d="M176,170 h28 l10,10 v42 h-38 z" fill="#fff" stroke="#555" stroke-width="2"/>
+<g>
+<path d="M84,206 v-6 a7,7 0 0 1 14,0 v6" fill="none" stroke="#222" stroke-width="3"/><rect x="79" y="204" width="24" height="18" rx="3" fill="#c62828"/>
+<path d="M141,206 v-6 a7,7 0 0 1 14,0 v6" fill="none" stroke="#222" stroke-width="3"/><rect x="136" y="204" width="24" height="18" rx="3" fill="#c62828"/>
+<path d="M189,206 v-6 a7,7 0 0 1 14,0 v6" fill="none" stroke="#222" stroke-width="3"/><rect x="184" y="204" width="24" height="18" rx="3" fill="#c62828"/>
+</g>
+<text x="226" y="186" font-size="14" font-weight="700" fill="#c62828">alles verschlüsselt</text>
+<text x="226" y="206" font-size="14">– auch im Netzwerk</text>
+
+<!-- 3 Sperrbildschirm -->
+<circle cx="28" cy="270" r="11" fill="#c62828"/><text x="28" y="275" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">3</text>
+<rect x="50" y="262" width="150" height="64" rx="3" fill="#333"/>
+<rect x="55" y="266" width="140" height="54" fill="#c62828"/>
+<path d="M76,276 l12,5 v10 q0,10 -12,16 q-12,-6 -12,-16 v-10 z" fill="#fff" fill-opacity="0.85"/>
+<text x="76" y="296" text-anchor="middle" font-size="13" font-weight="700" fill="#c62828">?</text>
+<text x="146" y="298" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">PC gesperrt!</text>
+<rect x="114" y="326" width="22" height="6" fill="#555"/>
+<text x="226" y="292" font-size="14" font-weight="700">gefälschte</text>
+<text x="226" y="312" font-size="14" font-weight="700">Behördenmeldung</text>
+
+<!-- 4 Forderung -->
+<circle cx="28" cy="376" r="11" fill="#c62828"/><text x="28" y="381" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">4</text>
+<rect x="50" y="370" width="230" height="64" rx="4" fill="#fff" stroke="#c62828" stroke-width="3"/>
+<text x="165" y="396" text-anchor="middle" font-size="15" font-weight="700">Zahle in Bitcoin</text>
+<text x="165" y="420" text-anchor="middle" font-size="15" font-weight="700">oder Gutscheincode!</text>
+<text x="336" y="408" text-anchor="middle" font-size="14" font-weight="700" fill="#c62828">Forderung</text>
+
+<!-- Pfeile zwischen den Schritten -->
+<line x1="200" y1="128" x2="200" y2="136" stroke="#222" stroke-width="3"/><polygon points="200,146 194,136 206,136" fill="#222"/>
+<line x1="200" y1="234" x2="200" y2="242" stroke="#222" stroke-width="3"/><polygon points="200,252 194,242 206,242" fill="#222"/>
+<line x1="200" y1="340" x2="200" y2="348" stroke="#222" stroke-width="3"/><polygon points="200,358 194,348 206,348" fill="#222"/>
+
+<!-- Rettungsweg -->
+<rect x="10" y="466" width="380" height="154" rx="10" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<text x="26" y="492" font-size="16" font-weight="700" fill="#2e7d32">Rettungsweg: Backup</text>
+<!-- Festplatte -->
+<rect x="30" y="512" width="80" height="54" rx="6" fill="#555"/>
+<circle cx="96" cy="554" r="4" fill="#9ccc65"/>
+<text x="70" y="545" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Backup</text>
+<path d="M110,540 h30" stroke="#333" stroke-width="4"/>
+<rect x="140" y="532" width="16" height="16" rx="2" fill="#333"/>
+<!-- Luecke -->
+<rect x="186" y="532" width="14" height="16" fill="#bdbdbd" stroke="#555" stroke-width="1.5"/>
+<path d="M200,540 h26" stroke="#555" stroke-width="4"/>
+<rect x="226" y="524" width="40" height="32" rx="3" fill="#333"/><rect x="230" y="528" width="32" height="22" fill="#9fb3cf"/>
+<text x="171" y="525" text-anchor="middle" font-size="13" font-weight="700" fill="#2e7d32">gezogen</text>
+<text x="26" y="592" font-size="14" font-weight="700">nur zum Sichern angeschlossen –</text>
+<text x="26" y="610" font-size="14">Daten von hier zurückholen</text>
+</svg>

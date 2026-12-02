@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Der Proxy-Server steht zwischen LAN und Internet. Oben das LAN der Firma mit drei PCs. Alle PCs schicken ihre Anfragen an den Proxy-Server am Rand des LANs. Er hat einen Zwischenspeicher. Nur der Proxy hat eine Leitung ins Internet, eine Internetverbindung mit langsamem Datenverkehr, zur Webseite www.beispiel.de. Die PCs haben keine eigene Leitung ins Internet.</title>
+<rect width="400" height="600" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Proxy: der einzige Weg nach draußen</text>
+
+<!-- LAN -->
+<ellipse cx="200" cy="170" rx="186" ry="124" fill="#f5f7fa" stroke="#555" stroke-width="2"/>
+<text x="200" y="80" text-anchor="middle" font-size="15" font-weight="700">LAN (Firma)</text>
+<g>
+<rect x="60" y="100" width="50" height="36" rx="2" fill="#333"/><rect x="64" y="104" width="42" height="28" fill="#9fb3cf"/><rect x="79" y="136" width="12" height="6" fill="#555"/><rect x="71" y="142" width="28" height="4" fill="#555"/>
+<rect x="175" y="100" width="50" height="36" rx="2" fill="#333"/><rect x="179" y="104" width="42" height="28" fill="#9fb3cf"/><rect x="194" y="136" width="12" height="6" fill="#555"/><rect x="186" y="142" width="28" height="4" fill="#555"/>
+<rect x="290" y="100" width="50" height="36" rx="2" fill="#333"/><rect x="294" y="104" width="42" height="28" fill="#9fb3cf"/><rect x="309" y="136" width="12" height="6" fill="#555"/><rect x="301" y="142" width="28" height="4" fill="#555"/>
+</g>
+
+<!-- Proxy -->
+<rect x="110" y="232" width="180" height="84" rx="8" fill="#c62828"/>
+<text x="200" y="256" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">Proxy-Server</text>
+<g fill="#fff8e1" stroke="#F2B100" stroke-width="1.5">
+<rect x="128" y="268" width="34" height="9" rx="2"/><rect x="128" y="279" width="34" height="9" rx="2"/><rect x="128" y="290" width="34" height="9" rx="2"/>
+</g>
+<text x="172" y="290" font-size="13" fill="#fff">Zwischenspeicher</text>
+
+<!-- duenne Leitung -->
+<line x1="200" y1="318" x2="200" y2="420" stroke="#555" stroke-width="1.5"/>
+<text x="212" y="352" font-size="13" fill="#555">Internetverbindung mit</text>
+<text x="212" y="370" font-size="13" fill="#555">langsamem Datenverkehr</text>
+<text x="188" y="360" text-anchor="end" font-size="13" font-weight="700">nur EINE</text>
+<text x="188" y="378" text-anchor="end" font-size="13" font-weight="700">Leitung</text>
+
+<!-- Internet -->
+<ellipse cx="200" cy="500" rx="186" ry="80" fill="#eceff1" stroke="#555" stroke-width="2"/>
+<text x="200" y="450" text-anchor="middle" font-size="15" font-weight="700">Internet</text>
+<rect x="120" y="464" width="160" height="90" rx="4" fill="#fff" stroke="#1565c0" stroke-width="2"/>
+<rect x="120" y="464" width="160" height="20" rx="4" fill="#1565c0"/>
+<text x="200" y="479" text-anchor="middle" font-size="13" fill="#fff">www.beispiel.de</text>
+<rect x="132" y="494" width="50" height="36" fill="#9fb3cf"/><rect x="190" y="494" width="78" height="8" fill="#cfd8dc"/><rect x="190" y="508" width="78" height="8" fill="#cfd8dc"/><rect x="190" y="522" width="60" height="8" fill="#cfd8dc"/>
+<rect x="132" y="538" width="136" height="8" fill="#cfd8dc"/>
+
+<!-- Pfeile PCs zum Proxy -->
+<line x1="90" y1="152" x2="138" y2="218" stroke="#222" stroke-width="2.5"/><polygon points="145,228 132,221 143,213" fill="#222"/>
+<line x1="200" y1="152" x2="200" y2="216" stroke="#222" stroke-width="2.5"/><polygon points="200,228 193,216 207,216" fill="#222"/>
+<line x1="310" y1="152" x2="262" y2="218" stroke="#222" stroke-width="2.5"/><polygon points="255,228 257,213 268,221" fill="#222"/>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Das Problem ohne DMZ. Der Laptop vom Außendienst ist über einen VPN-Tunnel direkt mit dem LAN verbunden, in dem Buchhaltung, Drucker und Dateien liegen. Daneben ein Dieb mit dem Kennwort-Zettel: Er nutzt denselben Tunnel. Kennwort verloren bedeutet: Der Angreifer ist im ganzen LAN.</title>
+<rect width="400" height="600" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Ohne DMZ: VPN direkt ins LAN</text>
+
+<!-- Laptop Aussendienst -->
+<rect x="56" y="52" width="60" height="40" rx="3" fill="#333"/><rect x="60" y="56" width="52" height="32" fill="#9fb3cf"/>
+<path d="M46,92 h80 l-6,8 h-68 z" fill="#555"/>
+<text x="86" y="122" text-anchor="middle" font-size="14" font-weight="700">Außendienst</text>
+
+<!-- Dieb -->
+<circle cx="300" cy="66" r="14" fill="#333"/><path d="M276,124 v-20 a24,22 0 0 1 48,0 v20 z" fill="#333"/>
+<rect x="326" y="80" width="46" height="34" fill="#fff8e1" stroke="#F2B100" stroke-width="2" transform="rotate(8 349 97)"/>
+<text x="349" y="102" text-anchor="middle" font-size="13" font-weight="700" transform="rotate(8 349 97)">****</text>
+<text x="300" y="146" text-anchor="middle" font-size="14" font-weight="700" fill="#c62828">Dieb mit Kennwort</text>
+
+<!-- Tunnel -->
+<path d="M150,170 h100 v170 h-100 z" fill="#e3f2fd" stroke="#1565c0" stroke-width="2.5"/>
+<ellipse cx="200" cy="170" rx="50" ry="12" fill="#bbdefb" stroke="#1565c0" stroke-width="2.5"/>
+<text x="200" y="262" text-anchor="middle" font-size="15" font-weight="700" fill="#1565c0">VPN-</text>
+<text x="200" y="282" text-anchor="middle" font-size="15" font-weight="700" fill="#1565c0">Tunnel</text>
+
+<!-- LAN -->
+<ellipse cx="200" cy="440" rx="186" ry="96" fill="#f5f7fa" stroke="#555" stroke-width="2"/>
+<rect x="150" y="330" width="100" height="22" fill="#e3f2fd"/>
+<text x="200" y="378" text-anchor="middle" font-size="17" font-weight="700">LAN</text>
+<!-- Buchhaltung -->
+<rect x="52" y="400" width="40" height="50" fill="#fff" stroke="#555" stroke-width="1.5"/><text x="72" y="432" text-anchor="middle" font-size="16" font-weight="700">€</text>
+<text x="72" y="472" text-anchor="middle" font-size="13">Buchhaltung</text>
+<!-- Drucker -->
+<rect x="172" y="414" width="56" height="28" rx="3" fill="#777"/><rect x="182" y="402" width="36" height="12" fill="#fff" stroke="#777"/>
+<text x="200" y="472" text-anchor="middle" font-size="13">Drucker</text>
+<!-- Dateien -->
+<path d="M300,404 h20 l6,6 h28 v36 h-54 z" fill="#F2B100"/>
+<text x="327" y="472" text-anchor="middle" font-size="13">Dateien</text>
+
+<!-- Merksatz -->
+<rect x="20" y="552" width="360" height="40" rx="8" fill="#ffebee" stroke="#c62828" stroke-width="2"/>
+<text x="200" y="578" text-anchor="middle" font-size="14" font-weight="700" fill="#c62828">Kennwort verloren = Angreifer im ganzen LAN</text>
+
+<!-- Pfeile -->
+<line x1="100" y1="130" x2="172" y2="196" stroke="#1565c0" stroke-width="3"/><polygon points="181,204 166,201 175,190" fill="#1565c0"/>
+<line x1="290" y1="152" x2="228" y2="196" stroke="#c62828" stroke-width="3" stroke-dasharray="7 4"/><polygon points="218,203 225,189 233,200" fill="#c62828"/>
+<line x1="150" y1="384" x2="100" y2="396" stroke="#c62828" stroke-width="2.5"/><polygon points="88,399 100,390 102,402" fill="#c62828"/>
+<line x1="250" y1="384" x2="296" y2="396" stroke="#c62828" stroke-width="2.5"/><polygon points="308,399 294,402 297,390" fill="#c62828"/>
+<line x1="200" y1="384" x2="200" y2="388" stroke="#c62828" stroke-width="2.5"/><polygon points="200,400 194,388 206,388" fill="#c62828"/>
+</svg>

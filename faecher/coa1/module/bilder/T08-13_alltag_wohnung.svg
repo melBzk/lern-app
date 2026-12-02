@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Alltagsvergleich: vier Tricks rund um die Wohnung. 1 Phishing: ein falscher Paketbote fragt an der Haustür nach dem Haustürschlüssel. 2 Spyware: eine kleine Wanze unter dem Schreibtisch, ihr Kabel führt nach draußen. 3 Ransomware: ein Fremder hat den Aktenschrank mit einem Vorhängeschloss abgeschlossen, Zettel: Schlüssel nur gegen Geld. 4 Botnetz: nachts fliegt aus vielen Häusern Post in dieselbe Richtung, gesteuert von einem Mann mit Fernbedienung.</title>
+<rect width="400" height="600" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Vier Tricks rund um die Wohnung</text>
+
+<rect x="10" y="40" width="380" height="122" rx="10" fill="#f5f7fa"/>
+<rect x="10" y="170" width="380" height="122" rx="10" fill="#f5f7fa"/>
+<rect x="10" y="300" width="380" height="122" rx="10" fill="#f5f7fa"/>
+<rect x="10" y="430" width="380" height="162" rx="10" fill="#37474f"/>
+
+<!-- 1 Phishing -->
+<circle cx="28" cy="58" r="11" fill="#c62828"/><text x="28" y="63" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">1</text>
+<text x="46" y="63" font-size="15" font-weight="700">Phishing: falscher Paketbote</text>
+<rect x="24" y="78" width="46" height="78" fill="#8d6e63"/><circle cx="62" cy="120" r="3" fill="#F2B100"/>
+<circle cx="110" cy="96" r="12" fill="#bcaaa4"/>
+<path d="M96,90 a14,10 0 0 1 28,0 h6 v4 h-34 z" fill="#c62828"/>
+<path d="M88,156 v-26 a22,20 0 0 1 44,0 v26 z" fill="#c62828"/>
+<rect x="100" y="126" width="28" height="22" fill="#d7a86e" stroke="#8d6e63" stroke-width="1.5"/>
+<path d="M150,78 h226 a8,8 0 0 1 8,8 v46 a8,8 0 0 1 -8,8 h-210 l-22,14 l6,-14 h0 a8,8 0 0 1 0,0 z" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<text x="166" y="104" font-size="14">„Kurz Ihren Haustür-</text>
+<text x="166" y="126" font-size="14"><tspan font-weight="700" fill="#c62828">schlüssel</tspan>, bitte?“</text>
+
+<!-- 2 Spyware -->
+<circle cx="28" cy="188" r="11" fill="#c62828"/><text x="28" y="193" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">2</text>
+<text x="46" y="193" font-size="15" font-weight="700">Spyware: Wanze unterm Schreibtisch</text>
+<rect x="40" y="214" width="190" height="12" fill="#8d6e63"/><rect x="48" y="226" width="10" height="56" fill="#8d6e63"/><rect x="212" y="226" width="10" height="56" fill="#8d6e63"/>
+<rect x="100" y="196" width="60" height="18" rx="2" fill="#333"/>
+<g stroke="#222" stroke-width="2"><line x1="124" y1="234" x2="116" y2="244"/><line x1="134" y1="234" x2="134" y2="246"/><line x1="144" y1="234" x2="152" y2="244"/></g>
+<ellipse cx="134" cy="232" rx="14" ry="7" fill="#222"/>
+<circle cx="134" cy="231" r="2.5" fill="#c62828"/>
+<!-- Wand -->
+<rect x="300" y="206" width="12" height="78" fill="#bdbdbd"/>
+<path d="M148,232 q60,0 80,20 t120,4" fill="none" stroke="#c62828" stroke-width="2.5"/>
+<polygon points="362,256 350,250 350,263" fill="#c62828"/>
+<text x="352" y="236" text-anchor="middle" font-size="13" fill="#c62828">nach</text>
+<text x="352" y="282" text-anchor="middle" font-size="13" fill="#c62828">draußen</text>
+<text x="134" y="272" text-anchor="middle" font-size="13" font-weight="700">Wanze</text>
+
+<!-- 3 Ransomware -->
+<circle cx="28" cy="318" r="11" fill="#c62828"/><text x="28" y="323" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">3</text>
+<text x="46" y="323" font-size="15" font-weight="700">Ransomware: Schrank abgeschlossen</text>
+<rect x="40" y="334" width="80" height="82" rx="3" fill="#9fb3cf" stroke="#555" stroke-width="2"/>
+<line x1="40" y1="361" x2="120" y2="361" stroke="#555" stroke-width="2"/><line x1="40" y1="388" x2="120" y2="388" stroke="#555" stroke-width="2"/>
+<rect x="70" y="345" width="20" height="5" fill="#555"/><rect x="70" y="372" width="20" height="5" fill="#555"/><rect x="70" y="399" width="20" height="5" fill="#555"/>
+<!-- Vorhaengeschloss -->
+<path d="M116,368 v-8 a10,10 0 0 1 20,0 v8" fill="none" stroke="#222" stroke-width="4"/>
+<rect x="110" y="366" width="32" height="26" rx="4" fill="#c62828"/>
+<circle cx="126" cy="376" r="3.5" fill="#fff"/><rect x="124" y="378" width="4" height="8" fill="#fff"/>
+<!-- Zettel -->
+<rect x="176" y="342" width="190" height="62" rx="3" fill="#fff8e1" stroke="#F2B100" stroke-width="2" transform="rotate(-3 271 373)"/>
+<text x="271" y="368" text-anchor="middle" font-size="15" font-weight="700" transform="rotate(-3 271 373)">Schlüssel nur</text>
+<text x="271" y="390" text-anchor="middle" font-size="15" font-weight="700" fill="#c62828" transform="rotate(-3 271 373)">gegen Geld!</text>
+
+<!-- 4 Botnetz (Nacht) -->
+<circle cx="28" cy="448" r="11" fill="#c62828"/><text x="28" y="453" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">4</text>
+<text x="46" y="453" font-size="15" font-weight="700" fill="#fff">Botnetz: viele Häuser, eine Fernbedienung</text>
+<path d="M368,470 a14,14 0 1 0 6,22 a11,11 0 1 1 -6,-22 z" fill="#fff59d"/>
+<!-- Mann mit Fernbedienung -->
+<circle cx="118" cy="478" r="11" fill="#bdbdbd"/><path d="M98,516 v-16 a20,16 0 0 1 40,0 v16 z" fill="#90a4ae"/>
+<rect x="140" y="488" width="10" height="22" rx="2" fill="#111"/><circle cx="145" cy="494" r="2.5" fill="#c62828"/>
+<path d="M156,494 a8,8 0 0 1 0,12 M162,490 a14,14 0 0 1 0,20" fill="none" stroke="#c62828" stroke-width="2"/>
+<!-- Haeuser -->
+<g fill="#90a4ae">
+<rect x="26" y="548" width="36" height="34"/><polygon points="22,548 44,528 66,548"/>
+<rect x="76" y="548" width="36" height="34"/><polygon points="72,548 94,528 116,548"/>
+<rect x="126" y="548" width="36" height="34"/><polygon points="122,548 144,528 166,548"/>
+<rect x="176" y="548" width="36" height="34"/><polygon points="172,548 194,528 216,548"/>
+</g>
+<g fill="#fff59d">
+<rect x="38" y="556" width="12" height="10"/><rect x="88" y="556" width="12" height="10"/><rect x="138" y="556" width="12" height="10"/><rect x="188" y="556" width="12" height="10"/>
+</g>
+<!-- Briefe -->
+<g fill="#fff" stroke="#c62828" stroke-width="1.5">
+<rect x="232" y="530" width="26" height="17"/><rect x="262" y="552" width="26" height="17"/><rect x="292" y="530" width="26" height="17"/>
+</g>
+<g fill="none" stroke="#c62828" stroke-width="1.2">
+<path d="M232,530 l13,9 l13,-9"/><path d="M262,552 l13,9 l13,-9"/><path d="M292,530 l13,9 l13,-9"/>
+</g>
+<line x1="324" y1="548" x2="360" y2="548" stroke="#fff" stroke-width="3"/><polygon points="372,548 360,541 360,555" fill="#fff"/>
+<text x="300" y="586" text-anchor="middle" font-size="13" fill="#fff">alle in dieselbe Richtung</text>
+</svg>

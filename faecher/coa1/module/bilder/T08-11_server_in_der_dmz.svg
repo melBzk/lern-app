@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Typische Server in der DMZ. Mail-Server: nimmt E-Mails an und verschickt sie. Webserver: Firmenwebseite unter beispiel.de. Intranet-Server: interne Firmenseiten. Abgespeckter Fileserver: nur ausgewählte Dateien. Jeder Server ist von links aus dem LAN und von rechts aus dem Internet erreichbar.</title>
+<rect width="400" height="600" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Was steht in der DMZ?</text>
+
+<!-- Seitenbeschriftung -->
+<rect x="4" y="48" width="44" height="540" rx="8" fill="#f5f7fa" stroke="#555" stroke-width="1.5"/>
+<text x="26" y="318" text-anchor="middle" font-size="15" font-weight="700" transform="rotate(-90 26 318)">LAN</text>
+<rect x="352" y="48" width="44" height="540" rx="8" fill="#eceff1" stroke="#555" stroke-width="1.5"/>
+<text x="374" y="318" text-anchor="middle" font-size="15" font-weight="700" transform="rotate(90 374 318)">Internet</text>
+
+<!-- DMZ -->
+<rect x="74" y="48" width="252" height="540" rx="16" fill="#ffebee" stroke="#c62828" stroke-width="2.5"/>
+<text x="200" y="74" text-anchor="middle" font-size="17" font-weight="700" fill="#c62828">DMZ</text>
+
+<!-- Server 1 -->
+<rect x="86" y="92" width="228" height="112" rx="6" fill="#fff"/>
+<rect x="96" y="104" width="34" height="46" rx="3" fill="#c62828"/><line x1="101" y1="116" x2="125" y2="116" stroke="#fff" stroke-width="2"/><line x1="101" y1="126" x2="125" y2="126" stroke="#fff" stroke-width="2"/>
+<text x="140" y="122" font-size="15" font-weight="700">Mail-Server</text>
+<text x="140" y="144" font-size="13">E-Mails annehmen</text>
+<text x="140" y="162" font-size="13">und verschicken</text>
+<!-- Server 2 -->
+<rect x="86" y="214" width="228" height="112" rx="6" fill="#fff"/>
+<rect x="96" y="226" width="34" height="46" rx="3" fill="#c62828"/><line x1="101" y1="238" x2="125" y2="238" stroke="#fff" stroke-width="2"/><line x1="101" y1="248" x2="125" y2="248" stroke="#fff" stroke-width="2"/>
+<text x="140" y="244" font-size="15" font-weight="700">Webserver</text>
+<text x="140" y="266" font-size="13">Firmenwebseite</text>
+<text x="140" y="284" font-size="13">unter beispiel.de</text>
+<!-- Server 3 -->
+<rect x="86" y="336" width="228" height="112" rx="6" fill="#fff"/>
+<rect x="96" y="348" width="34" height="46" rx="3" fill="#c62828"/><line x1="101" y1="360" x2="125" y2="360" stroke="#fff" stroke-width="2"/><line x1="101" y1="370" x2="125" y2="370" stroke="#fff" stroke-width="2"/>
+<text x="140" y="366" font-size="15" font-weight="700">Intranet-Server</text>
+<text x="140" y="388" font-size="13">interne Firmenseiten</text>
+<!-- Server 4 -->
+<rect x="86" y="458" width="228" height="118" rx="6" fill="#fff"/>
+<rect x="96" y="470" width="34" height="46" rx="3" fill="#c62828"/><line x1="101" y1="482" x2="125" y2="482" stroke="#fff" stroke-width="2"/><line x1="101" y1="492" x2="125" y2="492" stroke="#fff" stroke-width="2"/>
+<text x="140" y="486" font-size="15" font-weight="700">abgespeckter</text>
+<text x="140" y="504" font-size="15" font-weight="700">Fileserver</text>
+<text x="140" y="526" font-size="13">nur ausgewählte</text>
+<text x="140" y="544" font-size="13">Dateien</text>
+
+<!-- Pfeile von links und rechts -->
+<g fill="#222" stroke="#222" stroke-width="2.5">
+<line x1="50" y1="148" x2="72" y2="148"/><line x1="50" y1="270" x2="72" y2="270"/><line x1="50" y1="392" x2="72" y2="392"/><line x1="50" y1="517" x2="72" y2="517"/>
+<line x1="350" y1="148" x2="328" y2="148"/><line x1="350" y1="270" x2="328" y2="270"/><line x1="350" y1="392" x2="328" y2="392"/><line x1="350" y1="517" x2="328" y2="517"/>
+</g>
+<g fill="#222">
+<polygon points="84,148 72,141 72,155"/><polygon points="84,270 72,263 72,277"/><polygon points="84,392 72,385 72,399"/><polygon points="84,517 72,510 72,524"/>
+<polygon points="316,148 328,141 328,155"/><polygon points="316,270 328,263 328,277"/><polygon points="316,392 328,385 328,399"/><polygon points="316,517 328,510 328,524"/>
+</g>
+</svg>

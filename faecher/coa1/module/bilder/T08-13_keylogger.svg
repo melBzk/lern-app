@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 620" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>So arbeitet ein Keylogger. 1: Jeder Tastendruck auf der Tastatur wird mitgeschrieben. 2: In der Datei log.txt stehen drei Zeilen: bank.example ist die Webadresse, nutzer_77 der Benutzername, Sommer2026! das Passwort. Nach dem Benutzernamen folgt fast immer das Passwort. 3: Die Datei geht über das Internet an den Angreifer. Nebenbei: Spyware kann auch die Webcam einschalten, das Kontrolllämpchen ist kein sicherer Hinweis. Alle Daten sind erfunden.</title>
+<rect width="400" height="620" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Der Keylogger liest mit</text>
+
+<!-- Tastatur -->
+<rect x="24" y="52" width="210" height="70" rx="6" fill="#555"/>
+<g fill="#ddd">
+<rect x="32" y="60" width="18" height="14"/><rect x="54" y="60" width="18" height="14"/><rect x="76" y="60" width="18" height="14"/><rect x="98" y="60" width="18" height="14"/><rect x="120" y="60" width="18" height="14"/><rect x="142" y="60" width="18" height="14"/><rect x="164" y="60" width="18" height="14"/><rect x="186" y="60" width="40" height="14"/>
+<rect x="32" y="78" width="26" height="14"/><rect x="62" y="78" width="18" height="14"/><rect x="84" y="78" width="18" height="14"/><rect x="106" y="78" width="18" height="14" fill="#c62828"/><rect x="128" y="78" width="18" height="14"/><rect x="150" y="78" width="18" height="14"/><rect x="172" y="78" width="54" height="14"/>
+<rect x="70" y="98" width="118" height="16"/>
+</g>
+
+<!-- Webcam -->
+<rect x="262" y="44" width="124" height="86" rx="6" fill="#333"/>
+<rect x="270" y="58" width="108" height="64" fill="#9fb3cf"/>
+<circle cx="316" cy="51" r="4" fill="#111" stroke="#888" stroke-width="1"/>
+<circle cx="330" cy="51" r="3" fill="#555"/>
+<line x1="324" y1="45" x2="336" y2="57" stroke="#c62828" stroke-width="2.5"/>
+<path d="M294,90 q30,-22 60,0 q-30,22 -60,0 z" fill="#fff" stroke="#222" stroke-width="2"/>
+<circle cx="324" cy="90" r="8" fill="#c62828"/><circle cx="324" cy="90" r="3" fill="#222"/>
+<text x="324" y="150" text-anchor="middle" font-size="13" font-weight="700" fill="#c62828">Webcam heimlich an</text>
+<text x="324" y="167" text-anchor="middle" font-size="13" fill="#555">Lämpchen aus ≠ sicher</text>
+
+<!-- Datei log.txt -->
+<path d="M24,196 h196 l18,18 v126 h-214 z" fill="#fff" stroke="#555" stroke-width="2"/>
+<path d="M220,196 v18 h18" fill="none" stroke="#555" stroke-width="2"/>
+<text x="36" y="220" font-size="14" font-weight="700">log.txt</text>
+<line x1="34" y1="230" x2="226" y2="230" stroke="#ddd" stroke-width="1.5"/>
+<text x="36" y="258" font-family="Consolas, monospace" font-size="15">bank.example ⏎</text>
+<text x="36" y="290" font-family="Consolas, monospace" font-size="15">nutzer_77 ⏎</text>
+<text x="36" y="322" font-family="Consolas, monospace" font-size="15" font-weight="700" fill="#c62828">Sommer2026! ⏎</text>
+<!-- Klammern -->
+<g fill="none" stroke="#555" stroke-width="2">
+<path d="M246,242 q6,0 6,6 v4 q0,4 4,4 q-4,0 -4,4 v4 q0,6 -6,6"/>
+<path d="M246,274 q6,0 6,6 v4 q0,4 4,4 q-4,0 -4,4 v4 q0,6 -6,6"/>
+</g>
+<path d="M246,306 q6,0 6,6 v4 q0,4 4,4 q-4,0 -4,4 v4 q0,6 -6,6" fill="none" stroke="#c62828" stroke-width="2"/>
+<text x="264" y="261" font-size="14">Webadresse</text>
+<text x="264" y="293" font-size="14">Benutzername</text>
+<text x="264" y="325" font-size="14" font-weight="700" fill="#c62828">Passwort</text>
+<text x="200" y="362" text-anchor="middle" font-size="13" fill="#555">Muster: nach dem Namen kommt das Passwort</text>
+
+<!-- Wolke -->
+<path d="M150,456 a20,20 0 0 1 6,-38 a28,28 0 0 1 50,-10 a22,22 0 0 1 36,14 a18,18 0 0 1 -4,34 z" fill="#eceff1" stroke="#555" stroke-width="2"/>
+<text x="196" y="444" text-anchor="middle" font-size="15" font-weight="700">Internet</text>
+
+<!-- Angreifer -->
+<circle cx="170" cy="512" r="14" fill="#222"/><rect x="156" y="506" width="28" height="7" fill="#555"/>
+<path d="M146,580 v-30 a24,22 0 0 1 48,0 v30 z" fill="#555"/>
+<rect x="196" y="538" width="62" height="38" rx="3" fill="#333"/><rect x="200" y="542" width="54" height="30" fill="#9fb3cf"/>
+<path d="M188,576 h78 l-6,8 h-66 z" fill="#555"/>
+<text x="290" y="566" font-size="14" font-weight="700" fill="#c62828">Angreifer</text>
+
+<!-- Pfeile -->
+<line x1="129" y1="126" x2="129" y2="178" stroke="#222" stroke-width="3"/><polygon points="129,190 122,178 136,178" fill="#222"/>
+<text x="140" y="164" font-size="13" fill="#555">jeder Tastendruck</text>
+<line x1="196" y1="374" x2="196" y2="388" stroke="#222" stroke-width="3"/><polygon points="196,400 189,388 203,388" fill="#222"/>
+<line x1="196" y1="462" x2="192" y2="486" stroke="#222" stroke-width="3"/><polygon points="190,498 185,484 199,486" fill="#222"/>
+<text x="20" y="612" font-size="13" fill="#777">Daten = erfundenes Beispiel</text>
+</svg>

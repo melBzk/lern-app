@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Alltagsvergleich: vier Gauner im Büro. 1 Virus: ein falscher roter Zettel steckt in einer echten Akte, eine Person trägt die Akte zum Nachbartisch. 2 Wurm: ein Kettenbrief kopiert sich selbst aus dem Adressbuch und fliegt an viele Briefkästen. 3 Trojaner: ein Geschenkkorb mit dem Schild Gratis am Empfang, darin versteckt ein kleiner Gauner. 4 Backdoor: der Gauner hat die Hintertür offen gelassen, draußen wartet ein Komplize mit Fernbedienung.</title>
+<rect width="400" height="600" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Vier Gauner im Büro</text>
+
+<rect x="10" y="40" width="380" height="132" rx="10" fill="#f5f7fa"/>
+<rect x="10" y="180" width="380" height="132" rx="10" fill="#f5f7fa"/>
+<rect x="10" y="320" width="380" height="132" rx="10" fill="#f5f7fa"/>
+<rect x="10" y="460" width="380" height="132" rx="10" fill="#f5f7fa"/>
+
+<!-- 1 Virus -->
+<circle cx="28" cy="58" r="11" fill="#c62828"/><text x="28" y="63" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">1</text>
+<text x="46" y="63" font-size="15" font-weight="700">Virus: falscher Zettel in echter Akte</text>
+<!-- Person -->
+<circle cx="56" cy="96" r="13" fill="#9fb3cf"/><path d="M34,160 v-28 a22,20 0 0 1 44,0 v28 z" fill="#9fb3cf"/>
+<!-- Akte -->
+<rect x="74" y="120" width="56" height="40" rx="2" fill="#F2B100"/>
+<rect x="104" y="106" width="16" height="22" fill="#c62828" transform="rotate(12 112 117)"/>
+<rect x="74" y="126" width="56" height="34" rx="2" fill="#fbc02d" stroke="#b58500" stroke-width="1.5"/>
+<text x="102" y="148" text-anchor="middle" font-size="13" font-weight="700">Akte</text>
+<!-- Tisch -->
+<rect x="250" y="122" width="120" height="10" fill="#8d6e63"/><rect x="258" y="132" width="8" height="30" fill="#8d6e63"/><rect x="354" y="132" width="8" height="30" fill="#8d6e63"/>
+<text x="310" y="110" text-anchor="middle" font-size="13">Nachbartisch</text>
+<text x="190" y="100" text-anchor="middle" font-size="13" fill="#c62828">reist nur mit,</text>
+<text x="190" y="116" text-anchor="middle" font-size="13" fill="#c62828">wenn jemand trägt</text>
+<line x1="144" y1="138" x2="226" y2="138" stroke="#222" stroke-width="3"/><polygon points="238,138 226,131 226,145" fill="#222"/>
+
+<!-- 2 Wurm -->
+<circle cx="28" cy="198" r="11" fill="#c62828"/><text x="28" y="203" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">2</text>
+<text x="46" y="203" font-size="15" font-weight="700">Wurm: Kettenbrief kopiert sich selbst</text>
+<!-- Adressbuch -->
+<rect x="30" y="222" width="70" height="78" rx="4" fill="#555"/>
+<rect x="36" y="226" width="60" height="70" rx="2" fill="#fff"/>
+<line x1="44" y1="244" x2="88" y2="244" stroke="#9fb3cf" stroke-width="3"/><line x1="44" y1="256" x2="88" y2="256" stroke="#9fb3cf" stroke-width="3"/><line x1="44" y1="268" x2="88" y2="268" stroke="#9fb3cf" stroke-width="3"/><line x1="44" y1="280" x2="88" y2="280" stroke="#9fb3cf" stroke-width="3"/>
+<text x="65" y="240" text-anchor="middle" font-size="13" font-weight="700">A–Z</text>
+<!-- Briefe -->
+<g fill="#fff" stroke="#c62828" stroke-width="2">
+<rect x="128" y="226" width="34" height="22"/><rect x="134" y="256" width="34" height="22"/><rect x="128" y="286" width="34" height="22" opacity="0.6"/>
+</g>
+<g fill="none" stroke="#c62828" stroke-width="1.5">
+<path d="M128,226 l17,12 l17,-12"/><path d="M134,256 l17,12 l17,-12"/><path d="M128,286 l17,12 l17,-12"/>
+</g>
+<!-- Briefkaesten -->
+<g>
+<rect x="300" y="218" width="44" height="26" rx="10" fill="#9fb3cf" stroke="#555" stroke-width="1.5"/><rect x="318" y="244" width="8" height="12" fill="#555"/>
+<rect x="300" y="262" width="44" height="26" rx="10" fill="#9fb3cf" stroke="#555" stroke-width="1.5"/><rect x="318" y="288" width="8" height="10" fill="#555"/>
+<rect x="346" y="240" width="40" height="24" rx="10" fill="#9fb3cf" stroke="#555" stroke-width="1.5"/><rect x="362" y="264" width="8" height="12" fill="#555"/>
+</g>
+<line x1="104" y1="262" x2="118" y2="262" stroke="#222" stroke-width="3"/><polygon points="126,262 116,256 116,268" fill="#222"/>
+<line x1="176" y1="240" x2="282" y2="232" stroke="#222" stroke-width="3"/><polygon points="294,231 282,225 283,239" fill="#222"/>
+<line x1="176" y1="270" x2="282" y2="274" stroke="#222" stroke-width="3"/><polygon points="294,275 282,268 282,282" fill="#222"/>
+<text x="232" y="300" text-anchor="middle" font-size="13" fill="#c62828">an alle Kontakte</text>
+
+<!-- 3 Trojaner -->
+<circle cx="28" cy="338" r="11" fill="#c62828"/><text x="28" y="343" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">3</text>
+<text x="46" y="343" font-size="15" font-weight="700">Trojaner: Geschenkkorb am Empfang</text>
+<!-- Empfangstresen -->
+<rect x="30" y="412" width="330" height="32" fill="#bcaaa4"/>
+<text x="290" y="433" text-anchor="middle" font-size="13" font-weight="700">Empfang</text>
+<!-- Gauner -->
+<circle cx="122" cy="380" r="14" fill="#222"/>
+<rect x="108" y="374" width="28" height="7" fill="#555"/>
+<circle cx="116" cy="377" r="2.2" fill="#fff"/><circle cx="128" cy="377" r="2.2" fill="#fff"/>
+<!-- Korb -->
+<path d="M70,388 h104 l-12,30 h-80 z" fill="#d7a86e" stroke="#8d6e63" stroke-width="2"/>
+<path d="M82,388 a40,34 0 0 1 80,0" fill="none" stroke="#8d6e63" stroke-width="4"/>
+<line x1="80" y1="400" x2="166" y2="400" stroke="#8d6e63" stroke-width="1.5"/>
+<!-- Schild -->
+<rect x="190" y="364" width="78" height="30" rx="4" fill="#fff" stroke="#2e7d32" stroke-width="2"/>
+<text x="229" y="385" text-anchor="middle" font-size="15" font-weight="700" fill="#2e7d32">Gratis!</text>
+<line x1="190" y1="379" x2="170" y2="392" stroke="#555" stroke-width="1.5"/>
+<text x="382" y="384" text-anchor="end" font-size="13" fill="#c62828">Gauner drin!</text>
+
+<!-- 4 Backdoor -->
+<circle cx="28" cy="478" r="11" fill="#c62828"/><text x="28" y="483" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">4</text>
+<text x="46" y="483" font-size="15" font-weight="700">Backdoor: Hintertür bleibt offen</text>
+<!-- Hauswand -->
+<rect x="30" y="498" width="170" height="86" fill="#e0e0e0" stroke="#555" stroke-width="2"/>
+<text x="70" y="520" text-anchor="middle" font-size="13" fill="#555">Büro</text>
+<rect x="130" y="516" width="40" height="68" fill="#fff8e1" stroke="#F2B100" stroke-width="2"/>
+<path d="M170,516 l22,-8 v84 l-22,-8 z" fill="#F2B100"/>
+<!-- Komplize -->
+<circle cx="300" cy="524" r="13" fill="#222"/><rect x="287" y="518" width="26" height="7" fill="#555"/>
+<path d="M278,584 v-26 a22,20 0 0 1 44,0 v26 z" fill="#555"/>
+<rect x="324" y="540" width="14" height="28" rx="3" fill="#333"/><circle cx="331" cy="548" r="3" fill="#c62828"/>
+<text x="300" y="506" text-anchor="middle" font-size="13" fill="#c62828">Komplize</text>
+<line x1="270" y1="562" x2="210" y2="562" stroke="#c62828" stroke-width="3"/><polygon points="198,562 210,555 210,569" fill="#c62828"/>
+</svg>

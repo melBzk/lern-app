@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Was Remote Desktop überträgt. Rechts der PC im Büro mit Programmen und Dateien. Links dein Laptop, der dasselbe Bild in einem Fenster zeigt. Vom Büro-PC zum Laptop geht nur das Bild. Vom Laptop zum Büro-PC gehen Maus und Tastatur. Die Dateien werden nicht kopiert, sie bleiben auf dem Büro-PC.</title>
+<rect width="400" height="520" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Remote Desktop: nur das Bild</text>
+
+<!-- Laptop links -->
+<text x="95" y="62" text-anchor="middle" font-size="14" font-weight="700">dein Laptop</text>
+<rect x="20" y="74" width="150" height="104" rx="4" fill="#333"/><rect x="26" y="80" width="138" height="92" fill="#eceff1"/>
+<path d="M8,178 h174 l-10,12 h-154 z" fill="#555"/>
+<!-- Fenster im Laptop -->
+<rect x="34" y="88" width="122" height="76" fill="#fff" stroke="#1565c0" stroke-width="2"/>
+<rect x="34" y="88" width="122" height="12" fill="#1565c0"/>
+<rect x="42" y="108" width="20" height="16" fill="#F2B100"/><rect x="70" y="108" width="20" height="16" fill="#F2B100"/>
+<rect x="42" y="132" width="20" height="24" fill="#9fb3cf"/><rect x="70" y="132" width="20" height="24" fill="#9fb3cf"/>
+<rect x="98" y="108" width="50" height="48" fill="#cfd8dc"/>
+<text x="95" y="210" text-anchor="middle" font-size="13" fill="#555">zeigt dasselbe Bild</text>
+
+<!-- Buero-PC rechts -->
+<text x="305" y="62" text-anchor="middle" font-size="14" font-weight="700">PC im Büro</text>
+<rect x="230" y="74" width="150" height="104" rx="4" fill="#333"/><rect x="236" y="80" width="138" height="92" fill="#fff"/>
+<rect x="244" y="108" width="20" height="16" fill="#F2B100"/><rect x="272" y="108" width="20" height="16" fill="#F2B100"/>
+<rect x="244" y="132" width="20" height="24" fill="#9fb3cf"/><rect x="272" y="132" width="20" height="24" fill="#9fb3cf"/>
+<rect x="300" y="108" width="50" height="48" fill="#cfd8dc"/>
+<rect x="291" y="178" width="28" height="10" fill="#555"/><rect x="275" y="188" width="60" height="6" fill="#555"/>
+<text x="305" y="214" text-anchor="middle" font-size="13" fill="#555">Programme + Dateien</text>
+
+<!-- Pfeile -->
+<line x1="128" y1="268" x2="272" y2="268" stroke="#c62828" stroke-width="2.5"/><polygon points="116,268 128,261 128,275" fill="#c62828"/>
+<text x="200" y="256" text-anchor="middle" font-size="15" font-weight="700" fill="#c62828">nur das Bild</text>
+<line x1="128" y1="320" x2="272" y2="320" stroke="#222" stroke-width="2.5"/><polygon points="284,320 272,313 272,327" fill="#222"/>
+<text x="200" y="346" text-anchor="middle" font-size="15" font-weight="700">Maus + Tastatur</text>
+<text x="40" y="273" text-anchor="middle" font-size="13" fill="#555">Laptop</text>
+<text x="40" y="325" text-anchor="middle" font-size="13" fill="#555">Laptop</text>
+<text x="350" y="273" text-anchor="middle" font-size="13" fill="#555">Büro-PC</text>
+<text x="350" y="325" text-anchor="middle" font-size="13" fill="#555">Büro-PC</text>
+
+<!-- Dateien nicht kopiert -->
+<rect x="20" y="376" width="360" height="124" rx="10" fill="#f5f7fa"/>
+<path d="M60,402 h40 l14,14 v56 h-54 z" fill="#fff" stroke="#555" stroke-width="2"/>
+<path d="M100,402 v14 h14" fill="none" stroke="#555" stroke-width="2"/>
+<line x1="70" y1="432" x2="104" y2="432" stroke="#999" stroke-width="2"/><line x1="70" y1="444" x2="104" y2="444" stroke="#999" stroke-width="2"/><line x1="70" y1="456" x2="96" y2="456" stroke="#999" stroke-width="2"/>
+<line x1="48" y1="482" x2="126" y2="394" stroke="#c62828" stroke-width="5"/>
+<text x="146" y="430" font-size="15" font-weight="700">Dateien werden</text>
+<text x="146" y="452" font-size="15" font-weight="700">nicht kopiert</text>
+<text x="146" y="478" font-size="13" fill="#555">Sie bleiben auf dem Büro-PC.</text>
+</svg>

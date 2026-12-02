@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
-<title>Eigene Nachzeichnung des Tafelbilds: Fünf PCs hängen sternförmig an einem Switch in der Mitte, im Tafelbild Switched Hub genannt. Jeder PC hat eine Netzwerkkarte, kurz NIC; am linken PC steht MAC-Adresse. Vom Switch führt eine Leitung zum Router, auf der LAN-Seite steht private IP, auf der Seite nach außen öffentliche IP. Dahinter die Firewall als Mauer und dann das Internet als Wolke. Eine rote Linie zeigt den Weg eines Datenpakets: 1 NIC, 2 Switch, 3 Router, 4 Firewall, 5 Internet.</title>
+<title>Eigene Nachzeichnung des Tafelbilds: Fünf PCs hängen sternförmig an einem Switch in der Mitte, im Tafelbild Switched Hub genannt. Jeder PC hat eine Netzwerkkarte, kurz NIC; am linken PC steht MAC-Adresse. Vom Switch führt eine Leitung zum Router, auf der LAN-Seite steht private IP, auf der Seite nach außen öffentliche IP. Dahinter die Firewall als Mauer und dann das Internet als Wolke. Eine rote Linie mit Pfeilen von außen nach innen zeigt einen Zugriff von außen: Internet, Firewall, Router, Switch, bis zu einem bestimmten PC, das ist die Portweiterleitung. Unten eine blaue Leiste: Weg einer Anfrage nach außen, 1 NIC, 2 Switch, 3 Router, 4 Firewall, 5 Internet.</title>
 <rect width="400" height="560" fill="#fff"/>
 <text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Der Weg vom PC ins Internet</text>
 
@@ -11,19 +11,25 @@
 <line x1="180" y1="252" x2="194" y2="326"/>
 </g>
 
-<!-- roter Weg -->
+<!-- roter Weg: Zugriff von außen (Portweiterleitung), Pfeile nach innen -->
 <g stroke="#c62828" stroke-width="6" fill="none">
-<line x1="62" y1="231" x2="88" y2="231"/>
-<line x1="210" y1="231" x2="278" y2="231"/>
-<line x1="335" y1="249" x2="335" y2="278"/>
-<line x1="335" y1="324" x2="335" y2="346"/>
+<line x1="74" y1="231" x2="100" y2="231"/>
+<line x1="222" y1="231" x2="290" y2="231"/>
+<line x1="335" y1="261" x2="335" y2="290"/>
+<line x1="335" y1="336" x2="335" y2="358"/>
 </g>
 <g fill="#c62828">
-<polygon points="100,231 86,222 86,240"/>
-<polygon points="290,231 276,222 276,240"/>
-<polygon points="335,290 326,276 344,276"/>
-<polygon points="335,358 326,344 344,344"/>
+<polygon points="62,231 76,222 76,240"/>
+<polygon points="210,231 224,222 224,240"/>
+<polygon points="335,249 326,263 344,263"/>
+<polygon points="335,324 326,338 344,338"/>
 </g>
+
+<!-- Legende rote Linie -->
+<rect x="250" y="112" width="144" height="62" rx="6" fill="#fdecea" stroke="#c62828" stroke-width="2"/>
+<text x="322" y="132" text-anchor="middle" font-size="13" font-weight="700" fill="#c62828">Rote Linie:</text>
+<text x="322" y="149" text-anchor="middle" font-size="13">Zugriff von außen</text>
+<text x="322" y="166" text-anchor="middle" font-size="13">(Portweiterleitung)</text>
 
 <!-- PCs -->
 <g id="pc1" transform="translate(34,214)">
@@ -85,18 +91,18 @@
 <text x="340" y="398" text-anchor="middle" font-size="15" font-weight="700">Internet</text>
 
 <!-- Stationsleiste -->
-<rect x="6" y="432" width="388" height="120" rx="10" fill="#fdecea"/>
-<text x="200" y="456" text-anchor="middle" font-size="15" font-weight="700" fill="#c62828">Weg eines Datenpakets</text>
-<g fill="#c62828">
+<rect x="6" y="432" width="388" height="120" rx="10" fill="#e8f0fe"/>
+<text x="200" y="456" text-anchor="middle" font-size="15" font-weight="700" fill="#3a6ed8">Weg einer Anfrage nach außen</text>
+<g fill="#3a6ed8">
 <polygon points="92,490 82,484 82,496"/>
 <polygon points="172,490 162,484 162,496"/>
 <polygon points="252,490 242,484 242,496"/>
 <polygon points="332,490 322,484 322,496"/>
 </g>
-<g stroke="#c62828" stroke-width="3">
+<g stroke="#3a6ed8" stroke-width="3">
 <line x1="68" y1="490" x2="84" y2="490"/><line x1="148" y1="490" x2="164" y2="490"/><line x1="228" y1="490" x2="244" y2="490"/><line x1="308" y1="490" x2="324" y2="490"/>
 </g>
-<g fill="#c62828">
+<g fill="#3a6ed8">
 <circle cx="40" cy="490" r="13"/><circle cx="120" cy="490" r="13"/><circle cx="200" cy="490" r="13"/><circle cx="280" cy="490" r="13"/><circle cx="360" cy="490" r="13"/>
 </g>
 <g fill="#fff" font-weight="700" text-anchor="middle" font-size="14">

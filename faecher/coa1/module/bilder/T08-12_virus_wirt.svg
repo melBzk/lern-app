@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Der Virus braucht einen passenden Wirt. Links: ein Käfer sitzt an einer Word-Datei, grüner Haken, passender Wirt, der Virus kopiert sich. Rechts: der Käfer prallt an einer Musikdatei ab, rotes Kreuz, falscher Wirt, kein Befall. Unten die typischen Wege: USB-Stick und Netzlaufwerk, also ein Ordner auf einem anderen Rechner im Netz.</title>
+<rect width="400" height="520" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Der Virus braucht einen Wirt</text>
+
+<rect x="10" y="42" width="185" height="262" rx="10" fill="#f5f7fa"/>
+<rect x="205" y="42" width="185" height="262" rx="10" fill="#f5f7fa"/>
+
+<!-- Links: Word-Datei -->
+<path d="M50,84 h56 l18,18 v100 h-74 z" fill="#fff" stroke="#555" stroke-width="2"/>
+<path d="M106,84 v18 h18" fill="none" stroke="#555" stroke-width="2"/>
+<rect x="58" y="112" width="46" height="22" rx="3" fill="#1e5aa8"/>
+<text x="81" y="128" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">.docx</text>
+<line x1="60" y1="150" x2="112" y2="150" stroke="#9fb3cf" stroke-width="4"/>
+<line x1="60" y1="164" x2="104" y2="164" stroke="#9fb3cf" stroke-width="4"/>
+<line x1="60" y1="178" x2="110" y2="178" stroke="#9fb3cf" stroke-width="4"/>
+<text x="87" y="224" text-anchor="middle" font-size="13" fill="#555">Word-Datei</text>
+<!-- Kaefer an der Datei -->
+<g stroke="#222" stroke-width="2">
+<line x1="118" y1="160" x2="109" y2="154"/><line x1="118" y1="168" x2="107" y2="168"/><line x1="118" y1="176" x2="109" y2="182"/>
+<line x1="142" y1="160" x2="151" y2="154"/><line x1="142" y1="168" x2="153" y2="168"/><line x1="142" y1="176" x2="151" y2="182"/>
+</g>
+<ellipse cx="130" cy="170" rx="12" ry="15" fill="#c62828"/><circle cx="130" cy="152" r="6" fill="#222"/>
+<!-- Haken -->
+<circle cx="160" cy="80" r="17" fill="#2e7d32"/>
+<path d="M151,80 l6,7 l12,-14" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="102" y="262" text-anchor="middle" font-size="15" font-weight="700" fill="#2e7d32">passender Wirt</text>
+<text x="102" y="284" text-anchor="middle" font-size="14">Virus kopiert sich</text>
+
+<!-- Rechts: Musikdatei -->
+<path d="M240,84 h56 l18,18 v100 h-74 z" fill="#fff" stroke="#555" stroke-width="2"/>
+<path d="M296,84 v18 h18" fill="none" stroke="#555" stroke-width="2"/>
+<!-- Note -->
+<ellipse cx="266" cy="172" rx="10" ry="7" fill="#555" transform="rotate(-20 266 172)"/>
+<ellipse cx="294" cy="164" rx="10" ry="7" fill="#555" transform="rotate(-20 294 164)"/>
+<rect x="273" y="124" width="4" height="48" fill="#555"/><rect x="301" y="116" width="4" height="48" fill="#555"/>
+<path d="M273,124 l32,-8 v10 l-32,8 z" fill="#555"/>
+<text x="277" y="224" text-anchor="middle" font-size="13" fill="#555">Musikdatei</text>
+<!-- Kaefer abgeprallt -->
+<g stroke="#222" stroke-width="2">
+<line x1="346" y1="138" x2="338" y2="132"/><line x1="346" y1="146" x2="336" y2="146"/>
+<line x1="366" y1="138" x2="374" y2="132"/><line x1="366" y1="146" x2="376" y2="146"/>
+</g>
+<ellipse cx="356" cy="146" rx="10" ry="12" fill="#c62828"/><circle cx="356" cy="131" r="5" fill="#222"/>
+<path d="M320,176 q20,-8 28,-18" fill="none" stroke="#222" stroke-width="2.5"/>
+<polygon points="352,150 341,156 351,163" fill="#222"/>
+<!-- Kreuz -->
+<circle cx="350" cy="80" r="17" fill="#c62828"/>
+<path d="M343,73 l14,14 M357,73 l-14,14" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+<text x="297" y="262" text-anchor="middle" font-size="15" font-weight="700" fill="#c62828">falscher Wirt</text>
+<text x="297" y="284" text-anchor="middle" font-size="14">kein Befall</text>
+
+<!-- Typische Wege -->
+<rect x="10" y="318" width="380" height="192" rx="10" fill="#f5f7fa"/>
+<text x="200" y="344" text-anchor="middle" font-size="15" font-weight="700">typische Wege</text>
+<!-- USB-Stick -->
+<rect x="58" y="388" width="70" height="34" rx="6" fill="#555"/>
+<rect x="128" y="394" width="24" height="22" fill="#bdbdbd" stroke="#555" stroke-width="1.5"/>
+<rect x="136" y="399" width="6" height="5" fill="#555"/><rect x="136" y="407" width="6" height="5" fill="#555"/>
+<text x="102" y="460" text-anchor="middle" font-size="14" font-weight="700">USB-Stick</text>
+<text x="102" y="480" text-anchor="middle" font-size="13" fill="#555">(Datenträger)</text>
+<!-- Netzlaufwerk -->
+<path d="M246,380 h28 l8,8 h46 v42 h-82 z" fill="#F2B100" stroke="#b58500" stroke-width="1.5"/>
+<line x1="287" y1="430" x2="287" y2="440" stroke="#555" stroke-width="3"/>
+<line x1="246" y1="440" x2="328" y2="440" stroke="#555" stroke-width="3"/>
+<circle cx="246" cy="440" r="4" fill="#555"/><circle cx="328" cy="440" r="4" fill="#555"/>
+<text x="287" y="466" text-anchor="middle" font-size="14" font-weight="700">Netzlaufwerk</text>
+<text x="287" y="486" text-anchor="middle" font-size="13" fill="#555">(Ordner im Netz)</text>
+</svg>

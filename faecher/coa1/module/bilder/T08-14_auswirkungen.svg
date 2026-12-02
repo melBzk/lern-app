@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 570" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Was Schadsoftware anrichten kann, von harmlos oben nach schlimm unten: Meldung auf dem Bildschirm, Geräusche oder Musik, Fehlfunktion von Soft- und Hardware, vorgetäuschter Hardwaredefekt, Absturz, Beschädigung von Software und sogar Hardware, alle Daten verschlüsselt.</title>
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F2B100"/><stop offset="1" stop-color="#c62828"/></linearGradient>
+</defs>
+<rect width="400" height="570" fill="#fff"/>
+<text x="200" y="24" text-anchor="middle" font-size="17" font-weight="700">Was Schadsoftware anrichten kann</text>
+
+<!-- Pfeil harmlos -> schlimm -->
+<text x="10" y="58" font-size="13" font-weight="700" fill="#8a6500">harmlos</text>
+<rect x="22" y="68" width="10" height="448" fill="url(#g)"/>
+<polygon points="27,536 14,514 40,514" fill="#c62828"/>
+<text x="10" y="558" font-size="13" font-weight="700" fill="#c62828">schlimm</text>
+
+<!-- Zeilen -->
+<g fill="#f5f5f5">
+<rect x="52" y="70" width="338" height="56" rx="8"/>
+<rect x="52" y="134" width="338" height="56" rx="8"/>
+<rect x="52" y="198" width="338" height="56" rx="8"/>
+<rect x="52" y="262" width="338" height="56" rx="8"/>
+<rect x="52" y="326" width="338" height="56" rx="8"/>
+</g>
+<rect x="52" y="390" width="338" height="56" rx="8" fill="#ffebee"/>
+<rect x="52" y="454" width="338" height="56" rx="8" fill="#ffebee" stroke="#c62828" stroke-width="2"/>
+
+<!-- 1 Meldung -->
+<rect x="64" y="80" width="44" height="30" rx="6" fill="#fff" stroke="#555" stroke-width="2.5"/>
+<polygon points="74,108 74,120 86,108" fill="#555"/>
+<g stroke="#555" stroke-width="2.5"><line x1="72" y1="90" x2="100" y2="90"/><line x1="72" y1="99" x2="94" y2="99"/></g>
+<text x="124" y="103">Meldung auf dem Bildschirm</text>
+
+<!-- 2 Geräusche -->
+<polygon points="66,154 76,154 88,144 88,180 76,170 66,170" fill="#555"/>
+<circle cx="98" cy="174" r="4" fill="#555"/><line x1="102" y1="174" x2="102" y2="150" stroke="#555" stroke-width="2.5"/>
+<line x1="102" y1="150" x2="108" y2="154" stroke="#555" stroke-width="2.5"/>
+<text x="124" y="167">Geräusche, Musik</text>
+
+<!-- 3 Fehlfunktion: Zahnrad + Blitz -->
+<circle cx="84" cy="226" r="14" fill="none" stroke="#555" stroke-width="8" stroke-dasharray="6 5"/>
+<circle cx="84" cy="226" r="11" fill="none" stroke="#555" stroke-width="5"/>
+<polygon points="98,206 88,226 96,226 90,246 106,220 98,220 104,206" fill="#F2B100" stroke="#222" stroke-width="1"/>
+<text x="124" y="231">Fehlfunktion von Soft- und Hardware</text>
+
+<!-- 4 vorgetäuschter Defekt: Festplatte + Warndreieck -->
+<rect x="62" y="272" width="40" height="36" rx="4" fill="#555"/>
+<circle cx="78" cy="290" r="9" fill="#9e9e9e"/><circle cx="78" cy="290" r="2" fill="#555"/>
+<polygon points="100,272 88,296 112,296" fill="#F2B100" stroke="#222" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="100" y="293" text-anchor="middle" font-size="13" font-weight="700">!</text>
+<text x="124" y="295">vorgetäuschter Hardwaredefekt</text>
+
+<!-- 5 Absturz -->
+<rect x="62" y="334" width="46" height="32" rx="3" fill="#333"/>
+<rect x="66" y="338" width="38" height="24" fill="#3a6ed8"/>
+<text x="85" y="356" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">:(</text>
+<rect x="80" y="366" width="10" height="6" fill="#555"/>
+<text x="124" y="359">Absturz</text>
+
+<!-- 6 Beschädigung: zerbrochener Chip -->
+<g stroke="#555" stroke-width="2.5">
+<line x1="70" y1="398" x2="70" y2="438"/><line x1="80" y1="398" x2="80" y2="438"/><line x1="90" y1="398" x2="90" y2="438"/><line x1="100" y1="398" x2="100" y2="438"/>
+</g>
+<rect x="64" y="404" width="42" height="28" rx="3" fill="#333"/>
+<polyline points="84,402 80,412 88,420 82,434" fill="none" stroke="#c62828" stroke-width="3"/>
+<text x="124" y="416" font-weight="700">Beschädigung von Software</text>
+<text x="124" y="436" font-weight="700" fill="#c62828">und sogar Hardware</text>
+
+<!-- 7 verschlüsselt: Ordner + Schloss -->
+<path d="M62,468 L78,468 L82,474 L104,474 L104,500 L62,500 Z" fill="#F2B100"/>
+<path d="M90,480 v-5 a7,7 0 0 1 14,0 v5" fill="none" stroke="#222" stroke-width="3"/>
+<rect x="86" y="480" width="22" height="18" rx="2" fill="#c62828" stroke="#222" stroke-width="1.5"/>
+<text x="124" y="487" font-weight="700" fill="#c62828">alle Daten verschlüsselt</text>
+<text x="124" y="504" font-size="13">(Ransomware)</text>
+</svg>

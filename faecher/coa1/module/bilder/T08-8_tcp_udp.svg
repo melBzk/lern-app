@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>TCP und UDP im Vergleich mit der Post. Oben TCP, verbindungsorientiert, wie ein Einschreiben: Erstens wird eine Verbindung aufgebaut. Zweitens wird der Brief übergeben. Drittens bestätigt der Empfänger mit Unterschrift, dass er angekommen ist. Unten UDP, verbindungslos, wie Postkarten: Sie werden einfach losgeschickt und landen im Briefkasten. Es gibt keine Bestätigung zurück.</title>
+<rect width="400" height="480" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">TCP oder UDP?</text>
+
+<!-- ===== TCP ===== -->
+<rect x="10" y="42" width="380" height="204" rx="10" fill="#e8f5e9"/>
+<text x="24" y="68" font-size="16" font-weight="700">TCP – verbindungsorientiert</text>
+<text x="24" y="88" font-size="13">wie ein Einschreiben</text>
+<!-- Personen -->
+<circle cx="40" cy="128" r="11" fill="#555"/><path d="M22,200 V160 Q22,144 40,144 Q58,144 58,160 V200 Z" fill="#555"/>
+<circle cx="360" cy="128" r="11" fill="#555"/><path d="M342,200 V160 Q342,144 360,144 Q378,144 378,160 V200 Z" fill="#555"/>
+<text x="40" y="222" text-anchor="middle" font-size="13">Sender</text>
+<text x="386" y="222" text-anchor="end" font-size="13">Empfänger</text>
+<!-- 2 Brief -->
+<rect x="176" y="152" width="48" height="32" rx="2" fill="#fff" stroke="#222" stroke-width="2"/>
+<path d="M176,152 L200,170 L224,152" fill="none" stroke="#222" stroke-width="2"/>
+<!-- Texte -->
+<text x="200" y="118" text-anchor="middle" font-size="13" font-weight="700">1 · erst Verbindung</text>
+<text x="112" y="174" text-anchor="middle" font-size="13" font-weight="700">2 · Brief</text>
+<text x="200" y="236" text-anchor="middle" font-size="13" font-weight="700" fill="#2e7d32">3 · Empfang bestätigt ✓</text>
+<!-- Pfeile -->
+<line x1="80" y1="130" x2="320" y2="130" stroke="#222" stroke-width="3" stroke-dasharray="7 5"/>
+<polygon points="68,130 80,124 80,136" fill="#222"/>
+<polygon points="332,130 320,124 320,136" fill="#222"/>
+<line x1="228" y1="168" x2="320" y2="168" stroke="#222" stroke-width="3"/>
+<polygon points="332,168 320,162 320,174" fill="#222"/>
+<line x1="80" y1="206" x2="320" y2="206" stroke="#2e7d32" stroke-width="4"/>
+<polygon points="68,206 82,198 82,214" fill="#2e7d32"/>
+
+<!-- ===== UDP ===== -->
+<rect x="10" y="258" width="380" height="212" rx="10" fill="#fff8e1"/>
+<text x="24" y="284" font-size="16" font-weight="700">UDP – verbindungslos</text>
+<text x="24" y="304" font-size="13">wie Postkarten: einfach losschicken</text>
+<!-- Person -->
+<circle cx="40" cy="344" r="11" fill="#555"/><path d="M22,416 V376 Q22,360 40,360 Q58,360 58,376 V416 Z" fill="#555"/>
+<text x="40" y="438" text-anchor="middle" font-size="13">Sender</text>
+<!-- Briefkasten -->
+<rect x="324" y="350" width="52" height="44" rx="8" fill="#F2B100" stroke="#222" stroke-width="2"/>
+<rect x="334" y="362" width="32" height="5" rx="2" fill="#222"/>
+<rect x="346" y="394" width="8" height="30" fill="#555"/>
+<!-- Postkarten -->
+<g fill="#fff" stroke="#222" stroke-width="2">
+<rect x="96" y="332" width="34" height="22" rx="2" transform="rotate(-8 113 343)"/>
+<rect x="166" y="340" width="34" height="22" rx="2" transform="rotate(6 183 351)"/>
+<rect x="236" y="334" width="34" height="22" rx="2" transform="rotate(-5 253 345)"/>
+</g>
+<text x="200" y="452" text-anchor="middle" font-size="13" font-weight="700" fill="#c62828">keine Bestätigung zurück</text>
+<!-- Pfeile -->
+<line x1="80" y1="372" x2="304" y2="372" stroke="#222" stroke-width="3"/>
+<polygon points="316,372 304,366 304,378" fill="#222"/>
+<line x1="84" y1="414" x2="320" y2="414" stroke="#999" stroke-width="3" stroke-dasharray="7 5"/>
+<polygon points="72,414 84,408 84,420" fill="#999"/>
+<g stroke="#c62828" stroke-width="4" stroke-linecap="round"><line x1="188" y1="402" x2="212" y2="426"/><line x1="212" y1="402" x2="188" y2="426"/></g>
+</svg>

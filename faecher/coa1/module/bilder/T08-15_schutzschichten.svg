@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Fünf Schutzschichten um den PC, wie Schalen einer Zwiebel, von außen nach innen: 1 Misstrauen bei E-Mails und fremden Dateien, 2 Firewall, 3 Antivirenprogramm, ständig aktualisiert, 4 Windows-Updates, 5 als Standardbenutzer arbeiten. In der Mitte der PC. Außerhalb, getrennt vom PC: eine abgezogene externe Festplatte, Backup getrennt aufbewahren.</title>
+<rect width="400" height="560" fill="#fff"/>
+<text x="200" y="24" text-anchor="middle" font-size="17" font-weight="700">Fünf Schutzschichten</text>
+
+<!-- Schalen -->
+<rect x="10" y="40" width="380" height="404" rx="18" fill="#e3f2fd" stroke="#3a6ed8" stroke-width="2"/>
+<rect x="24" y="82" width="352" height="354" rx="16" fill="#bbdefb" stroke="#3a6ed8" stroke-width="2"/>
+<rect x="38" y="124" width="324" height="304" rx="14" fill="#90caf9" stroke="#3a6ed8" stroke-width="2"/>
+<rect x="52" y="166" width="296" height="254" rx="12" fill="#64b5f6" stroke="#3a6ed8" stroke-width="2"/>
+<rect x="66" y="208" width="268" height="204" rx="10" fill="#42a5f5" stroke="#3a6ed8" stroke-width="2"/>
+
+<!-- 1 Misstrauen: Auge -->
+<path d="M22,62 Q36,50 50,62 Q36,74 22,62 Z" fill="#fff" stroke="#222" stroke-width="2"/>
+<circle cx="36" cy="62" r="4.5" fill="#222"/>
+<text x="58" y="67" font-size="14"><tspan font-weight="700">1 Misstrauen</tspan> bei E-Mails und fremden Dateien</text>
+
+<!-- 2 Firewall: Mauer -->
+<g fill="#c62828" stroke="#fff" stroke-width="1.5">
+<rect x="36" y="96" width="14" height="8"/><rect x="50" y="96" width="14" height="8"/>
+<rect x="36" y="104" width="7" height="8"/><rect x="43" y="104" width="14" height="8"/><rect x="57" y="104" width="7" height="8"/>
+</g>
+<text x="72" y="109" font-weight="700">2 Firewall</text>
+
+<!-- 3 Antivirus: Schild mit Pfeilkreis -->
+<path d="M60,134 L74,138 L74,148 Q74,158 60,162 Q46,158 46,148 L46,138 Z" fill="#2e7d32"/>
+<path d="M54,148 a6,6 0 1 1 6,6" fill="none" stroke="#fff" stroke-width="2"/>
+<polygon points="60,150 60,158 55,154" fill="#fff"/>
+<text x="84" y="153"><tspan font-weight="700">3 Antivirenprogramm,</tspan> ständig aktualisiert</text>
+
+<!-- 4 Updates: Pflaster -->
+<g transform="rotate(-30 76 188)">
+<rect x="62" y="182" width="28" height="12" rx="6" fill="#F2B100" stroke="#222" stroke-width="1.5"/>
+<rect x="71" y="182" width="10" height="12" fill="#ffe082"/>
+</g>
+<text x="98" y="194" font-weight="700">4 Windows-Updates</text>
+
+<!-- 5 Standardbenutzer: Person -->
+<circle cx="88" cy="226" r="6" fill="#222"/>
+<path d="M78,244 L78,240 Q78,234 88,234 Q98,234 98,240 L98,244 Z" fill="#222"/>
+<text x="108" y="238" font-weight="700">5 Als Standardbenutzer arbeiten</text>
+
+<!-- PC -->
+<rect x="150" y="280" width="100" height="68" rx="3" fill="#333"/>
+<rect x="156" y="286" width="88" height="56" fill="#cfd8dc"/>
+<rect x="194" y="348" width="12" height="8" fill="#333"/>
+<rect x="180" y="356" width="40" height="6" rx="2" fill="#333"/>
+<text x="200" y="320" text-anchor="middle" font-weight="700">PC</text>
+
+<!-- Backup außerhalb -->
+<rect x="10" y="458" width="380" height="94" rx="10" fill="#fff8e1" stroke="#F2B100" stroke-width="2"/>
+<rect x="28" y="476" width="80" height="58" rx="6" fill="#555"/>
+<circle cx="96" cy="522" r="4" fill="#9e9e9e"/>
+<line x1="108" y1="505" x2="130" y2="505" stroke="#555" stroke-width="4"/>
+<rect x="130" y="498" width="12" height="14" rx="2" fill="#555"/>
+<g stroke="#c62828" stroke-width="3" stroke-linecap="round"><line x1="150" y1="496" x2="160" y2="514"/><line x1="160" y1="496" x2="150" y2="514"/></g>
+<text x="176" y="498" font-size="16" font-weight="700">Backup –</text>
+<text x="176" y="520" font-size="16" font-weight="700">getrennt aufbewahren</text>
+<text x="176" y="540" font-size="13">nur zum Sichern anschließen</text>
+</svg>

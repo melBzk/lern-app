@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 420" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Je weniger Türen offen, desto sicherer. Ein Port ist wie eine Tür. Links ein Haus mit vier offenen Türen: Port 80, Port 443, Port 3389 und Port 5000. Eine dunkle Figur schlüpft durch eine offene Tür hinein. Rechts ein Haus, in dem nur die Tür Port 443 offen ist, alle anderen sind zu. Links: viele Türen offen, unsicher. Rechts: nur eine Tür offen, sicherer.</title>
+<rect width="400" height="420" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Je weniger Türen offen, desto sicherer</text>
+
+<!-- Haus links -->
+<polygon points="8,112 103,50 198,112" fill="#78909c"/>
+<rect x="16" y="110" width="174" height="210" fill="#f5f7fa" stroke="#555" stroke-width="2.5"/>
+<!-- Haus rechts -->
+<polygon points="202,112 297,50 392,112" fill="#78909c"/>
+<rect x="210" y="110" width="174" height="210" fill="#f5f7fa" stroke="#555" stroke-width="2.5"/>
+
+<!-- Tuerbeschriftungen -->
+<g font-size="13" font-weight="700" text-anchor="middle">
+<text x="60" y="140">Port 80</text><text x="146" y="140">Port 443</text>
+<text x="60" y="236">Port 3389</text><text x="146" y="236">Port 5000</text>
+<text x="254" y="140">Port 80</text><text x="340" y="140">Port 443</text>
+<text x="254" y="236">Port 3389</text><text x="340" y="236">Port 5000</text>
+</g>
+
+<!-- links: alle offen -->
+<rect x="42" y="148" width="36" height="52" fill="#263238"/><path d="M42,148 L30,154 V200 H42 Z" fill="#a1887f"/>
+<rect x="128" y="148" width="36" height="52" fill="#263238"/><path d="M128,148 L116,154 V200 H128 Z" fill="#a1887f"/>
+<rect x="42" y="244" width="36" height="52" fill="#263238"/><path d="M42,244 L30,250 V296 H42 Z" fill="#a1887f"/>
+<rect x="128" y="244" width="36" height="52" fill="#263238"/><path d="M128,244 L116,250 V296 H128 Z" fill="#a1887f"/>
+<!-- dunkle Figur schluepft hinein -->
+<circle cx="82" cy="256" r="8" fill="#111" stroke="#fff" stroke-width="1.5"/>
+<path d="M70,296 L70,280 Q70,268 82,268 Q94,268 94,280 L94,296 Z" fill="#111" stroke="#fff" stroke-width="1.5"/>
+
+<!-- rechts: nur 443 offen -->
+<rect x="236" y="148" width="36" height="52" fill="#8d6e63"/><circle cx="266" cy="176" r="3" fill="#F2B100"/>
+<rect x="322" y="148" width="36" height="52" fill="#263238"/><path d="M322,148 L310,154 V200 H322 Z" fill="#a1887f"/>
+<rect x="236" y="244" width="36" height="52" fill="#8d6e63"/><circle cx="266" cy="272" r="3" fill="#F2B100"/>
+<rect x="322" y="244" width="36" height="52" fill="#8d6e63"/><circle cx="352" cy="272" r="3" fill="#F2B100"/>
+
+<!-- Bewertung -->
+<rect x="16" y="336" width="174" height="70" rx="10" fill="#fdecea"/>
+<g stroke="#c62828" stroke-width="4" stroke-linecap="round"><line x1="34" y1="352" x2="50" y2="368"/><line x1="50" y1="352" x2="34" y2="368"/></g>
+<text x="60" y="366" font-weight="700" fill="#c62828">4 Türen offen</text>
+<text x="34" y="392" font-size="13">leicht hineinzukommen</text>
+
+<rect x="210" y="336" width="174" height="70" rx="10" fill="#e8f5e9"/>
+<path d="M226,360 l7,8 l13,-15" fill="none" stroke="#2e7d32" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="254" y="366" font-weight="700" fill="#2e7d32">1 Tür offen</text>
+<text x="228" y="392" font-size="13">nur, was nötig ist</text>
+</svg>

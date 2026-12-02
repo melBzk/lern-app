@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 590" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Vier Türen für Schadsoftware, alle mit Pfeil zum PC in der Mitte. Über allem steht: Bei diesen vier Wegen öffnet ein Mensch die Tür. Tür 1 Link: ein Smartphone mit der SMS Paket nicht zugestellt, hier klicken. Tür 2 Anhang: eine E-Mail mit Büroklammer und den Dateien Rechnung.pdf und Foto.jpg. Tür 3 USB-Stick: ein Stick liegt auf dem Parkplatz vor einem Firmengebäude. Tür 4 Anruf: ein Telefonhörer mit der Sprechblase Hier ist der Microsoft-Support.</title>
+<rect width="400" height="590" fill="#fff"/>
+<text x="200" y="24" text-anchor="middle" font-size="17" font-weight="700">Vier Türen für Schadsoftware</text>
+<rect x="30" y="40" width="340" height="44" rx="8" fill="#c62828"/>
+<text x="200" y="58" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Bei diesen vier Wegen</text>
+<text x="200" y="76" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">öffnet ein Mensch die Tür</text>
+
+<!-- Türen (Rahmen) -->
+<g fill="#fff8e1" stroke="#8d6e63" stroke-width="4">
+<rect x="10" y="100" width="180" height="170" rx="6"/>
+<rect x="210" y="100" width="180" height="170" rx="6"/>
+<rect x="10" y="400" width="180" height="170" rx="6"/>
+<rect x="210" y="400" width="180" height="170" rx="6"/>
+</g>
+<g fill="#F2B100"><circle cx="180" cy="190" r="4"/><circle cx="380" cy="190" r="4"/><circle cx="180" cy="490" r="4"/><circle cx="380" cy="490" r="4"/></g>
+<g font-size="16" font-weight="700">
+<text x="22" y="124">1 · Link</text>
+<text x="222" y="124">2 · Anhang</text>
+<text x="22" y="424">3 · USB-Stick</text>
+<text x="222" y="424">4 · Anruf</text>
+</g>
+
+<!-- 1 Link: Smartphone mit SMS -->
+<rect x="40" y="134" width="114" height="126" rx="12" fill="#333"/>
+<rect x="46" y="146" width="102" height="106" rx="3" fill="#fff"/>
+<rect x="50" y="152" width="94" height="72" rx="8" fill="#e0e0e0"/>
+<text x="56" y="170" font-size="13">Paket nicht</text>
+<text x="56" y="188" font-size="13">zugestellt –</text>
+<text x="56" y="214" font-size="13" fill="#1a56c4" text-decoration="underline">hier klicken</text>
+
+<!-- 2 Anhang: E-Mail mit Dateien -->
+<rect x="226" y="138" width="70" height="46" rx="3" fill="#fff" stroke="#555" stroke-width="2.5"/>
+<polyline points="226,138 261,162 296,138" fill="none" stroke="#555" stroke-width="2"/>
+<path d="M304,140 v26 a7,7 0 0 1 -14,0 v-22 a4,4 0 0 1 8,0 v20" fill="none" stroke="#555" stroke-width="2.5" stroke-linecap="round"/>
+<g fill="#fff" stroke="#555" stroke-width="2">
+<path d="M226,198 h14 l6,6 v18 h-20 Z"/>
+<path d="M226,232 h14 l6,6 v18 h-20 Z"/>
+</g>
+<text x="252" y="216" font-size="13">Rechnung.pdf</text>
+<text x="252" y="250" font-size="13">Foto.jpg</text>
+
+<!-- 3 USB-Stick auf dem Parkplatz -->
+<rect x="24" y="480" width="152" height="80" fill="#9e9e9e"/>
+<g stroke="#fff" stroke-width="3"><line x1="60" y1="480" x2="60" y2="510"/><line x1="110" y1="480" x2="110" y2="510"/></g>
+<rect x="24" y="434" width="88" height="46" fill="#cfd8dc" stroke="#555" stroke-width="2"/>
+<g fill="#555"><rect x="32" y="442" width="12" height="10"/><rect x="50" y="442" width="12" height="10"/><rect x="68" y="442" width="12" height="10"/><rect x="86" y="442" width="12" height="10"/></g>
+<rect x="128" y="436" width="24" height="24" rx="3" fill="#3a6ed8"/>
+<text x="140" y="454" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">P</text>
+<line x1="140" y1="460" x2="140" y2="480" stroke="#555" stroke-width="3"/>
+<g transform="rotate(-15 96 536)">
+<rect x="78" y="528" width="34" height="16" rx="3" fill="#c62828"/>
+<rect x="112" y="531" width="12" height="10" fill="#ccc" stroke="#555" stroke-width="1.5"/>
+</g>
+<text x="34" y="556" font-size="13" fill="#fff" font-weight="700">Parkplatz</text>
+
+<!-- 4 Anruf: Hörer mit Sprechblase -->
+<path d="M232,236 q-8,-14 4,-24 l10,-6 l10,14 l-8,6 q2,8 10,14 l8,-6 l12,12 l-8,8 q-14,8 -26,-6 Z" fill="#555" transform="translate(4,306)"/>
+<rect x="268" y="440" width="114" height="64" rx="10" fill="#fff" stroke="#555" stroke-width="2"/>
+<polygon points="284,504 278,522 300,504" fill="#fff" stroke="#555" stroke-width="2" stroke-linejoin="round"/>
+<line x1="285" y1="504" x2="299" y2="504" stroke="#fff" stroke-width="3"/>
+<text x="276" y="464" font-size="13">Hier ist der</text>
+<text x="276" y="484" font-size="13" font-weight="700">Microsoft-</text>
+<text x="276" y="500" font-size="13" font-weight="700">Support …</text>
+
+<!-- PC in der Mitte -->
+<rect x="156" y="304" width="88" height="60" rx="3" fill="#333"/>
+<rect x="161" y="309" width="78" height="50" fill="#9fb3cf"/>
+<rect x="194" y="364" width="12" height="6" fill="#555"/>
+<rect x="182" y="370" width="36" height="5" rx="2" fill="#555"/>
+
+<!-- Pfeile -->
+<g stroke="#c62828" stroke-width="4">
+<line x1="136" y1="276" x2="152" y2="292"/>
+<line x1="264" y1="276" x2="248" y2="292"/>
+<line x1="136" y1="396" x2="152" y2="380"/>
+<line x1="264" y1="396" x2="248" y2="380"/>
+</g>
+<g fill="#c62828">
+<polygon points="160,300 147.3,295.7 155.7,287.3"/>
+<polygon points="240,300 252.7,295.7 244.3,287.3"/>
+<polygon points="160,372 155.7,384.7 147.3,376.3"/>
+<polygon points="240,372 244.3,384.7 252.7,376.3"/>
+</g>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Der Proxy als Trichter, er ist der einzige Zugang zum Internet. Oben fallen die Anfragen vieler PCs hinein. Sieb 1 ist der URL-Filter: Er sperrt eine ganze Webseite. Sieb 2 ist der Content-Filter: Er sperrt nur einen Teil einer Seite nach dem Inhalt. Unten geht es ins Internet. Seitlich ein Notizblock: Protokoll, wer wann welche Seite aufgerufen hat.</title>
+<rect width="400" height="600" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Proxy = einziger Zugang</text>
+
+<!-- PCs oben -->
+<g>
+<rect x="40" y="44" width="44" height="30" rx="2" fill="#333"/><rect x="43" y="47" width="38" height="24" fill="#9fb3cf"/>
+<rect x="118" y="44" width="44" height="30" rx="2" fill="#333"/><rect x="121" y="47" width="38" height="24" fill="#9fb3cf"/>
+<rect x="196" y="44" width="44" height="30" rx="2" fill="#333"/><rect x="199" y="47" width="38" height="24" fill="#9fb3cf"/>
+<rect x="274" y="44" width="44" height="30" rx="2" fill="#333"/><rect x="277" y="47" width="38" height="24" fill="#9fb3cf"/>
+</g>
+<text x="340" y="64" font-size="13" fill="#555">viele PCs</text>
+
+<!-- Trichter -->
+<path d="M30,120 h300 l-110,250 v80 h-80 v-80 z" fill="#ffebee" stroke="#c62828" stroke-width="3"/>
+<text x="180" y="146" text-anchor="middle" font-size="15" font-weight="700" fill="#c62828">Proxy</text>
+
+<!-- Sieb 1 -->
+<line x1="62" y1="196" x2="298" y2="196" stroke="#555" stroke-width="3" stroke-dasharray="4 4"/>
+<rect x="92" y="206" width="36" height="46" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<line x1="92" y1="206" x2="128" y2="252" stroke="#c62828" stroke-width="4"/><line x1="128" y1="206" x2="92" y2="252" stroke="#c62828" stroke-width="4"/>
+<text x="136" y="222" font-size="14" font-weight="700">1 URL-Filter</text>
+<text x="136" y="242" font-size="13">ganze Seite gesperrt</text>
+
+<!-- Sieb 2 -->
+<line x1="106" y1="282" x2="256" y2="282" stroke="#555" stroke-width="3" stroke-dasharray="4 4"/>
+<rect x="140" y="292" width="40" height="50" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<line x1="146" y1="300" x2="174" y2="300" stroke="#999" stroke-width="2"/><rect x="146" y="308" width="28" height="16" fill="#222"/><line x1="146" y1="332" x2="174" y2="332" stroke="#999" stroke-width="2"/>
+<text x="258" y="306" font-size="14" font-weight="700">2 Content-Filter</text>
+<text x="258" y="326" font-size="13">Teil der Seite</text>
+<text x="258" y="344" font-size="13">gesperrt</text>
+
+<!-- Internet unten -->
+<path d="M120,560 a20,20 0 0 1 6,-38 a28,28 0 0 1 50,-10 a22,22 0 0 1 36,14 a18,18 0 0 1 -4,34 z" fill="#eceff1" stroke="#555" stroke-width="2"/>
+<text x="166" y="548" text-anchor="middle" font-size="14" font-weight="700">Internet</text>
+
+<!-- Protokoll -->
+<rect x="250" y="400" width="136" height="120" rx="4" fill="#fff8e1" stroke="#F2B100" stroke-width="2"/>
+<rect x="250" y="400" width="136" height="24" rx="4" fill="#F2B100"/>
+<text x="318" y="417" text-anchor="middle" font-size="14" font-weight="700">Protokoll</text>
+<text x="262" y="448" font-size="14">wer</text>
+<text x="262" y="474" font-size="14">wann</text>
+<text x="262" y="500" font-size="14">welche Seite</text>
+
+<!-- Pfeile -->
+<line x1="62" y1="80" x2="80" y2="104" stroke="#222" stroke-width="2.5"/><polygon points="87,114 74,108 85,100" fill="#222"/>
+<line x1="140" y1="80" x2="148" y2="102" stroke="#222" stroke-width="2.5"/><polygon points="152,114 141,105 154,100" fill="#222"/>
+<line x1="218" y1="80" x2="210" y2="102" stroke="#222" stroke-width="2.5"/><polygon points="206,114 204,100 217,105" fill="#222"/>
+<line x1="296" y1="80" x2="278" y2="104" stroke="#222" stroke-width="2.5"/><polygon points="271,114 273,100 284,108" fill="#222"/>
+<line x1="180" y1="452" x2="180" y2="490" stroke="#222" stroke-width="2.5"/><polygon points="180,502 173,490 187,490" fill="#222"/>
+<line x1="222" y1="420" x2="244" y2="440" stroke="#F2B100" stroke-width="2.5"/><polygon points="252,448 238,444 246,434" fill="#F2B100"/>
+</svg>

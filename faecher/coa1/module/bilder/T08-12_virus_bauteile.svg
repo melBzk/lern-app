@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 570" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Bauplan eines Virus als Kiste mit vier Fächern. 1 Vervielfältigungsteil: kopiert ihn weiter. 2 Schadteil: richtet Schaden an. 3 Tarnteil: versteckt ihn vor dem Virenschutz. 4 Auslöseteil: wartet auf ein Ereignis, zum Beispiel ein Datum oder den 100. Tastendruck. Darunter: Der Wurm hat dieselben vier Teile.</title>
+<rect width="400" height="570" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Bauplan eines Virus</text>
+
+<!-- Kiste -->
+<rect x="14" y="42" width="372" height="404" rx="10" fill="#f5f7fa" stroke="#555" stroke-width="3"/>
+<line x1="14" y1="143" x2="386" y2="143" stroke="#555" stroke-width="2"/>
+<line x1="14" y1="244" x2="386" y2="244" stroke="#555" stroke-width="2"/>
+<line x1="14" y1="345" x2="386" y2="345" stroke="#555" stroke-width="2"/>
+
+<!-- 1 Kopieren -->
+<rect x="34" y="62" width="40" height="52" rx="2" fill="#fff" stroke="#555" stroke-width="2"/>
+<rect x="56" y="76" width="40" height="52" rx="2" fill="#fff" stroke="#c62828" stroke-width="2"/>
+<line x1="63" y1="90" x2="89" y2="90" stroke="#9fb3cf" stroke-width="3"/><line x1="63" y1="100" x2="89" y2="100" stroke="#9fb3cf" stroke-width="3"/><line x1="63" y1="110" x2="83" y2="110" stroke="#9fb3cf" stroke-width="3"/>
+<text x="120" y="86" font-size="15" font-weight="700"><tspan fill="#c62828">1</tspan> Vervielfältigungsteil</text>
+<text x="120" y="110" font-size="14">kopiert ihn weiter</text>
+
+<!-- 2 Blitz -->
+<polygon points="70,158 44,198 62,198 50,232 86,186 67,186 80,158" fill="#F2B100" stroke="#b58500" stroke-width="1.5"/>
+<text x="120" y="187" font-size="15" font-weight="700"><tspan fill="#c62828">2</tspan> Schadteil</text>
+<text x="120" y="211" font-size="14">richtet Schaden an</text>
+
+<!-- 3 Tarnkappe -->
+<path d="M36,314 h68" stroke="#555" stroke-width="4" stroke-dasharray="7 4"/>
+<path d="M48,312 L70,258 L92,312" fill="#e0e0e0" fill-opacity="0.6" stroke="#555" stroke-width="2.5" stroke-dasharray="6 4"/>
+<path d="M58,296 q12,-10 24,0 q-12,10 -24,0 z" fill="#fff" stroke="#222" stroke-width="2"/><circle cx="70" cy="296" r="3" fill="#222"/><line x1="58" y1="306" x2="82" y2="286" stroke="#c62828" stroke-width="3"/>
+<text x="120" y="280" font-size="15" font-weight="700"><tspan fill="#c62828">3</tspan> Tarnteil</text>
+<text x="120" y="304" font-size="14">versteckt ihn vor dem</text>
+<text x="120" y="322" font-size="14">Virenschutz</text>
+
+<!-- 4 Kalender + Taste -->
+<rect x="28" y="362" width="44" height="44" rx="4" fill="#fff" stroke="#555" stroke-width="2"/>
+<rect x="28" y="362" width="44" height="12" rx="3" fill="#c62828"/>
+<line x1="38" y1="358" x2="38" y2="366" stroke="#555" stroke-width="3"/><line x1="62" y1="358" x2="62" y2="366" stroke="#555" stroke-width="3"/>
+<g fill="#555"><rect x="34" y="380" width="6" height="5"/><rect x="44" y="380" width="6" height="5"/><rect x="54" y="380" width="6" height="5"/><rect x="34" y="389" width="6" height="5"/><rect x="44" y="389" width="6" height="5" fill="#c62828"/></g>
+<rect x="62" y="398" width="42" height="34" rx="5" fill="#fff" stroke="#555" stroke-width="2"/>
+<rect x="62" y="426" width="42" height="6" rx="2" fill="#bdbdbd"/>
+<text x="83" y="420" text-anchor="middle" font-size="13" font-weight="700">100.</text>
+<text x="120" y="381" font-size="15" font-weight="700"><tspan fill="#c62828">4</tspan> Auslöseteil</text>
+<text x="120" y="405" font-size="14">wartet auf ein Ereignis:</text>
+<text x="120" y="423" font-size="14">Datum oder 100. Tastendruck</text>
+
+<!-- Wurm -->
+<rect x="40" y="496" width="320" height="56" rx="10" fill="#fff8e1" stroke="#F2B100" stroke-width="2"/>
+<text x="200" y="530" text-anchor="middle" font-size="15" font-weight="700">Der Wurm hat dieselben vier Teile</text>
+<line x1="200" y1="450" x2="200" y2="478" stroke="#222" stroke-width="3"/><polygon points="200,490 193,478 207,478" fill="#222"/>
+</svg>

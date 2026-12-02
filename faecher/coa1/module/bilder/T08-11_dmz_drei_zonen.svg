@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 620" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Die DMZ zwischen LAN und Internet. Oben das Internet mit einem Laptop vom Außendienst. Darunter die äußere Firewall. In der Mitte die DMZ mit drei Servern: Mail-Server, Intranet-Server und Webserver. Darunter die innere Firewall. Unten das LAN mit Arbeitsplatz-PCs, Druckern, Servern und Zeiterfassung. Ein roter Weg führt vom Außendienst bis in die DMZ, ein roter Weg vom LAN bis in die DMZ. Ein direkter Weg vom Außendienst ins LAN ist gesperrt, rotes X an der inneren Firewall.</title>
+<rect width="400" height="620" fill="#fff"/>
+
+<!-- Internet -->
+<ellipse cx="190" cy="92" rx="180" ry="62" fill="#eceff1" stroke="#555" stroke-width="2"/>
+<text x="80" y="98" font-size="17" font-weight="700">Internet</text>
+<rect x="262" y="66" width="52" height="34" rx="3" fill="#333"/><rect x="266" y="70" width="44" height="26" fill="#9fb3cf"/>
+<path d="M254,100 h68 l-5,7 h-58 z" fill="#555"/>
+<text x="288" y="128" text-anchor="middle" font-size="13" font-weight="700">Außendienst</text>
+
+<!-- aeussere Firewall -->
+<rect x="20" y="168" width="330" height="22" fill="#a1887f" stroke="#5d4037" stroke-width="2"/>
+<path d="M20,179 h330 M60,168 v11 M100,168 v11 M140,168 v11 M180,168 v11 M220,168 v11 M260,168 v11 M300,168 v11 M40,179 v11 M80,179 v11 M120,179 v11 M160,179 v11 M200,179 v11 M240,179 v11 M280,179 v11 M320,179 v11" stroke="#5d4037" stroke-width="1"/>
+<text x="185" y="208" text-anchor="middle" font-size="13" font-weight="700">äußere Firewall</text>
+
+<!-- DMZ -->
+<ellipse cx="185" cy="292" rx="160" ry="74" fill="#ffebee" stroke="#c62828" stroke-width="2.5"/>
+<text x="185" y="246" text-anchor="middle" font-size="17" font-weight="700" fill="#c62828">DMZ</text>
+<g fill="#c62828">
+<rect x="76" y="258" width="44" height="54" rx="3"/><rect x="163" y="258" width="44" height="54" rx="3"/><rect x="250" y="258" width="44" height="54" rx="3"/>
+</g>
+<g stroke="#fff" stroke-width="2">
+<line x1="82" y1="272" x2="114" y2="272"/><line x1="82" y1="284" x2="114" y2="284"/><line x1="169" y1="272" x2="201" y2="272"/><line x1="169" y1="284" x2="201" y2="284"/><line x1="256" y1="272" x2="288" y2="272"/><line x1="256" y1="284" x2="288" y2="284"/>
+</g>
+<text x="98" y="332" text-anchor="middle" font-size="13" font-weight="700">Mail-</text>
+<text x="98" y="348" text-anchor="middle" font-size="13" font-weight="700">Server</text>
+<text x="185" y="332" text-anchor="middle" font-size="13" font-weight="700">Intranet-</text>
+<text x="185" y="348" text-anchor="middle" font-size="13" font-weight="700">Server</text>
+<text x="272" y="332" text-anchor="middle" font-size="13" font-weight="700">Web-</text>
+<text x="272" y="348" text-anchor="middle" font-size="13" font-weight="700">server</text>
+
+<!-- innere Firewall -->
+<rect x="20" y="394" width="370" height="22" fill="#a1887f" stroke="#5d4037" stroke-width="2"/>
+<path d="M20,405 h370 M60,394 v11 M100,394 v11 M140,394 v11 M180,394 v11 M220,394 v11 M260,394 v11 M300,394 v11 M340,394 v11 M40,405 v11 M80,405 v11 M120,405 v11 M160,405 v11 M200,405 v11 M240,405 v11 M280,405 v11 M320,405 v11 M360,405 v11" stroke="#5d4037" stroke-width="1"/>
+<text x="200" y="386" text-anchor="middle" font-size="13" font-weight="700">innere Firewall</text>
+
+<!-- LAN -->
+<ellipse cx="200" cy="520" rx="186" ry="84" fill="#f5f7fa" stroke="#555" stroke-width="2"/>
+<text x="200" y="462" text-anchor="middle" font-size="17" font-weight="700">LAN</text>
+<rect x="56" y="476" width="40" height="28" rx="2" fill="#333"/><rect x="59" y="479" width="34" height="22" fill="#9fb3cf"/>
+<rect x="128" y="482" width="44" height="22" rx="3" fill="#777"/><rect x="136" y="474" width="28" height="8" fill="#fff" stroke="#777"/>
+<rect x="216" y="470" width="28" height="38" rx="3" fill="#555"/>
+<rect x="288" y="476" width="34" height="30" rx="4" fill="#777"/><circle cx="305" cy="491" r="9" fill="#fff"/><line x1="305" y1="491" x2="305" y2="485" stroke="#222" stroke-width="2"/><line x1="305" y1="491" x2="310" y2="491" stroke="#222" stroke-width="2"/>
+<text x="200" y="536" text-anchor="middle" font-size="13">Arbeitsplatz-PCs, Drucker,</text>
+<text x="200" y="554" text-anchor="middle" font-size="13">Server, Zeiterfassung</text>
+
+<!-- rote Wege -->
+<line x1="288" y1="136" x2="276" y2="240" stroke="#c62828" stroke-width="4"/><polygon points="274,254 268,239 283,241" fill="#c62828"/>
+<line x1="76" y1="470" x2="92" y2="374" stroke="#c62828" stroke-width="4"/><polygon points="94,360 99,375 85,373" fill="#c62828"/>
+<!-- gesperrter Weg -->
+<path d="M330,110 C380,180 380,300 372,384" fill="none" stroke="#999" stroke-width="2.5" stroke-dasharray="6 5"/>
+<line x1="358" y1="372" x2="386" y2="400" stroke="#c62828" stroke-width="5"/><line x1="386" y1="372" x2="358" y2="400" stroke="#c62828" stroke-width="5"/>
+<text x="392" y="436" text-anchor="end" font-size="13" font-weight="700" fill="#c62828">nicht ins LAN</text>
+</svg>

@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Vier Arten von Schadsoftware unter dem Schirm Malware als Oberbegriff. Virus: ein Käfer klebt an einem Dokument, er braucht eine Wirtsdatei. Wurm: kriecht von selbst von PC zu PC, er verbreitet sich selbst. Trojaner: ein Geschenkpaket, aus dem ein dunkler Schatten schaut, er sieht nützlich aus. Backdoor: eine kleine Tür in der Mauer Firewall, davor eine Fernbedienung, Fernsteuerung von außen.</title>
+<rect width="400" height="600" fill="#fff"/>
+
+<!-- Schirm -->
+<path d="M20,100 A180,70 0 0 1 380,100 q-22,-12 -45,0 q-22,-12 -45,0 q-22,-12 -45,0 q-22,-12 -45,0 q-22,-12 -45,0 q-22,-12 -45,0 q-22,-12 -45,0 q-22,-12 -45,0 z" fill="#555"/>
+<line x1="200" y1="30" x2="200" y2="22" stroke="#555" stroke-width="4"/>
+<text x="200" y="76" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">Malware = Oberbegriff</text>
+
+<!-- Felder -->
+<rect x="10" y="112" width="185" height="230" rx="10" fill="#f5f7fa"/>
+<rect x="205" y="112" width="185" height="230" rx="10" fill="#f5f7fa"/>
+<rect x="10" y="352" width="185" height="238" rx="10" fill="#f5f7fa"/>
+<rect x="205" y="352" width="185" height="238" rx="10" fill="#f5f7fa"/>
+
+<!-- 1 Virus -->
+<text x="102" y="138" text-anchor="middle" font-size="17" font-weight="700">Virus</text>
+<path d="M52,156 h52 l18,18 v76 h-70 z" fill="#fff" stroke="#555" stroke-width="2"/>
+<path d="M104,156 v18 h18" fill="none" stroke="#555" stroke-width="2"/>
+<line x1="62" y1="186" x2="108" y2="186" stroke="#9fb3cf" stroke-width="4"/>
+<line x1="62" y1="200" x2="100" y2="200" stroke="#9fb3cf" stroke-width="4"/>
+<line x1="62" y1="214" x2="106" y2="214" stroke="#9fb3cf" stroke-width="4"/>
+<line x1="62" y1="228" x2="94" y2="228" stroke="#9fb3cf" stroke-width="4"/>
+<!-- Käfer -->
+<g stroke="#222" stroke-width="2">
+<line x1="114" y1="206" x2="104" y2="200"/><line x1="114" y1="214" x2="102" y2="214"/><line x1="114" y1="222" x2="104" y2="228"/>
+<line x1="142" y1="206" x2="152" y2="200"/><line x1="142" y1="214" x2="154" y2="214"/><line x1="142" y1="222" x2="152" y2="228"/>
+</g>
+<ellipse cx="128" cy="216" rx="14" ry="17" fill="#c62828"/>
+<circle cx="128" cy="196" r="7" fill="#222"/>
+<line x1="128" y1="202" x2="128" y2="232" stroke="#fff" stroke-width="1.5"/>
+<text x="102" y="296" text-anchor="middle" font-size="14" font-weight="700" fill="#c62828">braucht eine</text>
+<text x="102" y="316" text-anchor="middle" font-size="14" font-weight="700" fill="#c62828">Wirtsdatei</text>
+
+<!-- 2 Wurm -->
+<text x="297" y="138" text-anchor="middle" font-size="17" font-weight="700">Wurm</text>
+<g>
+<rect x="216" y="200" width="44" height="32" rx="2" fill="#333"/><rect x="219" y="203" width="38" height="26" fill="#9fb3cf"/><rect x="233" y="232" width="10" height="6" fill="#555"/><rect x="226" y="238" width="24" height="4" fill="#555"/>
+<rect x="276" y="200" width="44" height="32" rx="2" fill="#333"/><rect x="279" y="203" width="38" height="26" fill="#9fb3cf"/><rect x="293" y="232" width="10" height="6" fill="#555"/><rect x="286" y="238" width="24" height="4" fill="#555"/>
+<rect x="336" y="200" width="44" height="32" rx="2" fill="#333"/><rect x="339" y="203" width="38" height="26" fill="#9fb3cf"/><rect x="353" y="232" width="10" height="6" fill="#555"/><rect x="346" y="238" width="24" height="4" fill="#555"/>
+</g>
+<!-- Wurm-Koerper -->
+<path d="M236,196 q8,-22 18,-10 q10,12 18,-6 q8,-14 16,-4" fill="none" stroke="#c62828" stroke-width="7" stroke-linecap="round"/>
+<circle cx="291" cy="174" r="7" fill="#c62828"/>
+<circle cx="293" cy="172" r="1.8" fill="#fff"/>
+<!-- Pfeile zwischen PCs -->
+<line x1="261" y1="262" x2="290" y2="262" stroke="#222" stroke-width="3"/><polygon points="300,262 289,256 289,268" fill="#222"/>
+<line x1="321" y1="262" x2="350" y2="262" stroke="#222" stroke-width="3"/><polygon points="360,262 349,256 349,268" fill="#222"/>
+<text x="297" y="296" text-anchor="middle" font-size="14" font-weight="700" fill="#c62828">verbreitet sich</text>
+<text x="297" y="316" text-anchor="middle" font-size="14" font-weight="700" fill="#c62828">selbst</text>
+
+<!-- 3 Trojaner -->
+<text x="102" y="378" text-anchor="middle" font-size="17" font-weight="700">Trojaner</text>
+<!-- Schatten -->
+<path d="M66,432 q36,-26 72,0 v14 h-72 z" fill="#222"/>
+<circle cx="92" cy="430" r="3.5" fill="#fff"/><circle cx="112" cy="430" r="3.5" fill="#fff"/>
+<!-- Deckel (angehoben) -->
+<rect x="52" y="398" width="100" height="20" rx="3" fill="#9fb3cf" stroke="#555" stroke-width="2" transform="rotate(-8 102 408)"/>
+<!-- Paket -->
+<rect x="58" y="440" width="88" height="72" rx="3" fill="#9fb3cf" stroke="#555" stroke-width="2"/>
+<rect x="95" y="440" width="14" height="72" fill="#F2B100"/>
+<path d="M102,398 q-24,-22 -26,-4 q2,12 26,4 q24,-22 26,-4 q-2,12 -26,4 z" fill="#F2B100" stroke="#b58500" stroke-width="1.5" transform="rotate(-8 102 408)"/>
+<text x="102" y="546" text-anchor="middle" font-size="14" font-weight="700" fill="#c62828">sieht nützlich aus</text>
+<text x="102" y="566" text-anchor="middle" font-size="13" fill="#555">– schadet heimlich</text>
+
+<!-- 4 Backdoor -->
+<text x="297" y="378" text-anchor="middle" font-size="17" font-weight="700">Backdoor</text>
+<rect x="218" y="396" width="104" height="116" fill="#bcaaa4"/>
+<g stroke="#8d6e63" stroke-width="2">
+<line x1="218" y1="425" x2="322" y2="425"/><line x1="218" y1="454" x2="322" y2="454"/><line x1="218" y1="483" x2="322" y2="483"/>
+<line x1="270" y1="396" x2="270" y2="425"/><line x1="244" y1="425" x2="244" y2="454"/><line x1="296" y1="425" x2="296" y2="454"/>
+<line x1="235" y1="454" x2="235" y2="483"/><line x1="235" y1="483" x2="235" y2="512"/>
+</g>
+<rect x="218" y="402" width="104" height="20" fill="#555"/>
+<text x="270" y="417" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Firewall</text>
+<!-- Tuer offen -->
+<rect x="258" y="460" width="34" height="52" fill="#fff8e1" stroke="#F2B100" stroke-width="2"/>
+<path d="M292,460 l16,-6 v62 l-16,-4 z" fill="#F2B100"/>
+<!-- Fernbedienung -->
+<rect x="350" y="446" width="26" height="56" rx="6" fill="#333"/>
+<circle cx="363" cy="460" r="5" fill="#c62828"/>
+<rect x="356" y="472" width="6" height="6" fill="#ddd"/><rect x="364" y="472" width="6" height="6" fill="#ddd"/>
+<rect x="356" y="482" width="6" height="6" fill="#ddd"/><rect x="364" y="482" width="6" height="6" fill="#ddd"/>
+<path d="M342,452 a14,14 0 0 0 0,18" fill="none" stroke="#c62828" stroke-width="2"/>
+<!-- Pfeil -->
+<line x1="344" y1="490" x2="296" y2="490" stroke="#c62828" stroke-width="3"/><polygon points="284,490 296,483 296,497" fill="#c62828"/>
+<text x="297" y="546" text-anchor="middle" font-size="14" font-weight="700" fill="#c62828">Fernsteuerung</text>
+<text x="297" y="566" text-anchor="middle" font-size="14" font-weight="700" fill="#c62828">von außen</text>
+</svg>

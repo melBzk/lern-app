@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Fernzugriff mit Portweiterleitung. Ein Laptop unterwegs verbindet sich über das Internet mit dem Router der Firma, der die öffentliche Adresse 203.0.113.7 hat. Am Router ist nur Port 3389 geöffnet. Der Router leitet alles auf Port 3389 an genau einen PC im LAN weiter, 192.168.178.20, auf dem Remote Desktop läuft. Die beiden anderen PCs bekommen nichts. Alle Adressen sind Beispiele.</title>
+<rect width="400" height="600" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Von unterwegs auf den Büro-PC</text>
+
+<!-- Laptop -->
+<rect x="170" y="44" width="60" height="38" rx="3" fill="#333"/><rect x="174" y="48" width="52" height="30" fill="#9fb3cf"/>
+<path d="M160,82 h80 l-6,8 h-68 z" fill="#555"/>
+<text x="250" y="72" font-size="14" font-weight="700">unterwegs</text>
+
+<!-- Wolke -->
+<path d="M150,170 a22,22 0 0 1 6,-40 a30,30 0 0 1 54,-10 a24,24 0 0 1 38,16 a20,20 0 0 1 -4,34 z" fill="#eceff1" stroke="#555" stroke-width="2"/>
+<text x="200" y="157" text-anchor="middle" font-size="15" font-weight="700">Internet</text>
+
+<!-- Router -->
+<rect x="80" y="214" width="240" height="78" rx="8" fill="#555"/>
+<text x="96" y="240" font-size="15" font-weight="700" fill="#fff">Router + Firewall</text>
+<text x="96" y="262" font-size="13" fill="#fff">öffentliche Adresse</text>
+<text x="96" y="281" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#fff">203.0.113.7</text>
+<!-- Tuer -->
+<rect x="262" y="234" width="38" height="58" fill="#fff8e1" stroke="#F2B100" stroke-width="2"/>
+<path d="M262,234 l-14,6 v52 l14,0 z" fill="#F2B100"/>
+<rect x="250" y="196" width="66" height="22" rx="4" fill="#c62828"/>
+<text x="283" y="212" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Port 3389</text>
+
+<!-- LAN -->
+<rect x="14" y="372" width="372" height="170" rx="12" fill="#f5f7fa" stroke="#555" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="28" y="394" font-size="14" font-weight="700">LAN (Firma)</text>
+<!-- PC grau 1 -->
+<g opacity="0.45">
+<rect x="40" y="420" width="56" height="40" rx="2" fill="#333"/><rect x="44" y="424" width="48" height="32" fill="#bbb"/><rect x="62" y="460" width="12" height="7" fill="#555"/><rect x="54" y="467" width="28" height="5" fill="#555"/>
+<rect x="160" y="420" width="56" height="40" rx="2" fill="#333"/><rect x="164" y="424" width="48" height="32" fill="#bbb"/><rect x="182" y="460" width="12" height="7" fill="#555"/><rect x="174" y="467" width="28" height="5" fill="#555"/>
+</g>
+<!-- Ziel-PC -->
+<rect x="280" y="420" width="56" height="40" rx="2" fill="#333" stroke="#c62828" stroke-width="3"/><rect x="284" y="424" width="48" height="32" fill="#9fb3cf"/><rect x="302" y="460" width="12" height="7" fill="#555"/><rect x="294" y="467" width="28" height="5" fill="#555"/>
+<text x="372" y="496" text-anchor="end" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#c62828">192.168.178.20</text>
+<text x="372" y="516" text-anchor="end" font-size="13" font-weight="700" fill="#c62828">Remote Desktop</text>
+
+<!-- Pfeile -->
+<line x1="200" y1="94" x2="200" y2="110" stroke="#222" stroke-width="3"/><polygon points="200,122 193,110 207,110" fill="#222"/>
+<line x1="200" y1="174" x2="200" y2="200" stroke="#222" stroke-width="3"/><polygon points="200,212 193,200 207,200" fill="#222"/>
+<line x1="282" y1="294" x2="304" y2="400" stroke="#c62828" stroke-width="4"/><polygon points="307,414 297,402 311,399" fill="#c62828"/>
+<text x="20" y="340" font-size="15" font-weight="700" fill="#c62828">Portweiterleitung:</text>
+<text x="20" y="360" font-size="13" fill="#c62828">alles auf 3389 → genau dieser PC</text>
+<text x="200" y="572" text-anchor="middle" font-size="13" fill="#555">Die anderen PCs bekommen nichts.</text>
+<text x="200" y="592" text-anchor="middle" font-size="13" fill="#777">Adressen = Beispiele</text>
+</svg>

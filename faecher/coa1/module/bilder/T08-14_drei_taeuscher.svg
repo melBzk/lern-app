@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Drei Täuscher, drei Tricks. Erstens Hoax: Ein Brief mit Ausrufezeichen wird an viele weitergeschickt, eine falsche Warnung, die weitergeleitet werden soll. Zweitens Scareware: Ein Bildschirm zeigt ein rotes Warnfenster 37 Viren mit dem Knopf Jetzt kaufen, ein erfundenes Problem, das etwas verkaufen will. Drittens Rootkit: Im Querschnitt durch den PC sitzt ganz unten ein versteckter Käfer mit Tarnkappe, er versteckt sich tief im System. Darunter: Alle drei zählt das Buch zur Schadsoftware, neben Virus, Wurm, Trojaner und Ransomware.</title>
+<rect width="400" height="600" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Drei Täuscher – drei Tricks</text>
+
+<!-- ===== 1 Hoax ===== -->
+<rect x="10" y="44" width="380" height="150" rx="10" fill="#fff8e1"/>
+<rect x="24" y="96" width="70" height="48" rx="3" fill="#fff" stroke="#555" stroke-width="2.5"/>
+<polyline points="24,96 59,122 94,96" fill="none" stroke="#555" stroke-width="2"/>
+<circle cx="94" cy="96" r="12" fill="#c62828"/>
+<text x="94" y="102" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">!</text>
+<g stroke="#555" stroke-width="2.5">
+<line x1="100" y1="114" x2="126" y2="91"/>
+<line x1="100" y1="120" x2="124" y2="118"/>
+<line x1="100" y1="126" x2="126" y2="149"/>
+</g>
+<g fill="#555">
+<polygon points="134,84 129,96.4 121,87.4"/>
+<polygon points="134,118 122,112 122,124"/>
+<polygon points="134,156 121,152.6 129,143.6"/>
+</g>
+<g fill="#fff" stroke="#555" stroke-width="2">
+<rect x="136" y="72" width="36" height="24" rx="2"/><polyline points="136,72 154,86 172,72" fill="none"/>
+<rect x="136" y="106" width="36" height="24" rx="2"/><polyline points="136,106 154,120 172,106" fill="none"/>
+<rect x="136" y="144" width="36" height="24" rx="2"/><polyline points="136,144 154,158 172,144" fill="none"/>
+</g>
+<text x="190" y="84" font-size="18" font-weight="700">Hoax</text>
+<text x="190" y="112">Falsche Warnung –</text>
+<text x="190" y="132">soll weitergeleitet</text>
+<text x="190" y="152">werden</text>
+
+<!-- ===== 2 Scareware ===== -->
+<rect x="10" y="204" width="380" height="150" rx="10" fill="#fff8e1"/>
+<rect x="24" y="220" width="146" height="100" rx="3" fill="#333"/>
+<rect x="30" y="226" width="134" height="88" fill="#9fb3cf"/>
+<rect x="89" y="320" width="16" height="8" fill="#555"/>
+<rect x="73" y="328" width="48" height="6" rx="2" fill="#555"/>
+<rect x="38" y="232" width="118" height="76" rx="4" fill="#c62828"/>
+<text x="97" y="256" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">37 Viren!</text>
+<rect x="46" y="270" width="102" height="28" rx="5" fill="#2e7d32"/>
+<text x="97" y="289" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Jetzt kaufen</text>
+<text x="190" y="244" font-size="18" font-weight="700">Scareware</text>
+<text x="190" y="272">Erfundenes Problem –</text>
+<text x="190" y="292">will verkaufen</text>
+
+<!-- ===== 3 Rootkit ===== -->
+<rect x="10" y="364" width="380" height="150" rx="10" fill="#fff8e1"/>
+<rect x="24" y="378" width="146" height="30" fill="#ffe082"/>
+<rect x="24" y="408" width="146" height="30" fill="#bbdefb"/>
+<rect x="24" y="438" width="146" height="30" fill="#90caf9"/>
+<rect x="24" y="468" width="146" height="34" fill="#a5d6a7"/>
+<rect x="24" y="378" width="146" height="124" fill="none" stroke="#555" stroke-width="2"/>
+<g transform="translate(140,490)">
+<g stroke="#222" stroke-width="2"><line x1="-13" y1="-3" x2="13" y2="-3"/><line x1="-13" y1="4" x2="13" y2="4"/></g>
+<ellipse rx="8" ry="9" fill="#c62828"/>
+<circle cy="-11" r="5" fill="#c62828"/>
+<path d="M-9,-12 Q0,-32 9,-12 Z" fill="#222"/><line x1="-13" y1="-12" x2="13" y2="-12" stroke="#222" stroke-width="3" stroke-linecap="round"/>
+</g>
+<text x="190" y="404" font-size="18" font-weight="700">Rootkit</text>
+<text x="190" y="432">Versteckt sich</text>
+<text x="190" y="452">tief im System</text>
+
+<!-- ===== Balken ===== -->
+<rect x="10" y="526" width="380" height="62" rx="10" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<text x="200" y="551" text-anchor="middle" font-size="13" font-weight="700">Alle drei zählt das Buch zur Schadsoftware –</text>
+<text x="200" y="573" text-anchor="middle" font-size="13">neben Virus, Wurm, Trojaner, Ransomware</text>
+</svg>

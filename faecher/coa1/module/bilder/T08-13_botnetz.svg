@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 620" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>So funktioniert ein Botnetz. Oben sitzt der Täter am Laptop und lenkt einen Steuerserver, auch Command-and-Control-Server genannt. Der Steuerserver schickt Befehle an sechs infizierte Geräte, die Bots: drei PCs, einen Laptop, einen Router und eine Webcam. Neben einem PC sitzt die Besitzerin mit Kaffee und denkt: Alles normal. Alle Bots greifen gleichzeitig einen Webserver an, der überlastet ist, das ist ein DDoS-Angriff, und sie verschicken Spam.</title>
+<rect width="400" height="620" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Ein Steuerserver, viele Bots</text>
+
+<!-- Taeter -->
+<circle cx="170" cy="58" r="12" fill="#222"/><rect x="158" y="53" width="24" height="6" fill="#555"/>
+<path d="M150,108 v-22 a20,18 0 0 1 40,0 v22 z" fill="#555"/>
+<rect x="194" y="76" width="48" height="28" rx="2" fill="#333"/><rect x="197" y="79" width="42" height="22" fill="#9fb3cf"/>
+<path d="M188,104 h60 l-5,6 h-50 z" fill="#555"/>
+<text x="258" y="94" font-size="14" font-weight="700" fill="#c62828">Täter</text>
+
+<!-- Steuerserver -->
+<rect x="130" y="142" width="140" height="54" rx="6" fill="#333"/>
+<text x="200" y="166" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Steuerserver</text>
+<line x1="146" y1="180" x2="230" y2="180" stroke="#777" stroke-width="3"/>
+<circle cx="250" cy="180" r="4" fill="#c62828"/>
+<text x="200" y="214" text-anchor="middle" font-size="13">(Command-and-Control)</text>
+
+<!-- Befehlslinien -->
+<g stroke="#555" stroke-width="1.5" stroke-dasharray="5 4">
+<line x1="200" y1="220" x2="60" y2="252"/><line x1="200" y1="220" x2="150" y2="252"/><line x1="200" y1="220" x2="240" y2="252"/>
+<line x1="200" y1="220" x2="105" y2="334"/><line x1="200" y1="220" x2="195" y2="334"/><line x1="200" y1="220" x2="285" y2="334"/>
+</g>
+<text x="290" y="160" font-size="13" fill="#555">schickt</text>
+<text x="290" y="176" font-size="13" fill="#555">Befehle</text>
+
+<!-- Reihe 1: PC, Laptop, PC -->
+<rect x="34" y="254" width="52" height="36" rx="2" fill="#333"/><rect x="38" y="258" width="44" height="28" fill="#9fb3cf"/><rect x="54" y="290" width="12" height="6" fill="#555"/><rect x="46" y="296" width="28" height="4" fill="#555"/>
+<rect x="126" y="260" width="48" height="30" rx="2" fill="#333"/><rect x="129" y="263" width="42" height="24" fill="#9fb3cf"/><path d="M120,290 h60 l-5,7 h-50 z" fill="#555"/>
+<rect x="214" y="254" width="52" height="36" rx="2" fill="#333"/><rect x="218" y="258" width="44" height="28" fill="#9fb3cf"/><rect x="234" y="290" width="12" height="6" fill="#555"/><rect x="226" y="296" width="28" height="4" fill="#555"/>
+<!-- Reihe 2: Router, Webcam, PC -->
+<rect x="76" y="352" width="58" height="22" rx="4" fill="#555"/><line x1="88" y1="352" x2="84" y2="336" stroke="#555" stroke-width="3"/><line x1="122" y1="352" x2="126" y2="336" stroke="#555" stroke-width="3"/>
+<circle cx="90" cy="363" r="2.5" fill="#9ccc65"/><circle cx="100" cy="363" r="2.5" fill="#9ccc65"/>
+<circle cx="195" cy="356" r="16" fill="#333"/><circle cx="195" cy="356" r="7" fill="#9fb3cf"/><rect x="185" y="372" width="20" height="6" fill="#555"/>
+<rect x="259" y="340" width="52" height="36" rx="2" fill="#333"/><rect x="263" y="344" width="44" height="28" fill="#9fb3cf"/><rect x="279" y="376" width="12" height="6" fill="#555"/><rect x="271" y="382" width="28" height="4" fill="#555"/>
+<!-- Bot-Aufkleber -->
+<g fill="#c62828">
+<rect x="70" y="244" width="30" height="17" rx="4"/><rect x="160" y="250" width="30" height="17" rx="4"/><rect x="250" y="244" width="30" height="17" rx="4"/>
+<rect x="116" y="340" width="30" height="17" rx="4"/><rect x="204" y="334" width="30" height="17" rx="4"/><rect x="295" y="330" width="30" height="17" rx="4"/>
+</g>
+<g font-size="13" font-weight="700" fill="#fff" text-anchor="middle">
+<text x="85" y="257">Bot</text><text x="175" y="263">Bot</text><text x="265" y="257">Bot</text>
+<text x="131" y="353">Bot</text><text x="219" y="347">Bot</text><text x="310" y="343">Bot</text>
+</g>
+
+<!-- Besitzerin mit Kaffee -->
+<circle cx="326" cy="268" r="11" fill="#9fb3cf"/><path d="M308,306 v-16 a18,14 0 0 1 36,0 v16 z" fill="#9fb3cf"/>
+<rect x="346" y="284" width="14" height="16" rx="2" fill="#fff" stroke="#8d6e63" stroke-width="2"/><path d="M360,288 a4,4 0 0 1 0,8" fill="none" stroke="#8d6e63" stroke-width="2"/>
+<rect x="296" y="214" width="96" height="30" rx="14" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<text x="344" y="234" text-anchor="middle" font-size="13">Alles normal</text>
+<circle cx="332" cy="250" r="3" fill="#fff" stroke="#555" stroke-width="1.5"/><circle cx="328" cy="256" r="2" fill="#fff" stroke="#555" stroke-width="1.5"/>
+
+<!-- Ziele -->
+<rect x="30" y="440" width="150" height="100" rx="6" fill="#ffebee" stroke="#c62828" stroke-width="3"/>
+<text x="105" y="464" text-anchor="middle" font-size="14" font-weight="700">Webserver</text>
+<rect x="48" y="474" width="114" height="12" fill="#bdbdbd"/><rect x="48" y="492" width="114" height="12" fill="#bdbdbd"/>
+<circle cx="154" cy="480" r="4" fill="#c62828"/><circle cx="154" cy="498" r="4" fill="#c62828"/>
+<text x="105" y="528" text-anchor="middle" font-size="14" font-weight="700" fill="#c62828">überlastet!</text>
+<text x="105" y="568" text-anchor="middle" font-size="18" font-weight="700" fill="#c62828">DDoS</text>
+
+<g fill="#fff" stroke="#555" stroke-width="2">
+<rect x="250" y="476" width="70" height="44"/><rect x="262" y="466" width="70" height="44"/><rect x="274" y="456" width="70" height="44"/>
+</g>
+<path d="M274,456 l35,24 l35,-24" fill="none" stroke="#555" stroke-width="1.5"/>
+<text x="297" y="568" text-anchor="middle" font-size="18" font-weight="700">Spam</text>
+
+<!-- dicke Pfeile -->
+<line x1="100" y1="384" x2="98" y2="418" stroke="#c62828" stroke-width="6"/><polygon points="97,434 88,416 108,417" fill="#c62828"/>
+<line x1="190" y1="386" x2="150" y2="420" stroke="#c62828" stroke-width="6"/><polygon points="138,431 145,412 158,427" fill="#c62828"/>
+<line x1="285" y1="392" x2="295" y2="432" stroke="#c62828" stroke-width="6"/><polygon points="299,448 285,432 305,428" fill="#c62828"/>
+<line x1="200" y1="114" x2="200" y2="128" stroke="#222" stroke-width="3"/><polygon points="200,140 193,128 207,128" fill="#222"/>
+<text x="200" y="604" text-anchor="middle" font-size="13" fill="#555">Die Besitzer merken meist nichts.</text>
+</svg>

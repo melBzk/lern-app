@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 566" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Vergleich aus dem Alltag. Ein Mehrfamilienhaus im Querschnitt. Unten an der Haustür steht ein Pförtner, Schild: Pförtner gleich Hardware-Firewall im Router. Er hält Fremde vom ganzen Haus fern. Oben im zweiten Stock hat die Wohnungstür ein eigenes Schloss, Schild: Schloss gleich Software-Firewall im PC. Darunter drei Türen: Büro für das Profil Domäne, zentral verwaltet mit Ausweisleser. Zuhause für das Profil privat mit einem Riegel. Hotel für das Profil öffentlich mit drei Riegeln.</title>
+<rect width="400" height="566" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Pförtner am Haus, Schloss an der Tür</text>
+
+<!-- Haus -->
+<polygon points="26,122 200,46 374,122" fill="#78909c"/>
+<rect x="40" y="120" width="320" height="230" fill="#f5f7fa" stroke="#555" stroke-width="2.5"/>
+<line x1="40" y1="206" x2="360" y2="206" stroke="#555" stroke-width="2.5"/>
+<line x1="40" y1="260" x2="360" y2="260" stroke="#555" stroke-width="2.5"/>
+
+<!-- 2. Stock: Wohnungstuer mit Schloss -->
+<rect x="54" y="128" width="292" height="24" rx="4" fill="#3a6ed8"/>
+<text x="200" y="145" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Schloss = Software-Firewall (PC)</text>
+<text x="56" y="184" font-size="13">deine Wohnung</text>
+<rect x="250" y="158" width="38" height="48" fill="#8d6e63"/>
+<rect x="276" y="178" width="18" height="15" rx="2" fill="#F2B100" stroke="#222" stroke-width="1.5"/>
+<path d="M279,178 v-5 a6,6 0 0 1 12,0 v5" fill="none" stroke="#222" stroke-width="2.5"/>
+
+<!-- 1. Stock: Fenster -->
+<rect x="80" y="220" width="40" height="28" fill="#9fb3cf" stroke="#555" stroke-width="1.5"/>
+<rect x="180" y="220" width="40" height="28" fill="#9fb3cf" stroke="#555" stroke-width="1.5"/>
+<rect x="280" y="220" width="40" height="28" fill="#9fb3cf" stroke="#555" stroke-width="1.5"/>
+
+<!-- Erdgeschoss: Pfoertner an der Haustuer -->
+<rect x="54" y="266" width="292" height="24" rx="4" fill="#555"/>
+<text x="200" y="283" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Pförtner = Hardware-Firewall (Router)</text>
+<rect x="182" y="296" width="40" height="54" fill="#8d6e63"/>
+<circle cx="214" cy="325" r="3" fill="#F2B100"/>
+<circle cx="150" cy="310" r="9" fill="#555"/>
+<rect x="139" y="298" width="22" height="6" rx="2" fill="#222"/>
+<path d="M134,350 L134,334 Q134,322 150,322 Q166,322 166,334 L166,350 Z" fill="#555"/>
+<text x="56" y="330" font-size="13">ganzes</text>
+<text x="56" y="346" font-size="13">Haus</text>
+
+<!-- Drei Tueren -->
+<text x="200" y="384" text-anchor="middle" font-size="15" font-weight="700">Je nach Ort anders abschließen</text>
+
+<rect x="10" y="396" width="120" height="162" rx="8" fill="#f5f7fa"/>
+<text x="70" y="418" text-anchor="middle" font-weight="700">Büro</text>
+<text x="70" y="436" text-anchor="middle" font-size="13">Domäne</text>
+<rect x="48" y="446" width="44" height="80" fill="#8d6e63"/>
+<rect x="98" y="474" width="14" height="22" rx="2" fill="#555"/>
+<circle cx="105" cy="481" r="3" fill="#7bd17f"/>
+<text x="70" y="548" text-anchor="middle" font-size="13">zentral verwaltet</text>
+
+<rect x="140" y="396" width="120" height="162" rx="8" fill="#f5f7fa"/>
+<text x="200" y="418" text-anchor="middle" font-weight="700">Zuhause</text>
+<text x="200" y="436" text-anchor="middle" font-size="13">privat</text>
+<rect x="178" y="446" width="44" height="80" fill="#8d6e63"/>
+<rect x="214" y="483" width="18" height="7" rx="1" fill="#F2B100" stroke="#222" stroke-width="1.5"/>
+<text x="200" y="548" text-anchor="middle" font-size="13">1 Riegel</text>
+
+<rect x="270" y="396" width="120" height="162" rx="8" fill="#fff8e1" stroke="#c62828" stroke-width="2.5"/>
+<text x="330" y="418" text-anchor="middle" font-weight="700">Hotel</text>
+<text x="330" y="436" text-anchor="middle" font-size="13">öffentlich</text>
+<rect x="308" y="446" width="44" height="80" fill="#8d6e63"/>
+<rect x="344" y="462" width="18" height="7" rx="1" fill="#F2B100" stroke="#222" stroke-width="1.5"/>
+<rect x="344" y="483" width="18" height="7" rx="1" fill="#F2B100" stroke="#222" stroke-width="1.5"/>
+<rect x="344" y="504" width="18" height="7" rx="1" fill="#F2B100" stroke="#222" stroke-width="1.5"/>
+<text x="330" y="548" text-anchor="middle" font-size="13" font-weight="700" fill="#c62828">3 Riegel</text>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 540" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Programm-Regel oder Port-Regel. Oben: Regel Programm Firefox blockiert. Der rote Pfeil von Firefox endet an der Firewall-Mauer. Der grüne Pfeil von Edge geht durch die Mauer ins Internet. Unten: Regel Port 80 blockiert. Die Tür Port 80 in der Mauer ist zu. Firefox und Edge haben beide einen roten Pfeil, der vor der Tür endet. Kein Browser kommt über Port 80 ins Internet.</title>
+<defs>
+<pattern id="ziegel" width="24" height="28" patternUnits="userSpaceOnUse">
+<rect width="24" height="28" fill="#d7774f"/>
+<path d="M0,1 H24 M0,14 H24 M1,0 V14 M12,14 V28" stroke="#fff" stroke-width="2"/>
+</pattern>
+</defs>
+<rect width="400" height="540" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Programm sperren oder Port sperren?</text>
+
+<!-- ===== Panel 1 ===== -->
+<rect x="10" y="42" width="380" height="226" rx="10" fill="#f5f7fa"/>
+<text x="24" y="68" font-size="15" font-weight="700">Regel: Programm <tspan fill="#c62828">Firefox</tspan> blockiert</text>
+<rect x="216" y="84" width="24" height="168" fill="url(#ziegel)"/>
+<path d="M276,156 a24,24 0 0 1 4,-47 a28,28 0 0 1 50,-8 a24,24 0 0 1 36,24 a18,18 0 0 1 -6,31 z" transform="translate(10,52)" fill="#eceff1" stroke="#555" stroke-width="2.5"/>
+<text x="330" y="186" text-anchor="middle" font-size="14" font-weight="700">Internet</text>
+<!-- Browser -->
+<rect x="22" y="106" width="104" height="44" rx="4" fill="#fff" stroke="#c62828" stroke-width="2.5"/>
+<rect x="23" y="107" width="102" height="10" fill="#ddd"/>
+<text x="74" y="141" text-anchor="middle" font-weight="700">Firefox</text>
+<rect x="22" y="180" width="104" height="44" rx="4" fill="#fff" stroke="#555" stroke-width="2"/>
+<rect x="23" y="181" width="102" height="10" fill="#ddd"/>
+<text x="74" y="215" text-anchor="middle" font-weight="700">Edge</text>
+<!-- Pfeile -->
+<line x1="130" y1="128" x2="198" y2="128" stroke="#c62828" stroke-width="5"/>
+<polygon points="214,128 196,118 196,138" fill="#c62828"/>
+<line x1="130" y1="202" x2="264" y2="202" stroke="#2e7d32" stroke-width="5"/>
+<polygon points="282,202 262,191 262,213" fill="#2e7d32"/>
+<text x="74" y="254" text-anchor="middle" font-size="13" font-weight="700" fill="#2e7d32">Edge kommt durch</text>
+
+<!-- ===== Panel 2 ===== -->
+<rect x="10" y="280" width="380" height="250" rx="10" fill="#f5f7fa"/>
+<text x="24" y="306" font-size="15" font-weight="700">Regel: <tspan fill="#c62828">Port 80</tspan> blockiert</text>
+<rect x="216" y="340" width="24" height="176" fill="url(#ziegel)"/>
+<!-- Tuer Port 80 -->
+<rect x="210" y="394" width="36" height="58" fill="#8d6e63" stroke="#222" stroke-width="1.5"/>
+<rect x="219" y="420" width="18" height="15" rx="2" fill="#F2B100" stroke="#222" stroke-width="1.5"/>
+<path d="M222,420 v-5 a6,6 0 0 1 12,0 v5" fill="none" stroke="#222" stroke-width="2.5"/>
+<rect x="190" y="320" width="76" height="24" rx="4" fill="#c62828"/>
+<text x="228" y="337" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Port 80</text>
+<path d="M276,156 a24,24 0 0 1 4,-47 a28,28 0 0 1 50,-8 a24,24 0 0 1 36,24 a18,18 0 0 1 -6,31 z" transform="translate(10,300)" fill="#eceff1" stroke="#555" stroke-width="2.5"/>
+<text x="330" y="434" text-anchor="middle" font-size="14" font-weight="700">Internet</text>
+<!-- Browser -->
+<rect x="22" y="352" width="104" height="44" rx="4" fill="#fff" stroke="#c62828" stroke-width="2.5"/>
+<rect x="23" y="353" width="102" height="10" fill="#ddd"/>
+<text x="74" y="387" text-anchor="middle" font-weight="700">Firefox</text>
+<rect x="22" y="450" width="104" height="44" rx="4" fill="#fff" stroke="#c62828" stroke-width="2.5"/>
+<rect x="23" y="451" width="102" height="10" fill="#ddd"/>
+<text x="74" y="485" text-anchor="middle" font-weight="700">Edge</text>
+<!-- Pfeile -->
+<line x1="130" y1="378" x2="192" y2="406" stroke="#c62828" stroke-width="5"/>
+<polygon points="207,413 188,414 196,397" fill="#c62828"/>
+<line x1="130" y1="470" x2="192" y2="442" stroke="#c62828" stroke-width="5"/>
+<polygon points="207,435 196,451 188,434" fill="#c62828"/>
+<text x="74" y="516" text-anchor="middle" font-size="13" font-weight="700" fill="#c62828">keiner kommt durch</text>
+</svg>

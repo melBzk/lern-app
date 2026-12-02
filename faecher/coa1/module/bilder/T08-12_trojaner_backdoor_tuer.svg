@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 640" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Der Trojaner öffnet die Tür, die Backdoor nutzt sie. Der PC steht hinter der Mauer Firewall, in der Mauer sind nummerierte Türen, die Ports. Innen schließt das Geschenkpaket Trojaner mit einem Schlüssel Tür 4 auf. Hinter der offenen Tür wartet das Programm Backdoor. Außen steuert ein Angreifer mit Fernbedienung durch die offene Tür. Unten: Als Standardbenutzer darf der Trojaner die Firewall nicht ändern, die Tür bleibt zu. Als Administrator bekommt der Trojaner Admin-Rechte, die Tür geht auf.</title>
+<rect width="400" height="640" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Trojaner öffnet – Backdoor nutzt</text>
+
+<!-- Aussen -->
+<text x="20" y="66" font-size="13" fill="#555">außen (Internet)</text>
+<text x="335" y="54" text-anchor="middle" font-size="13" font-weight="700" fill="#c62828">Angreifer</text>
+<circle cx="335" cy="76" r="13" fill="#222"/><rect x="322" y="70" width="26" height="7" fill="#555"/>
+<path d="M313,140 v-28 a22,20 0 0 1 44,0 v28 z" fill="#555"/>
+<rect x="292" y="98" width="14" height="28" rx="3" fill="#333"/><circle cx="299" cy="106" r="3" fill="#c62828"/>
+<path d="M286,96 a10,10 0 0 0 0,14" fill="none" stroke="#c62828" stroke-width="2"/>
+
+<!-- Innen-Flaeche -->
+<rect x="10" y="216" width="380" height="204" rx="0" fill="#f5f7fa"/>
+<text x="20" y="242" font-size="13" fill="#555">innen</text>
+<!-- PC -->
+<rect x="28" y="290" width="70" height="48" rx="3" fill="#333"/><rect x="33" y="295" width="60" height="38" fill="#9fb3cf"/>
+<rect x="56" y="338" width="14" height="8" fill="#555"/><rect x="46" y="346" width="34" height="5" fill="#555"/>
+<text x="63" y="372" text-anchor="middle" font-size="14" font-weight="700">dein PC</text>
+
+<!-- Mauer -->
+<rect x="10" y="156" width="380" height="60" fill="#bcaaa4"/>
+<g stroke="#8d6e63" stroke-width="2">
+<line x1="10" y1="176" x2="390" y2="176"/><line x1="10" y1="196" x2="390" y2="196"/>
+</g>
+<rect x="16" y="168" width="92" height="36" rx="4" fill="#555"/>
+<text x="62" y="191" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Firewall</text>
+<!-- Tueren -->
+<g fill="#e0e0e0" stroke="#555" stroke-width="2">
+<rect x="124" y="166" width="40" height="50"/><rect x="186" y="166" width="40" height="50"/><rect x="248" y="166" width="40" height="50"/>
+</g>
+<text x="144" y="196" text-anchor="middle" font-size="14" font-weight="700">1</text>
+<text x="206" y="196" text-anchor="middle" font-size="14" font-weight="700">2</text>
+<text x="268" y="196" text-anchor="middle" font-size="14" font-weight="700">3</text>
+<rect x="315" y="166" width="40" height="50" fill="#fff8e1" stroke="#F2B100" stroke-width="2"/>
+<path d="M355,166 l18,-7 v62 l-18,-5 z" fill="#F2B100"/>
+<text x="323" y="184" text-anchor="middle" font-size="14" font-weight="700">4</text>
+<text x="206" y="236" text-anchor="middle" font-size="13" fill="#555">Türen = Ports</text>
+
+<!-- Trojaner-Paket -->
+<rect x="146" y="330" width="76" height="56" rx="3" fill="#9fb3cf" stroke="#555" stroke-width="2"/>
+<rect x="142" y="318" width="84" height="16" rx="3" fill="#9fb3cf" stroke="#555" stroke-width="2"/>
+<rect x="177" y="318" width="14" height="68" fill="#F2B100"/>
+<text x="184" y="408" text-anchor="middle" font-size="14" font-weight="700" fill="#c62828">Trojaner</text>
+<!-- Schluessel -->
+<line x1="216" y1="316" x2="268" y2="268" stroke="#555" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="276" cy="262" r="9" fill="none" stroke="#b58500" stroke-width="4"/>
+<line x1="284" y1="256" x2="308" y2="238" stroke="#b58500" stroke-width="4"/>
+<line x1="302" y1="243" x2="306" y2="249" stroke="#b58500" stroke-width="3"/>
+<text x="262" y="296" font-size="13" fill="#555">schließt auf</text>
+
+<!-- Backdoor -->
+<rect x="296" y="320" width="88" height="40" rx="6" fill="#fff" stroke="#c62828" stroke-width="3"/>
+<text x="340" y="345" text-anchor="middle" font-size="14" font-weight="700" fill="#c62828">Backdoor</text>
+
+<!-- Pfeil Angreifer -> Backdoor -->
+<line x1="335" y1="146" x2="335" y2="304" stroke="#c62828" stroke-width="4"/>
+<polygon points="335,318 327,304 343,304" fill="#c62828"/>
+
+<!-- Standardbenutzer -->
+<rect x="10" y="436" width="380" height="92" rx="10" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<rect x="24" y="456" width="32" height="48" fill="#e0e0e0" stroke="#2e7d32" stroke-width="2"/>
+<circle cx="50" cy="482" r="2.5" fill="#2e7d32"/>
+<text x="70" y="462" font-size="15" font-weight="700" fill="#2e7d32">Standardbenutzer:</text>
+<text x="70" y="484" font-size="14">Trojaner darf die Firewall nicht</text>
+<text x="70" y="504" font-size="14">ändern – <tspan font-weight="700">Tür bleibt zu</tspan></text>
+
+<!-- Administrator -->
+<rect x="10" y="540" width="380" height="92" rx="10" fill="#ffebee" stroke="#c62828" stroke-width="2"/>
+<rect x="24" y="560" width="32" height="48" fill="#fff8e1" stroke="#c62828" stroke-width="2"/>
+<path d="M56,560 l12,-5 v58 l-12,-5 z" fill="#F2B100"/>
+<text x="76" y="566" font-size="15" font-weight="700" fill="#c62828">Administrator:</text>
+<text x="76" y="588" font-size="14">Trojaner bekommt Admin-Rechte</text>
+<text x="76" y="608" font-size="14">– <tspan font-weight="700">Tür geht auf</tspan></text>
+</svg>

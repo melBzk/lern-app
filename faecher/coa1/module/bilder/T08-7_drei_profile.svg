@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 494" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Die drei Netzwerkprofile untereinander. Domäne, Symbol Bürogebäude: Firmennetz, ein zentraler Server verwaltet Anmeldung und Rechner. Privat, Symbol Haus: Heimnetz mit bekannten, vertrauenswürdigen Geräten. Öffentlich, Symbol Kaffeetasse: Café oder Hotel, fremde Geräte im Netz, dein PC ist für andere unsichtbar, dazu ein großes Schloss. Jedes Profil hat einen Zettel: eigene Regeln.</title>
+<rect width="400" height="494" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Die drei Netzwerkprofile</text>
+
+<!-- Domaene -->
+<rect x="10" y="42" width="380" height="132" rx="10" fill="#f5f7fa"/>
+<rect x="28" y="70" width="54" height="80" fill="#555"/>
+<g fill="#e8f0fe">
+<rect x="35" y="78" width="10" height="10"/><rect x="50" y="78" width="10" height="10"/><rect x="65" y="78" width="10" height="10"/>
+<rect x="35" y="96" width="10" height="10"/><rect x="50" y="96" width="10" height="10"/><rect x="65" y="96" width="10" height="10"/>
+<rect x="35" y="114" width="10" height="10"/><rect x="50" y="114" width="10" height="10"/><rect x="65" y="114" width="10" height="10"/>
+</g>
+<rect x="48" y="132" width="14" height="18" fill="#e8f0fe"/>
+<text x="102" y="74" font-size="16" font-weight="700">Domäne</text>
+<text x="102" y="100" font-size="13">Firmennetz:</text>
+<text x="102" y="120" font-size="13">ein zentraler Server verwaltet</text>
+<text x="102" y="140" font-size="13">Anmeldung und Rechner</text>
+<rect x="300" y="54" width="80" height="42" rx="2" fill="#fff3c4" stroke="#8a6d00" stroke-width="1.5" transform="rotate(3 340 75)"/>
+<text x="340" y="72" text-anchor="middle" font-size="13" font-weight="700">eigene</text>
+<text x="340" y="89" text-anchor="middle" font-size="13" font-weight="700">Regeln</text>
+
+<!-- Privat -->
+<rect x="10" y="184" width="380" height="132" rx="10" fill="#f5f7fa"/>
+<polygon points="22,240 55,210 88,240" fill="#555"/>
+<rect x="30" y="240" width="50" height="46" fill="#555"/>
+<rect x="49" y="260" width="13" height="26" fill="#e8f0fe"/>
+<text x="102" y="216" font-size="16" font-weight="700">Privat</text>
+<text x="102" y="242" font-size="13">Heimnetz:</text>
+<text x="102" y="262" font-size="13">bekannte, vertrauenswürdige</text>
+<text x="102" y="282" font-size="13">Geräte</text>
+<rect x="300" y="196" width="80" height="42" rx="2" fill="#fff3c4" stroke="#8a6d00" stroke-width="1.5" transform="rotate(3 340 217)"/>
+<text x="340" y="214" text-anchor="middle" font-size="13" font-weight="700">eigene</text>
+<text x="340" y="231" text-anchor="middle" font-size="13" font-weight="700">Regeln</text>
+
+<!-- Oeffentlich -->
+<rect x="10" y="326" width="380" height="158" rx="10" fill="#fff8e1" stroke="#c62828" stroke-width="2.5"/>
+<path d="M28,384 h44 v26 a22,22 0 0 1 -44,0 z" fill="#555"/>
+<path d="M72,390 a10,10 0 0 1 0,20" fill="none" stroke="#555" stroke-width="5"/>
+<path d="M40,376 q-5,-8 0,-16 M52,376 q-5,-8 0,-16 M64,376 q-5,-8 0,-16" fill="none" stroke="#999" stroke-width="2.5" stroke-linecap="round"/>
+<rect x="22" y="434" width="60" height="5" rx="2" fill="#555"/>
+<text x="102" y="358" font-size="16" font-weight="700">Öffentlich</text>
+<text x="102" y="384" font-size="13">Café, Hotel:</text>
+<text x="102" y="404" font-size="13">fremde Geräte im Netz</text>
+<text x="102" y="436" font-size="14" font-weight="700" fill="#c62828">dein PC ist</text>
+<text x="102" y="456" font-size="14" font-weight="700" fill="#c62828">unsichtbar</text>
+<rect x="300" y="338" width="80" height="42" rx="2" fill="#fff3c4" stroke="#8a6d00" stroke-width="1.5" transform="rotate(3 340 359)"/>
+<text x="340" y="356" text-anchor="middle" font-size="13" font-weight="700">eigene</text>
+<text x="340" y="373" text-anchor="middle" font-size="13" font-weight="700">Regeln</text>
+<path d="M322,424 v-14 a18,18 0 0 1 36,0 v14" fill="none" stroke="#222" stroke-width="7"/>
+<rect x="310" y="422" width="60" height="48" rx="5" fill="#c62828"/>
+<circle cx="340" cy="442" r="6" fill="#fff"/>
+<rect x="337" y="444" width="6" height="14" fill="#fff"/>
+</svg>

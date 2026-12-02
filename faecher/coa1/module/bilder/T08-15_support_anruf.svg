@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Der falsche Support-Anruf als Comic in drei Bildern. Bild 1: Das Telefon klingelt, eine Stimme sagt: Microsoft-Support hier, Ihr Windows hat Probleme! Bild 2: Eine Frau installiert ein Fernwartungsprogramm und nennt Passwörter, auf ihrem Bildschirm bewegt sich ein fremder roter Mauszeiger. Bild 3: Die Banking-App zeigt den Kontostand 0,00 Euro. Darunter groß: Ungefragte Hilfe? Auflegen! Und klein: Microsoft ruft nicht unaufgefordert an.</title>
+<rect width="400" height="600" fill="#fff"/>
+<text x="200" y="24" text-anchor="middle" font-size="17" font-weight="700">Der falsche Support-Anruf</text>
+
+<!-- Bild 1 -->
+<rect x="10" y="40" width="380" height="126" rx="10" fill="#f5f5f5" stroke="#555" stroke-width="2"/>
+<circle cx="32" cy="62" r="13" fill="#c62828"/><text x="32" y="67" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">1</text>
+<rect x="40" y="84" width="56" height="70" rx="8" fill="#333"/>
+<rect x="45" y="94" width="46" height="46" rx="2" fill="#9fb3cf"/>
+<path d="M58,124 q-4,-7 2,-12 l5,-3 l5,7 l-4,3 q1,4 5,7 l4,-3 l6,6 l-4,4 q-7,4 -13,-3 Z" fill="#fff"/>
+<g fill="none" stroke="#555" stroke-width="2.5" stroke-linecap="round">
+<path d="M104,100 q8,10 0,20"/><path d="M112,94 q14,16 0,32"/>
+</g>
+<rect x="140" y="62" width="236" height="62" rx="10" fill="#fff" stroke="#555" stroke-width="2"/>
+<polygon points="150,124 128,138 166,124" fill="#fff" stroke="#555" stroke-width="2" stroke-linejoin="round"/>
+<line x1="151" y1="124" x2="165" y2="124" stroke="#fff" stroke-width="3"/>
+<text x="152" y="88" font-weight="700">Microsoft-Support hier,</text>
+<text x="152" y="110">Ihr Windows hat Probleme!</text>
+
+<!-- Pfeil -->
+<line x1="200" y1="170" x2="200" y2="180" stroke="#555" stroke-width="4"/>
+<polygon points="200,192 191,178 209,178" fill="#555"/>
+
+<!-- Bild 2 -->
+<rect x="10" y="196" width="380" height="140" rx="10" fill="#f5f5f5" stroke="#555" stroke-width="2"/>
+<circle cx="32" cy="218" r="13" fill="#c62828"/><text x="32" y="223" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">2</text>
+<circle cx="74" cy="246" r="12" fill="#555"/>
+<path d="M78,234 Q94,238 92,268 L82,268 Q86,248 78,234 Z" fill="#555"/>
+<path d="M56,320 L58,272 Q74,260 90,272 L94,320 Z" fill="#7b1fa2"/>
+<rect x="110" y="232" width="120" height="80" rx="3" fill="#333"/>
+<rect x="115" y="237" width="110" height="70" fill="#9fb3cf"/>
+<rect x="164" y="312" width="12" height="6" fill="#555"/>
+<rect x="152" y="318" width="36" height="5" rx="2" fill="#555"/>
+<rect x="122" y="246" width="70" height="40" rx="2" fill="#fff"/>
+<rect x="122" y="246" width="70" height="10" fill="#555"/>
+<polygon points="196,262 196,292 204,284 210,297 216,294 210,281 220,281" fill="#c62828" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="244" y="246" font-size="13" font-weight="700">Fernwartungs-</text>
+<text x="244" y="264" font-size="13" font-weight="700">programm installiert</text>
+<text x="244" y="282" font-size="13">+ Passwörter genannt</text>
+<text x="244" y="308" font-size="13" fill="#c62828" font-weight="700">fremder Mauszeiger</text>
+<text x="244" y="326" font-size="13" fill="#c62828" font-weight="700">übernimmt</text>
+
+<!-- Pfeil -->
+<line x1="200" y1="340" x2="200" y2="350" stroke="#555" stroke-width="4"/>
+<polygon points="200,362 191,348 209,348" fill="#555"/>
+
+<!-- Bild 3 -->
+<rect x="10" y="366" width="380" height="120" rx="10" fill="#f5f5f5" stroke="#555" stroke-width="2"/>
+<circle cx="32" cy="388" r="13" fill="#c62828"/><text x="32" y="393" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">3</text>
+<rect x="60" y="380" width="64" height="98" rx="10" fill="#333"/>
+<rect x="66" y="392" width="52" height="74" rx="2" fill="#fff"/>
+<text x="92" y="412" text-anchor="middle" font-size="13" fill="#555">Konto</text>
+<text x="92" y="440" text-anchor="middle" font-size="13" font-weight="700" fill="#c62828">0,00 €</text>
+<text x="144" y="418" font-size="15" font-weight="700">Banking-App:</text>
+<text x="144" y="444" font-size="18" font-weight="700" fill="#c62828">Konto leer</text>
+
+<!-- Regel -->
+<rect x="10" y="500" width="380" height="88" rx="10" fill="#c62828"/>
+<text x="200" y="534" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">Ungefragte Hilfe? Auflegen!</text>
+<rect x="40" y="548" width="320" height="28" rx="6" fill="#fff"/>
+<text x="200" y="567" text-anchor="middle" font-size="13">Microsoft ruft nicht unaufgefordert an</text>
+</svg>

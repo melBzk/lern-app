@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Eine ausgedachte Hoax-Mail auf dem Smartphone. Betreff: WARNUNG!!! SOFORT LESEN. Markierung 1: Druck. Text: Ein neuer Virus versteckt sich in der Datei winhelfer.dll. Löschen Sie sie SOFORT aus dem Windows-Ordner! Markierung 2: Du sollst selbst Schaden anrichten. Leiten Sie diese Mail an ALLE Ihre Kontakte weiter! Markierung 3: Verbreitung durch dich.</title>
+<rect width="400" height="480" fill="#fff"/>
+<text x="200" y="24" text-anchor="middle" font-size="17" font-weight="700">Eine Hoax-Mail erkennen</text>
+
+<!-- Smartphone -->
+<rect x="14" y="40" width="372" height="428" rx="28" fill="#333"/>
+<rect x="26" y="66" width="348" height="380" rx="6" fill="#fff"/>
+<rect x="170" y="50" width="60" height="7" rx="3.5" fill="#555"/>
+<text x="40" y="90" font-size="13" fill="#666">Betreff:</text>
+
+<!-- 1 Betreff -->
+<rect x="36" y="98" width="290" height="32" rx="4" fill="#ffebee" stroke="#c62828" stroke-width="2.5"/>
+<text x="44" y="120" font-size="16" font-weight="700">WARNUNG!!! SOFORT LESEN</text>
+<circle cx="348" cy="114" r="13" fill="#c62828"/>
+<text x="348" y="119" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">1</text>
+<text x="44" y="152" font-size="14" font-weight="700" fill="#c62828">Druck</text>
+
+<line x1="36" y1="166" x2="364" y2="166" stroke="#ccc" stroke-width="1.5"/>
+<text x="44" y="192">Ein neuer Virus versteckt sich in der</text>
+<text x="44" y="212">Datei winhelfer.dll.</text>
+
+<!-- 2 Löschen -->
+<rect x="36" y="224" width="290" height="50" rx="4" fill="#ffebee" stroke="#c62828" stroke-width="2.5"/>
+<text x="44" y="244">Löschen Sie sie <tspan font-weight="700">SOFORT</tspan> aus dem</text>
+<text x="44" y="264">Windows-Ordner!</text>
+<circle cx="348" cy="249" r="13" fill="#c62828"/>
+<text x="348" y="254" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">2</text>
+<text x="44" y="296" font-size="14" font-weight="700" fill="#c62828">Du sollst selbst Schaden anrichten</text>
+
+<!-- 3 Weiterleiten -->
+<rect x="36" y="314" width="290" height="50" rx="4" fill="#ffebee" stroke="#c62828" stroke-width="2.5"/>
+<text x="44" y="334">Leiten Sie diese Mail an <tspan font-weight="700">ALLE</tspan></text>
+<text x="44" y="354">Ihre Kontakte weiter!</text>
+<circle cx="348" cy="339" r="13" fill="#c62828"/>
+<text x="348" y="344" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">3</text>
+<text x="44" y="386" font-size="14" font-weight="700" fill="#c62828">Verbreitung durch dich</text>
+
+<text x="200" y="428" text-anchor="middle" font-size="13" fill="#666">ausgedachtes Beispiel</text>
+</svg>

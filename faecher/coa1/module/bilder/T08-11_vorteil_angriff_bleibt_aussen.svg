@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Der große Vorteil der DMZ als Burg mit zwei Mauerringen, von oben gesehen. Im Vorhof zwischen äußerer und innerer Mauer liegt die DMZ. Dort brennt es bei einem Server: Webserver lahmgelegt. Ein Angreifer steht im Vorhof vor dem geschlossenen Tor der inneren Mauer. Hinter der inneren Mauer liegt das LAN, alles grün und ruhig: LAN unversehrt.</title>
+<rect width="400" height="600" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Angriff trifft nur die DMZ</text>
+
+<!-- aeussere Mauer -->
+<rect x="20" y="64" width="360" height="510" rx="24" fill="#ffebee" stroke="#8d6e63" stroke-width="12"/>
+<rect x="178" y="56" width="44" height="16" fill="#fff"/>
+<text x="200" y="50" text-anchor="middle" font-size="13" font-weight="700">äußere Mauer (äußere Firewall)</text>
+<text x="44" y="104" font-size="16" font-weight="700" fill="#c62828">Vorhof = DMZ</text>
+
+<!-- Webserver brennt -->
+<rect x="52" y="140" width="46" height="60" rx="3" fill="#555"/>
+<line x1="58" y1="154" x2="92" y2="154" stroke="#bbb" stroke-width="2"/><line x1="58" y1="166" x2="92" y2="166" stroke="#bbb" stroke-width="2"/>
+<path d="M75,150 c-18,-14 -6,-30 -2,-40 c4,12 14,14 12,26 c6,-6 4,-14 4,-18 c10,10 10,26 -4,32 z" fill="#ff7043" stroke="#c62828" stroke-width="2"/>
+<text x="110" y="166" font-size="14" font-weight="700" fill="#c62828">Webserver</text>
+<text x="110" y="186" font-size="14" font-weight="700" fill="#c62828">lahmgelegt</text>
+
+<!-- Angreifer -->
+<circle cx="290" cy="186" r="14" fill="#333"/><path d="M266,244 v-20 a24,22 0 0 1 48,0 v20 z" fill="#333"/>
+<text x="290" y="266" text-anchor="middle" font-size="13" font-weight="700">Angreifer</text>
+
+<!-- innere Mauer -->
+<rect x="60" y="310" width="280" height="230" rx="16" fill="#e8f5e9" stroke="#8d6e63" stroke-width="12"/>
+<rect x="250" y="300" width="56" height="20" fill="#5d4037"/>
+<line x1="278" y1="300" x2="278" y2="320" stroke="#3e2723" stroke-width="2"/>
+<text x="200" y="296" text-anchor="middle" font-size="13" font-weight="700">innere Mauer (innere Firewall)</text>
+<text x="278" y="338" text-anchor="middle" font-size="13">Tor zu</text>
+
+<!-- LAN -->
+<text x="200" y="374" text-anchor="middle" font-size="17" font-weight="700" fill="#2e7d32">LAN</text>
+<g>
+<rect x="96" y="396" width="44" height="32" rx="2" fill="#333"/><rect x="100" y="400" width="36" height="24" fill="#9fb3cf"/>
+<rect x="178" y="396" width="44" height="32" rx="2" fill="#333"/><rect x="182" y="400" width="36" height="24" fill="#9fb3cf"/>
+<rect x="260" y="396" width="44" height="32" rx="2" fill="#333"/><rect x="264" y="400" width="36" height="24" fill="#9fb3cf"/>
+</g>
+<circle cx="140" cy="484" r="18" fill="#2e7d32"/><path d="M131,484 l6,7 l12,-14" fill="none" stroke="#fff" stroke-width="3.5"/>
+<text x="168" y="490" font-size="16" font-weight="700" fill="#2e7d32">LAN unversehrt</text>
+
+</svg>

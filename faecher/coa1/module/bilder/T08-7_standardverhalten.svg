@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Was passiert ohne passende Regel? Oben das Internet, in der Mitte die Firewall-Mauer, unten dein PC. Links kommt ein roter Pfeil aus dem Internet: eingehend, keine Regel. Er endet an der Mauer mit Stoppschild: blockiert. Rechts geht ein grüner Pfeil vom PC durch die Mauer hinaus: ausgehend, keine Regel. Grüner Haken: zugelassen. Unten: Das ist der Standard und gilt in allen drei Profilen Domäne, Privat und Öffentlich.</title>
+<defs>
+<pattern id="ziegel" width="24" height="28" patternUnits="userSpaceOnUse">
+<rect width="24" height="28" fill="#d7774f"/>
+<path d="M0,1 H24 M0,14 H24 M1,0 V14 M12,14 V28" stroke="#fff" stroke-width="2"/>
+</pattern>
+</defs>
+<rect width="400" height="500" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Keine Regel? Dann gilt der Standard</text>
+
+<!-- Internet -->
+<path d="M276,156 a24,24 0 0 1 4,-47 a28,28 0 0 1 50,-8 a24,24 0 0 1 36,24 a18,18 0 0 1 -6,31 z" transform="translate(-280,-76) scale(1.5)" fill="#eceff1" stroke="#555" stroke-width="1.7"/>
+<text x="200" y="120" text-anchor="middle" font-size="16" font-weight="700">Internet</text>
+
+<!-- Mauer -->
+<rect x="20" y="222" width="360" height="28" fill="url(#ziegel)"/>
+<text x="380" y="270" text-anchor="end" font-size="13" fill="#555">Firewall im PC</text>
+
+<!-- PC -->
+<rect x="172" y="342" width="56" height="40" rx="2" fill="#333"/><rect x="176" y="346" width="48" height="32" fill="#9fb3cf"/>
+<rect x="194" y="382" width="12" height="7" fill="#555"/><rect x="184" y="389" width="32" height="5" rx="2" fill="#555"/>
+<text x="200" y="414" text-anchor="middle" font-size="13" font-weight="700">dein PC</text>
+
+<!-- Texte eingehend -->
+<text x="140" y="186" text-anchor="end" font-weight="700">eingehend,</text>
+<text x="140" y="205" text-anchor="end" font-size="13">keine Regel</text>
+<text x="150" y="290" text-anchor="middle" font-size="15" font-weight="700" fill="#c62828">blockiert</text>
+
+<!-- Texte ausgehend -->
+<text x="262" y="306" font-weight="700">ausgehend,</text>
+<text x="262" y="325" font-size="13">keine Regel</text>
+<path d="M266,188 l7,8 l14,-16" fill="none" stroke="#2e7d32" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="294" y="196" font-size="15" font-weight="700" fill="#2e7d32">zugelassen</text>
+
+<!-- Standard-Kasten -->
+<rect x="10" y="428" width="380" height="64" rx="10" fill="#fff8e1"/>
+<text x="200" y="450" text-anchor="middle" font-weight="700">Standard – gilt in allen drei Profilen</text>
+<rect x="44" y="460" width="86" height="24" rx="12" fill="#fff" stroke="#8a6d00" stroke-width="1.5"/>
+<text x="87" y="477" text-anchor="middle" font-size="13">Domäne</text>
+<rect x="157" y="460" width="86" height="24" rx="12" fill="#fff" stroke="#8a6d00" stroke-width="1.5"/>
+<text x="200" y="477" text-anchor="middle" font-size="13">Privat</text>
+<rect x="270" y="460" width="86" height="24" rx="12" fill="#fff" stroke="#8a6d00" stroke-width="1.5"/>
+<text x="313" y="477" text-anchor="middle" font-size="13">Öffentlich</text>
+
+<!-- Pfeil eingehend: endet an der Mauer -->
+<line x1="150" y1="160" x2="150" y2="204" stroke="#c62828" stroke-width="5"/>
+<polygon points="150,220 140,202 160,202" fill="#c62828"/>
+<polygon points="142.5,218 157.5,218 168,228.5 168,243.5 157.5,254 142.5,254 132,243.5 132,228.5" fill="#c62828" stroke="#fff" stroke-width="2"/>
+<rect x="140" y="233" width="20" height="6" fill="#fff"/>
+
+<!-- Pfeil ausgehend: geht durch -->
+<path d="M230,362 H250 V178" fill="none" stroke="#2e7d32" stroke-width="5" stroke-linejoin="round"/>
+<polygon points="250,160 240,180 260,180" fill="#2e7d32"/>
+</svg>
