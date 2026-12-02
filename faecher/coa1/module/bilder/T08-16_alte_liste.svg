@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Alte Liste, falsche Entwarnung. Zwei Spalten. Links: Liste von heute mit 5 Steckbriefen, darunter auch der Steckbrief des neuen Schädlings. Der neue Schädling wird erkannt: Virus gefunden! Rechts: Liste von vor 3 Monaten mit nur 3 Steckbriefen. Derselbe neue Schädling läuft durch, der Scanner meldet: Kein Virus gefunden. Das ist eine falsche Sicherheit!</title>
+<rect width="400" height="600" fill="#fff"/>
+<text x="200" y="24" font-size="17" font-weight="700" text-anchor="middle">Alte Liste – falsche Entwarnung</text>
+<rect x="10" y="40" width="185" height="548" rx="10" fill="#e3f2fd"/>
+<text x="102" y="64" font-size="16" font-weight="700" text-anchor="middle">Liste von</text>
+<rect x="42" y="76" width="120" height="54" rx="4" fill="#fff" stroke="#555" stroke-width="2"/><rect x="42" y="76" width="120" height="12" rx="3" fill="#555"/>
+<text x="102" y="116" font-size="15" font-weight="700" text-anchor="middle">heute</text>
+<rect x="24" y="144" width="156" height="110" rx="4" fill="#d7a86e" stroke="#795548" stroke-width="3"/>
+<text x="102" y="274" font-size="13" fill="#555" text-anchor="middle">5 Steckbriefe</text>
+<rect x="205" y="40" width="185" height="548" rx="10" fill="#f3f3f3"/>
+<text x="297" y="64" font-size="16" font-weight="700" text-anchor="middle">Liste von</text>
+<rect x="237" y="76" width="120" height="54" rx="4" fill="#fff" stroke="#555" stroke-width="2"/><rect x="237" y="76" width="120" height="12" rx="3" fill="#555"/>
+<text x="297" y="116" font-size="14" font-weight="700" text-anchor="middle">vor 3 Monaten</text>
+<rect x="219" y="144" width="156" height="110" rx="4" fill="#d7a86e" stroke="#795548" stroke-width="3"/>
+<text x="297" y="274" font-size="13" fill="#555" text-anchor="middle">3 Steckbriefe</text>
+<rect x="34" y="152" width="30" height="40" fill="#fff" stroke="#795548" stroke-width="1"/><circle cx="49" cy="166" r="6" fill="#555"/><path d="M39,188 q10,-18 20,0 Z" fill="#555"/>
+<rect x="70" y="152" width="30" height="40" fill="#fff" stroke="#795548" stroke-width="1"/><circle cx="85" cy="166" r="6" fill="#555"/><path d="M75,188 q10,-18 20,0 Z" fill="#555"/>
+<rect x="106" y="152" width="30" height="40" fill="#fff" stroke="#795548" stroke-width="1"/><circle cx="121" cy="166" r="6" fill="#555"/><path d="M111,188 q10,-18 20,0 Z" fill="#555"/>
+<rect x="142" y="152" width="30" height="40" fill="#fff" stroke="#795548" stroke-width="1"/><circle cx="157" cy="166" r="6" fill="#555"/><path d="M147,188 q10,-18 20,0 Z" fill="#555"/>
+<rect x="52" y="202" width="30" height="40" fill="#fff" stroke="#795548" stroke-width="1"/><circle cx="67" cy="216" r="6" fill="#555"/><path d="M57,238 q10,-18 20,0 Z" fill="#555"/>
+<rect x="106" y="202" width="30" height="40" fill="#fff" stroke="#c62828" stroke-width="2.5"/>
+<g stroke="#222" stroke-width="2"><line x1="109" y1="218" x2="133" y2="218"/><line x1="109" y1="226" x2="133" y2="226"/><line x1="109" y1="234" x2="133" y2="234"/></g><ellipse cx="121" cy="227" rx="10" ry="13" fill="#c62828"/><circle cx="121" cy="211" r="6" fill="#c62828"/>
+<rect x="234" y="176" width="30" height="40" fill="#fff" stroke="#795548" stroke-width="1"/><circle cx="249" cy="190" r="6" fill="#555"/><path d="M239,212 q10,-18 20,0 Z" fill="#555"/>
+<rect x="282" y="176" width="30" height="40" fill="#fff" stroke="#795548" stroke-width="1"/><circle cx="297" cy="190" r="6" fill="#555"/><path d="M287,212 q10,-18 20,0 Z" fill="#555"/>
+<rect x="330" y="176" width="30" height="40" fill="#fff" stroke="#795548" stroke-width="1"/><circle cx="345" cy="190" r="6" fill="#555"/><path d="M335,212 q10,-18 20,0 Z" fill="#555"/>
+<g stroke="#222" stroke-width="2"><line x1="56" y1="306" x2="88" y2="306"/><line x1="56" y1="314" x2="88" y2="314"/><line x1="56" y1="322" x2="88" y2="322"/></g><ellipse cx="72" cy="315" rx="10" ry="13" fill="#c62828"/><circle cx="72" cy="299" r="6" fill="#c62828"/>
+<rect x="96" y="300" width="56" height="24" rx="12" fill="#c62828"/><text x="124" y="317" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">neu</text>
+<g stroke="#222" stroke-width="2"><line x1="251" y1="306" x2="283" y2="306"/><line x1="251" y1="314" x2="283" y2="314"/><line x1="251" y1="322" x2="283" y2="322"/></g><ellipse cx="267" cy="315" rx="10" ry="13" fill="#c62828"/><circle cx="267" cy="299" r="6" fill="#c62828"/>
+<rect x="291" y="300" width="56" height="24" rx="12" fill="#c62828"/><text x="319" y="317" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">neu</text>
+<rect x="22" y="390" width="160" height="70" rx="8" fill="#ffebee" stroke="#c62828" stroke-width="3"/>
+<polygon points="46,404 66,440 26,440" fill="#c62828"/><text x="46" y="436" font-size="18" font-weight="700" fill="#fff" text-anchor="middle">!</text>
+<text x="74" y="418" font-size="16" font-weight="700" fill="#c62828">Virus</text>
+<text x="74" y="440" font-size="16" font-weight="700" fill="#c62828">gefunden!</text>
+<text x="102" y="490" font-size="13" font-weight="700" text-anchor="middle">Steckbrief da</text>
+<text x="102" y="508" font-size="13" font-weight="700" fill="#2e7d32" text-anchor="middle">→ erkannt</text>
+<rect x="217" y="390" width="160" height="70" rx="8" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<path d="M230,424 l6.0,7.0 l12.0,-14.0" fill="none" stroke="#2e7d32" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="260" y="418" font-size="15" font-weight="700" fill="#2e7d32">Kein Virus</text>
+<text x="260" y="440" font-size="15" font-weight="700" fill="#2e7d32">gefunden</text>
+<text x="297" y="490" font-size="13" font-weight="700" text-anchor="middle">Steckbrief fehlt</text>
+<text x="297" y="508" font-size="13" font-weight="700" fill="#c62828" text-anchor="middle">→ übersehen</text>
+<polygon points="236,524 222,552 234,552 226,578 250,544 238,544 246,524" fill="#F2B100" stroke="#222" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="258" y="546" font-size="16" font-weight="700" fill="#c62828">falsche</text>
+<text x="258" y="568" font-size="16" font-weight="700" fill="#c62828">Sicherheit!</text>
+<line x1="102.0" y1="336.0" x2="102.0" y2="372.0" stroke="#c62828" stroke-width="4"/><polygon points="102.0,386.0 94.0,372.0 110.0,372.0" fill="#c62828"/>
+<line x1="297.0" y1="336.0" x2="297.0" y2="372.0" stroke="#555" stroke-width="4"/><polygon points="297.0,386.0 289.0,372.0 305.0,372.0" fill="#555"/>
+</svg>

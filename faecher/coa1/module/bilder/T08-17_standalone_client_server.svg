@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 640" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Zwei Schemata. Oben Standalone (Einzelplatz): Der Laptop mit Virenscanner und Updatedienst holt Updates direkt von der Hersteller-Webseite. Der Updatedienst fragt die Anwenderin: Installation freigeben? Die Anwenderin entscheidet. Unten Client/Server (Firmennetz): Der Firmen-Server holt die Updates beim Hersteller, der Administrator gibt sie frei. Drei Laptops mit Virenscanner und Updatedienst bekommen sie vom Firmen-Server. Die Anwenderinnen haben keinen Eingriff. Alle oder keiner, gleichzeitig.</title>
+<rect width="400" height="640" fill="#fff"/>
+<text x="200" y="24" font-size="17" font-weight="700" text-anchor="middle">Ein PC allein – oder viele mit Server</text>
+<rect x="8" y="38" width="384" height="240" rx="10" fill="#f3f3f3"/>
+<text x="20" y="62" font-size="16" font-weight="700">Standalone (Einzelplatz)</text>
+<circle cx="58" cy="140" r="28" fill="#e3f2fd" stroke="#3a6ed8" stroke-width="3"/><ellipse cx="58" cy="140" rx="13" ry="28" fill="none" stroke="#3a6ed8" stroke-width="2"/><line x1="30" y1="140" x2="86" y2="140" stroke="#3a6ed8" stroke-width="2"/>
+<text x="58" y="186" font-size="13" font-weight="700" text-anchor="middle">Hersteller-</text>
+<text x="58" y="202" font-size="13" font-weight="700" text-anchor="middle">Webseite</text>
+<rect x="153.0" y="80" width="150" height="104" rx="4" fill="#37474f"/><rect x="158.0" y="85" width="140" height="94" rx="2" fill="#fff"/><path d="M143.0,184 h170 l-6,8 h-158 Z" fill="#37474f"/>
+<rect x="163" y="92" width="130" height="34" rx="5" fill="#e3f2fd" stroke="#3a6ed8" stroke-width="2"/><text x="228" y="114" font-size="13" font-weight="700" text-anchor="middle">Virenscanner</text>
+<rect x="163" y="134" width="130" height="34" rx="5" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/><text x="228" y="156" font-size="13" font-weight="700" text-anchor="middle">Updatedienst</text>
+<rect x="118" y="212" width="170" height="54" rx="10" fill="#fff" stroke="#555" stroke-width="2"/>
+<polygon points="200,212 214,212 220,194" fill="#fff" stroke="#555" stroke-width="2" stroke-linejoin="round"/><line x1="202" y1="212" x2="212" y2="212" stroke="#fff" stroke-width="4"/>
+<text x="130" y="234" font-size="14" font-weight="700">Installation</text>
+<text x="130" y="254" font-size="14" font-weight="700">freigeben?</text>
+<circle cx="346" cy="150" r="11" fill="#555"/><rect x="333" y="163" width="26" height="40" rx="6" fill="#7b1fa2"/>
+<text x="346" y="222" font-size="13" font-weight="700" text-anchor="middle">Anwenderin</text>
+<text x="346" y="240" font-size="13" text-anchor="middle">entscheidet</text>
+<rect x="8" y="292" width="384" height="282" rx="10" fill="#f3f3f3"/>
+<text x="20" y="316" font-size="16" font-weight="700">Client/Server (Firmennetz)</text>
+<circle cx="52" cy="372" r="28" fill="#e3f2fd" stroke="#3a6ed8" stroke-width="3"/><ellipse cx="52" cy="372" rx="13" ry="28" fill="none" stroke="#3a6ed8" stroke-width="2"/><line x1="24" y1="372" x2="80" y2="372" stroke="#3a6ed8" stroke-width="2"/>
+<text x="52" y="418" font-size="13" font-weight="700" text-anchor="middle">Hersteller</text>
+<rect x="174" y="334" width="52" height="80" rx="4" fill="#455a64"/>
+<g stroke="#cfd8dc" stroke-width="3"><line x1="182" y1="348" x2="218" y2="348"/><line x1="182" y1="360" x2="218" y2="360"/><line x1="182" y1="372" x2="218" y2="372"/></g><circle cx="212" cy="400" r="3.5" fill="#9ccc65"/>
+<text x="200" y="430" font-size="13" font-weight="700" text-anchor="middle">Firmen-Server</text>
+<circle cx="334" cy="344" r="11" fill="#555"/><rect x="321" y="357" width="26" height="40" rx="6" fill="#3a6ed8"/>
+<text x="334" y="414" font-size="13" font-weight="700" text-anchor="middle">Administrator</text>
+<circle cx="312" cy="434" r="10" fill="#2e7d32"/><path d="M306,434 l3.6,4.2 l7.2,-8.4" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="328" y="439" font-size="13" font-weight="700" fill="#2e7d32">gibt frei</text>
+<rect x="16.0" y="478" width="112" height="52" rx="4" fill="#37474f"/><rect x="21.0" y="483" width="102" height="42" rx="2" fill="#fff"/><path d="M6.0,530 h132 l-6,8 h-120 Z" fill="#37474f"/>
+<text x="72" y="498" font-size="13" font-weight="700" text-anchor="middle">Virenscanner</text>
+<text x="72" y="516" font-size="13" text-anchor="middle">+ Updatedienst</text>
+<rect x="144.0" y="478" width="112" height="52" rx="4" fill="#37474f"/><rect x="149.0" y="483" width="102" height="42" rx="2" fill="#fff"/><path d="M134.0,530 h132 l-6,8 h-120 Z" fill="#37474f"/>
+<text x="200" y="498" font-size="13" font-weight="700" text-anchor="middle">Virenscanner</text>
+<text x="200" y="516" font-size="13" text-anchor="middle">+ Updatedienst</text>
+<rect x="272.0" y="478" width="112" height="52" rx="4" fill="#37474f"/><rect x="277.0" y="483" width="102" height="42" rx="2" fill="#fff"/><path d="M262.0,530 h132 l-6,8 h-120 Z" fill="#37474f"/>
+<text x="328" y="498" font-size="13" font-weight="700" text-anchor="middle">Virenscanner</text>
+<text x="328" y="516" font-size="13" text-anchor="middle">+ Updatedienst</text>
+<text x="200" y="558" font-size="13" font-weight="700" fill="#555" text-anchor="middle">Anwenderinnen: kein Eingriff</text>
+<circle cx="90" cy="553" r="9" fill="none" stroke="#c62828" stroke-width="2.5"/><line x1="84" y1="559" x2="96" y2="547" stroke="#c62828" stroke-width="2.5"/>
+<rect x="10" y="588" width="380" height="44" rx="10" fill="#ffebee" stroke="#c62828" stroke-width="2"/>
+<text x="200" y="616" font-size="16" font-weight="700" fill="#c62828" text-anchor="middle">alle oder keiner – gleichzeitig</text>
+<line x1="102.0" y1="152.0" x2="144.0" y2="152.0" stroke="#2e7d32" stroke-width="4"/><polygon points="90.0,152.0 102.0,159.0 102.0,145.0" fill="#2e7d32"/><polygon points="156.0,152.0 144.0,159.0 144.0,145.0" fill="#2e7d32"/>
+<line x1="96.0" y1="372.0" x2="156.0" y2="372.0" stroke="#2e7d32" stroke-width="4"/><polygon points="84.0,372.0 96.0,379.0 96.0,365.0" fill="#2e7d32"/><polygon points="168.0,372.0 156.0,379.0 156.0,365.0" fill="#2e7d32"/>
+<line x1="312.0" y1="372.0" x2="243.0" y2="372.0" stroke="#2e7d32" stroke-width="3" stroke-dasharray="6 4"/><polygon points="232.0,372.0 243.0,366.0 243.0,378.0" fill="#2e7d32"/>
+<line x1="174.7" y1="442.1" x2="97.3" y2="469.9" stroke="#2e7d32" stroke-width="4"/><polygon points="186.0,438.0 172.3,435.5 177.1,448.7" fill="#2e7d32"/><polygon points="86.0,474.0 94.9,463.3 99.7,476.5" fill="#2e7d32"/>
+<line x1="200.0" y1="450.0" x2="200.0" y2="462.0" stroke="#2e7d32" stroke-width="4"/><polygon points="200.0,438.0 193.0,450.0 207.0,450.0" fill="#2e7d32"/><polygon points="200.0,474.0 193.0,462.0 207.0,462.0" fill="#2e7d32"/>
+<line x1="225.3" y1="442.1" x2="302.7" y2="469.9" stroke="#2e7d32" stroke-width="4"/><polygon points="214.0,438.0 222.9,448.7 227.7,435.5" fill="#2e7d32"/><polygon points="314.0,474.0 300.3,476.5 305.1,463.3" fill="#2e7d32"/>
+</svg>

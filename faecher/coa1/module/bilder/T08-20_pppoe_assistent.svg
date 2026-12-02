@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 660" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Breitbandverbindung einrichten, vereinfachte Skizze mit den Schritten aus der Tabelle. Schritt 1: Internetoptionen, Register Verbindungen, Einrichten. Es öffnet sich das Fenster Verbindung mit dem Internet herstellen. Schritt 2: die Kachel Breitband (PPPoE) wählen, nicht die Wählverbindung für Telefon- oder ISDN-Modems. Schritt 3: Benutzername und Kennwort vom Provider eintragen. Schritt 4: Häkchen bei Dieses Kennwort speichern. Schritt 5: Verbinden klicken. Die Felder zeigen nur Platzhalter, keine echten Daten.</title>
+<rect width="400" height="660" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Breitbandverbindung einrichten</text>
+
+<!-- Schritt 1 -->
+<circle cx="32" cy="58" r="12" fill="#c62828"/><text x="32" y="63" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">1</text>
+<text x="52" y="56" font-size="14">Internetoptionen › Verbindungen ›</text>
+<text x="52" y="76" font-size="14" font-weight="700">Einrichten</text>
+
+<!-- Fenster 1 -->
+<rect x="20" y="92" width="360" height="196" rx="6" fill="#fff" stroke="#555" stroke-width="2"/>
+<rect x="20" y="92" width="360" height="28" rx="6" fill="#555"/><rect x="20" y="110" width="360" height="10" fill="#555"/>
+<text x="32" y="111" font-size="13" font-weight="700" fill="#fff">Verbindung mit dem Internet herstellen</text>
+<text x="56" y="140" font-size="13" fill="#1565c0">Wie möchten Sie eine Verbindung herstellen?</text>
+<rect x="56" y="152" width="310" height="56" rx="4" fill="#fff" stroke="#c62828" stroke-width="3"/>
+<text x="70" y="176" font-size="15" font-weight="700" fill="#c62828">Breitband (PPPoE)</text>
+<text x="70" y="196" font-size="13" fill="#555">DSL-Modem mit Anmeldung</text>
+<rect x="56" y="218" width="310" height="56" rx="4" fill="#fff" stroke="#999" stroke-width="1.5"/>
+<text x="70" y="242" font-size="15" font-weight="700">Wählverbindung</text>
+<text x="70" y="262" font-size="13" fill="#555">Telefon- oder ISDN-Modem</text>
+<circle cx="34" cy="180" r="12" fill="#c62828"/><text x="34" y="185" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">2</text>
+<polygon points="56,180 46,173 46,187" fill="#c62828"/>
+
+<!-- Fenster 2 -->
+<rect x="20" y="330" width="360" height="288" rx="6" fill="#fff" stroke="#555" stroke-width="2"/>
+<rect x="20" y="330" width="360" height="28" rx="6" fill="#555"/><rect x="20" y="348" width="360" height="10" fill="#555"/>
+<text x="32" y="349" font-size="13" font-weight="700" fill="#fff">Verbindung mit dem Internet herstellen</text>
+<text x="58" y="380" font-size="13" fill="#1565c0">Informationen vom Provider eingeben</text>
+<text x="58" y="415" font-size="14">Benutzername:</text>
+<rect x="170" y="396" width="196" height="28" rx="3" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<text x="178" y="415" font-size="13" fill="#777">[vom Provider]</text>
+<text x="58" y="455" font-size="14">Kennwort:</text>
+<rect x="170" y="436" width="196" height="28" rx="3" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<text x="178" y="455" font-size="13" fill="#777">[vom Provider]</text>
+<path d="M54,402 h-6 v56 h6" fill="none" stroke="#c62828" stroke-width="2"/>
+<line x1="44" y1="430" x2="48" y2="430" stroke="#c62828" stroke-width="2"/>
+<circle cx="32" cy="430" r="12" fill="#c62828"/><text x="32" y="435" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">3</text>
+<rect x="58" y="482" width="20" height="20" rx="3" fill="#fff" stroke="#2e7d32" stroke-width="2.5"/>
+<path d="M61,492 l5,6 l9,-12" fill="none" stroke="#2e7d32" stroke-width="3"/>
+<text x="88" y="497" font-size="14">Dieses Kennwort speichern</text>
+<circle cx="32" cy="492" r="12" fill="#c62828"/><text x="32" y="497" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">4</text>
+<rect x="250" y="530" width="116" height="34" rx="4" fill="#1565c0"/>
+<text x="308" y="552" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Verbinden</text>
+<circle cx="226" cy="547" r="12" fill="#c62828"/><text x="226" y="552" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">5</text>
+<text x="200" y="600" text-anchor="middle" font-size="13" fill="#555">vereinfachte Skizze, kein Original-Fenster</text>
+<text x="200" y="644" text-anchor="middle" font-size="13" fill="#777">[vom Provider] = Platzhalter, keine echten Daten</text>
+
+<!-- Pfeil Fenster 1 zu Fenster 2 -->
+<line x1="200" y1="290" x2="200" y2="306" stroke="#222" stroke-width="2.5"/><polygon points="200,318 194,306 206,306" fill="#222"/>
+</svg>

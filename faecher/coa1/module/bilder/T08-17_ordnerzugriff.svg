@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Überwachter Ordnerzugriff. Rechts ein geschützter Bereich mit dem Ordner Dokumente und Bilder, davor ein Türsteher mit Schild. Word steht auf der Liste, ist erlaubt und darf Dateien ändern. Ein unbekanntes Programm, Ransomware, wird mit Stopp-Schild abgewiesen: nicht auf der Liste, kein Zugriff. Unten: abgezogenes externes Laufwerk, Backup bleibt trotzdem Pflicht (T05-1).</title>
+<rect width="400" height="600" fill="#fff"/>
+<text x="200" y="24" font-size="17" font-weight="700" text-anchor="middle">Überwachter Ordnerzugriff</text>
+<rect x="262" y="44" width="128" height="352" rx="10" fill="#e8f5e9" stroke="#2e7d32" stroke-width="3"/>
+<text x="326" y="68" font-size="14" font-weight="700" fill="#2e7d32" text-anchor="middle">geschützt</text>
+<path d="M282,176 h30 l8,10 h50 v66 h-88 Z" fill="#F2B100" stroke="#b28100" stroke-width="2"/>
+<rect x="282" y="194" width="88" height="58" fill="#ffca28" stroke="#b28100" stroke-width="2"/>
+<text x="326" y="282" font-size="14" font-weight="700" text-anchor="middle">Dokumente /</text>
+<text x="326" y="300" font-size="14" font-weight="700" text-anchor="middle">Bilder</text>
+<circle cx="234" cy="178" r="12" fill="#555"/>
+<rect x="220" y="192" width="28" height="50" rx="6" fill="#222"/>
+<rect x="222" y="242" width="10" height="28" fill="#222"/><rect x="236" y="242" width="10" height="28" fill="#222"/>
+<path d="M234,202.8 l9.6,4.0 v7.2 q0,9.6 -9.6,14.4 q-9.6,-4.8 -9.6,-14.4 v-7.2 Z" fill="#3a6ed8"/>
+<rect x="10" y="66" width="150" height="70" rx="8" fill="#fff" stroke="#3a6ed8" stroke-width="2"/>
+<rect x="22" y="86" width="34" height="30" rx="3" fill="#3a6ed8"/><g stroke="#fff" stroke-width="2.5"><line x1="28" y1="95" x2="50" y2="95"/><line x1="28" y1="102" x2="50" y2="102"/><line x1="28" y1="109" x2="44" y2="109"/></g>
+<text x="66" y="108" font-size="18" font-weight="700">Word</text>
+<circle cx="138" cy="88" r="12" fill="#2e7d32"/><path d="M131,88 l4.2,4.9 l8.4,-9.8" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="10" y="158" font-size="13" font-weight="700" fill="#2e7d32">auf der Liste: erlaubt</text>
+<text x="10" y="176" font-size="13" fill="#2e7d32">darf Dateien ändern</text>
+<rect x="10" y="234" width="150" height="86" rx="8" fill="#fff" stroke="#c62828" stroke-width="2"/>
+<circle cx="38" cy="268" r="14" fill="#222"/><rect x="30" y="276" width="16" height="10" rx="2" fill="#222"/>
+<circle cx="33" cy="266" r="4" fill="#fff"/><circle cx="43" cy="266" r="4" fill="#fff"/>
+<g stroke="#fff" stroke-width="1.5"><line x1="35" y1="279" x2="35" y2="286"/><line x1="41" y1="279" x2="41" y2="286"/></g>
+<text x="62" y="262" font-size="13" font-weight="700">Unbekanntes</text>
+<text x="62" y="280" font-size="13" font-weight="700">Programm</text>
+<text x="62" y="304" font-size="14" font-weight="700" fill="#c62828">Ransomware</text>
+<polygon points="234.3,298.4 222.4,310.3 205.6,310.3 193.7,298.4 193.7,281.6 205.6,269.7 222.4,269.7 234.3,281.6" fill="#c62828" stroke="#fff" stroke-width="2"/>
+<rect x="202" y="286" width="24" height="8" fill="#fff"/>
+<text x="10" y="344" font-size="14" font-weight="700" fill="#c62828">Nicht auf der Liste –</text>
+<text x="10" y="364" font-size="14" font-weight="700" fill="#c62828">kein Zugriff</text>
+<rect x="10" y="420" width="380" height="166" rx="10" fill="#fff8e1" stroke="#F2B100" stroke-width="2"/>
+<rect x="30" y="448" width="76" height="52" rx="8" fill="#555"/><circle cx="94" cy="488" r="4" fill="#9ccc65"/>
+<path d="M68,500 v24" stroke="#555" stroke-width="4" fill="none"/><rect x="60" y="524" width="16" height="14" rx="2" fill="#555"/>
+<rect x="56" y="560" width="24" height="16" rx="2" fill="#fff" stroke="#555" stroke-width="2"/>
+<text x="68" y="554" font-size="13" fill="#555" text-anchor="middle">getrennt</text>
+<text x="126" y="462" font-size="17" font-weight="700">Backup bleibt</text>
+<text x="126" y="484" font-size="17" font-weight="700">trotzdem Pflicht</text>
+<text x="126" y="506" font-size="14" fill="#555">(T05-1)</text>
+<text x="126" y="536" font-size="14">Laufwerk nur zum</text>
+<text x="126" y="556" font-size="14">Sichern anschließen</text>
+<line x1="162.0" y1="100.0" x2="266.9" y2="181.4" stroke="#2e7d32" stroke-width="4"/><polygon points="278.0,190.0 262.0,187.7 271.8,175.1" fill="#2e7d32"/>
+<line x1="162.0" y1="290.0" x2="178.0" y2="290.0" stroke="#c62828" stroke-width="4"/><polygon points="190.0,290.0 178.0,298.0 178.0,282.0" fill="#c62828"/>
+</svg>

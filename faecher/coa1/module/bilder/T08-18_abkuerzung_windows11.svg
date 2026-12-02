@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 640" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Zwei schnelle Wege zu den IP-Einstellungen. Oben die Abkürzung für alle Windows-Versionen: Windows + R öffnet das Fenster Ausführen, dort ncpa.cpl eingeben und Enter, dann erscheinen die Netzwerkverbindungen mit Ethernet und WLAN. Unten Windows 11 mit der Einstellungen-App: 1 Einstellungen, 2 Netzwerk und Internet, 3 Ethernet, dann das Netzwerk wählen (beim WLAN: Bekannte Netzwerke verwalten), 4 bei IP-Zuweisung: Automatisch (DHCP) auf Bearbeiten klicken, 5 Automatisch (DHCP) oder Manuell wählen. Das Ziel ist immer dasselbe: IP-Adresse, Maske, Gateway, DNS.</title>
+<rect width="400" height="640" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Zwei schnelle Wege</text>
+
+<!-- ===== A: Abkürzung ===== -->
+<rect x="10" y="40" width="380" height="164" rx="10" fill="#fff8e1"/>
+<text x="24" y="64" font-size="16" font-weight="700">Abkürzung <tspan font-size="13" font-weight="400">(alle Versionen)</tspan></text>
+<!-- Ausführen -->
+<rect x="22" y="76" width="166" height="88" rx="6" fill="#fff" stroke="#555" stroke-width="2"/>
+<path d="M22,100 v-18 a6,6 0 0 1 6,-6 h154 a6,6 0 0 1 6,6 v18 z" fill="#e0e0e0"/>
+<text x="32" y="94" font-size="13" font-weight="700">Ausführen</text>
+<rect x="32" y="110" width="146" height="28" rx="2" fill="#fff" stroke="#c62828" stroke-width="2.5"/>
+<text x="42" y="130" font-family="Consolas, monospace" font-size="15" font-weight="700">ncpa.cpl</text>
+<text x="105" y="157" text-anchor="middle" font-size="13">› Enter</text>
+<!-- Netzwerkverbindungen -->
+<rect x="216" y="76" width="166" height="88" rx="6" fill="#fff" stroke="#555" stroke-width="2"/>
+<path d="M216,100 v-18 a6,6 0 0 1 6,-6 h154 a6,6 0 0 1 6,6 v18 z" fill="#e0e0e0"/>
+<text x="224" y="94" font-size="13" font-weight="700">Netzwerkverbindungen</text>
+<rect x="236" y="110" width="36" height="24" rx="3" fill="#9fb3cf" stroke="#555" stroke-width="1.5"/>
+<rect x="243" y="117" width="7" height="7" fill="#555"/><rect x="258" y="117" width="7" height="7" fill="#555"/>
+<text x="254" y="154" text-anchor="middle" font-size="13">Ethernet</text>
+<rect x="318" y="110" width="36" height="24" rx="3" fill="#9fb3cf" stroke="#555" stroke-width="1.5"/>
+<path d="M326,126 a10,10 0 0 1 20,0" fill="none" stroke="#555" stroke-width="2"/>
+<path d="M331,128 a5,5 0 0 1 10,0" fill="none" stroke="#555" stroke-width="2"/>
+<text x="336" y="154" text-anchor="middle" font-size="13">WLAN</text>
+<text x="200" y="192" text-anchor="middle" font-size="14" font-weight="700">Windows + R › <tspan font-family="Consolas, monospace">ncpa.cpl</tspan> › Enter</text>
+
+<!-- ===== B: Windows 11 ===== -->
+<rect x="10" y="214" width="380" height="370" rx="10" fill="#e8f0fe"/>
+<text x="24" y="238" font-size="16" font-weight="700">Windows 11 <tspan font-size="13" font-weight="400">(Einstellungen-App)</tspan></text>
+<rect x="60" y="250" width="300" height="34" rx="6" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<text x="210" y="272" text-anchor="middle" font-size="14" font-weight="700">Einstellungen</text>
+<rect x="60" y="302" width="300" height="34" rx="6" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<text x="210" y="324" text-anchor="middle" font-size="14" font-weight="700">Netzwerk &amp; Internet</text>
+<rect x="60" y="354" width="300" height="34" rx="6" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<text x="210" y="376" text-anchor="middle" font-size="14" font-weight="700">Ethernet › Netzwerk wählen</text>
+<rect x="60" y="406" width="300" height="62" rx="6" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<text x="72" y="428" font-size="13">IP-Zuweisung: <tspan font-weight="700">Automatisch (DHCP)</tspan></text>
+<rect x="246" y="436" width="104" height="26" rx="4" fill="#fdecea" stroke="#c62828" stroke-width="2.5"/>
+<text x="298" y="454" text-anchor="middle" font-size="13" font-weight="700" fill="#c62828">Bearbeiten</text>
+<rect x="60" y="486" width="300" height="84" rx="6" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<text x="72" y="506" font-size="13" fill="#555">Auswahl:</text>
+<rect x="72" y="514" width="276" height="24" fill="#f0f0f0" stroke="#999"/>
+<text x="82" y="531" font-size="13" font-weight="700">Automatisch (DHCP)</text>
+<rect x="72" y="538" width="276" height="24" fill="#fff" stroke="#999"/>
+<text x="82" y="555" font-size="13" font-weight="700">Manuell</text>
+<text x="160" y="555" font-size="13" fill="#555">→ Werte selbst eintragen</text>
+
+<!-- Nummern -->
+<g font-size="13" font-weight="700" fill="#fff" text-anchor="middle">
+<circle cx="36" cy="267" r="12" fill="#c62828"/><text x="36" y="272">1</text>
+<circle cx="36" cy="319" r="12" fill="#c62828"/><text x="36" y="324">2</text>
+<circle cx="36" cy="371" r="12" fill="#c62828"/><text x="36" y="376">3</text>
+<circle cx="36" cy="437" r="12" fill="#c62828"/><text x="36" y="442">4</text>
+<circle cx="36" cy="528" r="12" fill="#c62828"/><text x="36" y="533">5</text>
+</g>
+
+<!-- Ziel -->
+<rect x="10" y="594" width="380" height="38" rx="8" fill="#555"/>
+<text x="200" y="618" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Ziel immer: IP-Adresse, Maske, Gateway, DNS</text>
+
+<!-- Pfeile -->
+<g fill="#222">
+<line x1="190" y1="120" x2="202" y2="120" stroke="#222" stroke-width="3"/><polygon points="214,120 202,113 202,127"/>
+<line x1="210" y1="286" x2="210" y2="290" stroke="#222" stroke-width="3"/><polygon points="210,300 204,290 216,290"/>
+<line x1="210" y1="338" x2="210" y2="342" stroke="#222" stroke-width="3"/><polygon points="210,352 204,342 216,342"/>
+<line x1="210" y1="390" x2="210" y2="394" stroke="#222" stroke-width="3"/><polygon points="210,404 204,394 216,394"/>
+<line x1="298" y1="464" x2="298" y2="474" stroke="#c62828" stroke-width="3"/><polygon points="298,485 292,474 304,474" fill="#c62828"/>
+</g>
+</svg>

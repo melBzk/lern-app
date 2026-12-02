@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 660" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Zeitstrahl von oben nach unten. Punkt 1: Buch, Stand 2020, Windows 10: Der Internet Explorer ist noch enthalten, Edge hat ihn abgelöst. Punkt 2: Windows 11, erschienen im Oktober 2021, hat keine IE-Desktop-App. Punkt 3 mit rotem Stoppschild: Am 15.06.2022 endet der Support für die IE-Desktop-App auf den meisten Windows-10-Versionen. Darunter der Kasten Heute so: Die Internetoptionen bleiben. Proxy eintragen wie im Unterricht über Systemsteuerung, Internetoptionen, Verbindungen, LAN-Einstellungen. Auch möglich: Einstellungen, Netzwerk und Internet, Proxy. Browser: Microsoft Edge.</title>
+<rect width="400" height="660" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Der Internet Explorer ist Geschichte</text>
+
+<!-- Zeitlinie -->
+<line x1="56" y1="60" x2="56" y2="398" stroke="#999" stroke-width="4"/>
+
+<!-- Punkt 1 -->
+<circle cx="56" cy="92" r="15" fill="#555"/><text x="56" y="97" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">1</text>
+<text x="92" y="80" font-size="15" font-weight="700">Buch, Stand 2020</text>
+<text x="92" y="100">Windows 10</text>
+<text x="92" y="120">IE noch enthalten,</text>
+<text x="92" y="140">Edge hat ihn abgelöst</text>
+
+<!-- Punkt 2 -->
+<circle cx="56" cy="212" r="15" fill="#555"/><text x="56" y="217" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">2</text>
+<text x="92" y="204" font-size="15" font-weight="700">Windows 11 (seit Okt. 2021)</text>
+<text x="92" y="226">keine IE-Desktop-App</text>
+
+<!-- Punkt 3 -->
+<polygon points="48,304 64,304 75,315 75,331 64,342 48,342 37,331 37,315" fill="#c62828" stroke="#fff" stroke-width="2"/>
+<text x="56" y="328" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">3</text>
+<text x="92" y="312" font-size="16" font-weight="700" fill="#c62828">15.06.2022</text>
+<text x="92" y="334">Support-Ende für die</text>
+<text x="92" y="354">IE-Desktop-App (meiste</text>
+<text x="92" y="374">Windows-10-Versionen)</text>
+
+<polygon points="56,412 49,398 63,398" fill="#999"/>
+<text x="72" y="410" font-size="13" fill="#555">Zeit</text>
+
+<!-- Heute -->
+<rect x="20" y="436" width="360" height="208" rx="8" fill="#f5f7fa" stroke="#1565c0" stroke-width="2.5"/>
+<text x="36" y="464" font-size="16" font-weight="700" fill="#1565c0">Heute so:</text>
+<text x="36" y="490">Die Internetoptionen bleiben.</text>
+<text x="36" y="512">Proxy eintragen (wie im Unterricht):</text>
+<text x="36" y="534" font-weight="700">Systemsteuerung › Internetoptionen</text>
+<text x="36" y="554" font-weight="700">› Verbindungen › LAN-Einstellungen</text>
+<text x="36" y="580" font-size="13" fill="#555">auch: Einstellungen › Netzwerk und</text>
+<text x="36" y="598" font-size="13" fill="#555">Internet › Proxy</text>
+<text x="36" y="628" font-weight="700">Browser: Microsoft Edge</text>
+</svg>

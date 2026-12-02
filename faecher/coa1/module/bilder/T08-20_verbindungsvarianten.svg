@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 640" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Viele Wege ins Internet. Links die Gruppe mit Kabel: DSL über eine Kupfer-Doppelader, Kabelanschluss über ein Koaxialkabel und Standleitung. Rechts die Gruppe ohne Kabel: Richtfunk und Mobilfunk. Alle Wege führen zuerst zum Provider und dann ins Internet. Unten der Hinweis: Der Provider liefert den Zugang und meist auch das Gerät, also Modem oder Router.</title>
+<rect width="400" height="640" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Viele Wege ins Internet</text>
+
+<!-- Gruppe mit Kabel -->
+<rect x="10" y="44" width="214" height="250" rx="10" fill="#f5f7fa" stroke="#555" stroke-width="2"/>
+<text x="117" y="68" text-anchor="middle" font-size="15" font-weight="700">mit Kabel</text>
+<!-- DSL -->
+<rect x="20" y="92" width="38" height="32" rx="4" fill="#fff" stroke="#555" stroke-width="2"/>
+<circle cx="32" cy="108" r="4" fill="#b87333"/><circle cx="46" cy="108" r="4" fill="#b87333"/>
+<text x="68" y="104" font-size="15" font-weight="700">DSL</text>
+<text x="68" y="124" font-size="13" fill="#555">Kupfer-Doppelader</text>
+<!-- Kabelanschluss -->
+<circle cx="39" cy="176" r="16" fill="#555"/><circle cx="39" cy="176" r="10" fill="#fff"/><circle cx="39" cy="176" r="4" fill="#b87333"/>
+<text x="68" y="172" font-size="15" font-weight="700">Kabelanschluss</text>
+<text x="68" y="192" font-size="13" fill="#555">Koaxialkabel</text>
+<!-- Standleitung -->
+<rect x="18" y="236" width="10" height="18" fill="#555"/><rect x="50" y="236" width="10" height="18" fill="#555"/>
+<line x1="28" y1="245" x2="50" y2="245" stroke="#222" stroke-width="4"/>
+<text x="68" y="250" font-size="15" font-weight="700">Standleitung</text>
+
+<!-- Gruppe ohne Kabel -->
+<rect x="234" y="44" width="156" height="250" rx="10" fill="#f5f7fa" stroke="#555" stroke-width="2"/>
+<text x="312" y="68" text-anchor="middle" font-size="15" font-weight="700">ohne Kabel</text>
+<!-- Richtfunk -->
+<line x1="258" y1="112" x2="258" y2="152" stroke="#555" stroke-width="3"/>
+<line x1="258" y1="120" x2="248" y2="152" stroke="#555" stroke-width="2"/><line x1="258" y1="120" x2="268" y2="152" stroke="#555" stroke-width="2"/>
+<rect x="252" y="104" width="12" height="12" rx="2" fill="#555"/>
+<path d="M270,104 a10,10 0 0 1 0,12 M276,99 a16,16 0 0 1 0,22" fill="none" stroke="#1565c0" stroke-width="2.5"/>
+<text x="288" y="134" font-size="15" font-weight="700">Richtfunk</text>
+<!-- Mobilfunk -->
+<rect x="246" y="200" width="24" height="42" rx="4" fill="#333"/><rect x="249" y="205" width="18" height="30" fill="#9fb3cf"/>
+<text x="288" y="218" font-size="15" font-weight="700">Mobilfunk</text>
+<text x="288" y="238" font-size="13" fill="#555">Handynetz</text>
+
+<!-- Provider -->
+<rect x="130" y="338" width="140" height="74" rx="4" fill="#c62828"/>
+<text x="200" y="366" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">Provider</text>
+<g fill="#fff" opacity="0.7">
+<rect x="146" y="382" width="16" height="16"/><rect x="176" y="382" width="16" height="16"/><rect x="208" y="382" width="16" height="16"/><rect x="238" y="382" width="16" height="16"/>
+</g>
+<text x="200" y="316" text-anchor="middle" font-size="13" fill="#555">zuerst zum Provider</text>
+
+<!-- Internet -->
+<path transform="translate(200,520)" d="M-90,30 a30,30 0 0 1 10,-56 a40,40 0 0 1 70,-20 a38,38 0 0 1 72,14 a35,35 0 0 1 30,62 z" fill="#eceff1" stroke="#555" stroke-width="2"/>
+<text x="200" y="530" text-anchor="middle" font-size="17" font-weight="700">Internet</text>
+
+<!-- Hinweis -->
+<rect x="20" y="568" width="360" height="60" rx="8" fill="#fff8e1" stroke="#F2B100" stroke-width="2"/>
+<text x="200" y="592" text-anchor="middle" font-size="14" font-weight="700">Der Provider liefert den Zugang</text>
+<text x="200" y="614" text-anchor="middle" font-size="14">+ meist das Gerät (Modem/Router)</text>
+
+<!-- Pfeile -->
+<line x1="117" y1="296" x2="162" y2="329" stroke="#222" stroke-width="2.5"/><polygon points="172,336 158.8,333.8 165.8,324" fill="#222"/>
+<line x1="312" y1="296" x2="239" y2="331" stroke="#222" stroke-width="2.5"/><polygon points="228,336 241.4,336.2 236.2,325.4" fill="#222"/>
+<line x1="200" y1="414" x2="200" y2="450" stroke="#222" stroke-width="2.5"/><polygon points="200,462 193,450 207,450" fill="#222"/>
+<text x="212" y="440" font-size="13" fill="#555">dann ins Internet</text>
+</svg>

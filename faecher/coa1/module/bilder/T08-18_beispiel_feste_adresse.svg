@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 680" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Beispiel: ein Laborrechner bekommt eine feste Adresse. Im vereinfachten TCP/IPv4-Fenster ist Folgende IP-Adresse verwenden gewählt: IP-Adresse 192.168.1.20 im gleichen Netz 192.168.1, Subnetzmaske 255.255.255.0 also /24, Standardgateway 192.168.1.1, der Router im eigenen Netz. DNS-Serveradresse automatisch beziehen ist grau und nicht wählbar. Folgende DNS-Serveradressen verwenden ist gewählt: Bevorzugter DNS-Server 192.168.1.1, der Router fragt weiter. Alternativer DNS-Server bleibt leer. Unten der Router mit der Adresse 192.168.1.1, in diesem Beispiel zugleich Gateway und DNS-Server. Alle Werte sind ausgedachte Beispiele.</title>
+<rect width="400" height="680" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Beispiel: feste Adresse</text>
+
+<!-- Fenster -->
+<rect x="10" y="40" width="380" height="528" rx="6" fill="#fff" stroke="#555" stroke-width="2"/>
+<path d="M10,68 v-22 a6,6 0 0 1 6,-6 h368 a6,6 0 0 1 6,6 v22 z" fill="#e0e0e0"/>
+<text x="20" y="59" font-size="13" font-weight="700">Eigenschaften von TCP/IPv4</text>
+
+<!-- Block 1 -->
+<rect x="22" y="78" width="356" height="226" rx="6" fill="#e8f0fe" stroke="#1565c0" stroke-width="2.5"/>
+<circle cx="42" cy="98" r="7" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<text x="56" y="103" font-size="13">IP-Adresse automatisch beziehen</text>
+<circle cx="42" cy="122" r="7" fill="#fff" stroke="#222" stroke-width="1.5"/><circle cx="42" cy="122" r="3.5" fill="#222"/>
+<text x="56" y="127" font-size="13" font-weight="700">Folgende IP-Adresse verwenden</text>
+<g font-size="13">
+<text x="34" y="154">IP-Adresse</text>
+<rect x="34" y="160" width="130" height="26" rx="2" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<text x="42" y="179" font-family="Consolas, monospace" font-size="14" font-weight="700">192.168.1.20</text>
+<text x="34" y="208">Subnetzmaske</text>
+<rect x="34" y="214" width="130" height="26" rx="2" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<text x="42" y="233" font-family="Consolas, monospace" font-size="14" font-weight="700">255.255.255.0</text>
+<text x="34" y="262">Standardgateway</text>
+<rect x="34" y="268" width="130" height="26" rx="2" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<text x="42" y="287" font-family="Consolas, monospace" font-size="14" font-weight="700">192.168.1.1</text>
+</g>
+<g fill="none" stroke="#2e7d32" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M174,173 l5,6 l10,-12"/>
+<path d="M174,227 l5,6 l10,-12"/>
+<path d="M174,281 l5,6 l10,-12"/>
+</g>
+<g font-size="13" font-weight="700" fill="#2e7d32">
+<text x="196" y="178">gleiches Netz 192.168.1</text>
+<text x="196" y="232">das ist /24</text>
+<text x="196" y="286">Router im eigenen Netz</text>
+</g>
+
+<!-- Block 2 -->
+<rect x="22" y="316" width="356" height="196" rx="6" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2.5"/>
+<circle cx="42" cy="336" r="7" fill="#f0f0f0" stroke="#aaa" stroke-width="1.5"/>
+<text x="56" y="341" font-size="13" fill="#999">DNS-Serveradresse automatisch beziehen</text>
+<text x="56" y="359" font-size="13" font-weight="700" fill="#c62828">grau = bei fester IP nicht wählbar</text>
+<circle cx="42" cy="380" r="7" fill="#fff" stroke="#222" stroke-width="1.5"/><circle cx="42" cy="380" r="3.5" fill="#222"/>
+<text x="56" y="385" font-size="13" font-weight="700">Folgende DNS-Serveradressen verwenden</text>
+<g font-size="13">
+<text x="34" y="412">Bevorzugter DNS-Server</text>
+<rect x="34" y="418" width="130" height="26" rx="2" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<text x="42" y="437" font-family="Consolas, monospace" font-size="14" font-weight="700">192.168.1.1</text>
+<text x="34" y="466">Alternativer DNS-Server</text>
+<rect x="34" y="472" width="130" height="26" rx="2" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<text x="196" y="490" fill="#555">bleibt leer</text>
+</g>
+<path d="M174,431 l5,6 l10,-12" fill="none" stroke="#2e7d32" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="196" y="436" font-size="13" font-weight="700" fill="#2e7d32">Router fragt weiter</text>
+
+<rect x="298" y="528" width="80" height="28" rx="3" fill="#f0f0f0" stroke="#555" stroke-width="1.5"/>
+<text x="338" y="547" text-anchor="middle" font-size="13" font-weight="700">OK</text>
+
+<!-- Router -->
+<rect x="40" y="602" width="84" height="30" rx="6" fill="#555"/>
+<line x1="58" y1="602" x2="50" y2="584" stroke="#555" stroke-width="3"/>
+<line x1="106" y1="602" x2="114" y2="584" stroke="#555" stroke-width="3"/>
+<circle cx="60" cy="617" r="3" fill="#8bc34a"/><circle cx="72" cy="617" r="3" fill="#8bc34a"/><circle cx="84" cy="617" r="3" fill="#8bc34a"/>
+<text x="140" y="612" font-size="15" font-weight="700">Router <tspan font-family="Consolas, monospace">192.168.1.1</tspan></text>
+<text x="140" y="631" font-size="13">in diesem Beispiel zugleich</text>
+<text x="140" y="648" font-size="13">Gateway und DNS-Server</text>
+
+<text x="200" y="668" text-anchor="middle" font-size="13" fill="#555">ausgedachte Beispielwerte · vereinfachte Skizze</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Schema der Startseite von Windows-Sicherheit, eigenes Design, kein Bildschirmfoto. Sieben Bereiche mit grünem Haken: Viren- und Bedrohungsschutz, Kontoschutz, Firewall- und Netzwerkschutz, App- und Browsersteuerung, Gerätesicherheit, Geräteleistung und -integrität, Familienoptionen. Hervorgehoben: Viren- und Bedrohungsschutz und Kontoschutz (in diesem Modul) sowie Firewall (siehe T08-7). Unten links Einstellungen. Öffnen: Start, Windows-Sicherheit eintippen, anklicken.</title>
+<rect width="400" height="600" fill="#fff"/>
+<text x="200" y="24" font-size="17" font-weight="700" text-anchor="middle">Die Bereiche der Windows-Sicherheit</text>
+<rect x="6" y="38" width="388" height="436" rx="8" fill="#fafafa" stroke="#455a64" stroke-width="2"/>
+<rect x="6" y="38" width="388" height="32" rx="8" fill="#455a64"/><rect x="6" y="58" width="388" height="12" fill="#455a64"/>
+<text x="20" y="60" font-size="15" font-weight="700" fill="#fff">Windows-Sicherheit</text>
+<rect x="14" y="80" width="182" height="76" rx="8" fill="#e3f2fd" stroke="#3a6ed8" stroke-width="3"/>
+<path d="M40,97.8 l15.6,6.5 v11.7 q0,15.6 -15.6,23.4 q-15.6,-7.8 -15.6,-23.4 v-11.7 Z" fill="#3a6ed8"/>
+<text x="64" y="108" font-size="13" font-weight="700">Viren- &amp;</text>
+<text x="64" y="126" font-size="13" font-weight="700">Bedrohungsschutz</text>
+<text x="64" y="146" font-size="13" font-weight="700" fill="#3a6ed8">in diesem Modul</text>
+<circle cx="180" cy="96" r="10" fill="#2e7d32"/><path d="M174,96 l3.6,4.2 l7.2,-8.4" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="204" y="80" width="182" height="76" rx="8" fill="#e3f2fd" stroke="#3a6ed8" stroke-width="3"/>
+<circle cx="230" cy="108" r="8" fill="#555"/><path d="M216,132 q14,-26 28,0 Z" fill="#555"/>
+<text x="254" y="116" font-size="13" font-weight="700">Kontoschutz</text>
+<text x="254" y="138" font-size="13" font-weight="700" fill="#3a6ed8">in diesem Modul</text>
+<circle cx="370" cy="96" r="10" fill="#2e7d32"/><path d="M364,96 l3.6,4.2 l7.2,-8.4" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="14" y="164" width="182" height="76" rx="8" fill="#e3f2fd" stroke="#3a6ed8" stroke-width="3"/>
+<rect x="24" y="188" width="32" height="26" fill="#c1694f"/><g stroke="#fff" stroke-width="2"><line x1="24" y1="197" x2="56" y2="197"/><line x1="24" y1="206" x2="56" y2="206"/><line x1="40" y1="188" x2="40" y2="197"/><line x1="32" y1="197" x2="32" y2="206"/><line x1="48" y1="197" x2="48" y2="206"/><line x1="40" y1="206" x2="40" y2="214"/></g>
+<text x="64" y="192" font-size="13" font-weight="700">Firewall- &amp;</text>
+<text x="64" y="210" font-size="13" font-weight="700">Netzwerkschutz</text>
+<text x="64" y="230" font-size="13" font-weight="700" fill="#3a6ed8">siehe T08-7</text>
+<circle cx="180" cy="180" r="10" fill="#2e7d32"/><path d="M174,180 l3.6,4.2 l7.2,-8.4" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="204" y="164" width="182" height="76" rx="8" fill="#fff" stroke="#ccc" stroke-width="1.5"/>
+<rect x="214" y="187" width="32" height="26" rx="2" fill="#fff" stroke="#555" stroke-width="2.5"/><rect x="214" y="187" width="32" height="7" fill="#555"/>
+<text x="254" y="198" font-size="13" font-weight="700">App- &amp;</text>
+<text x="254" y="216" font-size="13" font-weight="700">Browsersteuerung</text>
+<circle cx="370" cy="180" r="10" fill="#2e7d32"/><path d="M364,180 l3.6,4.2 l7.2,-8.4" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="14" y="248" width="182" height="76" rx="8" fill="#fff" stroke="#ccc" stroke-width="1.5"/>
+<g stroke="#555" stroke-width="2"><line x1="34" y1="268" x2="34" y2="300"/><line x1="24" y1="278" x2="56" y2="278"/><line x1="40" y1="268" x2="40" y2="300"/><line x1="24" y1="284" x2="56" y2="284"/><line x1="46" y1="268" x2="46" y2="300"/><line x1="24" y1="290" x2="56" y2="290"/></g><rect x="29" y="273" width="22" height="22" rx="2" fill="#555"/>
+<text x="64" y="282" font-size="13" font-weight="700">Geräte-</text>
+<text x="64" y="300" font-size="13" font-weight="700">sicherheit</text>
+<circle cx="180" cy="264" r="10" fill="#2e7d32"/><path d="M174,264 l3.6,4.2 l7.2,-8.4" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="204" y="248" width="182" height="76" rx="8" fill="#fff" stroke="#ccc" stroke-width="1.5"/>
+<path d="M230,297 C208,282 218,264 230,276 C242,264 252,282 230,297 Z" fill="#d32f5f"/>
+<text x="254" y="282" font-size="13" font-weight="700">Geräteleistung</text>
+<text x="254" y="300" font-size="13" font-weight="700">und -integrität</text>
+<circle cx="370" cy="264" r="10" fill="#2e7d32"/><path d="M364,264 l3.6,4.2 l7.2,-8.4" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="14" y="332" width="182" height="76" rx="8" fill="#fff" stroke="#ccc" stroke-width="1.5"/>
+<circle cx="31" cy="359" r="6" fill="#555"/><circle cx="49" cy="359" r="6" fill="#555"/><circle cx="40" cy="369" r="4.5" fill="#555"/><path d="M21,382 q10,-18 20,0 Z" fill="#555"/><path d="M39,382 q10,-18 20,0 Z" fill="#555"/>
+<text x="64" y="374" font-size="13" font-weight="700">Familienoptionen</text>
+<circle cx="180" cy="348" r="10" fill="#2e7d32"/><path d="M174,348 l3.6,4.2 l7.2,-8.4" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="34" cy="446" r="11" fill="none" stroke="#555" stroke-width="6" stroke-dasharray="4.3 4.3"/><circle cx="34" cy="446" r="9" fill="none" stroke="#555" stroke-width="4"/>
+<text x="54" y="451" font-size="14" font-weight="700">Einstellungen</text>
+<rect x="10" y="490" width="380" height="98" rx="10" fill="#fff8e1" stroke="#F2B100" stroke-width="2"/>
+<text x="24" y="516" font-size="15" font-weight="700">So öffnest du sie:</text>
+<text x="24" y="542" font-size="15">Start → „Windows-Sicherheit“</text>
+<text x="24" y="566" font-size="15">eintippen → anklicken</text>
+</svg>

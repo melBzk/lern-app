@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 640" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Zwei Arten, Windows-Rechner zu organisieren. Oben die Arbeitsgruppe: vier gleichberechtigte PCs, untereinander verbunden, ohne Zentrum. Jeder PC hat seine eigenen Konten A und B, also mehrfach. Ein Administrator muss jeden PC einzeln verwalten. Empfohlen sind höchstens 10 bis 20 PCs. Unten die Domäne: in der Mitte ein Server, der Domänencontroller (DC), mit allen Konten und den Gruppenrichtlinien. Von ihm gehen Pfeile sternförmig zu sechs PCs. Zentral verwaltet, theoretisch unbegrenzt viele PCs.</title>
+<defs>
+<g id="pc">
+<rect x="-26" y="-17" width="52" height="32" rx="3" fill="#333"/>
+<rect x="-21" y="-12" width="42" height="22" fill="#9fb3cf"/>
+<polygon points="-8,15 8,15 12,21 -12,21" fill="#555"/>
+</g>
+</defs>
+<rect width="400" height="640" fill="#fff"/>
+
+<!-- ===== Arbeitsgruppe ===== -->
+<rect x="10" y="10" width="380" height="318" rx="10" fill="#f5f5f5"/>
+<text x="24" y="36" font-size="17" font-weight="700">Arbeitsgruppe <tspan font-size="13" font-weight="400">(alle gleichberechtigt)</tspan></text>
+<!-- Verbindungen ohne Zentrum -->
+<g stroke="#999" stroke-width="2">
+<line x1="156" y1="80" x2="244" y2="80"/>
+<line x1="156" y1="170" x2="244" y2="170"/>
+<line x1="130" y1="102" x2="130" y2="150"/>
+<line x1="270" y1="102" x2="270" y2="150"/>
+</g>
+<use xlink:href="#pc" href="#pc" x="130" y="80"/>
+<use xlink:href="#pc" href="#pc" x="270" y="80"/>
+<use xlink:href="#pc" href="#pc" x="130" y="170"/>
+<use xlink:href="#pc" href="#pc" x="270" y="170"/>
+<!-- eigene Konten an jedem PC -->
+<g fill="#fff" stroke="#8d6e63" stroke-width="1.5">
+<rect x="24" y="60" width="72" height="40" rx="4"/>
+<rect x="304" y="60" width="72" height="40" rx="4"/>
+<rect x="24" y="150" width="72" height="40" rx="4"/>
+<rect x="304" y="150" width="72" height="40" rx="4"/>
+</g>
+<g font-size="13" text-anchor="middle">
+<text x="60" y="76" font-weight="700">Konten</text><text x="60" y="93">A · B</text>
+<text x="340" y="76" font-weight="700">Konten</text><text x="340" y="93">A · B</text>
+<text x="60" y="166" font-weight="700">Konten</text><text x="60" y="183">A · B</text>
+<text x="340" y="166" font-weight="700">Konten</text><text x="340" y="183">A · B</text>
+</g>
+<!-- Admin -->
+<circle cx="200" cy="224" r="9" fill="#555"/>
+<path d="M186,256 v-12 a14,14 0 0 1 28,0 v12 z" fill="#555"/>
+<text x="200" y="278" text-anchor="middle" font-size="14" font-weight="700">Admin verwaltet jeden PC einzeln</text>
+<rect x="100" y="290" width="200" height="26" rx="13" fill="#F2B100"/>
+<text x="200" y="308" text-anchor="middle" font-size="13" font-weight="700">max. 10–20 PCs empfohlen</text>
+
+<!-- ===== Domäne ===== -->
+<rect x="10" y="338" width="380" height="292" rx="10" fill="#e8f0fe"/>
+<text x="24" y="364" font-size="17" font-weight="700">Domäne <tspan font-size="13" font-weight="400">(zentral verwaltet)</tspan></text>
+<text x="200" y="398" text-anchor="middle" font-size="14" font-weight="700" fill="#c62828">Domänencontroller (DC)</text>
+<rect x="180" y="408" width="40" height="84" rx="4" fill="#c62828"/>
+<g stroke="#fff" stroke-width="2"><line x1="188" y1="422" x2="212" y2="422"/><line x1="188" y1="432" x2="212" y2="432"/><line x1="188" y1="442" x2="212" y2="442"/></g>
+<circle cx="200" cy="476" r="4" fill="#fff"/>
+<use xlink:href="#pc" href="#pc" x="64" y="420"/>
+<use xlink:href="#pc" href="#pc" x="64" y="476"/>
+<use xlink:href="#pc" href="#pc" x="64" y="532"/>
+<use xlink:href="#pc" href="#pc" x="336" y="420"/>
+<use xlink:href="#pc" href="#pc" x="336" y="476"/>
+<use xlink:href="#pc" href="#pc" x="336" y="532"/>
+<!-- alle Konten + Gruppenrichtlinien -->
+<rect x="128" y="506" width="26" height="20" rx="2" fill="#fff" stroke="#8d6e63" stroke-width="2"/>
+<line x1="133" y1="513" x2="149" y2="513" stroke="#8d6e63" stroke-width="1.5"/><line x1="133" y1="519" x2="149" y2="519" stroke="#8d6e63" stroke-width="1.5"/>
+<text x="162" y="521" font-size="14" font-weight="700">alle Konten</text>
+<rect x="130" y="536" width="22" height="26" rx="2" fill="#1565c0"/>
+<line x1="135" y1="536" x2="135" y2="562" stroke="#fff" stroke-width="1.5"/>
+<text x="162" y="554" font-size="14" font-weight="700">Gruppen-</text>
+<text x="162" y="571" font-size="14" font-weight="700">richtlinien</text>
+<rect x="26" y="586" width="348" height="28" rx="14" fill="#555"/>
+<text x="200" y="605" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">theoretisch unbegrenzt viele PCs</text>
+
+<!-- ===== Pfeile ===== -->
+<g stroke="#c62828" stroke-width="2.5">
+<line x1="178" y1="430" x2="104" y2="421"/>
+<line x1="178" y1="450" x2="104" y2="474"/>
+<line x1="178" y1="470" x2="104" y2="524"/>
+<line x1="222" y1="430" x2="296" y2="421"/>
+<line x1="222" y1="450" x2="296" y2="474"/>
+<line x1="222" y1="470" x2="296" y2="524"/>
+</g>
+<g fill="#c62828">
+<polygon points="92.1,419.6 104.7,415.0 103.3,427.0"/>
+<polygon points="92.6,477.7 102.1,468.3 105.9,479.7"/>
+<polygon points="94.3,531.1 100.5,519.2 107.5,528.8"/>
+<polygon points="307.9,419.6 296.7,427.0 295.3,415.0"/>
+<polygon points="307.4,477.7 294.1,479.7 297.9,468.3"/>
+<polygon points="305.7,531.1 292.5,528.8 299.5,519.2"/>
+</g>
+<g stroke="#b07d00" stroke-width="2.5" stroke-dasharray="6 4">
+<line x1="188" y1="232" x2="146" y2="106"/>
+<line x1="186" y1="240" x2="150" y2="196"/>
+<line x1="212" y1="232" x2="254" y2="106"/>
+<line x1="214" y1="240" x2="250" y2="196"/>
+</g>
+<g fill="#b07d00">
+<polygon points="142.2,94.6 151.7,104.1 140.3,107.9"/>
+<polygon points="142.4,186.7 154.6,192.2 145.4,199.8"/>
+<polygon points="257.8,94.6 259.7,107.9 248.3,104.1"/>
+<polygon points="257.6,186.7 254.6,199.8 245.4,192.2"/>
+</g>
+</svg>

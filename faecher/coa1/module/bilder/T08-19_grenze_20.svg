@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 640" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Beispiel: 25 Kollegen wollen gleichzeitig auf die Freigabe Projekte eines normalen Windows-PCs zugreifen. Die PCs 1 bis 20 kommen durch, grüner Pfeil. Vor den PCs 21 bis 25 steht eine rote Schranke: Grenze 20 gleichzeitige Zugriffe bei Desktop-Windows seit Windows 7. Lösung laut Buch: ein Microsoft-Serverbetriebssystem oder Linux mit Samba, beide schaffen alle 25.</title>
+<rect width="400" height="640" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">25 Kollegen, eine Freigabe</text>
+
+<!-- normaler Windows-PC mit Freigabe -->
+<rect x="40" y="44" width="96" height="64" rx="4" fill="#333"/>
+<rect x="46" y="50" width="84" height="50" fill="#9fb3cf"/>
+<polygon points="78,108 98,108 104,118 72,118" fill="#555"/>
+<path d="M68,62 h14 l5,5 h22 v24 h-41 z" fill="#F2B100" stroke="#b07d00" stroke-width="1.5"/>
+<text x="150" y="70" font-size="15" font-weight="700">normaler Windows-PC</text>
+<text x="150" y="92" font-size="14">Freigabe: <tspan font-weight="700">Projekte</tspan></text>
+
+<rect x="46" y="166" width="52" height="28" rx="4" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<text x="72" y="185" text-anchor="middle" font-size="13" font-weight="700">PC 1</text>
+<rect x="110" y="166" width="52" height="28" rx="4" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<text x="136" y="185" text-anchor="middle" font-size="13" font-weight="700">PC 2</text>
+<rect x="174" y="166" width="52" height="28" rx="4" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<text x="200" y="185" text-anchor="middle" font-size="13" font-weight="700">PC 3</text>
+<rect x="238" y="166" width="52" height="28" rx="4" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<text x="264" y="185" text-anchor="middle" font-size="13" font-weight="700">PC 4</text>
+<rect x="302" y="166" width="52" height="28" rx="4" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<text x="328" y="185" text-anchor="middle" font-size="13" font-weight="700">PC 5</text>
+<rect x="46" y="204" width="52" height="28" rx="4" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<text x="72" y="223" text-anchor="middle" font-size="13" font-weight="700">PC 6</text>
+<rect x="110" y="204" width="52" height="28" rx="4" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<text x="136" y="223" text-anchor="middle" font-size="13" font-weight="700">PC 7</text>
+<rect x="174" y="204" width="52" height="28" rx="4" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<text x="200" y="223" text-anchor="middle" font-size="13" font-weight="700">PC 8</text>
+<rect x="238" y="204" width="52" height="28" rx="4" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<text x="264" y="223" text-anchor="middle" font-size="13" font-weight="700">PC 9</text>
+<rect x="302" y="204" width="52" height="28" rx="4" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<text x="328" y="223" text-anchor="middle" font-size="13" font-weight="700">PC 10</text>
+<rect x="46" y="242" width="52" height="28" rx="4" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<text x="72" y="261" text-anchor="middle" font-size="13" font-weight="700">PC 11</text>
+<rect x="110" y="242" width="52" height="28" rx="4" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<text x="136" y="261" text-anchor="middle" font-size="13" font-weight="700">PC 12</text>
+<rect x="174" y="242" width="52" height="28" rx="4" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<text x="200" y="261" text-anchor="middle" font-size="13" font-weight="700">PC 13</text>
+<rect x="238" y="242" width="52" height="28" rx="4" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<text x="264" y="261" text-anchor="middle" font-size="13" font-weight="700">PC 14</text>
+<rect x="302" y="242" width="52" height="28" rx="4" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<text x="328" y="261" text-anchor="middle" font-size="13" font-weight="700">PC 15</text>
+<rect x="46" y="280" width="52" height="28" rx="4" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<text x="72" y="299" text-anchor="middle" font-size="13" font-weight="700">PC 16</text>
+<rect x="110" y="280" width="52" height="28" rx="4" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<text x="136" y="299" text-anchor="middle" font-size="13" font-weight="700">PC 17</text>
+<rect x="174" y="280" width="52" height="28" rx="4" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<text x="200" y="299" text-anchor="middle" font-size="13" font-weight="700">PC 18</text>
+<rect x="238" y="280" width="52" height="28" rx="4" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<text x="264" y="299" text-anchor="middle" font-size="13" font-weight="700">PC 19</text>
+<rect x="302" y="280" width="52" height="28" rx="4" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<text x="328" y="299" text-anchor="middle" font-size="13" font-weight="700">PC 20</text>
+<rect x="46" y="360" width="52" height="28" rx="4" fill="#fdecea" stroke="#c62828" stroke-width="2"/>
+<text x="72" y="379" text-anchor="middle" font-size="13" font-weight="700" fill="#c62828">PC 21</text>
+<rect x="110" y="360" width="52" height="28" rx="4" fill="#fdecea" stroke="#c62828" stroke-width="2"/>
+<text x="136" y="379" text-anchor="middle" font-size="13" font-weight="700" fill="#c62828">PC 22</text>
+<rect x="174" y="360" width="52" height="28" rx="4" fill="#fdecea" stroke="#c62828" stroke-width="2"/>
+<text x="200" y="379" text-anchor="middle" font-size="13" font-weight="700" fill="#c62828">PC 23</text>
+<rect x="238" y="360" width="52" height="28" rx="4" fill="#fdecea" stroke="#c62828" stroke-width="2"/>
+<text x="264" y="379" text-anchor="middle" font-size="13" font-weight="700" fill="#c62828">PC 24</text>
+<rect x="302" y="360" width="52" height="28" rx="4" fill="#fdecea" stroke="#c62828" stroke-width="2"/>
+<text x="328" y="379" text-anchor="middle" font-size="13" font-weight="700" fill="#c62828">PC 25</text>
+
+<!-- Schranke -->
+<rect x="30" y="322" width="340" height="12" fill="#c62828"/>
+<g fill="#fff"><rect x="50" y="322" width="16" height="12"/><rect x="90" y="322" width="16" height="12"/><rect x="290" y="322" width="16" height="12"/><rect x="330" y="322" width="16" height="12"/></g>
+<rect x="114" y="314" width="172" height="28" rx="14" fill="#c62828"/>
+<text x="200" y="333" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Grenze: 20 gleichzeitig</text>
+<text x="200" y="410" text-anchor="middle" font-size="14" font-weight="700" fill="#c62828">PC 21–25: kein Zugriff</text>
+
+<!-- Lösung -->
+<rect x="10" y="426" width="380" height="186" rx="10" fill="#e8f5e9"/>
+<text x="24" y="450" font-size="16" font-weight="700">Lösung laut Buch</text>
+<rect x="20" y="462" width="174" height="140" rx="8" fill="#fff" stroke="#2e7d32" stroke-width="2"/>
+<rect x="206" y="462" width="174" height="140" rx="8" fill="#fff" stroke="#2e7d32" stroke-width="2"/>
+<!-- Server -->
+<rect x="90" y="472" width="34" height="58" rx="3" fill="#555"/>
+<g stroke="#fff" stroke-width="2"><line x1="96" y1="484" x2="118" y2="484"/><line x1="96" y1="493" x2="118" y2="493"/><line x1="96" y1="502" x2="118" y2="502"/></g>
+<text x="107" y="550" text-anchor="middle" font-size="14" font-weight="700">Microsoft-</text>
+<text x="107" y="567" text-anchor="middle" font-size="13" font-weight="700">Serverbetriebssystem</text>
+<!-- Linux-Rechner -->
+<rect x="262" y="476" width="62" height="42" rx="3" fill="#333"/>
+<rect x="267" y="481" width="52" height="32" fill="#9fb3cf"/>
+<text x="293" y="502" text-anchor="middle" font-size="13" font-weight="700">Linux</text>
+<polygon points="285,518 301,518 305,526 281,526" fill="#555"/>
+<text x="293" y="550" text-anchor="middle" font-size="14" font-weight="700">Linux mit Samba</text>
+<text x="293" y="567" text-anchor="middle" font-size="13" fill="#555">(Windows-kompatibel)</text>
+<g fill="none" stroke="#2e7d32" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M64,584 l5,6 l10,-12"/><path d="M250,584 l5,6 l10,-12"/>
+</g>
+<g font-size="14" font-weight="700" fill="#2e7d32">
+<text x="86" y="590">alle 25</text><text x="272" y="590">alle 25</text>
+</g>
+<text x="200" y="632" text-anchor="middle" font-size="13" fill="#555">Grenze gilt für Desktop-Windows seit Windows 7</text>
+
+<!-- Pfeil -->
+<line x1="88" y1="162" x2="88" y2="134" stroke="#2e7d32" stroke-width="5"/>
+<polygon points="88,121 79,134 97,134" fill="#2e7d32"/>
+<text x="106" y="148" font-size="13" font-weight="700" fill="#2e7d32">PC 1–20 kommen durch</text>
+</svg>

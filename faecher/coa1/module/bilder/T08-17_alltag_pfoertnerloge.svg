@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Alltagsvergleich Pförtnerloge im Bürohaus. Ein Pförtner sitzt vor vier Monitoren. Eingang mit Fahndungsliste entspricht dem Virenschutz. Ausweiskontrolle entspricht dem Kontoschutz. Tor und Schranke entsprechen der Firewall. Tresorraum, nur mit Erlaubnis, entspricht dem überwachten Ordnerzugriff. Schild an der Tür der Loge: Nur Pförtner, Schalter gesichert, entspricht dem Manipulationsschutz. Alles an einem Ort.</title>
+<rect width="400" height="600" fill="#fff"/>
+<text x="200" y="24" font-size="17" font-weight="700" text-anchor="middle">Die Pförtnerloge im Bürohaus</text>
+<rect x="8" y="38" width="384" height="290" rx="8" fill="#eceff1"/>
+<rect x="18" y="46" width="178" height="132" rx="6" fill="#37474f"/>
+<rect x="24" y="52" width="166" height="120" rx="3" fill="#fff"/>
+<rect x="85" y="60" width="44" height="32" fill="#fff" stroke="#555" stroke-width="1.5"/><circle cx="95" cy="74" r="4" fill="#555"/><path d="M89,88 q6,-10 12,0 Z" fill="#555"/><circle cx="107" cy="74" r="4" fill="#555"/><path d="M101,88 q6,-10 12,0 Z" fill="#555"/><circle cx="119" cy="74" r="4" fill="#555"/><path d="M113,88 q6,-10 12,0 Z" fill="#555"/>
+<text x="107" y="112" font-size="13" font-weight="700" text-anchor="middle">Eingang:</text>
+<text x="107" y="128" font-size="13" font-weight="700" text-anchor="middle">Fahndungsliste</text>
+<text x="107" y="148" font-size="13" font-weight="700" fill="#3a6ed8" text-anchor="middle">→ Virenschutz</text>
+<rect x="204" y="46" width="178" height="132" rx="6" fill="#37474f"/>
+<rect x="210" y="52" width="166" height="120" rx="3" fill="#fff"/>
+<rect x="269" y="61" width="48" height="30" rx="4" fill="#fff" stroke="#555" stroke-width="2"/><circle cx="282" cy="74" r="6" fill="#555"/><path d="M274,87 q8,-12 16,0 Z" fill="#555"/><g stroke="#999" stroke-width="2.5"><line x1="295" y1="71" x2="311" y2="71"/><line x1="295" y1="79" x2="307" y2="79"/></g>
+<text x="293" y="112" font-size="13" font-weight="700" text-anchor="middle">Ausweis-</text>
+<text x="293" y="128" font-size="13" font-weight="700" text-anchor="middle">kontrolle</text>
+<text x="293" y="148" font-size="13" font-weight="700" fill="#3a6ed8" text-anchor="middle">→ Kontoschutz</text>
+<rect x="18" y="188" width="178" height="132" rx="6" fill="#37474f"/>
+<rect x="24" y="194" width="166" height="120" rx="3" fill="#fff"/>
+<rect x="81" y="212" width="10" height="22" fill="#555"/><rect x="91" y="214" width="44" height="7" fill="#fff" stroke="#c62828" stroke-width="2"/><rect x="103" y="214" width="9" height="7" fill="#c62828"/><rect x="121" y="214" width="9" height="7" fill="#c62828"/>
+<text x="107" y="254" font-size="13" font-weight="700" text-anchor="middle">Tor /</text>
+<text x="107" y="270" font-size="13" font-weight="700" text-anchor="middle">Schranke</text>
+<text x="107" y="290" font-size="13" font-weight="700" fill="#3a6ed8" text-anchor="middle">→ Firewall</text>
+<rect x="204" y="188" width="178" height="132" rx="6" fill="#37474f"/>
+<rect x="210" y="194" width="166" height="120" rx="3" fill="#fff"/>
+<rect x="275" y="202" width="36" height="32" rx="3" fill="#78909c" stroke="#455a64" stroke-width="2"/><circle cx="293" cy="218" r="9" fill="none" stroke="#fff" stroke-width="2.5"/><line x1="293" y1="209" x2="293" y2="227" stroke="#fff" stroke-width="2"/><line x1="284" y1="218" x2="302" y2="218" stroke="#fff" stroke-width="2"/>
+<text x="293" y="254" font-size="13" font-weight="700" text-anchor="middle">Tresorraum –</text>
+<text x="293" y="270" font-size="13" font-weight="700" text-anchor="middle">nur mit Erlaubnis</text>
+<text x="293" y="290" font-size="13" font-weight="700" fill="#3a6ed8" text-anchor="middle">→ überwachter</text>
+<text x="293" y="306" font-size="13" font-weight="700" fill="#3a6ed8" text-anchor="middle">Ordnerzugriff</text>
+<line x1="0" y1="540" x2="400" y2="540" stroke="#555" stroke-width="3"/>
+<rect x="30" y="430" width="220" height="12" fill="#8d6e63"/><rect x="40" y="442" width="10" height="98" fill="#8d6e63"/><rect x="230" y="442" width="10" height="98" fill="#8d6e63"/>
+<rect x="120" y="462" width="64" height="10" rx="3" fill="#555"/><rect x="147" y="472" width="10" height="68" fill="#555"/>
+<rect x="132" y="394" width="40" height="70" rx="10" fill="#3a6ed8"/>
+<circle cx="152" cy="376" r="16" fill="#555"/><rect x="134" y="356" width="36" height="9" rx="3" fill="#222"/>
+<text x="178" y="386" font-size="13" font-weight="700" fill="#555">Pförtner</text>
+<rect x="290" y="350" width="90" height="190" fill="#8d6e63"/>
+<circle cx="300" cy="450" r="4" fill="#F2B100"/>
+<rect x="270" y="370" width="124" height="66" rx="4" fill="#fff" stroke="#c62828" stroke-width="2.5"/>
+<text x="332" y="392" font-size="13" font-weight="700" fill="#c62828" text-anchor="middle">Nur Pförtner –</text>
+<text x="332" y="410" font-size="13" font-weight="700" fill="#c62828" text-anchor="middle">Schalter</text>
+<text x="332" y="428" font-size="13" font-weight="700" fill="#c62828" text-anchor="middle">gesichert</text>
+<text x="392" y="566" font-size="13" font-weight="700" fill="#3a6ed8" text-anchor="end">→ Manipulationsschutz</text>
+<text x="10" y="590" font-size="15" font-weight="700">Alles an einem Ort.</text>
+</svg>

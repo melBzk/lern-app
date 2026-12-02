@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 660" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Vereinfachtes Fenster Eigenschaften von Internetprotokoll, Version 4 (TCP/IPv4). Oben die Reiter Allgemein und Alternative Konfiguration; der zweite ist nur sichtbar, wenn IP-Adresse automatisch beziehen gewählt ist; die DNS-Einstellung spielt dafür keine Rolle. Bereich 1, blau, IP-Adresse: IP-Adresse automatisch beziehen oder Folgende IP-Adresse verwenden, mit den Feldern IP-Adresse, Subnetzmaske, Standardgateway. Bereich 2, grün, DNS: DNS-Serveradresse automatisch beziehen oder Folgende DNS-Serveradressen verwenden, mit den Feldern Bevorzugter und Alternativer DNS-Server. Unten die Schaltfläche Erweitert für weitere IP-Adressen und OK.</title>
+<rect width="400" height="660" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Das TCP/IPv4-Fenster</text>
+
+<!-- Fenster -->
+<rect x="10" y="40" width="380" height="584" rx="6" fill="#fff" stroke="#555" stroke-width="2"/>
+<path d="M10,86 v-40 a6,6 0 0 1 6,-6 h368 a6,6 0 0 1 6,6 v40 z" fill="#e0e0e0"/>
+<text x="20" y="59" font-size="13" font-weight="700">Eigenschaften von Internetprotokoll,</text>
+<text x="20" y="77" font-size="13" font-weight="700">Version 4 (TCP/IPv4)</text>
+
+<!-- Reiter -->
+<rect x="20" y="94" width="92" height="28" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<text x="66" y="113" text-anchor="middle" font-size="13" font-weight="700">Allgemein</text>
+<rect x="114" y="96" width="190" height="26" fill="#f0f0f0" stroke="#999"/>
+<text x="209" y="114" text-anchor="middle" font-size="13">Alternative Konfiguration</text>
+<rect x="114" y="128" width="266" height="24" rx="12" fill="#fff8e1" stroke="#F2B100" stroke-width="2"/>
+<text x="247" y="145" text-anchor="middle" font-size="12" font-weight="700">nur bei „IP-Adresse automatisch“</text>
+<polygon points="200,123 194,128 206,128" fill="#F2B100"/>
+
+<!-- Block 1: IP-Adresse -->
+<rect x="22" y="160" width="356" height="184" rx="6" fill="#e8f0fe" stroke="#1565c0" stroke-width="2.5"/>
+<text x="34" y="182" font-size="15" font-weight="700" fill="#1565c0">1 · IP-Adresse</text>
+<text x="34" y="200" font-size="13" fill="#1565c0">Wer bin ich, wo geht es hinaus? (T08-2 bis T08-4)</text>
+<circle cx="42" cy="220" r="7" fill="#fff" stroke="#222" stroke-width="1.5"/><circle cx="42" cy="220" r="3.5" fill="#222"/>
+<text x="56" y="225" font-size="13" font-weight="700">IP-Adresse automatisch beziehen</text>
+<circle cx="42" cy="246" r="7" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<text x="56" y="251" font-size="13">Folgende IP-Adresse verwenden:</text>
+<g font-size="13">
+<text x="50" y="280">IP-Adresse</text><rect x="196" y="264" width="166" height="22" rx="2" fill="#eee" stroke="#999"/>
+<text x="50" y="308">Subnetzmaske</text><rect x="196" y="292" width="166" height="22" rx="2" fill="#eee" stroke="#999"/>
+<text x="50" y="336">Standardgateway</text><rect x="196" y="320" width="166" height="22" rx="2" fill="#eee" stroke="#999"/>
+</g>
+
+<!-- Block 2: DNS -->
+<rect x="22" y="356" width="356" height="160" rx="6" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2.5"/>
+<text x="34" y="378" font-size="15" font-weight="700" fill="#2e7d32">2 · DNS</text>
+<text x="34" y="396" font-size="13" fill="#2e7d32">Wer übersetzt Namen in Adressen? (T08-4)</text>
+<circle cx="42" cy="416" r="7" fill="#fff" stroke="#222" stroke-width="1.5"/><circle cx="42" cy="416" r="3.5" fill="#222"/>
+<text x="56" y="421" font-size="13" font-weight="700">DNS-Serveradresse automatisch beziehen</text>
+<circle cx="42" cy="442" r="7" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<text x="56" y="447" font-size="13">Folgende DNS-Serveradressen verwenden:</text>
+<g font-size="13">
+<text x="50" y="476">Bevorzugter DNS-Server</text><rect x="220" y="460" width="142" height="22" rx="2" fill="#eee" stroke="#999"/>
+<text x="50" y="504">Alternativer DNS-Server</text><rect x="220" y="488" width="142" height="22" rx="2" fill="#eee" stroke="#999"/>
+</g>
+
+<!-- Schaltflächen -->
+<text x="34" y="550" font-size="13" font-weight="700" fill="#c62828">weitere IP-Adressen</text>
+<rect x="250" y="530" width="112" height="28" rx="3" fill="#fdecea" stroke="#c62828" stroke-width="2"/>
+<text x="306" y="549" text-anchor="middle" font-size="13" font-weight="700">Erweitert…</text>
+<rect x="282" y="580" width="80" height="28" rx="3" fill="#f0f0f0" stroke="#555" stroke-width="1.5"/>
+<text x="322" y="599" text-anchor="middle" font-size="13" font-weight="700">OK</text>
+
+<text x="200" y="648" text-anchor="middle" font-size="13" fill="#555">vereinfachte Skizze, kein Original-Fenster</text>
+
+<!-- Pfeile -->
+<g>
+<line x1="170" y1="545" x2="236" y2="545" stroke="#c62828" stroke-width="2.5"/><polygon points="248,545 236,539 236,551" fill="#c62828"/>
+</g>
+</svg>

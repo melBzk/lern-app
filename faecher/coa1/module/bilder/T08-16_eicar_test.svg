@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Virenschutz mit der EICAR-Testdatei prüfen, drei Schritte von oben nach unten. 1 Browser öffnen, die Seite eicar.org aufrufen und eine Testdatei herunterladen. 2 Der Virenschutz schlägt Alarm: Bedrohung gefunden, blockiert. 3 Ergebnis lesen: Meldung kommt heißt, der Schutz arbeitet. Keine Meldung heißt, den Schutz prüfen. Hinweis: Die Testdatei ist harmlos, kein echter Virus. In der Firma nur mit Erlaubnis der IT testen.</title>
+<rect width="400" height="600" fill="#fff"/>
+<text x="200" y="24" font-size="17" font-weight="700" text-anchor="middle">Virenschutz testen mit EICAR</text>
+<g fill="#e8f5e9"><rect x="10" y="40" width="380" height="110" rx="10"/><rect x="10" y="172" width="380" height="130" rx="10"/><rect x="10" y="324" width="380" height="156" rx="10"/></g>
+<circle cx="34" cy="64" r="13" fill="#2e7d32"/><text x="34" y="69" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<circle cx="34" cy="196" r="13" fill="#2e7d32"/><text x="34" y="201" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<circle cx="34" cy="348" r="13" fill="#2e7d32"/><text x="34" y="353" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<rect x="56" y="70" width="80" height="60" rx="5" fill="#fff" stroke="#555" stroke-width="2.5"/>
+<rect x="56" y="70" width="80" height="14" rx="4" fill="#555"/>
+<circle cx="64" cy="77" r="2.5" fill="#fff"/><circle cx="72" cy="77" r="2.5" fill="#fff"/><circle cx="80" cy="77" r="2.5" fill="#fff"/>
+<rect x="86" y="118" width="20" height="5" fill="#3a6ed8"/>
+<text x="186" y="72" font-size="17" font-weight="700">Testdatei laden</text>
+<text x="186" y="96" font-size="14">Browser öffnen,</text>
+<text x="186" y="116" font-size="14">Seite eicar.org aufrufen,</text>
+<text x="186" y="136" font-size="14">Testdatei herunterladen</text>
+<path d="M96,210.0 l24.0,10.0 v18.0 q0,24.0 -24.0,36.0 q-24.0,-12.0 -24.0,-36.0 v-18.0 Z" fill="#c62828"/>
+<text x="96" y="248" font-size="26" font-weight="700" fill="#fff" text-anchor="middle">!</text>
+<text x="186" y="200" font-size="17" font-weight="700">Virenschutz</text>
+<text x="186" y="220" font-size="17" font-weight="700">schlägt Alarm</text>
+<rect x="182" y="234" width="198" height="56" rx="10" fill="#fff" stroke="#c62828" stroke-width="2"/>
+<polygon points="182,248 150,256 182,264" fill="#fff" stroke="#c62828" stroke-width="2" stroke-linejoin="round"/>
+<line x1="182" y1="250" x2="182" y2="262" stroke="#fff" stroke-width="4"/>
+<text x="194" y="257" font-size="14" font-weight="700" fill="#c62828">Bedrohung gefunden</text>
+<text x="194" y="279" font-size="14" font-weight="700" fill="#c62828">– blockiert</text>
+<text x="60" y="354" font-size="17" font-weight="700">Ergebnis lesen</text>
+<rect x="24" y="366" width="352" height="48" rx="8" fill="#fff" stroke="#2e7d32" stroke-width="2"/>
+<path d="M38,390 l6.0,7.0 l12.0,-14.0" fill="none" stroke="#2e7d32" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="70" y="387" font-size="15" font-weight="700" fill="#2e7d32">Meldung kommt</text>
+<text x="70" y="405" font-size="14">= Schutz arbeitet</text>
+<rect x="24" y="422" width="352" height="48" rx="8" fill="#fff" stroke="#c62828" stroke-width="2"/>
+<path d="M39,438 L55,454 M55,438 L39,454" stroke="#c62828" stroke-width="4" stroke-linecap="round"/>
+<text x="70" y="443" font-size="15" font-weight="700" fill="#c62828">keine Meldung</text>
+<text x="70" y="461" font-size="14">= Schutz prüfen</text>
+<rect x="10" y="496" width="380" height="94" rx="10" fill="#fff8e1" stroke="#F2B100" stroke-width="2"/>
+<text x="24" y="522" font-size="15" font-weight="700">Die Testdatei ist harmlos –</text>
+<text x="24" y="544" font-size="15" font-weight="700">kein echter Virus.</text>
+<text x="24" y="572" font-size="14">In der Firma nur mit Erlaubnis der IT.</text>
+<line x1="200.0" y1="150.0" x2="200.0" y2="158.0" stroke="#2e7d32" stroke-width="4"/><polygon points="200.0,171.0 191.0,158.0 209.0,158.0" fill="#2e7d32"/>
+<line x1="200.0" y1="302.0" x2="200.0" y2="310.0" stroke="#2e7d32" stroke-width="4"/><polygon points="200.0,323.0 191.0,310.0 209.0,310.0" fill="#2e7d32"/>
+<line x1="96.0" y1="90.0" x2="96.0" y2="106.0" stroke="#3a6ed8" stroke-width="4"/><polygon points="96.0,116.0 89.0,106.0 103.0,106.0" fill="#3a6ed8"/>
+</svg>

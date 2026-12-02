@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 620" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Vereinfachte Liste: Diese Verbindung verwendet folgende Elemente, ab Werk alle mit Häkchen. Client für Microsoft-Netzwerke. QoS-Paketplaner, abschalten möglich, nur nötig, wenn Switches oder Router QoS nutzen. Datei- und Druckerfreigabe für Microsoft-Netzwerke, abschalten möglich, nur nötig, wenn andere auf deine Freigaben zugreifen. Internetprotokoll, Version 6, laut Buch abschalten, wenn nicht genutzt, Microsoft rät aber: anlassen. Internetprotokoll, Version 4 bleibt an.</title>
+<rect width="400" height="620" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Elemente einer Verbindung</text>
+
+<!-- Fenster -->
+<rect x="10" y="40" width="380" height="514" rx="6" fill="#fff" stroke="#555" stroke-width="2"/>
+<path d="M10,68 v-22 a6,6 0 0 1 6,-6 h368 a6,6 0 0 1 6,6 v22 z" fill="#e0e0e0"/>
+<text x="20" y="59" font-size="13" font-weight="700">Diese Verbindung verwendet folgende Elemente:</text>
+
+<!-- Karten -->
+<rect x="20" y="80" width="360" height="40" rx="6" fill="#f5f7fa" stroke="#999" stroke-width="1.5"/>
+<rect x="20" y="130" width="360" height="90" rx="6" fill="#fff8e1" stroke="#F2B100" stroke-width="2"/>
+<rect x="20" y="230" width="360" height="122" rx="6" fill="#fff8e1" stroke="#F2B100" stroke-width="2"/>
+<rect x="20" y="362" width="360" height="106" rx="6" fill="#fff8e1" stroke="#F2B100" stroke-width="2"/>
+<rect x="20" y="478" width="360" height="66" rx="6" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2.5"/>
+
+<!-- Häkchen -->
+<g fill="#fff" stroke="#555" stroke-width="1.5">
+<rect x="30" y="91" width="16" height="16" rx="2"/>
+<rect x="30" y="141" width="16" height="16" rx="2"/>
+<rect x="30" y="241" width="16" height="16" rx="2"/>
+<rect x="30" y="373" width="16" height="16" rx="2"/>
+<rect x="30" y="489" width="16" height="16" rx="2"/>
+</g>
+<g fill="none" stroke="#222" stroke-width="2.5">
+<path d="M33,99 l4,4 l7,-9"/>
+<path d="M33,149 l4,4 l7,-9"/>
+<path d="M33,249 l4,4 l7,-9"/>
+<path d="M33,381 l4,4 l7,-9"/>
+<path d="M33,497 l4,4 l7,-9"/>
+</g>
+
+<!-- Namen -->
+<g font-size="14" font-weight="700">
+<text x="56" y="104">Client für Microsoft-Netzwerke</text>
+<text x="56" y="154">QoS-Paketplaner</text>
+<text x="56" y="254">Datei- und Druckerfreigabe</text>
+<text x="56" y="272">für Microsoft-Netzwerke</text>
+<text x="56" y="386">Internetprotokoll, Version 6 (TCP/IPv6)</text>
+<text x="56" y="502">Internetprotokoll, Version 4 (TCP/IPv4)</text>
+</g>
+
+<!-- Etiketten "abschalten?" -->
+<g>
+<rect x="56" y="164" width="100" height="22" rx="11" fill="#F2B100"/>
+<rect x="56" y="282" width="100" height="22" rx="11" fill="#F2B100"/>
+<rect x="56" y="396" width="100" height="22" rx="11" fill="#F2B100"/>
+</g>
+<g font-size="13" font-weight="700" text-anchor="middle">
+<text x="106" y="180">abschalten?</text>
+<text x="106" y="298">abschalten?</text>
+<text x="106" y="412">abschalten?</text>
+</g>
+
+<!-- Notizen -->
+<g font-size="13">
+<text x="56" y="206">nur nötig, wenn Switches/Router QoS nutzen</text>
+<text x="56" y="324">nur nötig, wenn andere auf deine</text>
+<text x="56" y="342">Freigaben zugreifen</text>
+<text x="56" y="438">Buch: nur nötig, wenn das Netz IPv6 nutzt</text>
+</g>
+<polygon points="64,444 76,464 52,464" fill="#c62828"/>
+<text x="64" y="462" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">!</text>
+<text x="84" y="460" font-size="14" font-weight="700" fill="#c62828">Microsoft: anlassen!</text>
+
+<!-- Schloss -->
+<path d="M61,522 v-5 a6,6 0 0 1 12,0 v5" fill="none" stroke="#2e7d32" stroke-width="2.5"/>
+<rect x="57" y="522" width="20" height="15" rx="2" fill="#2e7d32"/>
+<text x="86" y="534" font-size="14" font-weight="700" fill="#2e7d32">bleibt an</text>
+
+<text x="200" y="580" text-anchor="middle" font-size="13" fill="#555">Ab Werk sind alle Häkchen gesetzt.</text>
+<text x="200" y="604" text-anchor="middle" font-size="13" fill="#555">vereinfachte Skizze, kein Original-Fenster</text>
+</svg>

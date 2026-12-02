@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Wie ein Virenscanner prüft: Eine Datei kommt zum Virenscanner. Er prüft auf zwei Wegen. Weg 1 Steckbrief-Vergleich: Definitionsdatei oder Signaturen mit bekannten Schädlingen, findet Bekanntes sicher. Weg 2 Verhalten beobachten: Heuristik sucht verdächtiges Verhalten, findet auch Neues, aber manchmal Fehlalarm (False Positive). Unten: Die Liste ständig aktualisieren, am besten automatisch.</title>
+<rect width="400" height="600" fill="#fff"/>
+<text x="200" y="24" font-size="17" font-weight="700" text-anchor="middle">Wie ein Virenscanner prüft</text>
+<path d="M30,46 h30 l12,12 v42 h-42 Z" fill="#fff" stroke="#555" stroke-width="2"/>
+<g stroke="#999" stroke-width="2"><line x1="38" y1="70" x2="64" y2="70"/><line x1="38" y1="80" x2="64" y2="80"/><line x1="38" y1="90" x2="64" y2="90"/></g>
+<text x="51" y="120" font-size="13" fill="#555" text-anchor="middle">Datei</text>
+<circle cx="190" cy="74" r="28" fill="#e3f2fd" stroke="#222" stroke-width="5"/>
+<line x1="210" y1="94" x2="230" y2="114" stroke="#222" stroke-width="8" stroke-linecap="round"/>
+<path d="M190,58.0 l12.0,5.0 v9.0 q0,12.0 -12.0,18.0 q-12.0,-6.0 -12.0,-18.0 v-9.0 Z" fill="#3a6ed8"/>
+<text x="244" y="70" font-size="15" font-weight="700">Virenscanner</text>
+<text x="244" y="90" font-size="13" fill="#555">prüft auf 2 Wegen</text>
+<rect x="10" y="160" width="185" height="310" rx="10" fill="#e3f2fd"/>
+<rect x="205" y="160" width="185" height="310" rx="10" fill="#fff3e0"/>
+<circle cx="32" cy="186" r="13" fill="#3a6ed8"/><text x="32" y="191" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text x="52" y="184" font-size="15" font-weight="700">Steckbrief-</text>
+<text x="52" y="202" font-size="15" font-weight="700">Vergleich</text>
+<rect x="26" y="216" width="153" height="72" rx="4" fill="#d7a86e" stroke="#795548" stroke-width="3"/>
+<rect x="36" y="224" width="34" height="56" fill="#fff" stroke="#795548" stroke-width="1"/>
+<circle cx="53" cy="244" r="8" fill="#555"/><path d="M41,274 q12,-22 24,0 Z" fill="#555"/>
+<rect x="86" y="224" width="34" height="56" fill="#fff" stroke="#795548" stroke-width="1"/>
+<circle cx="103" cy="244" r="8" fill="#555"/><path d="M91,274 q12,-22 24,0 Z" fill="#555"/>
+<rect x="136" y="224" width="34" height="56" fill="#fff" stroke="#795548" stroke-width="1"/>
+<circle cx="153" cy="244" r="8" fill="#555"/><path d="M141,274 q12,-22 24,0 Z" fill="#555"/>
+<text x="22" y="310" font-size="13" font-weight="700">Definitionsdatei /</text>
+<text x="22" y="328" font-size="13" font-weight="700">Signaturen:</text>
+<text x="22" y="346" font-size="13">bekannte Schädlinge</text>
+<rect x="20" y="362" width="165" height="98" rx="8" fill="#fff" stroke="#2e7d32" stroke-width="2"/>
+<path d="M32,410 l6.0,7.0 l12.0,-14.0" fill="none" stroke="#2e7d32" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="60" y="406" font-size="14" font-weight="700" fill="#2e7d32">findet</text>
+<text x="60" y="424" font-size="14" font-weight="700" fill="#2e7d32">Bekanntes</text>
+<text x="60" y="442" font-size="14" font-weight="700" fill="#2e7d32">sicher</text>
+<circle cx="227" cy="186" r="13" fill="#e65100"/><text x="227" y="191" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text x="247" y="184" font-size="15" font-weight="700">Verhalten</text>
+<text x="247" y="202" font-size="15" font-weight="700">beobachten</text>
+<ellipse cx="297" cy="252" rx="52" ry="28" fill="#fff" stroke="#222" stroke-width="3"/>
+<circle cx="297" cy="252" r="16" fill="#e65100"/><circle cx="297" cy="252" r="7" fill="#222"/>
+<text x="217" y="310" font-size="13" font-weight="700">Heuristik:</text>
+<text x="217" y="328" font-size="13">verdächtiges</text>
+<text x="217" y="346" font-size="13">Verhalten</text>
+<rect x="215" y="362" width="165" height="98" rx="8" fill="#fff" stroke="#c62828" stroke-width="2"/>
+<path d="M225,382 l4.8,5.6 l9.6,-11.2" fill="none" stroke="#2e7d32" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="248" y="388" font-size="13" font-weight="700" fill="#2e7d32">findet auch Neues</text>
+<polygon points="236,402 246,420 226,420" fill="#c62828"/><text x="236" y="418" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">!</text>
+<text x="252" y="416" font-size="13" font-weight="700" fill="#c62828">aber manchmal</text>
+<text x="252" y="434" font-size="13" font-weight="700" fill="#c62828">Fehlalarm</text>
+<text x="252" y="452" font-size="13" fill="#c62828">(False Positive)</text>
+<rect x="10" y="490" width="380" height="96" rx="10" fill="#ffebee" stroke="#c62828" stroke-width="2"/>
+<rect x="28" y="508" width="54" height="56" rx="4" fill="#fff" stroke="#555" stroke-width="2"/>
+<rect x="28" y="508" width="54" height="14" rx="3" fill="#c62828"/>
+<g stroke="#555" stroke-width="2"><line x1="38" y1="532" x2="72" y2="532"/><line x1="38" y1="542" x2="72" y2="542"/><line x1="38" y1="552" x2="60" y2="552"/></g>
+<text x="100" y="526" font-size="17" font-weight="700" fill="#c62828">Liste ständig</text>
+<text x="100" y="548" font-size="17" font-weight="700" fill="#c62828">aktualisieren!</text>
+<text x="100" y="572" font-size="13" fill="#555">am besten automatisch</text>
+<line x1="98.0" y1="74.0" x2="138.0" y2="74.0" stroke="#555" stroke-width="4"/><polygon points="152.0,74.0 138.0,82.0 138.0,66.0" fill="#555"/>
+<line x1="180.0" y1="108.0" x2="115.8" y2="148.5" stroke="#555" stroke-width="4"/><polygon points="104.0,156.0 111.6,141.8 120.1,155.3" fill="#555"/>
+<line x1="200.0" y1="110.0" x2="277.5" y2="149.6" stroke="#555" stroke-width="4"/><polygon points="290.0,156.0 273.9,156.8 281.2,142.5" fill="#555"/>
+<line x1="55.0" y1="506.0" x2="55.0" y2="488.0" stroke="#c62828" stroke-width="4"/><polygon points="55.0,474.0 63.0,488.0 47.0,488.0" fill="#c62828"/>
+</svg>

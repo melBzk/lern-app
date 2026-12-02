@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 624" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Variante 1, Modem: Von oben nach unten das Internet, der Provider, ein DSL- oder Kabelmodem und eine Arbeitsstation, also ein PC. Provider und Modem sind über die Leitung dauerhaft verbunden. Am PC ist ein Schloss: Die Einwahl startest du hier am PC und gibst Benutzername und Kennwort ein, entweder im Programm des Providers oder in einer Windows-Verbindung.</title>
+<rect width="400" height="624" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Variante 1: Modem – Einwahl am PC</text>
+
+<!-- Leitungen -->
+<line x1="200" y1="150" x2="200" y2="186" stroke="#555" stroke-width="3"/>
+<line x1="200" y1="246" x2="200" y2="320" stroke="#222" stroke-width="5"/>
+<line x1="200" y1="366" x2="200" y2="420" stroke="#555" stroke-width="3"/>
+
+<!-- Internet -->
+<path transform="translate(200,120)" d="M-90,30 a30,30 0 0 1 10,-56 a40,40 0 0 1 70,-20 a38,38 0 0 1 72,14 a35,35 0 0 1 30,62 z" fill="#eceff1" stroke="#555" stroke-width="2"/>
+<text x="200" y="130" text-anchor="middle" font-size="17" font-weight="700">Internet</text>
+
+<!-- Provider -->
+<rect x="130" y="186" width="140" height="60" rx="4" fill="#555"/>
+<text x="200" y="210" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">Provider</text>
+<g fill="#fff" opacity="0.7"><rect x="148" y="222" width="14" height="14"/><rect x="178" y="222" width="14" height="14"/><rect x="208" y="222" width="14" height="14"/><rect x="238" y="222" width="14" height="14"/></g>
+
+<!-- dauerhaft verbunden -->
+<text x="214" y="280" font-size="13" font-weight="700">dauerhaft</text>
+<text x="214" y="298" font-size="13" font-weight="700">verbunden</text>
+<text x="186" y="289" text-anchor="end" font-size="13" fill="#555">Leitung</text>
+
+<!-- Modem -->
+<rect x="115" y="320" width="170" height="46" rx="8" fill="#1565c0"/>
+<text x="200" y="342" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">DSL- oder</text>
+<text x="200" y="359" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Kabelmodem</text>
+
+<!-- PC -->
+<rect x="150" y="420" width="100" height="70" rx="3" fill="#333"/>
+<rect x="156" y="426" width="88" height="58" fill="#9fb3cf"/>
+<rect x="192" y="490" width="16" height="10" fill="#555"/><rect x="176" y="500" width="48" height="6" fill="#555"/>
+<path d="M193,450 v-7 a7,7 0 0 1 14,0 v7" fill="none" stroke="#222" stroke-width="3"/>
+<rect x="187" y="449" width="26" height="20" rx="2" fill="#F2B100" stroke="#222" stroke-width="1.5"/>
+<text x="140" y="452" text-anchor="end" font-size="14" font-weight="700">Arbeitsstation</text>
+<text x="140" y="472" text-anchor="end" font-size="14">(PC)</text>
+
+<!-- Sprechblase -->
+<path d="M38,530 h146 l16,-18 l16,18 h146 a8,8 0 0 1 8,8 v62 a8,8 0 0 1 -8,8 h-324 a8,8 0 0 1 -8,-8 v-62 a8,8 0 0 1 8,-8 z" fill="#fff" stroke="#c62828" stroke-width="2.5"/>
+<text x="200" y="554" text-anchor="middle" font-size="15" font-weight="700" fill="#c62828">Einwahl startest du hier am PC</text>
+<text x="200" y="575" text-anchor="middle" font-size="14">Benutzername + Kennwort eingeben</text>
+<text x="200" y="595" text-anchor="middle" font-size="13" fill="#555">(Provider-Programm oder Windows-Verbindung)</text>
+</svg>
