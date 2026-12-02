@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Alltagsvergleich Telefonnummern. Links ein Telefon mit kurzer Nummer, Platzhalter 1 2 3 – 4 5 6, daneben ein Stapel Zettel mit dem Stempel alle vergeben, wie bei IPv4. Rechts ein Telefon mit sehr langer Nummer, Platzhalter 1234 – 5678 – 9ABC und so weiter, mit dem Schild genug für alle, wie bei IPv6. Unten zwei Telefone mit derselben Nummer und einem roten Blitz: doppelt gleich Chaos.</title>
+<rect width="400" height="500" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">IP-Adresse wie Telefonnummer</text>
+<rect x="10" y="40" width="186" height="236" rx="10" fill="#fdecea"/>
+<text x="103" y="64" text-anchor="middle" font-weight="700">kurze Nummern</text>
+<rect x="26" y="94" width="68" height="40" rx="8" fill="#eceff1" stroke="#555" stroke-width="2.5"/><path d="M20,90 q0,-12 12,-12 h56 q12,0 12,12 v2 h-16 v-4 h-48 v4 h-16 z" fill="#555"/><rect x="45" y="100" width="7" height="6" rx="1" fill="#555"/><rect x="56" y="100" width="7" height="6" rx="1" fill="#555"/><rect x="67" y="100" width="7" height="6" rx="1" fill="#555"/><rect x="45" y="110" width="7" height="6" rx="1" fill="#555"/><rect x="56" y="110" width="7" height="6" rx="1" fill="#555"/><rect x="67" y="110" width="7" height="6" rx="1" fill="#555"/><rect x="45" y="120" width="7" height="6" rx="1" fill="#555"/><rect x="56" y="120" width="7" height="6" rx="1" fill="#555"/><rect x="67" y="120" width="7" height="6" rx="1" fill="#555"/>
+<rect x="18" y="148" width="132" height="30" rx="3" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<text x="84" y="168" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="700">1 2 3 – 4 5 6</text>
+<rect x="128" y="88" width="52" height="40" rx="2" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<rect x="131" y="83" width="52" height="40" rx="2" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<rect x="134" y="78" width="52" height="40" rx="2" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<rect x="137" y="73" width="52" height="40" rx="2" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<rect x="56" y="196" width="128" height="30" rx="4" fill="none" stroke="#c62828" stroke-width="3" transform="rotate(-6 120 211)"/>
+<text x="120" y="217" text-anchor="middle" font-size="15" font-weight="700" fill="#c62828" transform="rotate(-6 120 211)">alle vergeben</text>
+<text x="103" y="260" text-anchor="middle" font-size="13" fill="#555">wie IPv4</text>
+<rect x="204" y="40" width="186" height="236" rx="10" fill="#e8f5e9"/>
+<text x="297" y="64" text-anchor="middle" font-weight="700">sehr lange Nummern</text>
+<rect x="263" y="94" width="68" height="40" rx="8" fill="#eceff1" stroke="#555" stroke-width="2.5"/><path d="M257,90 q0,-12 12,-12 h56 q12,0 12,12 v2 h-16 v-4 h-48 v4 h-16 z" fill="#555"/><rect x="282" y="100" width="7" height="6" rx="1" fill="#555"/><rect x="293" y="100" width="7" height="6" rx="1" fill="#555"/><rect x="304" y="100" width="7" height="6" rx="1" fill="#555"/><rect x="282" y="110" width="7" height="6" rx="1" fill="#555"/><rect x="293" y="110" width="7" height="6" rx="1" fill="#555"/><rect x="304" y="110" width="7" height="6" rx="1" fill="#555"/><rect x="282" y="120" width="7" height="6" rx="1" fill="#555"/><rect x="293" y="120" width="7" height="6" rx="1" fill="#555"/><rect x="304" y="120" width="7" height="6" rx="1" fill="#555"/>
+<rect x="214" y="148" width="166" height="50" rx="3" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<text x="297" y="168" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="700">1234 – 5678 –</text>
+<text x="297" y="188" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="700">9ABC – …</text>
+<rect x="230" y="208" width="134" height="30" rx="4" fill="#2e7d32"/>
+<text x="297" y="228" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">genug für alle</text>
+<text x="297" y="260" text-anchor="middle" font-size="13" fill="#555">wie IPv6</text>
+<rect x="10" y="288" width="380" height="200" rx="10" fill="#f5f7fa"/>
+<text x="200" y="312" text-anchor="middle" font-weight="700">Zwei Telefone, gleiche Nummer</text>
+<rect x="46" y="350" width="68" height="40" rx="8" fill="#eceff1" stroke="#555" stroke-width="2.5"/><path d="M40,346 q0,-12 12,-12 h56 q12,0 12,12 v2 h-16 v-4 h-48 v4 h-16 z" fill="#555"/><rect x="65" y="356" width="7" height="6" rx="1" fill="#555"/><rect x="76" y="356" width="7" height="6" rx="1" fill="#555"/><rect x="87" y="356" width="7" height="6" rx="1" fill="#555"/><rect x="65" y="366" width="7" height="6" rx="1" fill="#555"/><rect x="76" y="366" width="7" height="6" rx="1" fill="#555"/><rect x="87" y="366" width="7" height="6" rx="1" fill="#555"/><rect x="65" y="376" width="7" height="6" rx="1" fill="#555"/><rect x="76" y="376" width="7" height="6" rx="1" fill="#555"/><rect x="87" y="376" width="7" height="6" rx="1" fill="#555"/>
+<rect x="286" y="350" width="68" height="40" rx="8" fill="#eceff1" stroke="#555" stroke-width="2.5"/><path d="M280,346 q0,-12 12,-12 h56 q12,0 12,12 v2 h-16 v-4 h-48 v4 h-16 z" fill="#555"/><rect x="305" y="356" width="7" height="6" rx="1" fill="#555"/><rect x="316" y="356" width="7" height="6" rx="1" fill="#555"/><rect x="327" y="356" width="7" height="6" rx="1" fill="#555"/><rect x="305" y="366" width="7" height="6" rx="1" fill="#555"/><rect x="316" y="366" width="7" height="6" rx="1" fill="#555"/><rect x="327" y="366" width="7" height="6" rx="1" fill="#555"/><rect x="305" y="376" width="7" height="6" rx="1" fill="#555"/><rect x="316" y="376" width="7" height="6" rx="1" fill="#555"/><rect x="327" y="376" width="7" height="6" rx="1" fill="#555"/>
+<rect x="14" y="404" width="132" height="28" rx="3" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<text x="80" y="423" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="700">1 2 3 – 4 5 6</text>
+<rect x="254" y="404" width="132" height="28" rx="3" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<text x="320" y="423" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="700">1 2 3 – 4 5 6</text>
+<polygon points="208,330 178,374 198,374 186,412 226,362 205,362 220,330" fill="#c62828"/>
+<text x="200" y="468" text-anchor="middle" font-size="17" font-weight="700" fill="#c62828">doppelt = Chaos</text>
+</svg>

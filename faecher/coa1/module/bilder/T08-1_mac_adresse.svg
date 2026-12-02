@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Eine Netzwerkkarte mit dem Etikett MAC-Adresse. Darunter groß die Beispieladresse 00-00-5E-00-53-01 in sechs Paaren. Jedes Paar ist 1 Byte. 6 Byte mal 8 Bit ergibt 48 Bit. Hinweise: Die MAC-Adresse wird vom Hersteller vergeben. In ipconfig /all heißt sie Physische Adresse.</title>
+<rect width="400" height="500" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Die MAC-Adresse</text>
+
+<!-- Karte mit Etikett -->
+<rect x="104" y="46" width="10" height="84" fill="#9e9e9e"/>
+<rect x="114" y="54" width="180" height="62" rx="3" fill="#5f8f63" stroke="#3e6b42" stroke-width="2"/>
+<g fill="#d4a017">
+<rect x="160" y="116" width="8" height="12"/><rect x="172" y="116" width="8" height="12"/><rect x="184" y="116" width="8" height="12"/><rect x="196" y="116" width="8" height="12"/><rect x="208" y="116" width="8" height="12"/><rect x="220" y="116" width="8" height="12"/><rect x="232" y="116" width="8" height="12"/><rect x="244" y="116" width="8" height="12"/>
+</g>
+<rect x="150" y="66" width="128" height="34" rx="4" fill="#fff8e1" stroke="#8a6d00" stroke-width="2"/>
+<text x="214" y="89" text-anchor="middle" font-size="15" font-weight="700">MAC-Adresse</text>
+<line x1="214" y1="128" x2="214" y2="148" stroke="#8a6d00" stroke-width="3"/>
+<polygon points="214,160 206,146 222,146" fill="#8a6d00"/>
+
+<!-- Adresse in 6 Paaren -->
+<g fill="#e8f0fe" stroke="#3a6ed8" stroke-width="2.5">
+<rect x="19" y="168" width="52" height="44" rx="5"/>
+<rect x="81" y="168" width="52" height="44" rx="5"/>
+<rect x="143" y="168" width="52" height="44" rx="5"/>
+<rect x="205" y="168" width="52" height="44" rx="5"/>
+<rect x="267" y="168" width="52" height="44" rx="5"/>
+<rect x="329" y="168" width="52" height="44" rx="5"/>
+</g>
+<g font-family="Consolas, 'Courier New', monospace" font-size="24" font-weight="700" text-anchor="middle">
+<text x="45" y="198">00</text><text x="107" y="198">00</text><text x="169" y="198">5E</text><text x="231" y="198">00</text><text x="293" y="198">53</text><text x="355" y="198">01</text>
+</g>
+<g font-family="Consolas, 'Courier New', monospace" font-size="22" font-weight="700" text-anchor="middle" fill="#555">
+<text x="76" y="197">-</text><text x="138" y="197">-</text><text x="200" y="197">-</text><text x="262" y="197">-</text><text x="324" y="197">-</text>
+</g>
+<g fill="none" stroke="#555" stroke-width="2">
+<path d="M23,220 v6 h44 v-6"/><path d="M85,220 v6 h44 v-6"/><path d="M147,220 v6 h44 v-6"/><path d="M209,220 v6 h44 v-6"/><path d="M271,220 v6 h44 v-6"/><path d="M333,220 v6 h44 v-6"/>
+</g>
+<g font-size="13" text-anchor="middle">
+<text x="45" y="244">1 Byte</text><text x="107" y="244">1 Byte</text><text x="169" y="244">1 Byte</text><text x="231" y="244">1 Byte</text><text x="293" y="244">1 Byte</text><text x="355" y="244">1 Byte</text>
+</g>
+<text x="200" y="266" text-anchor="middle" font-size="13" fill="#555">hexadezimal, 6 Paare</text>
+
+<!-- Rechenleiste -->
+<rect x="20" y="280" width="360" height="46" rx="8" fill="#3a6ed8"/>
+<text x="200" y="310" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">6 Byte × 8 Bit = 48 Bit</text>
+
+<!-- Hinweis Hersteller -->
+<rect x="10" y="344" width="380" height="56" rx="10" fill="#fff8e1"/>
+<polygon points="30,390 30,366 44,374 44,366 58,374 58,360 66,360 66,390" fill="#8d6e63"/>
+<text x="84" y="378" font-weight="700">vom Hersteller vergeben</text>
+<text x="84" y="394" font-size="13" fill="#555">fest in der Karte</text>
+
+<!-- Hinweis ipconfig -->
+<rect x="10" y="412" width="380" height="80" rx="10" fill="#eceff1"/>
+<text x="24" y="434" font-weight="700">in <tspan font-family="Consolas, 'Courier New', monospace">ipconfig /all</tspan> heißt sie:</text>
+<rect x="20" y="444" width="360" height="36" rx="4" fill="#222"/>
+<text x="30" y="467" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#fff"><tspan fill="#F2B100">Physische Adresse</tspan> . . : 00-00-5E-00-53-01</text>
+</svg>

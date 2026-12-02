@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Die Kurzform mit Schrägstrich. Drei Zeilen mit je einem Balken aus 32 Kästchen für 32 Bit. Schrägstrich 24 ist 255.255.255.0: 24 blaue Kästchen für das Netz, 8 orange für das Gerät. Schrägstrich 16 ist 255.255.0.0: 16 blau, 16 orange. Schrägstrich 8 ist 255.0.0.0: 8 blau, 24 orange. Merksatz: Die Zahl hinter dem Schrägstrich ist die Anzahl der Einsen.</title>
+<defs>
+<pattern id="zellen" x="0" y="0" width="11" height="400" patternUnits="userSpaceOnUse">
+<line x1="0.5" y1="0" x2="0.5" y2="400" stroke="#fff" stroke-width="1"/>
+</pattern>
+</defs>
+<rect width="400" height="440" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Kurzform: /24, /16, /8</text>
+
+<!-- /24 -->
+<text x="22" y="68" font-size="22" font-weight="700" fill="#c62828">/24</text>
+<text x="74" y="66" font-size="16">= <tspan font-family="Consolas, monospace" font-weight="700">255.255.255.0</tspan></text>
+<rect x="22" y="80" width="264" height="30" fill="#3a6ed8"/>
+<rect x="286" y="80" width="88" height="30" fill="#e07b00"/>
+<rect x="22" y="80" width="352" height="30" fill="url(#zellen)"/>
+<text x="154" y="100" text-anchor="middle" font-weight="700" fill="#fff">Netz: 24 Bit</text>
+<text x="330" y="100" text-anchor="middle" font-weight="700" fill="#fff">Gerät: 8</text>
+
+<!-- /16 -->
+<text x="22" y="168" font-size="22" font-weight="700" fill="#c62828">/16</text>
+<text x="74" y="166" font-size="16">= <tspan font-family="Consolas, monospace" font-weight="700">255.255.0.0</tspan></text>
+<rect x="22" y="180" width="176" height="30" fill="#3a6ed8"/>
+<rect x="198" y="180" width="176" height="30" fill="#e07b00"/>
+<rect x="22" y="180" width="352" height="30" fill="url(#zellen)"/>
+<text x="110" y="200" text-anchor="middle" font-weight="700" fill="#fff">Netz: 16 Bit</text>
+<text x="286" y="200" text-anchor="middle" font-weight="700" fill="#fff">Gerät: 16 Bit</text>
+
+<!-- /8 -->
+<text x="22" y="268" font-size="22" font-weight="700" fill="#c62828">/8</text>
+<text x="74" y="266" font-size="16">= <tspan font-family="Consolas, monospace" font-weight="700">255.0.0.0</tspan></text>
+<rect x="22" y="280" width="88" height="30" fill="#3a6ed8"/>
+<rect x="110" y="280" width="264" height="30" fill="#e07b00"/>
+<rect x="22" y="280" width="352" height="30" fill="url(#zellen)"/>
+<text x="66" y="300" text-anchor="middle" font-weight="700" fill="#fff">Netz: 8</text>
+<text x="242" y="300" text-anchor="middle" font-weight="700" fill="#fff">Gerät: 24 Bit</text>
+
+<!-- Oktettgrenzen -->
+<g stroke="#222" stroke-width="2">
+<line x1="110" y1="76" x2="110" y2="114"/><line x1="198" y1="76" x2="198" y2="114"/><line x1="286" y1="76" x2="286" y2="114"/>
+<line x1="110" y1="176" x2="110" y2="214"/><line x1="198" y1="176" x2="198" y2="214"/><line x1="286" y1="176" x2="286" y2="214"/>
+<line x1="110" y1="276" x2="110" y2="314"/><line x1="198" y1="276" x2="198" y2="314"/><line x1="286" y1="276" x2="286" y2="314"/>
+</g>
+<text x="22" y="134" font-size="13" fill="#555">1 Kästchen = 1 Bit · 32 Bit pro Balken</text>
+
+<!-- Merksatz -->
+<rect x="14" y="350" width="372" height="72" rx="10" fill="#fff8e1" stroke="#8a6d00" stroke-width="2"/>
+<text x="200" y="380" text-anchor="middle" font-size="16" font-weight="700">Zahl hinter dem Schrägstrich</text>
+<text x="200" y="404" text-anchor="middle" font-size="16" font-weight="700">= Anzahl Einsen</text>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 420" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Eine IP-Adresse hat zwei Teile. Oben die IP-Adresse 192.168.1.20 in vier Kästchen, darunter die Subnetzmaske 255.255.255.0. Die ersten drei Kästchen sind blau: der Netzanteil, wie eine Straße, er sagt, welches Netz. Das vierte Kästchen ist orange: der Hostanteil, wie eine Hausnummer, er sagt, welches Gerät. Eine gestrichelte rote Linie zwischen drittem und viertem Kästchen ist die Grenze, die Subnetzmaske legt sie fest.</title>
+<rect width="400" height="420" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Eine Adresse, zwei Teile</text>
+
+<!-- Straßenschild -->
+<line x1="146" y1="60" x2="146" y2="88" stroke="#555" stroke-width="3"/>
+<rect x="112" y="42" width="68" height="22" rx="3" fill="#3a6ed8"/>
+<text x="146" y="58" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Straße</text>
+<!-- Haus -->
+<polygon points="316,64 338,44 360,64" fill="#e07b00"/>
+<rect x="321" y="64" width="34" height="26" fill="#fde0c2" stroke="#e07b00" stroke-width="2"/>
+<text x="338" y="83" text-anchor="middle" font-size="13" font-weight="700" fill="#b35c00">20</text>
+
+<!-- Beschriftungen -->
+<text x="146" y="110" text-anchor="middle" font-size="15" font-weight="700" fill="#1f4fb0">Netzanteil</text>
+<text x="146" y="128" text-anchor="middle" font-size="13">= Straße</text>
+<text x="146" y="146" text-anchor="middle" font-size="13">(welches Netz?)</text>
+<text x="338" y="110" text-anchor="middle" font-size="15" font-weight="700" fill="#b35c00">Hostanteil</text>
+<text x="338" y="128" text-anchor="middle" font-size="13">= Hausnummer</text>
+<text x="338" y="146" text-anchor="middle" font-size="13">(welches Gerät?)</text>
+
+<!-- Klammern -->
+<path d="M20,172 v-10 h252 v10" fill="none" stroke="#3a6ed8" stroke-width="2.5"/>
+<path d="M296,172 v-10 h84 v10" fill="none" stroke="#e07b00" stroke-width="2.5"/>
+
+<!-- Zeile IP-Adresse -->
+<text x="20" y="192" font-weight="700">IP-Adresse</text>
+<g stroke-width="2">
+<rect x="20" y="198" width="80" height="50" rx="6" fill="#d6e4fb" stroke="#3a6ed8"/>
+<rect x="106" y="198" width="80" height="50" rx="6" fill="#d6e4fb" stroke="#3a6ed8"/>
+<rect x="192" y="198" width="80" height="50" rx="6" fill="#d6e4fb" stroke="#3a6ed8"/>
+<rect x="296" y="198" width="84" height="50" rx="6" fill="#fde0c2" stroke="#e07b00"/>
+</g>
+<g font-size="24" font-weight="700" text-anchor="middle">
+<text x="60" y="232">192</text><text x="146" y="232">168</text><text x="232" y="232">1</text><text x="338" y="232">20</text>
+</g>
+
+<!-- Zeile Subnetzmaske -->
+<text x="20" y="282" font-weight="700">Subnetzmaske</text>
+<g stroke-width="2">
+<rect x="20" y="288" width="80" height="50" rx="6" fill="#d6e4fb" stroke="#3a6ed8"/>
+<rect x="106" y="288" width="80" height="50" rx="6" fill="#d6e4fb" stroke="#3a6ed8"/>
+<rect x="192" y="288" width="80" height="50" rx="6" fill="#d6e4fb" stroke="#3a6ed8"/>
+<rect x="296" y="288" width="84" height="50" rx="6" fill="#fde0c2" stroke="#e07b00"/>
+</g>
+<g font-size="24" font-weight="700" text-anchor="middle">
+<text x="60" y="322">255</text><text x="146" y="322">255</text><text x="232" y="322">255</text><text x="338" y="322">0</text>
+</g>
+
+<!-- Grenze -->
+<line x1="284" y1="156" x2="284" y2="350" stroke="#c62828" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="284" y="374" text-anchor="middle" font-size="14" font-weight="700" fill="#c62828">Grenze – legt die Maske fest</text>
+
+<text x="200" y="404" text-anchor="middle" font-size="14">Hier: Netz <tspan font-weight="700" fill="#1f4fb0">192.168.1</tspan> · Gerät <tspan font-weight="700" fill="#b35c00">20</tspan></text>
+</svg>

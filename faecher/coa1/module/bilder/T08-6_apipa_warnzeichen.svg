@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>169.254.x.x ist ein Warnzeichen. Oben ein Router mit rotem X: Der DHCP-Server antwortet nicht. Darunter ein PC, auf dem Bildschirm steht 169.254.12.7 mit Maske 255.255.0.0, daneben ein gelbes Warndreieck. Ein Pfeil vom PC zum Internet endet an einer roten Schranke: wird nicht weitergeleitet. Ein kurzer Pfeil nach unten führt zu einem zweiten PC mit 169.254.40.2: nur Nachbarn im selben Netz. Alle Adressen sind ausgedachte Beispiele.</title>
+<rect width="400" height="400" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">169.254.x.x = Warnzeichen</text>
+
+<!-- Router mit X -->
+<rect x="24" y="48" width="100" height="36" rx="6" fill="#555"/>
+<text x="34" y="71" font-weight="700" fill="#fff">Router</text>
+<g stroke="#c62828" stroke-width="5" stroke-linecap="round"><line x1="94" y1="50" x2="118" y2="82"/><line x1="118" y1="50" x2="94" y2="82"/></g>
+<text x="140" y="64" font-weight="700">DHCP-Server</text>
+<text x="140" y="84" font-size="13">antwortet nicht</text>
+
+<!-- PC mit APIPA-Adresse -->
+<rect x="20" y="110" width="180" height="110" rx="5" fill="#333"/>
+<rect x="28" y="118" width="164" height="94" fill="#9fb3cf"/>
+<text x="110" y="158" text-anchor="middle" font-family="Consolas, monospace" font-size="16" font-weight="700" fill="#c62828">169.254.12.7</text>
+<text x="110" y="186" text-anchor="middle" font-family="Consolas, monospace" font-size="14">/ 255.255.0.0</text>
+<rect x="100" y="220" width="20" height="12" fill="#555"/>
+<rect x="80" y="232" width="60" height="7" rx="3" fill="#555"/>
+<polygon points="200,96 178,134 222,134" fill="#F2B100" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<text x="200" y="130" text-anchor="middle" font-size="20" font-weight="700">!</text>
+
+<!-- Pfeil zum Internet, an Schranke gestoppt -->
+<line x1="206" y1="166" x2="288" y2="166" stroke="#222" stroke-width="3"/>
+<polygon points="300,166 288,159 288,173" fill="#222"/>
+<rect x="304" y="128" width="12" height="78" fill="#c62828"/>
+<g fill="#fff"><rect x="304" y="142" width="12" height="8"/><rect x="304" y="164" width="12" height="8"/><rect x="304" y="186" width="12" height="8"/></g>
+<g transform="translate(308,-30) scale(0.55)">
+<path d="M40,388 a24,24 0 0 1 10,-44 a30,30 0 0 1 52,-10 a22,22 0 0 1 36,16 a20,20 0 0 1 -4,38 z" fill="#eceff1" stroke="#555" stroke-width="3.5"/>
+</g>
+<text x="357" y="178" text-anchor="middle" font-size="13" font-weight="700">Internet</text>
+<text x="390" y="230" text-anchor="end" font-size="13" font-weight="700" fill="#c62828">wird nicht</text>
+<text x="390" y="248" text-anchor="end" font-size="13" font-weight="700" fill="#c62828">weitergeleitet</text>
+
+<!-- Nachbar im selben Netz -->
+<line x1="110" y1="246" x2="110" y2="288" stroke="#222" stroke-width="3"/>
+<polygon points="110,300 103,286 117,286" fill="#222"/>
+<rect x="66" y="304" width="88" height="56" rx="4" fill="#333"/>
+<rect x="72" y="310" width="76" height="44" fill="#9fb3cf"/>
+<rect x="102" y="360" width="16" height="9" fill="#555"/>
+<rect x="88" y="369" width="44" height="6" rx="2" fill="#555"/>
+<text x="170" y="328" font-family="Consolas, monospace" font-size="15" font-weight="700">169.254.40.2</text>
+<text x="170" y="350" font-size="13">nur Nachbarn im selben Netz</text>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>NAT bedeutet Adresse tauschen und merken, in vier Schritten. Schritt 1: Der PC schickt ein Paket mit Absender 192.168.178.20 zum Router. Schritt 2: Der Router streicht den Absender durch, schreibt 203.0.113.7 darauf, schickt das Paket ins Internet und notiert in seiner Tabelle 192.168.178.20 gehört zu 203.0.113.7. Schritt 3: Die Antwort aus dem Internet kommt an 203.0.113.7. Schritt 4: Der Router schaut in die Tabelle und gibt die Antwort an 192.168.178.20, also an den PC. Alle Adressen sind ausgedachte Beispiele.</title>
+<rect width="400" height="600" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">NAT = Adresse tauschen und merken</text>
+
+<!-- ===== Schritt 1 ===== -->
+<rect x="10" y="44" width="380" height="118" rx="10" fill="#f5f7fa"/>
+<circle cx="26" cy="62" r="11" fill="#c62828"/><text x="26" y="67" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">1</text>
+<rect x="42" y="66" width="36" height="26" rx="2" fill="#333"/><rect x="45" y="69" width="30" height="20" fill="#9fb3cf"/><rect x="56" y="92" width="8" height="5" fill="#555"/><rect x="50" y="97" width="20" height="4" fill="#555"/>
+<rect x="165" y="70" width="70" height="28" rx="5" fill="#555"/><text x="200" y="89" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Router</text>
+<line x1="88" y1="84" x2="148" y2="84" stroke="#222" stroke-width="3"/><polygon points="160,84 148,77 148,91" fill="#222"/>
+<rect x="40" y="110" width="320" height="40" rx="4" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<text x="52" y="135" font-size="13">Absender:</text>
+<text x="130" y="135" font-family="Consolas, monospace" font-size="14" font-weight="700">192.168.178.20</text>
+
+<!-- ===== Schritt 2 ===== -->
+<rect x="10" y="172" width="380" height="150" rx="10" fill="#f5f7fa"/>
+<circle cx="26" cy="190" r="11" fill="#c62828"/><text x="26" y="195" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">2</text>
+<rect x="165" y="198" width="70" height="28" rx="5" fill="#555" stroke="#c62828" stroke-width="3"/><text x="200" y="217" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Router</text>
+<line x1="242" y1="212" x2="280" y2="212" stroke="#222" stroke-width="3"/><polygon points="292,212 280,205 280,219" fill="#222"/>
+<path d="M306,228 a12,12 0 0 1 4,-22 a16,16 0 0 1 28,-6 a12,12 0 0 1 20,8 a11,11 0 0 1 -2,20 z" fill="#eceff1" stroke="#555" stroke-width="2"/>
+<text x="332" y="222" text-anchor="middle" font-size="13" font-weight="700">Internet</text>
+<rect x="20" y="238" width="176" height="74" rx="4" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<text x="30" y="256" font-size="13">Absender:</text>
+<text x="30" y="279" font-family="Consolas, monospace" font-size="14" fill="#777">192.168.178.20</text>
+<line x1="28" y1="274" x2="148" y2="274" stroke="#c62828" stroke-width="2.5"/>
+<text x="30" y="302" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#c62828">203.0.113.7</text>
+<rect x="204" y="238" width="176" height="74" rx="4" fill="#fff8e1" stroke="#F2B100" stroke-width="2"/>
+<text x="214" y="256" font-size="13" font-weight="700">Tabelle (merken)</text>
+<text x="214" y="279" font-family="Consolas, monospace" font-size="13">192.168.178.20 ↔</text>
+<text x="214" y="300" font-family="Consolas, monospace" font-size="13">203.0.113.7</text>
+
+<!-- ===== Schritt 3 ===== -->
+<rect x="10" y="332" width="380" height="118" rx="10" fill="#f5f7fa"/>
+<circle cx="26" cy="350" r="11" fill="#c62828"/><text x="26" y="355" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">3</text>
+<rect x="165" y="358" width="70" height="28" rx="5" fill="#555"/><text x="200" y="377" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Router</text>
+<path d="M306,388 a12,12 0 0 1 4,-22 a16,16 0 0 1 28,-6 a12,12 0 0 1 20,8 a11,11 0 0 1 -2,20 z" fill="#eceff1" stroke="#555" stroke-width="2"/>
+<text x="332" y="382" text-anchor="middle" font-size="13" font-weight="700">Internet</text>
+<line x1="294" y1="372" x2="254" y2="372" stroke="#222" stroke-width="3"/><polygon points="242,372 254,365 254,379" fill="#222"/>
+<rect x="40" y="398" width="320" height="40" rx="4" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<text x="52" y="423" font-size="13">Antwort an:</text>
+<text x="140" y="423" font-family="Consolas, monospace" font-size="14" font-weight="700">203.0.113.7</text>
+
+<!-- ===== Schritt 4 ===== -->
+<rect x="10" y="460" width="380" height="130" rx="10" fill="#f5f7fa"/>
+<circle cx="26" cy="478" r="11" fill="#c62828"/><text x="26" y="483" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">4</text>
+<rect x="42" y="482" width="36" height="26" rx="2" fill="#333"/><rect x="45" y="485" width="30" height="20" fill="#9fb3cf"/><rect x="56" y="508" width="8" height="5" fill="#555"/><rect x="50" y="513" width="20" height="4" fill="#555"/>
+<rect x="165" y="486" width="70" height="28" rx="5" fill="#555"/><text x="200" y="505" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Router</text>
+<line x1="160" y1="500" x2="100" y2="500" stroke="#222" stroke-width="3"/><polygon points="88,500 100,493 100,507" fill="#222"/>
+<rect x="40" y="526" width="320" height="54" rx="4" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<circle cx="60" cy="543" r="7" fill="none" stroke="#222" stroke-width="2.5"/><line x1="65" y1="548" x2="71" y2="554" stroke="#222" stroke-width="3"/>
+<text x="80" y="548" font-size="13">schaut in die Tabelle</text>
+<text x="52" y="571" font-size="13">an:</text>
+<text x="80" y="571" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#c62828">192.168.178.20</text>
+</svg>

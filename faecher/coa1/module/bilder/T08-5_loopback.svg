@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 350" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>127.0.0.1, die Adresse ich selbst. Aus einem PC kommt ein Pfeil heraus und führt in einer Schleife sofort wieder in denselben PC zurück. Am Pfeil steht 127.0.0.1 gleich localhost. Darunter das Kabel zum Router ist durchgestrichen: Was an 127.0.0.1 geht, verlässt den Rechner nie.</title>
+<rect width="400" height="350" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">127.0.0.1 – „ich selbst“</text>
+
+<!-- PC -->
+<rect x="40" y="96" width="140" height="96" rx="5" fill="#333"/>
+<rect x="48" y="104" width="124" height="80" fill="#9fb3cf"/>
+<rect x="100" y="192" width="20" height="14" fill="#555"/>
+<rect x="80" y="206" width="60" height="8" rx="3" fill="#555"/>
+<text x="110" y="150" text-anchor="middle" font-size="16" font-weight="700">dein PC</text>
+
+<!-- Schleife -->
+<path d="M180,150 C300,150 300,44 120,52 L120,78" fill="none" stroke="#c62828" stroke-width="4" stroke-linejoin="round"/>
+<polygon points="120,92 112,76 128,76" fill="#c62828"/>
+<text x="280" y="96" font-family="Consolas, monospace" font-size="17" font-weight="700" fill="#c62828">127.0.0.1</text>
+<text x="280" y="120" font-size="14">= localhost</text>
+<text x="280" y="140" font-size="13" fill="#444">(Loopback)</text>
+
+<!-- Kabel zum Router, durchgestrichen -->
+<line x1="110" y1="214" x2="110" y2="290" stroke="#555" stroke-width="4" stroke-dasharray="8 6"/>
+<g stroke="#c62828" stroke-width="5" stroke-linecap="round">
+<line x1="96" y1="238" x2="124" y2="266"/><line x1="124" y1="238" x2="96" y2="266"/>
+</g>
+<rect x="60" y="290" width="100" height="34" rx="6" fill="#555"/>
+<text x="110" y="312" text-anchor="middle" font-weight="700" fill="#fff">Router</text>
+<text x="144" y="250" font-weight="700">verlässt den</text>
+<text x="144" y="270" font-weight="700">Rechner nie</text>
+</svg>

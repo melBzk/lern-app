@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 530" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Innen privat, außen öffentlich. Oben das Heimnetz (LAN) mit privaten IP-Adressen: PC 192.168.178.20, Laptop 192.168.178.21 und Handy 192.168.178.22, alle am Switch. Vom Switch führt eine Leitung zum Router. Der Router hat innen die private Adresse 192.168.178.1 und außen die öffentliche Adresse 203.0.113.7. Am Router steht NAT/PAT. Darunter die Firewall, dann das Internet. Ein roter Pfeil zeigt den Weg vom PC über Switch und Router ins Internet. Alle Adressen sind ausgedachte Beispiele.</title>
+<rect width="400" height="530" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Innen privat, außen öffentlich</text>
+
+<!-- Heimnetz -->
+<rect x="10" y="40" width="380" height="210" rx="10" fill="#eceff1"/>
+<text x="22" y="60" font-size="13" font-weight="700" fill="#444">Heimnetz (LAN) – private IP-Adressen</text>
+
+<!-- PC -->
+<rect x="40" y="74" width="60" height="42" rx="3" fill="#333"/><rect x="45" y="79" width="50" height="32" fill="#9fb3cf"/>
+<rect x="64" y="116" width="12" height="8" fill="#555"/><rect x="55" y="124" width="30" height="5" rx="2" fill="#555"/>
+<text x="70" y="148" text-anchor="middle" font-weight="700">PC</text>
+<text x="70" y="166" text-anchor="middle" font-family="Consolas, monospace" font-size="13">192.168.178.20</text>
+
+<!-- Laptop -->
+<rect x="172" y="80" width="56" height="38" rx="3" fill="#333"/><rect x="176" y="84" width="48" height="30" fill="#9fb3cf"/>
+<polygon points="164,118 236,118 242,128 158,128" fill="#555"/>
+<text x="200" y="148" text-anchor="middle" font-weight="700">Laptop</text>
+<text x="200" y="166" text-anchor="middle" font-family="Consolas, monospace" font-size="13">192.168.178.21</text>
+
+<!-- Handy -->
+<rect x="316" y="74" width="28" height="54" rx="5" fill="#333"/><rect x="320" y="80" width="20" height="40" fill="#9fb3cf"/>
+<text x="330" y="148" text-anchor="middle" font-weight="700">Handy</text>
+<text x="330" y="166" text-anchor="middle" font-family="Consolas, monospace" font-size="13">192.168.178.22</text>
+
+<!-- Kabel zum Switch -->
+<g stroke="#555" stroke-width="3">
+<line x1="70" y1="174" x2="168" y2="206"/>
+<line x1="200" y1="174" x2="200" y2="206"/>
+<line x1="330" y1="174" x2="232" y2="206"/>
+<line x1="200" y1="236" x2="200" y2="300"/>
+<line x1="200" y1="340" x2="200" y2="450"/>
+</g>
+
+<!-- Switch -->
+<rect x="150" y="206" width="100" height="30" rx="4" fill="#555"/>
+<text x="142" y="230" text-anchor="end" font-weight="700">Switch</text>
+
+<!-- NAT/PAT -->
+<rect x="224" y="262" width="74" height="26" rx="4" fill="#F2B100"/>
+<text x="261" y="280" text-anchor="middle" font-weight="700">NAT/PAT</text>
+
+<!-- Router -->
+<rect x="150" y="300" width="100" height="40" rx="6" fill="#555"/>
+<text x="160" y="325" font-weight="700" fill="#fff">Router</text>
+
+<!-- innen -->
+<rect x="10" y="294" width="134" height="52" rx="6" fill="#fff" stroke="#3a6ed8" stroke-width="2"/>
+<text x="18" y="314" font-size="13"><tspan font-weight="700">innen</tspan> (privat)</text>
+<text x="18" y="336" font-family="Consolas, monospace" font-size="13">192.168.178.1</text>
+
+<!-- außen -->
+<rect x="256" y="294" width="134" height="52" rx="6" fill="#fff" stroke="#c62828" stroke-width="2"/>
+<text x="263" y="314" font-size="13"><tspan font-weight="700">außen</tspan> (öffentlich)</text>
+<text x="263" y="336" font-family="Consolas, monospace" font-size="13">203.0.113.7</text>
+
+<!-- Firewall -->
+<rect x="120" y="372" width="160" height="34" fill="#b5543a"/>
+<g stroke="#fff" stroke-width="1.5">
+<line x1="120" y1="389" x2="280" y2="389"/>
+<line x1="150" y1="372" x2="150" y2="389"/><line x1="190" y1="372" x2="190" y2="389"/><line x1="230" y1="372" x2="230" y2="389"/><line x1="270" y1="372" x2="270" y2="389"/>
+<line x1="135" y1="389" x2="135" y2="406"/><line x1="170" y1="389" x2="170" y2="406"/><line x1="250" y1="389" x2="250" y2="406"/>
+</g>
+<text x="290" y="395" font-weight="700">Firewall</text>
+
+<!-- Internet -->
+<path d="M152,508 a24,24 0 0 1 10,-44 a30,30 0 0 1 52,-10 a22,22 0 0 1 36,16 a20,20 0 0 1 -4,38 z" fill="#eceff1" stroke="#555" stroke-width="2"/>
+<text x="200" y="494" text-anchor="middle" font-weight="700">Internet</text>
+
+<!-- roter Weg -->
+<polyline points="80,176 186,212 212,232 212,428" fill="none" stroke="#c62828" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="212,448 201,428 223,428" fill="#c62828"/>
+</svg>

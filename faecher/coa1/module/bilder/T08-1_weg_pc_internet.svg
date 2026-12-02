@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Eigene Nachzeichnung des Tafelbilds: Fünf PCs hängen sternförmig an einem Switch in der Mitte, im Tafelbild Switched Hub genannt. Jeder PC hat eine Netzwerkkarte, kurz NIC; am linken PC steht MAC-Adresse. Vom Switch führt eine Leitung zum Router, auf der LAN-Seite steht private IP, auf der Seite nach außen öffentliche IP. Dahinter die Firewall als Mauer und dann das Internet als Wolke. Eine rote Linie zeigt den Weg eines Datenpakets: 1 NIC, 2 Switch, 3 Router, 4 Firewall, 5 Internet.</title>
+<rect width="400" height="560" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Der Weg vom PC ins Internet</text>
+
+<!-- Verbindungslinien zu den anderen PCs -->
+<g stroke="#555" stroke-width="3">
+<line x1="135" y1="188" x2="84" y2="121"/>
+<line x1="175" y1="188" x2="210" y2="111"/>
+<line x1="130" y1="252" x2="64" y2="321"/>
+<line x1="180" y1="252" x2="194" y2="326"/>
+</g>
+
+<!-- roter Weg -->
+<g stroke="#c62828" stroke-width="6" fill="none">
+<line x1="62" y1="231" x2="88" y2="231"/>
+<line x1="210" y1="231" x2="278" y2="231"/>
+<line x1="335" y1="249" x2="335" y2="278"/>
+<line x1="335" y1="324" x2="335" y2="346"/>
+</g>
+<g fill="#c62828">
+<polygon points="100,231 86,222 86,240"/>
+<polygon points="290,231 276,222 276,240"/>
+<polygon points="335,290 326,276 344,276"/>
+<polygon points="335,358 326,344 344,344"/>
+</g>
+
+<!-- PCs -->
+<g id="pc1" transform="translate(34,214)">
+<rect x="-23" y="-26" width="46" height="30" rx="2" fill="#333"/><rect x="-19" y="-22" width="38" height="22" fill="#9fb3cf"/>
+<rect x="-27" y="8" width="54" height="18" rx="2" fill="#e8f0fe" stroke="#3a6ed8" stroke-width="2"/>
+<text x="0" y="22" text-anchor="middle" font-size="13" font-weight="700">NIC</text>
+</g>
+<g transform="translate(84,95)">
+<rect x="-23" y="-26" width="46" height="30" rx="2" fill="#333"/><rect x="-19" y="-22" width="38" height="22" fill="#9fb3cf"/>
+<rect x="-27" y="6" width="54" height="18" rx="2" fill="#e8f0fe" stroke="#3a6ed8" stroke-width="2"/>
+<text x="0" y="20" text-anchor="middle" font-size="13" font-weight="700">NIC</text>
+</g>
+<g transform="translate(210,85)">
+<rect x="-23" y="-26" width="46" height="30" rx="2" fill="#333"/><rect x="-19" y="-22" width="38" height="22" fill="#9fb3cf"/>
+<rect x="-27" y="6" width="54" height="18" rx="2" fill="#e8f0fe" stroke="#3a6ed8" stroke-width="2"/>
+<text x="0" y="20" text-anchor="middle" font-size="13" font-weight="700">NIC</text>
+</g>
+<g transform="translate(60,347)">
+<rect x="-23" y="-26" width="46" height="30" rx="2" fill="#333"/><rect x="-19" y="-22" width="38" height="22" fill="#9fb3cf"/>
+<rect x="-27" y="6" width="54" height="18" rx="2" fill="#e8f0fe" stroke="#3a6ed8" stroke-width="2"/>
+<text x="0" y="20" text-anchor="middle" font-size="13" font-weight="700">NIC</text>
+</g>
+<g transform="translate(196,352)">
+<rect x="-23" y="-26" width="46" height="30" rx="2" fill="#333"/><rect x="-19" y="-22" width="38" height="22" fill="#9fb3cf"/>
+<rect x="-27" y="6" width="54" height="18" rx="2" fill="#e8f0fe" stroke="#3a6ed8" stroke-width="2"/>
+<text x="0" y="20" text-anchor="middle" font-size="13" font-weight="700">NIC</text>
+</g>
+
+<!-- MAC-Etikett -->
+<line x1="34" y1="240" x2="34" y2="250" stroke="#8a6d00" stroke-width="2"/>
+<rect x="4" y="250" width="94" height="24" rx="4" fill="#fff8e1" stroke="#8a6d00" stroke-width="2"/>
+<text x="51" y="267" text-anchor="middle" font-size="13" font-weight="700">MAC-Adresse</text>
+
+<!-- Switch -->
+<rect x="100" y="188" width="110" height="64" rx="6" fill="#e8f0fe" stroke="#3a6ed8" stroke-width="3"/>
+<text x="155" y="209" text-anchor="middle" font-size="16" font-weight="700">Switch</text>
+<text x="155" y="228" text-anchor="middle" font-size="13" fill="#555">Tafelbild:</text>
+<text x="155" y="244" text-anchor="middle" font-size="13" fill="#555">„Switched Hub“</text>
+
+<!-- Router -->
+<rect x="290" y="213" width="90" height="36" rx="6" fill="#e8f5e9" stroke="#2e7d32" stroke-width="3"/>
+<text x="335" y="236" text-anchor="middle" font-size="15" font-weight="700">Router</text>
+<text x="250" y="221" text-anchor="middle" font-size="13" fill="#444">private IP</text>
+<text x="327" y="273" text-anchor="end" font-size="13" fill="#444">öffentliche IP</text>
+
+<!-- Firewall -->
+<g fill="#d7774f" stroke="#fff" stroke-width="2">
+<rect x="290" y="290" width="30" height="12"/><rect x="320" y="290" width="30" height="12"/><rect x="350" y="290" width="30" height="12"/>
+<rect x="290" y="302" width="15" height="12"/><rect x="305" y="302" width="30" height="12"/><rect x="335" y="302" width="30" height="12"/><rect x="365" y="302" width="15" height="12"/>
+<rect x="290" y="314" width="30" height="10"/><rect x="320" y="314" width="30" height="10"/><rect x="350" y="314" width="30" height="10"/>
+</g>
+<rect x="226" y="296" width="58" height="22" rx="3" fill="#fff" stroke="#555" stroke-width="2"/>
+<text x="255" y="312" text-anchor="middle" font-size="13" font-weight="700">Firewall</text>
+
+<!-- Internet -->
+<g fill="#eceff1" stroke="#555" stroke-width="2.5">
+<path d="M300,412 a22,22 0 0 1 4,-43 a26,26 0 0 1 46,-6 a22,22 0 0 1 30,22 a18,18 0 0 1 -8,27 z"/>
+</g>
+<text x="340" y="398" text-anchor="middle" font-size="15" font-weight="700">Internet</text>
+
+<!-- Stationsleiste -->
+<rect x="6" y="432" width="388" height="120" rx="10" fill="#fdecea"/>
+<text x="200" y="456" text-anchor="middle" font-size="15" font-weight="700" fill="#c62828">Weg eines Datenpakets</text>
+<g fill="#c62828">
+<polygon points="92,490 82,484 82,496"/>
+<polygon points="172,490 162,484 162,496"/>
+<polygon points="252,490 242,484 242,496"/>
+<polygon points="332,490 322,484 322,496"/>
+</g>
+<g stroke="#c62828" stroke-width="3">
+<line x1="68" y1="490" x2="84" y2="490"/><line x1="148" y1="490" x2="164" y2="490"/><line x1="228" y1="490" x2="244" y2="490"/><line x1="308" y1="490" x2="324" y2="490"/>
+</g>
+<g fill="#c62828">
+<circle cx="40" cy="490" r="13"/><circle cx="120" cy="490" r="13"/><circle cx="200" cy="490" r="13"/><circle cx="280" cy="490" r="13"/><circle cx="360" cy="490" r="13"/>
+</g>
+<g fill="#fff" font-weight="700" text-anchor="middle" font-size="14">
+<text x="40" y="495">1</text><text x="120" y="495">2</text><text x="200" y="495">3</text><text x="280" y="495">4</text><text x="360" y="495">5</text>
+</g>
+<g font-weight="700" text-anchor="middle" font-size="13">
+<text x="40" y="526">NIC</text><text x="120" y="526">Switch</text><text x="200" y="526">Router</text><text x="280" y="526">Firewall</text><text x="360" y="526">Internet</text>
+</g>
+</svg>

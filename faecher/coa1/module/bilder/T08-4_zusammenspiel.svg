@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 562" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>So spielen DNS und Gateway zusammen, in fünf Schritten. Erstens fragt der PC den DNS-Server: IP von www.herdt.com? Zweitens antwortet der DNS-Server: 203.0.113.10. Steht der DNS-Server außerhalb des eigenen Netzes, laufen Frage und Antwort ebenfalls über das Standardgateway. Drittens prüft der PC mit der Maske: 203.0.113 ist nicht gleich 192.168.1, also anderes Netz. Viertens schickt der PC die Daten an das Standardgateway, den Router 192.168.1.1. Fünftens leitet der Router ins Internet zum Webserver weiter. Merksatz: Erst DNS, dann Gateway.</title>
+<rect width="400" height="562" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Erst DNS, dann Gateway</text>
+
+<!-- PC -->
+<rect x="14" y="62" width="70" height="46" rx="3" fill="#333"/><rect x="19" y="67" width="60" height="36" fill="#9fb3cf"/>
+<rect x="43" y="108" width="12" height="6" fill="#555"/><rect x="32" y="114" width="34" height="4" rx="2" fill="#555"/>
+<text x="49" y="136" text-anchor="middle" font-weight="700">Dein PC</text>
+
+<!-- DNS-Server -->
+<rect x="306" y="60" width="34" height="50" rx="3" fill="#455a64"/>
+<g fill="#cfd8dc"><rect x="311" y="68" width="24" height="4"/><rect x="311" y="78" width="24" height="4"/><rect x="311" y="88" width="24" height="4"/></g>
+<rect x="348" y="64" width="28" height="40" rx="2" fill="#3a6ed8"/><rect x="352" y="64" width="3" height="40" fill="#1f4fb0"/>
+<text x="341" y="136" text-anchor="middle" font-weight="700" fill="#1f4fb0">DNS-Server</text>
+
+<!-- 1 und 2 -->
+<text x="192" y="62" text-anchor="middle" font-size="13" font-weight="700" fill="#1f4fb0">① IP von www.herdt.com?</text>
+<line x1="92" y1="74" x2="284" y2="74" stroke="#3a6ed8" stroke-width="3.5"/>
+<polygon points="298,74 284,67 284,81" fill="#3a6ed8"/>
+<line x1="106" y1="100" x2="298" y2="100" stroke="#3a6ed8" stroke-width="3.5"/>
+<polygon points="92,100 106,93 106,107" fill="#3a6ed8"/>
+<text x="192" y="124" text-anchor="middle" font-size="13" font-weight="700" fill="#1f4fb0">② 203.0.113.10</text>
+
+<!-- Hinweis DNS-Server draußen -->
+<text x="200" y="152" text-anchor="middle" font-size="12" fill="#1f4fb0">Steht der DNS-Server draußen (z. B. 8.8.8.8),</text>
+<text x="200" y="167" text-anchor="middle" font-size="12" fill="#1f4fb0">laufen ① und ② übers Gateway.</text>
+
+<!-- 3 Maske -->
+<rect x="14" y="174" width="372" height="60" rx="8" fill="#eceff1" stroke="#78909c" stroke-width="2"/>
+<text x="26" y="198" font-weight="700">③ PC prüft mit der Maske (/24):</text>
+<text x="26" y="222">203.0.113 ≠ 192.168.1 → <tspan font-weight="700">anderes Netz</tspan></text>
+
+<!-- 4 zum Gateway -->
+<line x1="60" y1="234" x2="60" y2="268" stroke="#e07b00" stroke-width="3.5"/>
+<polygon points="60,282 53,268 67,268" fill="#e07b00"/>
+<text x="76" y="264" font-weight="700" fill="#b35c00">④ Daten ans Gateway</text>
+<line x1="30" y1="286" x2="24" y2="274" stroke="#555" stroke-width="3"/><line x1="90" y1="286" x2="96" y2="274" stroke="#555" stroke-width="3"/>
+<rect x="16" y="284" width="88" height="32" rx="6" fill="#555"/>
+<g fill="#7CFC00"><circle cx="36" cy="300" r="3"/><circle cx="48" cy="300" r="3"/><circle cx="60" cy="300" r="3"/></g>
+<text x="118" y="298" font-weight="700" fill="#b35c00">Standardgateway</text>
+<text x="118" y="316" font-size="13">Router 192.168.1.1</text>
+
+<!-- 5 ins Internet -->
+<path d="M60,316 V422 H192" fill="none" stroke="#e07b00" stroke-width="3.5"/>
+<polygon points="206,422 192,415 192,429" fill="#e07b00"/>
+<text x="74" y="362" font-weight="700" fill="#b35c00">⑤ Router leitet</text>
+<text x="74" y="380" font-weight="700" fill="#b35c00">weiter</text>
+
+<!-- Internet mit Webserver -->
+<g fill="#e0e0e0">
+<circle cx="240" cy="430" r="32"/><circle cx="300" cy="408" r="44"/><circle cx="356" cy="432" r="30"/>
+<rect x="214" y="426" width="168" height="40" rx="18"/>
+</g>
+<text x="252" y="442" text-anchor="middle" font-weight="700">Internet</text>
+<rect x="318" y="396" width="36" height="50" rx="3" fill="#455a64"/>
+<g fill="#cfd8dc"><rect x="323" y="404" width="26" height="4"/><rect x="323" y="414" width="26" height="4"/><rect x="323" y="424" width="26" height="4"/></g>
+<text x="336" y="490" text-anchor="middle" font-size="13" font-weight="700">Webserver</text>
+<text x="336" y="508" text-anchor="middle" font-size="13">www.herdt.com</text>
+
+<text x="14" y="548" font-size="13" fill="#888">Beispiel: PC 192.168.1.20/24 · 203.0.113.10 ausgedacht</text>
+</svg>

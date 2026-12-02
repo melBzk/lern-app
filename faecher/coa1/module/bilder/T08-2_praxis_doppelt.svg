@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 380" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Zwei PCs nebeneinander, beide mit dem Schild 192.168.1.20. Zwischen ihnen ein roter Blitz. Auf dem Bildschirm des rechten PCs ein Warnfenster mit Ausrufezeichen: Adresse bereits in Gebrauch. IP-Adressen dürfen sich im selben Netz nicht wiederholen.</title>
+<rect width="400" height="380" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Die Adresse ist schon vergeben</text>
+
+<!-- linker PC -->
+<rect x="14" y="56" width="152" height="108" rx="4" fill="#333"/>
+<rect x="21" y="63" width="138" height="94" fill="#9fb3cf"/>
+<rect x="82" y="164" width="16" height="14" fill="#555"/><rect x="60" y="178" width="60" height="7" fill="#555"/>
+<text x="90" y="204" text-anchor="middle" font-size="13" fill="#555">vorhandenes Gerät</text>
+
+<!-- rechter PC mit Warnfenster -->
+<rect x="234" y="56" width="152" height="108" rx="4" fill="#333"/>
+<rect x="241" y="63" width="138" height="94" fill="#9fb3cf"/>
+<rect x="302" y="164" width="16" height="14" fill="#555"/><rect x="280" y="178" width="60" height="7" fill="#555"/>
+<rect x="246" y="70" width="128" height="80" rx="3" fill="#fff" stroke="#c62828" stroke-width="2.5"/>
+<rect x="246" y="70" width="128" height="14" rx="3" fill="#c62828"/>
+<polygon points="310,88 296,112 324,112" fill="#F2B100" stroke="#8a6d00" stroke-width="1.5"/>
+<text x="310" y="109" text-anchor="middle" font-size="14" font-weight="700">!</text>
+<text x="310" y="128" text-anchor="middle" font-size="13" font-weight="700">Adresse bereits</text>
+<text x="310" y="144" text-anchor="middle" font-size="13" font-weight="700">in Gebrauch</text>
+<text x="310" y="204" text-anchor="middle" font-size="13" fill="#555">neuer PC</text>
+
+<!-- Blitz -->
+<polygon points="210,74 184,122 202,122 190,162 224,110 206,110 220,74" fill="#c62828"/>
+
+<!-- Schilder -->
+<g stroke="#555" stroke-width="2"><line x1="90" y1="214" x2="90" y2="226"/><line x1="310" y1="214" x2="310" y2="226"/></g>
+<rect x="22" y="226" width="136" height="34" rx="5" fill="#fff8e1" stroke="#c62828" stroke-width="2.5"/>
+<text x="90" y="249" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="700">192.168.1.20</text>
+<rect x="242" y="226" width="136" height="34" rx="5" fill="#fff8e1" stroke="#c62828" stroke-width="2.5"/>
+<text x="310" y="249" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="700">192.168.1.20</text>
+<text x="200" y="249" text-anchor="middle" font-size="20" font-weight="700" fill="#c62828">=</text>
+
+<rect x="10" y="282" width="380" height="84" rx="10" fill="#fdecea"/>
+<text x="200" y="312" text-anchor="middle" font-size="16" font-weight="700" fill="#c62828">zwei Geräte, eine Adresse</text>
+<text x="200" y="336" text-anchor="middle">IP-Adressen dürfen sich</text>
+<text x="200" y="356" text-anchor="middle">im selben Netz nicht wiederholen</text>
+</svg>

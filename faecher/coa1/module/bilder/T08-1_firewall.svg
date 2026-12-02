@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 510" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Die Firewall als Ziegelmauer zwischen dem LAN mit drei PCs links und dem Internet als Wolke rechts. Ein grüner Pfeil von links nach rechts: Anfrage erlaubt. Ein roter Pfeil von rechts prallt an der Mauer ab: Zugriff abgewiesen. Die Firewall prüft Protokoll, Inhalt, Absender-IP und Ziel-IP. Hinweis: Eine einfache Firewall ist oft im Router eingebaut.</title>
+<rect width="400" height="510" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Die Firewall</text>
+
+<!-- LAN -->
+<rect x="10" y="44" width="150" height="248" rx="10" fill="#e8f0fe"/>
+<text x="62" y="68" text-anchor="middle" font-size="16" font-weight="700" fill="#3a6ed8">LAN</text>
+<g>
+<rect x="38" y="84" width="48" height="32" rx="2" fill="#333"/><rect x="42" y="88" width="40" height="24" fill="#9fb3cf"/>
+<rect x="38" y="150" width="48" height="32" rx="2" fill="#333"/><rect x="42" y="154" width="40" height="24" fill="#9fb3cf"/>
+<rect x="38" y="216" width="48" height="32" rx="2" fill="#333"/><rect x="42" y="220" width="40" height="24" fill="#9fb3cf"/>
+</g>
+
+<!-- Internet -->
+<path d="M276,156 a24,24 0 0 1 4,-47 a28,28 0 0 1 50,-8 a24,24 0 0 1 36,24 a18,18 0 0 1 -6,31 z" fill="#eceff1" stroke="#555" stroke-width="2.5"/>
+<text x="322" y="140" text-anchor="middle" font-size="15" font-weight="700">Internet</text>
+
+<!-- Mauer -->
+<g fill="#d7774f" stroke="#fff" stroke-width="2">
+<rect x="176" y="74" width="24" height="14"/><rect x="200" y="74" width="24" height="14"/>
+<rect x="176" y="88" width="12" height="14"/><rect x="188" y="88" width="24" height="14"/><rect x="212" y="88" width="12" height="14"/>
+<rect x="176" y="102" width="24" height="14"/><rect x="200" y="102" width="24" height="14"/>
+<rect x="176" y="116" width="12" height="14"/><rect x="188" y="116" width="24" height="14"/><rect x="212" y="116" width="12" height="14"/>
+<rect x="176" y="130" width="24" height="14"/><rect x="200" y="130" width="24" height="14"/>
+<rect x="176" y="144" width="12" height="14"/><rect x="188" y="144" width="24" height="14"/><rect x="212" y="144" width="12" height="14"/>
+<rect x="176" y="158" width="24" height="14"/><rect x="200" y="158" width="24" height="14"/>
+<rect x="176" y="172" width="12" height="14"/><rect x="188" y="172" width="24" height="14"/><rect x="212" y="172" width="12" height="14"/>
+<rect x="176" y="186" width="24" height="14"/><rect x="200" y="186" width="24" height="14"/>
+<rect x="176" y="200" width="12" height="14"/><rect x="188" y="200" width="24" height="14"/><rect x="212" y="200" width="12" height="14"/>
+<rect x="176" y="214" width="24" height="14"/><rect x="200" y="214" width="24" height="14"/>
+<rect x="176" y="228" width="12" height="14"/><rect x="188" y="228" width="24" height="14"/><rect x="212" y="228" width="12" height="14"/>
+<rect x="176" y="242" width="24" height="14"/><rect x="200" y="242" width="24" height="14"/>
+<rect x="176" y="256" width="12" height="14"/><rect x="188" y="256" width="24" height="14"/><rect x="212" y="256" width="12" height="14"/>
+</g>
+<rect x="164" y="40" width="72" height="26" rx="3" fill="#fff" stroke="#c62828" stroke-width="2.5"/>
+<text x="200" y="58" text-anchor="middle" font-weight="700" fill="#c62828">Firewall</text>
+
+<!-- grüner Pfeil: erlaubt -->
+<line x1="92" y1="122" x2="252" y2="122" stroke="#2e7d32" stroke-width="5"/>
+<polygon points="268,122 250,112 250,132" fill="#2e7d32"/>
+<text x="20" y="140" font-size="13" font-weight="700" fill="#2e7d32">Anfrage erlaubt</text>
+
+<!-- roter Pfeil: abgewiesen -->
+<path d="M322,166 Q318,200 244,204" fill="none" stroke="#c62828" stroke-width="5"/>
+<polygon points="228,204 244,195 244,213" fill="#c62828"/>
+<path d="M230,214 Q240,240 272,242" fill="none" stroke="#c62828" stroke-width="3" stroke-dasharray="6 4"/>
+<polygon points="284,242 270,235 270,249" fill="#c62828"/>
+<text x="305" y="270" text-anchor="middle" font-size="13" font-weight="700" fill="#c62828">Zugriff abgewiesen</text>
+
+<!-- Prüfliste -->
+<rect x="10" y="310" width="380" height="104" rx="10" fill="#fff8e1"/>
+<text x="24" y="334" font-weight="700">Die Firewall prüft z. B.:</text>
+<g fill="#fff" stroke="#8a6d00" stroke-width="2">
+<rect x="28" y="348" width="16" height="16" rx="2"/><rect x="208" y="348" width="16" height="16" rx="2"/>
+<rect x="28" y="380" width="16" height="16" rx="2"/><rect x="208" y="380" width="16" height="16" rx="2"/>
+</g>
+<text x="54" y="362">Protokoll?</text><text x="234" y="362">Inhalt?</text>
+<text x="54" y="394">Absender-IP?</text><text x="234" y="394">Ziel-IP?</text>
+
+<!-- Hinweis Router -->
+<rect x="10" y="426" width="380" height="76" rx="10" fill="#e8f5e9"/>
+<rect x="26" y="452" width="72" height="30" rx="5" fill="#fff" stroke="#2e7d32" stroke-width="2.5"/>
+<text x="62" y="472" text-anchor="middle" font-size="13" font-weight="700">Router</text>
+<g fill="#d7774f"><rect x="76" y="442" width="22" height="10" stroke="#fff" stroke-width="1"/></g>
+<text x="114" y="458" font-weight="700">einfache Firewall oft</text>
+<text x="114" y="478" font-weight="700" fill="#2e7d32">im Router eingebaut</text>
+</svg>

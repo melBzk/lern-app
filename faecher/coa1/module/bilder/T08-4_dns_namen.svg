@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 540" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>DNS übersetzt Namen in IP-Adressen. Oben tippt eine Person am Laptop den Namen www.herdt.com. Erstens geht die Frage nach der IP-Adresse an den DNS-Server. Der DNS-Server mit Buch-Symbol hat die Zeile www.herdt.com wird zu 203.0.113.10. Zweitens kommt die Antwort zurück: Der Laptop erhält einen Zettel mit 203.0.113.10. Hinweis unten: Menschen merken sich Namen, Rechner reden nur über IP-Adressen. Die Adresse ist ausgedacht.</title>
+<rect width="400" height="540" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">DNS: Name → IP-Adresse</text>
+
+<!-- Person am Laptop -->
+<circle cx="40" cy="62" r="14" fill="#555"/>
+<path d="M18,118 q0,-34 22,-34 q22,0 22,34 z" fill="#555"/>
+<rect x="70" y="72" width="70" height="42" rx="3" fill="#333"/><rect x="75" y="77" width="60" height="32" fill="#9fb3cf"/>
+<polygon points="62,114 148,114 154,122 56,122" fill="#777"/>
+<!-- Sprechblase -->
+<rect x="170" y="44" width="214" height="58" rx="12" fill="#fff" stroke="#3a6ed8" stroke-width="2"/>
+<polygon points="171,70 150,80 171,84" fill="#fff" stroke="#3a6ed8" stroke-width="2"/>
+<line x1="171" y1="71" x2="171" y2="83" stroke="#fff" stroke-width="3"/>
+<text x="277" y="64" text-anchor="middle" font-size="13" fill="#555">Du tippst:</text>
+<text x="277" y="88" text-anchor="middle" font-family="Consolas, monospace" font-size="17" font-weight="700">www.herdt.com</text>
+
+<!-- 1 Frage -->
+<line x1="200" y1="130" x2="200" y2="170" stroke="#3a6ed8" stroke-width="3.5"/>
+<polygon points="200,184 193,170 207,170" fill="#3a6ed8"/>
+<text x="214" y="158" font-weight="700" fill="#1f4fb0">① Welche IP-Adresse?</text>
+
+<!-- DNS-Server -->
+<rect x="30" y="186" width="340" height="118" rx="10" fill="#e8f0fe" stroke="#3a6ed8" stroke-width="2"/>
+<rect x="46" y="198" width="34" height="44" rx="3" fill="#455a64"/>
+<g fill="#cfd8dc"><rect x="51" y="205" width="24" height="4"/><rect x="51" y="215" width="24" height="4"/><rect x="51" y="225" width="24" height="4"/></g>
+<rect x="88" y="200" width="28" height="40" rx="2" fill="#3a6ed8"/><rect x="92" y="200" width="3" height="40" fill="#1f4fb0"/>
+<text x="128" y="226" font-size="16" font-weight="700" fill="#1f4fb0">DNS-Server</text>
+<rect x="46" y="252" width="308" height="38" rx="4" fill="#fff" stroke="#90a4ae" stroke-width="1.5"/>
+<text x="56" y="276" font-family="Consolas, monospace" font-size="14">www.herdt.com</text>
+<text x="200" y="277" text-anchor="middle" font-size="16" font-weight="700">→</text>
+<text x="344" y="276" text-anchor="end" font-family="Consolas, monospace" font-size="14" font-weight="700">203.0.113.10</text>
+
+<!-- 2 Antwort -->
+<line x1="200" y1="304" x2="200" y2="346" stroke="#3a6ed8" stroke-width="3.5"/>
+<polygon points="200,360 193,346 207,346" fill="#3a6ed8"/>
+<text x="214" y="334" font-weight="700" fill="#1f4fb0">② Antwort</text>
+
+<!-- Laptop mit Zettel -->
+<rect x="70" y="370" width="80" height="46" rx="3" fill="#333"/><rect x="75" y="375" width="70" height="36" fill="#9fb3cf"/>
+<polygon points="62,416 158,416 164,424 56,424" fill="#777"/>
+<rect x="178" y="372" width="160" height="44" rx="3" fill="#fff59d" stroke="#8a6d00" stroke-width="2"/>
+<text x="258" y="400" text-anchor="middle" font-family="Consolas, monospace" font-size="17" font-weight="700">203.0.113.10</text>
+<line x1="174" y1="394" x2="152" y2="394" stroke="#8a6d00" stroke-width="2"/>
+
+<!-- Hinweis -->
+<rect x="14" y="446" width="372" height="62" rx="10" fill="#fff8e1" stroke="#8a6d00" stroke-width="2"/>
+<text x="200" y="472" text-anchor="middle" font-size="15">Menschen merken sich <tspan font-weight="700">Namen</tspan> –</text>
+<text x="200" y="494" text-anchor="middle" font-size="15">Rechner reden nur über <tspan font-weight="700">IP-Adressen</tspan>.</text>
+<text x="386" y="530" text-anchor="end" font-size="13" fill="#888">203.0.113.10 = ausgedachte Adresse</text>
+</svg>

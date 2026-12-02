@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Merkkarte. Oben 192.168.10.37/24: der blaue Netzteil 192.168.10 und das orange Gerät 37. Darunter drei Kästen. Erstens: Maske 255.255.255.0 ist /24, also 24 Einsen. Zweitens: Netzadresse .0, Broadcast .255, Geräte .1 bis .254. Drittens: Geräte gleich 2 hoch n minus 2, bei /24 sind das 254, bei /16 sind das 65 534.</title>
+<rect width="400" height="440" fill="#fff"/>
+<rect x="8" y="8" width="384" height="424" rx="14" fill="#fff8e1" stroke="#8a6d00" stroke-width="2"/>
+<text x="200" y="38" text-anchor="middle" font-size="17" font-weight="700">Merke</text>
+
+<!-- Adresse -->
+<text x="228" y="84" text-anchor="end" font-size="26" font-weight="700" fill="#1f4fb0">192.168.10</text>
+<text x="228" y="84" font-size="26" font-weight="700">.<tspan fill="#b35c00">37</tspan><tspan fill="#c62828">/24</tspan></text>
+<line x1="90" y1="94" x2="226" y2="94" stroke="#3a6ed8" stroke-width="3"/>
+<line x1="236" y1="94" x2="266" y2="94" stroke="#e07b00" stroke-width="3"/>
+<text x="158" y="114" text-anchor="middle" font-size="14" font-weight="700" fill="#1f4fb0">Netz</text>
+<text x="251" y="114" text-anchor="middle" font-size="14" font-weight="700" fill="#b35c00">Gerät</text>
+
+<!-- Kasten 1 -->
+<rect x="22" y="134" width="356" height="80" rx="10" fill="#fff" stroke="#3a6ed8" stroke-width="2"/>
+<text x="38" y="164" font-size="16">Maske <tspan font-weight="700">255.255.255.0</tspan></text>
+<text x="38" y="194" font-size="16">= <tspan font-weight="700" fill="#c62828">/24</tspan> (24 Einsen)</text>
+
+<!-- Kasten 2 -->
+<rect x="22" y="228" width="356" height="80" rx="10" fill="#fff" stroke="#78909c" stroke-width="2"/>
+<text x="38" y="258" font-size="16">Netz <tspan font-weight="700">.0</tspan> · Broadcast <tspan font-weight="700">.255</tspan></text>
+<text x="38" y="288" font-size="16">Geräte <tspan font-weight="700" fill="#1b5e20">.1–.254</tspan></text>
+
+<!-- Kasten 3 -->
+<rect x="22" y="322" width="356" height="92" rx="10" fill="#fff" stroke="#e07b00" stroke-width="2"/>
+<text x="38" y="352" font-size="16">Geräte = <tspan font-weight="700">2ⁿ − 2</tspan></text>
+<text x="38" y="378" font-size="16"><tspan font-weight="700" fill="#c62828">/24</tspan> → <tspan font-weight="700" fill="#b35c00">254</tspan> · <tspan font-weight="700" fill="#c62828">/16</tspan> → <tspan font-weight="700" fill="#b35c00">65 534</tspan></text>
+<text x="38" y="402" font-size="13" fill="#555">n = Hostbits = 32 − Präfix</text>
+</svg>

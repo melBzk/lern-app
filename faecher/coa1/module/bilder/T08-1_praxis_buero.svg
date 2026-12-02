@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Grundriss eines kleinen Büros mit vier Schreibtischen, auf jedem ein PC, und einem Drucker in der Ecke. In der Mitte ein großes Fragezeichen: Was fehlt? Rechts außerhalb des Büros die Wolke Internet. Dazwischen eine gestrichelte Lücke: Noch gibt es keine Verbindung.</title>
+<rect width="400" height="520" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Ein kleines Büro geht online</text>
+<rect x="12" y="50" width="230" height="400" fill="#fafafa" stroke="#555" stroke-width="4"/>
+<text x="127" y="70" text-anchor="middle" font-size="13" fill="#555">Büro</text>
+<rect x="28" y="74" width="84" height="44" rx="3" fill="#d7ccc8" stroke="#8d6e63" stroke-width="2"/><rect x="50" y="80" width="40" height="26" rx="2" fill="#333"/><rect x="53" y="83" width="34" height="20" fill="#9fb3cf"/><circle cx="70" cy="136" r="11" fill="#90a4ae"/>
+<rect x="136" y="74" width="84" height="44" rx="3" fill="#d7ccc8" stroke="#8d6e63" stroke-width="2"/><rect x="158" y="80" width="40" height="26" rx="2" fill="#333"/><rect x="161" y="83" width="34" height="20" fill="#9fb3cf"/><circle cx="178" cy="136" r="11" fill="#90a4ae"/>
+<rect x="28" y="304" width="84" height="44" rx="3" fill="#d7ccc8" stroke="#8d6e63" stroke-width="2"/><rect x="50" y="310" width="40" height="26" rx="2" fill="#333"/><rect x="53" y="313" width="34" height="20" fill="#9fb3cf"/><circle cx="70" cy="286" r="11" fill="#90a4ae"/>
+<rect x="136" y="304" width="84" height="44" rx="3" fill="#d7ccc8" stroke="#8d6e63" stroke-width="2"/><rect x="158" y="310" width="40" height="26" rx="2" fill="#333"/><rect x="161" y="313" width="34" height="20" fill="#9fb3cf"/><circle cx="178" cy="286" r="11" fill="#90a4ae"/>
+<g font-size="13" text-anchor="middle"><text x="70" y="370">PC</text><text x="178" y="370">PC</text></g>
+<text x="70" y="160" text-anchor="middle" font-size="13">PC</text><text x="178" y="160" text-anchor="middle" font-size="13">PC</text>
+<rect x="176" y="398" width="56" height="42" rx="3" fill="#eceff1" stroke="#555" stroke-width="2"/>
+<rect x="186" y="390" width="36" height="10" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<rect x="186" y="422" width="36" height="6" fill="#555"/>
+<text x="150" y="425" text-anchor="end" font-size="13">Drucker</text>
+<circle cx="127" cy="210" r="34" fill="#fff8e1" stroke="#F2B100" stroke-width="4"/>
+<text x="127" y="227" text-anchor="middle" font-size="46" font-weight="700" fill="#8a6d00">?</text>
+<text x="127" y="266" text-anchor="middle" font-size="15" font-weight="700" fill="#8a6d00">Was fehlt?</text>
+<line x1="246" y1="230" x2="296" y2="230" stroke="#c62828" stroke-width="3.5" stroke-dasharray="8 6"/>
+<text x="270" y="218" text-anchor="middle" font-size="20" font-weight="700" fill="#c62828">?</text>
+<path d="M310,252 a20,20 0 0 1 2,-38 a22,22 0 0 1 40,-6 a20,20 0 0 1 30,20 a16,16 0 0 1 -6,24 z" fill="#eceff1" stroke="#555" stroke-width="2.5"/>
+<text x="345" y="240" text-anchor="middle" font-size="14" font-weight="700">Internet</text>
+<text x="200" y="478" text-anchor="middle" font-weight="700">4 PCs + 1 Drucker:</text>
+<text x="200" y="498" text-anchor="middle">sich gegenseitig erreichen und ins Internet</text>
+</svg>

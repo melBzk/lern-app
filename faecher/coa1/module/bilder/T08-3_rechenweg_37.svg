@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" fill="#222">
+<title>Rechenweg für 192.168.10.37/24 als Treppe mit sechs Stufen. Erstens: /24 ergibt die Maske 255.255.255.0. Zweitens: Netz 192.168.10, Gerät 37. Drittens: Netzadresse 192.168.10.0. Viertens: Broadcast 192.168.10.255. Fünftens: Geräte .1 bis .254. Sechstens: 2 hoch 8 minus 2 gleich 254, denn es gibt 8 Hostbits, 32 minus 24.</title>
+<rect width="400" height="500" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Vorgerechnet</text>
+<rect x="70" y="38" width="260" height="40" rx="8" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="200" y="65" text-anchor="middle" font-size="20" font-weight="700"><tspan fill="#1f4fb0">192.168.10</tspan>.<tspan fill="#b35c00">37</tspan><tspan fill="#c62828">/24</tspan></text>
+
+<!-- Stufen -->
+<g stroke-width="2">
+<rect x="10" y="94" width="310" height="50" rx="8" fill="#f5f7fa" stroke="#90a4ae"/>
+<rect x="24" y="158" width="310" height="50" rx="8" fill="#f5f7fa" stroke="#90a4ae"/>
+<rect x="38" y="222" width="310" height="50" rx="8" fill="#f5f7fa" stroke="#90a4ae"/>
+<rect x="52" y="286" width="310" height="50" rx="8" fill="#f5f7fa" stroke="#90a4ae"/>
+<rect x="66" y="350" width="310" height="50" rx="8" fill="#f5f7fa" stroke="#90a4ae"/>
+<rect x="80" y="414" width="310" height="70" rx="8" fill="#fde0c2" stroke="#e07b00"/>
+</g>
+<!-- Nummern -->
+<g fill="#222">
+<circle cx="32" cy="119" r="13"/><circle cx="46" cy="183" r="13"/><circle cx="60" cy="247" r="13"/>
+<circle cx="74" cy="311" r="13"/><circle cx="88" cy="375" r="13"/><circle cx="102" cy="449" r="13"/>
+</g>
+<g fill="#fff" font-size="14" font-weight="700" text-anchor="middle">
+<text x="32" y="124">1</text><text x="46" y="188">2</text><text x="60" y="252">3</text>
+<text x="74" y="316">4</text><text x="88" y="380">5</text><text x="102" y="454">6</text>
+</g>
+<!-- Pfeile zwischen den Stufen -->
+<g fill="#555">
+<polygon points="46,156 40,146 52,146"/><polygon points="60,220 54,210 66,210"/><polygon points="74,284 68,274 80,274"/>
+<polygon points="88,348 82,338 94,338"/><polygon points="102,412 96,402 108,402"/>
+</g>
+
+<!-- Inhalte -->
+<text x="56" y="125"><tspan font-weight="700" fill="#c62828">/24</tspan> → Maske <tspan font-weight="700">255.255.255.0</tspan></text>
+<text x="70" y="189">Netz: <tspan font-weight="700" fill="#1f4fb0">192.168.10</tspan> | Gerät: <tspan font-weight="700" fill="#b35c00">37</tspan></text>
+<text x="84" y="253">Netzadresse <tspan font-weight="700"><tspan fill="#1f4fb0">192.168.10</tspan>.0</tspan></text>
+<text x="98" y="317">Broadcast <tspan font-weight="700"><tspan fill="#1f4fb0">192.168.10</tspan>.255</tspan></text>
+<text x="112" y="381">Geräte <tspan font-weight="700">.1</tspan> bis <tspan font-weight="700">.254</tspan></text>
+<text x="126" y="443" font-size="18" font-weight="700">2⁸ − 2 = <tspan fill="#b35c00">254</tspan> Geräte</text>
+<text x="126" y="468" font-size="13">8 Hostbits = 32 − 24</text>
+</svg>

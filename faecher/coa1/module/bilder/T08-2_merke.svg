@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 506" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Merkbild mit fünf Zeilen. Ein Karton: TCP/IP ist eine Familie, TCP und IP sind zwei Protokolle darin. Ein Ausweis: Die IP-Adresse ist eindeutig und darf sich im selben Netz nicht wiederholen. Vier Kästchen: IPv4 hat 4 Oktette, 32 Bit, Punkte, jedes 0 bis 255. Ein Oktett hat 8 Bit: 192 gleich 128 plus 64 gleich 11000000. Acht Kästchen und ein PC mit zwei Schildern: IPv6 hat 128 Bit, hexadezimal, Doppelpunkte; beides zugleich heißt Dual Stack.</title>
+<rect width="400" height="506" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Merke: IP-Adressen</text>
+<rect x="10" y="40" width="380" height="84" rx="10" fill="#f5efe3"/>
+<polygon points="28,66 38,54 102,54 112,66" fill="#c8a26b"/>
+<rect x="28" y="66" width="84" height="46" rx="2" fill="#efe2c8" stroke="#8d6e63" stroke-width="2.5"/>
+<text x="70" y="94" text-anchor="middle" font-size="14" font-weight="700">TCP/IP</text>
+<text x="134" y="76" font-size="16" font-weight="700">TCP/IP = Familie</text>
+<text x="134" y="98">TCP und IP: zwei Protokolle darin</text>
+<rect x="10" y="132" width="380" height="84" rx="10" fill="#e8f0fe"/>
+<rect x="28" y="146" width="84" height="56" rx="6" fill="#fff" stroke="#3a6ed8" stroke-width="2.5"/>
+<circle cx="48" cy="168" r="9" fill="#9fb3cf"/><path d="M36,192 a12,10 0 0 1 24,0 z" fill="#9fb3cf"/>
+<rect x="66" y="160" width="38" height="5" fill="#3a6ed8"/><rect x="66" y="172" width="30" height="5" fill="#3a6ed8"/><rect x="66" y="184" width="34" height="5" fill="#3a6ed8"/>
+<text x="134" y="168" font-size="16" font-weight="700">IP-Adresse: eindeutig</text>
+<text x="134" y="190">im selben Netz nie doppelt</text>
+<rect x="10" y="224" width="380" height="84" rx="10" fill="#e8f0fe"/>
+<rect x="24" y="254" width="19" height="24" rx="3" fill="#dbe7fd" stroke="#3a6ed8" stroke-width="2"/>
+<rect x="47" y="254" width="19" height="24" rx="3" fill="#dbe7fd" stroke="#3a6ed8" stroke-width="2"/>
+<rect x="70" y="254" width="19" height="24" rx="3" fill="#dbe7fd" stroke="#3a6ed8" stroke-width="2"/>
+<rect x="93" y="254" width="19" height="24" rx="3" fill="#dbe7fd" stroke="#3a6ed8" stroke-width="2"/>
+<text x="134" y="260" font-size="16" font-weight="700">IPv4: 4 Oktette</text>
+<text x="134" y="282">32 Bit · Punkte · je 0–255</text>
+<rect x="10" y="316" width="380" height="84" rx="10" fill="#e8f5e9"/>
+<text x="70" y="356" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="20" font-weight="700">192</text>
+<line x1="70" y1="362" x2="70" y2="372" stroke="#2e7d32" stroke-width="3"/><polygon points="70,380 64,370 76,370" fill="#2e7d32"/>
+<text x="70" y="396" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="700" fill="#2e7d32">11000000</text>
+<text x="134" y="352" font-size="16" font-weight="700">1 Oktett = 8 Bit</text>
+<text x="134" y="374">192 = 128 + 64 = 11000000</text>
+<rect x="10" y="408" width="380" height="84" rx="10" fill="#fff8e1"/>
+<rect x="24" y="420" width="19" height="14" rx="2" fill="#fdeec2" stroke="#8a6d00" stroke-width="1.5"/>
+<rect x="47" y="420" width="19" height="14" rx="2" fill="#fdeec2" stroke="#8a6d00" stroke-width="1.5"/>
+<rect x="70" y="420" width="19" height="14" rx="2" fill="#fdeec2" stroke="#8a6d00" stroke-width="1.5"/>
+<rect x="93" y="420" width="19" height="14" rx="2" fill="#fdeec2" stroke="#8a6d00" stroke-width="1.5"/>
+<rect x="24" y="438" width="19" height="14" rx="2" fill="#fdeec2" stroke="#8a6d00" stroke-width="1.5"/>
+<rect x="47" y="438" width="19" height="14" rx="2" fill="#fdeec2" stroke="#8a6d00" stroke-width="1.5"/>
+<rect x="70" y="438" width="19" height="14" rx="2" fill="#fdeec2" stroke="#8a6d00" stroke-width="1.5"/>
+<rect x="93" y="438" width="19" height="14" rx="2" fill="#fdeec2" stroke="#8a6d00" stroke-width="1.5"/>
+<rect x="44" y="458" width="34" height="22" rx="2" fill="#333"/><rect x="47" y="461" width="28" height="16" fill="#9fb3cf"/>
+<rect x="82" y="458" width="34" height="11" rx="2" fill="#fff" stroke="#3a6ed8" stroke-width="1.5"/><rect x="82" y="471" width="34" height="11" rx="2" fill="#fff" stroke="#8a6d00" stroke-width="1.5"/>
+<text x="134" y="438" font-size="16" font-weight="700">IPv6: 128 Bit</text>
+<text x="134" y="458">hex · Doppelpunkte</text>
+<text x="134" y="480" font-weight="700" fill="#2e7d32">beides zugleich = Dual Stack</text>
+</svg>

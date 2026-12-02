@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 510" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Drei Wege zur IP-Adresse. Erstens statisch: Eine Person tippt 192.168.178.10 von Hand ein, das klappt. Zweitens DHCP: Der DHCP-Server mit seinem Pool schickt dem PC 192.168.178.25 und dazu Maske, Gateway und DNS-Server für begrenzte Zeit, die Lease. Das klappt. Drittens APIPA: Der DHCP-Server antwortet nicht. Der PC nimmt sich selbst die Adresse 169.254.12.7. Warnung: kein Internet. Alle Adressen sind ausgedachte Beispiele.</title>
+<rect width="400" height="510" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Drei Wege zur IP-Adresse</text>
+
+<!-- ===== 1 statisch ===== -->
+<rect x="10" y="44" width="380" height="142" rx="10" fill="#e8f5e9"/>
+<text x="24" y="70" font-size="16" font-weight="700">1 · statisch</text>
+<path d="M352,62 l6,7 l12,-14" fill="none" stroke="#2e7d32" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="52" cy="104" r="10" fill="#555"/>
+<path d="M36,142 L36,126 Q36,116 52,116 Q68,116 68,126 L68,142 Z" fill="#555"/>
+<rect x="72" y="130" width="50" height="16" rx="2" fill="#333"/>
+<g fill="#ccc"><rect x="76" y="134" width="6" height="4"/><rect x="85" y="134" width="6" height="4"/><rect x="94" y="134" width="6" height="4"/><rect x="103" y="134" width="6" height="4"/><rect x="112" y="134" width="6" height="4"/><rect x="82" y="140" width="30" height="3"/></g>
+<line x1="130" y1="128" x2="290" y2="128" stroke="#222" stroke-width="3"/><polygon points="302,128 290,121 290,135" fill="#222"/>
+<text x="214" y="118" text-anchor="middle" font-family="Consolas, monospace" font-size="15" font-weight="700">192.168.178.10</text>
+<text x="214" y="152" text-anchor="middle" font-size="13">von Hand eingetippt</text>
+<rect x="310" y="104" width="60" height="40" rx="3" fill="#333"/><rect x="315" y="109" width="50" height="30" fill="#9fb3cf"/>
+<rect x="334" y="144" width="12" height="6" fill="#555"/><rect x="324" y="150" width="32" height="5" rx="2" fill="#555"/>
+
+<!-- ===== 2 DHCP ===== -->
+<rect x="10" y="196" width="380" height="142" rx="10" fill="#e8f5e9"/>
+<text x="24" y="222" font-size="16" font-weight="700">2 · DHCP (automatisch)</text>
+<path d="M352,214 l6,7 l12,-14" fill="none" stroke="#2e7d32" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="238" width="104" height="36" rx="6" fill="#555"/>
+<text x="72" y="261" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">DHCP-Server</text>
+<rect x="40" y="290" width="64" height="30" rx="3" fill="#F2B100"/>
+<line x1="72" y1="274" x2="72" y2="290" stroke="#555" stroke-width="3"/>
+<text x="72" y="310" text-anchor="middle" font-size="13" font-weight="700">Pool</text>
+<line x1="130" y1="270" x2="290" y2="270" stroke="#222" stroke-width="3"/><polygon points="302,270 290,263 290,277" fill="#222"/>
+<text x="214" y="260" text-anchor="middle" font-family="Consolas, monospace" font-size="15" font-weight="700">192.168.178.25</text>
+<text x="214" y="294" text-anchor="middle" font-size="13">+ Maske · Gateway · DNS</text>
+<text x="214" y="314" text-anchor="middle" font-size="13">für begrenzte Zeit (Lease)</text>
+<rect x="310" y="246" width="60" height="40" rx="3" fill="#333"/><rect x="315" y="251" width="50" height="30" fill="#9fb3cf"/>
+<rect x="334" y="286" width="12" height="6" fill="#555"/><rect x="324" y="292" width="32" height="5" rx="2" fill="#555"/>
+
+<!-- ===== 3 APIPA ===== -->
+<rect x="10" y="348" width="380" height="150" rx="10" fill="#fff8e1" stroke="#F2B100" stroke-width="2"/>
+<text x="24" y="374" font-size="16" font-weight="700">3 · APIPA (Notlösung)</text>
+<rect x="20" y="392" width="104" height="36" rx="6" fill="#bbb"/>
+<text x="72" y="415" text-anchor="middle" font-size="13" font-weight="700" fill="#666">DHCP-Server</text>
+<g stroke="#c62828" stroke-width="5" stroke-linecap="round"><line x1="52" y1="386" x2="92" y2="434"/><line x1="92" y1="386" x2="52" y2="434"/></g>
+<text x="72" y="452" text-anchor="middle" font-size="13">antwortet nicht</text>
+<text x="214" y="404" text-anchor="middle" font-size="13">PC nimmt sich selbst:</text>
+<text x="214" y="428" text-anchor="middle" font-family="Consolas, monospace" font-size="15" font-weight="700" fill="#c62828">169.254.12.7</text>
+<polygon points="168,446 154,472 182,472" fill="#F2B100" stroke="#222" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="168" y="469" text-anchor="middle" font-size="15" font-weight="700">!</text>
+<text x="190" y="468" font-size="14" font-weight="700">kein Internet</text>
+<path d="M370,430 C394,430 394,386 342,390 L342,396" fill="none" stroke="#c62828" stroke-width="3"/>
+<polygon points="342,408 335,394 349,394" fill="#c62828"/>
+<rect x="310" y="410" width="60" height="40" rx="3" fill="#333"/><rect x="315" y="415" width="50" height="30" fill="#9fb3cf"/>
+<rect x="334" y="450" width="12" height="6" fill="#555"/><rect x="324" y="456" width="32" height="5" rx="2" fill="#555"/>
+</svg>

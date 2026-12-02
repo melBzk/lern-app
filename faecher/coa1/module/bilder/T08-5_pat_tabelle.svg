@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 470" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Wem gehört die Antwort? Im Router liegt die PAT-Tabelle. Zeile 1: PC 192.168.178.20 Port 50001 gehört zu 203.0.113.7 Port 61001. Zeile 2: Handy 192.168.178.22 Port 50001 gehört zu 203.0.113.7 Port 61002. Von oben kommt eine Antwort an 203.0.113.7 Port 61002. Die Lupe markiert Zeile 2. Ein Pfeil führt weiter zum Handy, an 192.168.178.22 Port 50001. Die Werte sind ausgedacht.</title>
+<rect width="400" height="470" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Wem gehört die Antwort?</text>
+
+<!-- ankommende Antwort -->
+<rect x="130" y="40" width="260" height="32" rx="6" fill="#fff" stroke="#c62828" stroke-width="2"/>
+<text x="140" y="61" font-size="13">Antwort an</text>
+<text x="214" y="61" font-family="Consolas, monospace" font-size="13">203.0.113.7 : <tspan font-weight="700" fill="#c62828">61002</tspan></text>
+<line x1="330" y1="72" x2="330" y2="96" stroke="#c62828" stroke-width="3.5"/>
+<polygon points="330,108 322,94 338,94" fill="#c62828"/>
+
+<!-- Router mit Tabelle -->
+<rect x="10" y="108" width="380" height="228" rx="12" fill="#555"/>
+<text x="24" y="132" font-size="15" font-weight="700" fill="#fff">Router · PAT-Tabelle</text>
+<rect x="22" y="144" width="356" height="180" rx="6" fill="#fff"/>
+<text x="90" y="166" font-size="13" fill="#666">je Zeile: innen ↔ außen (IP : Port)</text>
+
+<!-- Zeile 1 -->
+<text x="34" y="190" font-weight="700">PC</text>
+<text x="90" y="190" font-family="Consolas, monospace" font-size="13">192.168.178.20 : 50001</text>
+<text x="90" y="212" font-family="Consolas, monospace" font-size="13">↔ 203.0.113.7 : 61001</text>
+<line x1="28" y1="226" x2="372" y2="226" stroke="#ccc"/>
+
+<!-- Zeile 2 (markiert) -->
+<rect x="28" y="234" width="282" height="80" rx="6" fill="#fdecea" stroke="#c62828" stroke-width="2.5"/>
+<text x="34" y="262" font-weight="700">Handy</text>
+<text x="90" y="262" font-family="Consolas, monospace" font-size="13">192.168.178.22 : 50001</text>
+<text x="90" y="290" font-family="Consolas, monospace" font-size="13">↔ 203.0.113.7 : <tspan font-weight="700" fill="#c62828">61002</tspan></text>
+
+<!-- Lupe -->
+<circle cx="340" cy="268" r="16" fill="none" stroke="#222" stroke-width="4"/>
+<line x1="351" y1="280" x2="364" y2="294" stroke="#222" stroke-width="6" stroke-linecap="round"/>
+<line x1="324" y1="270" x2="312" y2="272" stroke="#222" stroke-width="2"/>
+
+<!-- weiter zum Handy -->
+<line x1="74" y1="314" x2="74" y2="384" stroke="#c62828" stroke-width="3.5"/>
+<polygon points="74,396 66,382 82,382" fill="#c62828"/>
+<rect x="60" y="400" width="28" height="54" rx="5" fill="#333"/><rect x="64" y="406" width="20" height="40" fill="#9fb3cf"/>
+<text x="104" y="420" font-weight="700">an das Handy</text>
+<text x="104" y="442" font-family="Consolas, monospace" font-size="13">192.168.178.22 : 50001</text>
+</svg>

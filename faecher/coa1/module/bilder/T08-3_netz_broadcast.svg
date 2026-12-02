@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 420" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Zahlenstrahl für das Netz 192.168.10.0/24 von .0 bis .255. Links grau: .0 ist die Netzadresse, der Name des Netzes, der Hostanteil besteht nur aus Nullen. Rechts grau mit Megafon: .255 ist die Broadcastadresse, an alle, der Hostanteil besteht nur aus Einsen. Dazwischen grün: .1 bis .254 sind für Geräte, das sind 254 Stück.</title>
+<rect width="400" height="420" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Netz 192.168.10.0/24</text>
+<text x="200" y="50" text-anchor="middle" font-size="13" fill="#555">letztes Oktett = Hostanteil: 256 Adressen (.0 bis .255)</text>
+
+<!-- Zahlenstrahl -->
+<rect x="14" y="66" width="48" height="40" rx="4" fill="#cfd8dc" stroke="#78909c" stroke-width="2"/>
+<rect x="66" y="66" width="268" height="40" rx="4" fill="#c8e6c9" stroke="#2e7d32" stroke-width="2"/>
+<rect x="338" y="66" width="48" height="40" rx="4" fill="#cfd8dc" stroke="#78909c" stroke-width="2"/>
+<g font-size="15" font-weight="700" text-anchor="middle">
+<text x="38" y="92">.0</text>
+<text x="200" y="92" fill="#1b5e20">.1  …  .254</text>
+<text x="362" y="92">.255</text>
+</g>
+
+<!-- Verbinder -->
+<g stroke="#555" stroke-width="2">
+<line x1="38" y1="106" x2="38" y2="150"/>
+<line x1="362" y1="106" x2="362" y2="150"/>
+<line x1="200" y1="106" x2="200" y2="296"/>
+</g>
+
+<!-- Netzadresse -->
+<rect x="14" y="150" width="176" height="128" rx="8" fill="#eceff1" stroke="#78909c" stroke-width="2"/>
+<text x="26" y="174" font-size="15" font-weight="700">.0 = Netzadresse</text>
+<text x="26" y="196" font-size="13">(Name des Netzes)</text>
+<text x="26" y="226" font-size="13">Hostanteil nur Nullen:</text>
+<text x="26" y="250" font-family="Consolas, monospace" font-size="15" font-weight="700" fill="#b35c00">00000000</text>
+
+<!-- Broadcast -->
+<rect x="210" y="150" width="176" height="128" rx="8" fill="#eceff1" stroke="#78909c" stroke-width="2"/>
+<text x="222" y="174" font-size="15" font-weight="700">.255 = Broadcast</text>
+<text x="222" y="196" font-size="13">(an alle)</text>
+<text x="222" y="226" font-size="13">Hostanteil nur Einsen:</text>
+<text x="222" y="250" font-family="Consolas, monospace" font-size="15" font-weight="700" fill="#b35c00">11111111</text>
+<!-- Megafon -->
+<rect x="322" y="248" width="10" height="16" fill="#555"/>
+<polygon points="332,248 356,238 356,274 332,264" fill="#555"/>
+<path d="M362,246 q8,10 0,20 M368,240 q14,16 0,32" fill="none" stroke="#555" stroke-width="2"/>
+
+<!-- Geräte -->
+<rect x="14" y="296" width="372" height="74" rx="8" fill="#c8e6c9" stroke="#2e7d32" stroke-width="2"/>
+<text x="200" y="324" text-anchor="middle" font-size="16" font-weight="700" fill="#1b5e20">.1 bis .254 = für Geräte</text>
+<text x="200" y="352" text-anchor="middle" font-size="15">256 − 2 = <tspan font-weight="700">254 Stück</tspan></text>
+
+<text x="200" y="400" text-anchor="middle" font-size="13" fill="#c62828" font-weight="700">.0 und .255 nie einem Gerät geben!</text>
+</svg>

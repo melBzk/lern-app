@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 470" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Alltagsvergleich Büro, Grundriss von oben. Die Mitarbeiterin bringt einen Zettel direkt an den Nachbartisch: gleicher Flur ist gleiches Netz. Ein Brief nach draußen geht in die Poststelle an der Tür: Poststelle ist das Standardgateway, von dort geht er nach draußen. Auf ihrem Tisch liegt ein Adressbuch: Adressbuch ist DNS, es macht aus dem Firmennamen die Anschrift.</title>
+<rect width="400" height="470" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Die Poststelle im Büro</text>
+
+<!-- Gebäude -->
+<rect x="14" y="44" width="372" height="336" fill="#f5f7fa"/>
+<path d="M300,380 H14 V44 H386 V380 H344" fill="none" stroke="#555" stroke-width="6"/>
+<text x="370" y="68" text-anchor="end" font-size="13" fill="#888">Flur</text>
+
+<!-- Poststelle -->
+<rect x="240" y="290" width="146" height="90" fill="#fde0c2"/>
+<path d="M240,380 V290 H386" fill="none" stroke="#555" stroke-width="4"/>
+<text x="313" y="314" text-anchor="middle" font-weight="700" fill="#b35c00">Poststelle</text>
+<text x="313" y="334" text-anchor="middle" font-size="13">= Standardgateway</text>
+
+<!-- Tisch A mit Adressbuch -->
+<rect x="40" y="84" width="110" height="56" rx="3" fill="#d7ccc8" stroke="#8d6e63" stroke-width="2"/>
+<rect x="112" y="92" width="26" height="34" rx="2" fill="#3a6ed8"/>
+<rect x="116" y="92" width="3" height="34" fill="#1f4fb0"/>
+<circle cx="95" cy="160" r="14" fill="#555"/>
+<text x="166" y="102" font-weight="700" fill="#1f4fb0">Adressbuch = DNS</text>
+<text x="166" y="120" font-size="13">Firmenname → Anschrift</text>
+<line x1="162" y1="108" x2="142" y2="108" stroke="#3a6ed8" stroke-width="2"/>
+
+<!-- Zettel zum Nachbartisch -->
+<line x1="56" y1="148" x2="56" y2="218" stroke="#2e7d32" stroke-width="3.5"/>
+<polygon points="56,232 49,218 63,218" fill="#2e7d32"/>
+<rect x="46" y="174" width="20" height="16" fill="#fff59d" stroke="#8a6d00" stroke-width="1.5"/>
+<text x="120" y="200" font-weight="700" fill="#2e7d32">gleicher Flur</text>
+<text x="120" y="218" font-weight="700" fill="#2e7d32">= gleiches Netz</text>
+
+<!-- Tisch B -->
+<rect x="40" y="236" width="110" height="56" rx="3" fill="#d7ccc8" stroke="#8d6e63" stroke-width="2"/>
+<circle cx="95" cy="312" r="14" fill="#555"/>
+<text x="95" y="352" text-anchor="middle" font-size="13">Nachbartisch</text>
+
+<!-- Brief zur Poststelle und hinaus -->
+<path d="M112,160 H280 V276" fill="none" stroke="#e07b00" stroke-width="3.5"/>
+<polygon points="280,290 273,276 287,276" fill="#e07b00"/>
+<rect x="190" y="148" width="34" height="24" fill="#fff" stroke="#e07b00" stroke-width="2"/>
+<path d="M190,148 l17,12 l17,-12" fill="none" stroke="#e07b00" stroke-width="2"/>
+<line x1="322" y1="346" x2="322" y2="426" stroke="#e07b00" stroke-width="3.5"/>
+<polygon points="322,440 315,426 329,426" fill="#e07b00"/>
+<text x="336" y="424" font-size="13" font-weight="700" fill="#b35c00">nach</text>
+<text x="336" y="440" font-size="13" font-weight="700" fill="#b35c00">draußen</text>
+</svg>

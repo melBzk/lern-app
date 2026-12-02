@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Die drei privaten Bereiche. Erstens blau: 10.0.0.0 bis 10.255.255.255, kurz 10.x.x.x. Zweitens grün: 172.16.0.0 bis 172.31.255.255, kurz 172.16.x.x bis 172.31.x.x. Drittens orange: 192.168.0.0 bis 192.168.255.255, kurz 192.168.x.x, üblich in kleinen Netzen und zu Hause. Private Adressen gelten nur im LAN, im Internet werden sie nicht weitergeleitet.</title>
+<rect width="400" height="400" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Die drei privaten Bereiche</text>
+
+<!-- 1: 10 -->
+<rect x="10" y="44" width="380" height="92" rx="10" fill="#e8f0fe"/>
+<path d="M20,44 h76 v92 h-76 a10,10 0 0 1 -10,-10 v-72 a10,10 0 0 1 10,-10 z" fill="#3a6ed8"/>
+<text x="53" y="100" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">10</text>
+<text x="110" y="76" font-size="17" font-weight="700" fill="#3a6ed8">10.x.x.x</text>
+<text x="110" y="104" font-family="Consolas, monospace" font-size="13">10.0.0.0 – 10.255.255.255</text>
+
+<!-- 2: 172 -->
+<rect x="10" y="148" width="380" height="92" rx="10" fill="#e8f5e9"/>
+<path d="M20,148 h76 v92 h-76 a10,10 0 0 1 -10,-10 v-72 a10,10 0 0 1 10,-10 z" fill="#2e7d32"/>
+<text x="53" y="194" text-anchor="middle" font-size="26" font-weight="700" fill="#fff">172</text>
+<text x="53" y="218" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">16 bis 31</text>
+<text x="110" y="180" font-size="16" font-weight="700" fill="#2e7d32">172.16.x.x bis 172.31.x.x</text>
+<text x="110" y="208" font-family="Consolas, monospace" font-size="13">172.16.0.0 – 172.31.255.255</text>
+
+<!-- 3: 192.168 -->
+<rect x="10" y="252" width="380" height="92" rx="10" fill="#fff3e0" stroke="#e65100" stroke-width="2"/>
+<path d="M20,252 h76 v92 h-76 a10,10 0 0 1 -10,-10 v-72 a10,10 0 0 1 10,-10 z" fill="#e65100"/>
+<text x="53" y="296" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">192.</text>
+<text x="53" y="320" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">168</text>
+<text x="110" y="280" font-size="17" font-weight="700" fill="#e65100">192.168.x.x</text>
+<text x="110" y="306" font-family="Consolas, monospace" font-size="13">192.168.0.0 – 192.168.255.255</text>
+<polygon points="110,326 120,318 130,326" fill="#e65100"/><rect x="113" y="326" width="14" height="10" fill="#e65100"/>
+<text x="138" y="335" font-size="13">üblich in kleinen Netzen / zu Hause</text>
+
+<text x="72" y="372" font-size="13" fill="#444">Gelten nur im LAN – jedes Netz darf sie nutzen.</text>
+<text x="72" y="392" font-size="13" fill="#444">Im Internet werden sie <tspan font-weight="700">nicht</tspan> weitergeleitet.</text>
+</svg>

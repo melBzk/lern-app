@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Die Maske 255.255.255.0 in Bits. Vier Kästchen 255, 255, 255 und 0, darunter jeweils acht Bits: 11111111, 11111111, 11111111 und 00000000. Die Einsen sind blau: 1 heißt, das Bit gehört zum Netz. Die Nullen sind orange: 0 heißt, das Bit gehört zum Gerät. Gezählt: 24 Einsen und 8 Nullen, zusammen 32 Bit.</title>
+<rect width="400" height="400" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">255 und 0 in der Maske</text>
+
+<text x="16" y="56" font-weight="700">Maske (dezimal)</text>
+<g stroke-width="2">
+<rect x="16" y="64" width="86" height="44" rx="6" fill="#d6e4fb" stroke="#3a6ed8"/>
+<rect x="110" y="64" width="86" height="44" rx="6" fill="#d6e4fb" stroke="#3a6ed8"/>
+<rect x="204" y="64" width="86" height="44" rx="6" fill="#d6e4fb" stroke="#3a6ed8"/>
+<rect x="298" y="64" width="86" height="44" rx="6" fill="#fde0c2" stroke="#e07b00"/>
+</g>
+<g font-size="22" font-weight="700" text-anchor="middle">
+<text x="59" y="94">255</text><text x="153" y="94">255</text><text x="247" y="94">255</text><text x="341" y="94">0</text>
+</g>
+
+<!-- kleine Pfeile nach unten -->
+<g fill="#555">
+<polygon points="59,132 53,120 65,120"/><polygon points="153,132 147,120 159,120"/>
+<polygon points="247,132 241,120 253,120"/><polygon points="341,132 335,120 347,120"/>
+</g>
+
+<text x="16" y="152" font-weight="700">als Bits</text>
+<g stroke-width="2">
+<rect x="16" y="160" width="86" height="34" rx="4" fill="#3a6ed8" stroke="#3a6ed8"/>
+<rect x="110" y="160" width="86" height="34" rx="4" fill="#3a6ed8" stroke="#3a6ed8"/>
+<rect x="204" y="160" width="86" height="34" rx="4" fill="#3a6ed8" stroke="#3a6ed8"/>
+<rect x="298" y="160" width="86" height="34" rx="4" fill="#e07b00" stroke="#e07b00"/>
+</g>
+<g font-family="Consolas, monospace" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">
+<text x="59" y="182">11111111</text><text x="153" y="182">11111111</text><text x="247" y="182">11111111</text><text x="341" y="182">00000000</text>
+</g>
+
+<!-- Klammern und Bedeutung -->
+<path d="M16,204 v10 h274 v-10" fill="none" stroke="#3a6ed8" stroke-width="2.5"/>
+<path d="M298,204 v10 h86 v-10" fill="none" stroke="#e07b00" stroke-width="2.5"/>
+<text x="153" y="240" text-anchor="middle" font-size="16" font-weight="700" fill="#1f4fb0">1 = gehört zum Netz</text>
+<text x="341" y="240" text-anchor="middle" font-size="15" font-weight="700" fill="#b35c00">0 = gehört</text>
+<text x="341" y="258" text-anchor="middle" font-size="15" font-weight="700" fill="#b35c00">zum Gerät</text>
+
+<!-- Zähler -->
+<rect x="16" y="282" width="274" height="44" rx="8" fill="#d6e4fb"/>
+<text x="153" y="310" text-anchor="middle" font-size="16"><tspan font-weight="700">24</tspan> Einsen (3 · 8)</text>
+<rect x="298" y="282" width="86" height="44" rx="8" fill="#fde0c2"/>
+<text x="341" y="310" text-anchor="middle" font-size="16"><tspan font-weight="700">8</tspan> Nullen</text>
+
+<rect x="80" y="342" width="240" height="44" rx="8" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="200" y="370" text-anchor="middle" font-size="17" font-weight="700">24 + 8 = 32 Bit</text>
+</svg>

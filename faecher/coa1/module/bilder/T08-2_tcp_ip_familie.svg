@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Ein großer Karton mit der Aufschrift TCP/IP, Protokollfamilie, Sammelbegriff. Darin zwei hervorgehobene Protokolle. IP, Internet Protocol: Adresse und Weg, mit einem Briefumschlag mit Anschrift. TCP, Transmission Control Protocol: alles vollständig und in der richtigen Reihenfolge, mit einer Checkliste mit Häkchen 1, 2, 3. Unten graue Kästchen: weitere Protokolle.</title>
+<rect width="400" height="520" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">TCP/IP – eine ganze Familie</text>
+
+<!-- Karton -->
+<polygon points="14,70 40,44 360,44 386,70" fill="#c8a26b"/>
+<rect x="14" y="70" width="372" height="440" rx="4" fill="#efe2c8" stroke="#8d6e63" stroke-width="3"/>
+<text x="200" y="100" text-anchor="middle" font-size="21" font-weight="700">TCP/IP</text>
+<text x="200" y="122" text-anchor="middle" font-weight="700" fill="#5d4037">Protokollfamilie (Sammelbegriff)</text>
+
+<!-- IP -->
+<rect x="28" y="138" width="344" height="100" rx="8" fill="#fff" stroke="#3a6ed8" stroke-width="3"/>
+<rect x="40" y="160" width="74" height="52" rx="3" fill="#e8f0fe" stroke="#3a6ed8" stroke-width="2"/>
+<path d="M40,160 l37,24 l37,-24" fill="none" stroke="#3a6ed8" stroke-width="2"/>
+<g fill="#3a6ed8"><rect x="66" y="192" width="38" height="4"/><rect x="66" y="200" width="30" height="4"/></g>
+<text x="130" y="166" font-size="19" font-weight="700" fill="#3a6ed8">IP</text>
+<text x="130" y="188" font-weight="700">Internet Protocol</text>
+<text x="130" y="212">Adresse und Weg</text>
+
+<!-- TCP -->
+<rect x="28" y="252" width="344" height="122" rx="8" fill="#fff" stroke="#2e7d32" stroke-width="3"/>
+<rect x="44" y="266" width="66" height="94" rx="3" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<rect x="64" y="260" width="26" height="10" rx="2" fill="#2e7d32"/>
+<g font-size="14" font-weight="700">
+<text x="54" y="296">1</text><text x="54" y="322">2</text><text x="54" y="348">3</text>
+</g>
+<g fill="none" stroke="#2e7d32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M72,290 l6,6 l14,-14"/><path d="M72,316 l6,6 l14,-14"/><path d="M72,342 l6,6 l14,-14"/>
+</g>
+<text x="130" y="280" font-size="19" font-weight="700" fill="#2e7d32">TCP</text>
+<text x="130" y="302" font-weight="700">Transmission Control</text>
+<text x="130" y="320" font-weight="700">Protocol</text>
+<text x="130" y="342">alles vollständig und in</text>
+<text x="130" y="360">der richtigen Reihenfolge</text>
+
+<!-- weitere -->
+<g fill="#eceff1" stroke="#9e9e9e" stroke-width="2">
+<rect x="28" y="392" width="106" height="56" rx="6"/><rect x="147" y="392" width="106" height="56" rx="6"/><rect x="266" y="392" width="106" height="56" rx="6"/>
+</g>
+<g font-size="13" fill="#666" text-anchor="middle">
+<text x="81" y="416">weiteres</text><text x="81" y="434">Protokoll</text>
+<text x="200" y="416">weiteres</text><text x="200" y="434">Protokoll</text>
+<text x="319" y="416">weiteres</text><text x="319" y="434">Protokoll</text>
+</g>
+<text x="200" y="478" text-anchor="middle" font-weight="700" fill="#5d4037">TCP und IP: zwei eigenständige</text>
+<text x="200" y="497" text-anchor="middle" font-weight="700" fill="#5d4037">Protokolle in der Familie</text>
+</svg>

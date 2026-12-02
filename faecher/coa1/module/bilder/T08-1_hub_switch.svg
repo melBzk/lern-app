@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 590" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Sterntopologie: alle Geräte hängen am Verteiler in der Mitte. Oben der Hub: PC A schickt ein Paket, der Hub kopiert es mit roten Pfeilen an alle vier anderen PCs. B, D und E fragen sich: nicht für mich. Unten der Switch: PC A schickt ein Paket, der Switch liest die MAC-Adresse und schickt es mit einem grünen Pfeil nur zum Ziel, PC C.</title>
+<rect width="400" height="590" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Sterntopologie</text>
+<text x="200" y="46" text-anchor="middle">alle hängen am Verteiler in der Mitte</text>
+<rect x="10" y="60" width="380" height="250" rx="10" fill="#fdecea"/>
+<text x="22" y="84" font-size="17" font-weight="700">Hub</text>
+<text x="22" y="102" font-size="13" font-weight="700" fill="#c62828">schickt an ALLE</text>
+<g stroke="#999" stroke-width="2.5"><line x1="200" y1="182" x2="200" y2="124"/><line x1="200" y1="182" x2="120" y2="249"/><line x1="200" y1="182" x2="280" y2="249"/><line x1="200" y1="182" x2="333" y2="182"/><line x1="67" y1="182" x2="200" y2="182"/></g>
+<line x1="70" y1="170" x2="148.0" y2="170.0" stroke="#222" stroke-width="3.5"/><polygon points="160,170 147.0,177.5 147.0,162.5" fill="#222"/>
+<text x="112" y="160" text-anchor="middle" font-size="13" font-weight="700">Paket</text>
+<line x1="240" y1="170" x2="318.0" y2="170.0" stroke="#c62828" stroke-width="3.5"/><polygon points="330,170 317.0,177.5 317.0,162.5" fill="#c62828"/>
+<line x1="200" y1="164" x2="200.0" y2="142.0" stroke="#c62828" stroke-width="3.5"/><polygon points="200,130 207.5,143.0 192.5,143.0" fill="#c62828"/>
+<line x1="176" y1="200" x2="143.9" y2="236.9" stroke="#c62828" stroke-width="3.5"/><polygon points="136,246 138.9,231.3 150.2,241.1" fill="#c62828"/>
+<line x1="224" y1="200" x2="256.1" y2="236.9" stroke="#c62828" stroke-width="3.5"/><polygon points="264,246 249.8,241.1 261.1,231.3" fill="#c62828"/>
+<rect x="162" y="165" width="76" height="34" rx="5" fill="#fff" stroke="#c62828" stroke-width="3"/>
+<text x="200" y="188" text-anchor="middle" font-size="15" font-weight="700">Hub</text>
+<rect x="23" y="166" width="44" height="30" rx="2" fill="#333"/><rect x="27" y="170" width="36" height="22" fill="#9fb3cf"/><text x="45" y="187" text-anchor="middle" font-size="15" font-weight="700">A</text>
+<rect x="178" y="94" width="44" height="30" rx="2" fill="#333"/><rect x="182" y="98" width="36" height="22" fill="#9fb3cf"/><text x="200" y="115" text-anchor="middle" font-size="15" font-weight="700">B</text>
+<rect x="333" y="166" width="44" height="30" rx="2" fill="#333"/><rect x="337" y="170" width="36" height="22" fill="#c8e6c9"/><text x="355" y="187" text-anchor="middle" font-size="15" font-weight="700">C</text>
+<rect x="98" y="249" width="44" height="30" rx="2" fill="#333"/><rect x="102" y="253" width="36" height="22" fill="#9fb3cf"/><text x="120" y="270" text-anchor="middle" font-size="15" font-weight="700">D</text>
+<rect x="258" y="249" width="44" height="30" rx="2" fill="#333"/><rect x="262" y="253" width="36" height="22" fill="#9fb3cf"/><text x="280" y="270" text-anchor="middle" font-size="15" font-weight="700">E</text>
+<text x="355" y="216" text-anchor="middle" font-size="13" font-weight="700" fill="#2e7d32">Ziel</text>
+<text x="45" y="216" text-anchor="middle" font-size="13">sendet</text>
+<circle cx="232" cy="100" r="10" fill="#fff" stroke="#c62828" stroke-width="2"/><text x="232" y="105" text-anchor="middle" font-size="14" font-weight="700" fill="#c62828">?</text>
+<text x="248" y="105" font-size="13" fill="#c62828">nicht für mich</text>
+<circle cx="82" cy="252" r="10" fill="#fff" stroke="#c62828" stroke-width="2"/><text x="82" y="257" text-anchor="middle" font-size="14" font-weight="700" fill="#c62828">?</text>
+<circle cx="318" cy="252" r="10" fill="#fff" stroke="#c62828" stroke-width="2"/><text x="318" y="257" text-anchor="middle" font-size="14" font-weight="700" fill="#c62828">?</text>
+<text x="120" y="300" text-anchor="middle" font-size="13" fill="#c62828">nicht für mich</text>
+<text x="280" y="300" text-anchor="middle" font-size="13" fill="#c62828">nicht für mich</text>
+<rect x="10" y="326" width="380" height="250" rx="10" fill="#e8f5e9"/>
+<text x="22" y="350" font-size="17" font-weight="700">Switch</text>
+<text x="22" y="368" font-size="13" font-weight="700" fill="#2e7d32">schickt NUR zum Ziel</text>
+<g stroke="#999" stroke-width="2.5"><line x1="200" y1="448" x2="200" y2="390"/><line x1="200" y1="448" x2="120" y2="515"/><line x1="200" y1="448" x2="280" y2="515"/><line x1="200" y1="448" x2="333" y2="448"/><line x1="67" y1="448" x2="200" y2="448"/></g>
+<line x1="70" y1="436" x2="148.0" y2="436.0" stroke="#222" stroke-width="3.5"/><polygon points="160,436 147.0,443.5 147.0,428.5" fill="#222"/>
+<text x="112" y="426" text-anchor="middle" font-size="13" font-weight="700">Paket</text>
+<line x1="240" y1="436" x2="316.0" y2="436.0" stroke="#2e7d32" stroke-width="5"/><polygon points="330,436 315.0,445.0 315.0,427.0" fill="#2e7d32"/>
+<text x="285" y="406" text-anchor="middle" font-size="13" font-weight="700" fill="#2e7d32">liest die</text>
+<text x="285" y="421" text-anchor="middle" font-size="13" font-weight="700" fill="#2e7d32">MAC-Adresse</text>
+<rect x="162" y="431" width="76" height="34" rx="5" fill="#fff" stroke="#2e7d32" stroke-width="3"/>
+<text x="200" y="454" text-anchor="middle" font-size="15" font-weight="700">Switch</text>
+<rect x="23" y="432" width="44" height="30" rx="2" fill="#333"/><rect x="27" y="436" width="36" height="22" fill="#9fb3cf"/><text x="45" y="453" text-anchor="middle" font-size="15" font-weight="700">A</text>
+<rect x="178" y="360" width="44" height="30" rx="2" fill="#333"/><rect x="182" y="364" width="36" height="22" fill="#9fb3cf"/><text x="200" y="381" text-anchor="middle" font-size="15" font-weight="700">B</text>
+<rect x="333" y="432" width="44" height="30" rx="2" fill="#333"/><rect x="337" y="436" width="36" height="22" fill="#c8e6c9"/><text x="355" y="453" text-anchor="middle" font-size="15" font-weight="700">C</text>
+<rect x="98" y="515" width="44" height="30" rx="2" fill="#333"/><rect x="102" y="519" width="36" height="22" fill="#9fb3cf"/><text x="120" y="536" text-anchor="middle" font-size="15" font-weight="700">D</text>
+<rect x="258" y="515" width="44" height="30" rx="2" fill="#333"/><rect x="262" y="519" width="36" height="22" fill="#9fb3cf"/><text x="280" y="536" text-anchor="middle" font-size="15" font-weight="700">E</text>
+<text x="355" y="482" text-anchor="middle" font-size="13" font-weight="700" fill="#2e7d32">Ziel</text>
+<text x="45" y="482" text-anchor="middle" font-size="13">sendet</text>
+</svg>

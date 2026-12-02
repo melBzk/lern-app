@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>DHCP: Die Adresse kommt automatisch. Oben ein Laptop, er sagt: Ich brauche eine IP-Adresse. Schritt 1: Er fragt den DHCP-Server. Unten der DHCP-Server mit seinem Pool 192.168.178.20 bis 192.168.178.200; vergeben sind schon .20 an den PC, .21 an den Drucker und .22 an das Handy. Schritt 2: Der Server schickt dem Laptop eine Karteikarte mit IP-Adresse, Subnetzmaske, Standardgateway und DNS-Server, gültig für begrenzte Zeit, die Lease. Alle Werte sind ausgedachte Beispiele.</title>
+<rect width="400" height="480" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">DHCP: die Adresse kommt automatisch</text>
+
+<!-- Laptop -->
+<rect x="30" y="52" width="64" height="42" rx="3" fill="#333"/><rect x="35" y="57" width="54" height="32" fill="#9fb3cf"/>
+<polygon points="22,94 102,94 110,106 14,106" fill="#555"/>
+<!-- Sprechblase -->
+<path d="M126,48 h254 a8,8 0 0 1 8,8 v34 a8,8 0 0 1 -8,8 h-236 l-14,12 l2,-12 h-6 a8,8 0 0 1 -8,-8 v-34 a8,8 0 0 1 8,-8 z" fill="#fff" stroke="#555" stroke-width="2"/>
+<text x="253" y="79" text-anchor="middle" font-size="14" font-weight="700">Ich brauche eine IP-Adresse!</text>
+
+<!-- Pfeil 1: fragt -->
+<line x1="44" y1="116" x2="44" y2="290" stroke="#222" stroke-width="3"/>
+<polygon points="44,302 37,288 51,288" fill="#222"/>
+<circle cx="44" cy="190" r="11" fill="#222"/><text x="44" y="195" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">1</text>
+
+<!-- Pfeil 2: Antwort -->
+<line x1="84" y1="302" x2="84" y2="128" stroke="#c62828" stroke-width="3.5"/>
+<polygon points="84,114 77,128 91,128" fill="#c62828"/>
+<circle cx="84" cy="230" r="11" fill="#c62828"/><text x="84" y="235" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">2</text>
+<line x1="90" y1="200" x2="110" y2="200" stroke="#c62828" stroke-width="2" stroke-dasharray="4 3"/>
+
+<!-- Karteikarte -->
+<rect x="110" y="124" width="270" height="150" rx="6" fill="#fff8e1" stroke="#F2B100" stroke-width="2.5"/>
+<g font-size="14">
+<text x="124" y="150">• IP-Adresse</text>
+<text x="124" y="174">• Subnetzmaske</text>
+<text x="124" y="198">• Standardgateway</text>
+<text x="124" y="222">• DNS-Server</text>
+</g>
+<line x1="120" y1="236" x2="370" y2="236" stroke="#F2B100" stroke-width="1.5"/>
+<text x="124" y="260" font-size="14">gültig: <tspan font-weight="700" fill="#c62828">begrenzte Zeit (Lease)</tspan></text>
+
+<!-- DHCP-Server -->
+<rect x="20" y="306" width="360" height="160" rx="10" fill="#555"/>
+<text x="200" y="334" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">DHCP-Server</text>
+<rect x="34" y="348" width="332" height="50" rx="4" fill="#fff"/>
+<text x="46" y="370" font-size="13" font-weight="700">Pool:</text>
+<text x="46" y="386" font-family="Consolas, monospace" font-size="13">192.168.178.20 – 192.168.178.200</text>
+<rect x="34" y="408" width="332" height="46" rx="4" fill="#eceff1"/>
+<text x="46" y="428" font-size="13" font-weight="700">vergeben:</text>
+<text x="46" y="446" font-size="13"><tspan font-family="Consolas, monospace">.20</tspan> PC · <tspan font-family="Consolas, monospace">.21</tspan> Drucker · <tspan font-family="Consolas, monospace">.22</tspan> Handy</text>
+</svg>

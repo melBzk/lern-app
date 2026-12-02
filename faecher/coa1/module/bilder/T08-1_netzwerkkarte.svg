@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 570" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Drei Formen der Netzwerkschnittstelle. Erstens die Netzwerkkarte, kurz NIC, als Steckkarte mit Netzwerkbuchse. Zweitens ein Mainboard-Ausschnitt mit Netzwerkbuchse: meist schon eingebaut. Drittens ein WLAN-Adapter als kleiner Stick: auch eine Netzwerkschnittstelle. Unten: Zwischen Kabel, NIC und PC laufen Pfeile in beide Richtungen. Die NIC empfängt und sendet Datenpakete und übersetzt sie für den PC.</title>
+<rect width="400" height="570" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Die Netzwerkkarte (NIC)</text>
+
+<!-- 1 Steckkarte -->
+<rect x="10" y="40" width="380" height="124" rx="10" fill="#e8f0fe"/>
+<rect x="22" y="56" width="10" height="96" fill="#9e9e9e"/>
+<rect x="32" y="66" width="140" height="62" rx="3" fill="#5f8f63" stroke="#3e6b42" stroke-width="2"/>
+<g fill="#d4a017">
+<rect x="60" y="128" width="8" height="12"/><rect x="72" y="128" width="8" height="12"/><rect x="84" y="128" width="8" height="12"/><rect x="96" y="128" width="8" height="12"/><rect x="108" y="128" width="8" height="12"/><rect x="120" y="128" width="8" height="12"/><rect x="132" y="128" width="8" height="12"/>
+</g>
+<rect x="108" y="80" width="30" height="30" fill="#333"/>
+<rect x="34" y="78" width="34" height="30" rx="2" fill="#cfd8dc" stroke="#333" stroke-width="2"/>
+<rect x="42" y="86" width="18" height="14" fill="#333"/>
+<rect x="47" y="100" width="8" height="5" fill="#333"/>
+<text x="190" y="92" font-size="15" font-weight="700">Netzwerkkarte (NIC)</text>
+<text x="190" y="114">als Steckkarte</text>
+<text x="190" y="134" font-size="13" fill="#555">mit Netzwerkbuchse</text>
+
+<!-- 2 Mainboard -->
+<rect x="10" y="174" width="380" height="116" rx="10" fill="#e8f0fe"/>
+<rect x="24" y="190" width="150" height="86" rx="3" fill="#5f8f63" stroke="#3e6b42" stroke-width="2"/>
+<g stroke="#a5c8a8" stroke-width="2" fill="none">
+<polyline points="70,200 70,220 160,220"/><polyline points="70,260 120,260 120,236 160,236"/><line x1="90" y1="206" x2="160" y2="206"/>
+</g>
+<rect x="128" y="246" width="30" height="22" fill="#333"/>
+<rect x="18" y="214" width="40" height="36" rx="2" fill="#cfd8dc" stroke="#3a6ed8" stroke-width="3"/>
+<rect x="26" y="222" width="22" height="16" fill="#333"/>
+<rect x="32" y="238" width="10" height="6" fill="#333"/>
+<text x="190" y="222" font-size="15" font-weight="700">Mainboard mit Buchse</text>
+<text x="190" y="244" font-weight="700" fill="#3a6ed8">meist schon eingebaut</text>
+
+<!-- 3 WLAN-Stick -->
+<rect x="10" y="300" width="380" height="112" rx="10" fill="#e8f0fe"/>
+<rect x="30" y="358" width="34" height="18" fill="#cfd8dc" stroke="#555" stroke-width="2"/>
+<rect x="38" y="363" width="6" height="6" fill="#555"/><rect x="50" y="363" width="6" height="6" fill="#555"/>
+<rect x="64" y="350" width="88" height="34" rx="6" fill="#333"/>
+<g fill="none" stroke="#3a6ed8" stroke-width="3" stroke-linecap="round">
+<path d="M98,336 a14,14 0 0 1 20,0"/>
+<path d="M90,328 a26,26 0 0 1 36,0"/>
+<path d="M82,320 a38,38 0 0 1 52,0"/>
+</g>
+<text x="190" y="342" font-size="15" font-weight="700">WLAN-Adapter</text>
+<text x="190" y="364">auch eine Netzwerk-</text>
+<text x="190" y="382">schnittstelle</text>
+
+<!-- Aufgabe -->
+<rect x="10" y="424" width="380" height="140" rx="10" fill="#e8f5e9"/>
+<line x1="16" y1="470" x2="64" y2="470" stroke="#555" stroke-width="5"/>
+<rect x="64" y="460" width="22" height="20" rx="2" fill="#cfd8dc" stroke="#555" stroke-width="2"/>
+<text x="50" y="506" text-anchor="middle" font-size="13">Kabel</text>
+
+<g fill="#2e7d32">
+<line x1="94" y1="460" x2="130" y2="460" stroke="#2e7d32" stroke-width="3"/><polygon points="142,460 130,453 130,467"/>
+<line x1="106" y1="480" x2="142" y2="480" stroke="#2e7d32" stroke-width="3"/><polygon points="94,480 106,473 106,487"/>
+<line x1="246" y1="460" x2="282" y2="460" stroke="#2e7d32" stroke-width="3"/><polygon points="294,460 282,453 282,467"/>
+<line x1="258" y1="480" x2="294" y2="480" stroke="#2e7d32" stroke-width="3"/><polygon points="246,480 258,473 258,487"/>
+</g>
+
+<rect x="148" y="448" width="92" height="44" rx="5" fill="#e8f0fe" stroke="#3a6ed8" stroke-width="3"/>
+<text x="194" y="476" text-anchor="middle" font-size="15" font-weight="700">NIC</text>
+
+<rect x="302" y="442" width="70" height="44" rx="3" fill="#333"/><rect x="307" y="447" width="60" height="34" fill="#9fb3cf"/>
+<rect x="331" y="486" width="12" height="8" fill="#555"/><rect x="318" y="494" width="38" height="5" fill="#555"/>
+<text x="337" y="516" text-anchor="middle" font-size="13">PC</text>
+
+<text x="200" y="534" text-anchor="middle" font-weight="700">empfängt und sendet Datenpakete,</text>
+<text x="200" y="554" text-anchor="middle" font-weight="700" fill="#2e7d32">übersetzt sie für den PC</text>
+</svg>

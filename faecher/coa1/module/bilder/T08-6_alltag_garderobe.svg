@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Alltagsvergleich Theatergarderobe. Erstens DHCP: Hinter dem Tresen steht die Garderobenfrau, das ist der DHCP-Server. An der Wand hängt ein Brett mit Marken 1 bis 100, das ist der Pool. Sie gibt einem Gast die Marke 25, die gilt nur für heute Abend, das ist die Lease. Zweitens statisch: Ein fester Haken mit Namensschild Stammgast Müller. Drittens APIPA: Der Tresen ist unbesetzt, ein Gast hängt seine Jacke selbst an einen Haken im Notbereich 169.</title>
+<rect width="400" height="500" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Die Theatergarderobe</text>
+
+<!-- ===== DHCP ===== -->
+<rect x="10" y="40" width="380" height="186" rx="10" fill="#e8f5e9"/>
+<rect x="104" y="52" width="104" height="62" rx="3" fill="#fff" stroke="#555" stroke-width="2"/>
+<g fill="#F2B100">
+<circle cx="120" cy="66" r="5"/><circle cx="138" cy="66" r="5"/><circle cx="156" cy="66" r="5"/><circle cx="174" cy="66" r="5"/><circle cx="192" cy="66" r="5"/>
+<circle cx="120" cy="83" r="5"/><circle cx="138" cy="83" r="5"/><circle cx="174" cy="83" r="5"/><circle cx="192" cy="83" r="5"/>
+<circle cx="120" cy="100" r="5"/><circle cx="138" cy="100" r="5"/><circle cx="156" cy="100" r="5"/><circle cx="174" cy="100" r="5"/><circle cx="192" cy="100" r="5"/>
+</g>
+<circle cx="156" cy="83" r="5" fill="none" stroke="#999" stroke-width="1.5"/>
+<text x="216" y="70" font-size="15" font-weight="700" fill="#2e7d32">Pool</text>
+<text x="216" y="88" font-size="13">Marken 1–100</text>
+<!-- Garderobenfrau -->
+<circle cx="60" cy="98" r="12" fill="#555"/>
+<path d="M42,138 L42,124 Q42,112 60,112 Q78,112 78,124 L78,138 Z" fill="#555"/>
+<rect x="20" y="136" width="196" height="36" rx="3" fill="#8d6e63"/>
+<text x="32" y="159" font-size="14" font-weight="700" fill="#fff">DHCP-Server</text>
+<!-- Marke 25 -->
+<line x1="82" y1="124" x2="224" y2="124" stroke="#222" stroke-width="2.5"/><polygon points="236,124 224,118 224,130" fill="#222"/>
+<rect x="240" y="110" width="40" height="28" rx="6" fill="#F2B100" stroke="#222" stroke-width="1.5"/>
+<circle cx="248" cy="124" r="3" fill="#fff"/>
+<text x="266" y="130" text-anchor="middle" font-size="15" font-weight="700">25</text>
+<!-- Gast -->
+<circle cx="320" cy="98" r="12" fill="#3a6ed8"/>
+<path d="M302,172 L302,124 Q302,112 320,112 Q338,112 338,124 L338,172 Z" fill="#3a6ed8"/>
+<text x="24" y="198" font-size="13">Marke 25 gilt für heute Abend</text>
+<text x="24" y="216" font-size="14" font-weight="700" fill="#c62828">= Lease</text>
+
+<!-- ===== statisch ===== -->
+<rect x="10" y="236" width="380" height="96" rx="10" fill="#e8f0fe"/>
+<line x1="24" y1="256" x2="210" y2="256" stroke="#555" stroke-width="5" stroke-linecap="round"/>
+<path d="M70,256 L70,270 Q70,278 78,278" fill="none" stroke="#555" stroke-width="3"/>
+<path d="M164,256 L164,270 Q164,278 172,278" fill="none" stroke="#555" stroke-width="3"/>
+<rect x="40" y="284" width="156" height="32" rx="4" fill="#fff" stroke="#3a6ed8" stroke-width="2"/>
+<text x="118" y="305" text-anchor="middle" font-size="14" font-weight="700">Stammgast Müller</text>
+<text x="222" y="268" font-size="16" font-weight="700" fill="#3a6ed8">statisch</text>
+<text x="222" y="290" font-size="13">fester Haken,</text>
+<text x="222" y="308" font-size="13">immer derselbe</text>
+
+<!-- ===== APIPA ===== -->
+<rect x="10" y="342" width="380" height="148" rx="10" fill="#fff8e1" stroke="#F2B100" stroke-width="2"/>
+<text x="24" y="368" font-size="16" font-weight="700" fill="#8a6d00">APIPA</text>
+<text x="24" y="394" font-size="13" fill="#666">Tresen unbesetzt</text>
+<rect x="20" y="402" width="110" height="34" rx="3" fill="#bbb"/>
+<text x="75" y="425" text-anchor="middle" font-size="16" font-weight="700" fill="#666">?</text>
+<!-- Gast hängt selbst auf -->
+<circle cx="174" cy="384" r="12" fill="#3a6ed8"/>
+<path d="M156,458 L156,410 Q156,398 174,398 Q192,398 192,410 L192,458 Z" fill="#3a6ed8"/>
+<line x1="196" y1="420" x2="252" y2="420" stroke="#222" stroke-width="2.5"/><polygon points="264,420 252,414 252,426" fill="#222"/>
+<rect x="240" y="354" width="140" height="28" rx="4" fill="#F2B100"/>
+<text x="310" y="373" text-anchor="middle" font-size="13" font-weight="700">Notbereich 169</text>
+<path d="M300,382 L300,394 Q300,402 308,402" fill="none" stroke="#555" stroke-width="3"/>
+<path d="M300,398 L282,404 L276,456 L324,456 L318,404 Z" fill="#8d6e63"/>
+<text x="24" y="478" font-size="13">selbst aufgehängt – kein Service</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Alternative Konfiguration: derselbe Laptop an zwei Orten. Im Büro gibt der DHCP-Server dem Laptop eine Adresse, das klappt per DHCP. Zuhause gibt es keinen DHCP-Server. Dann gelten die Ersatzwerte aus der Alternativen Konfiguration: 192.168.1.50, Maske 255.255.255.0, Gateway 192.168.1.1. Unten ein vereinfachtes Windows-Fenster für TCP/IPv4 mit den Registern Allgemein und Alternative Konfiguration. Das zweite Register gibt es nur, wenn IP-Adresse automatisch beziehen gewählt ist. Alle Werte sind ausgedachte Beispiele.</title>
+<rect width="400" height="500" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Ein Laptop, zwei Orte</text>
+
+<!-- ===== Büro ===== -->
+<rect x="10" y="40" width="380" height="124" rx="10" fill="#e8f5e9"/>
+<text x="24" y="64" font-size="16" font-weight="700">Büro</text>
+<rect x="24" y="80" width="104" height="36" rx="6" fill="#555"/>
+<text x="76" y="103" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">DHCP-Server</text>
+<line x1="134" y1="98" x2="282" y2="98" stroke="#222" stroke-width="3"/><polygon points="294,98 282,91 282,105" fill="#222"/>
+<text x="210" y="88" text-anchor="middle" font-size="13">gibt Adresse</text>
+<rect x="306" y="74" width="60" height="38" rx="3" fill="#333"/><rect x="311" y="79" width="50" height="28" fill="#9fb3cf"/>
+<polygon points="298,112 374,112 380,122 292,122" fill="#555"/>
+<path d="M300,144 l6,7 l12,-14" fill="none" stroke="#2e7d32" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="326" y="150" font-size="15" font-weight="700" fill="#2e7d32">DHCP</text>
+
+<!-- ===== Zuhause ===== -->
+<rect x="10" y="174" width="380" height="168" rx="10" fill="#e8f0fe"/>
+<text x="24" y="198" font-size="16" font-weight="700">Zuhause <tspan font-size="13" font-weight="400">(ohne DHCP-Server)</tspan></text>
+<rect x="30" y="218" width="60" height="38" rx="3" fill="#333"/><rect x="35" y="223" width="50" height="28" fill="#9fb3cf"/>
+<polygon points="22,256 98,256 104,266 16,266" fill="#555"/>
+<line x1="106" y1="244" x2="138" y2="244" stroke="#555" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M22,296 l6,7 l12,-14" fill="none" stroke="#2e7d32" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="46" y="302" font-size="14" font-weight="700" fill="#2e7d32">Ersatz-</text>
+<text x="46" y="320" font-size="14" font-weight="700" fill="#2e7d32">werte</text>
+<rect x="140" y="212" width="240" height="118" rx="6" fill="#fff8e1" stroke="#F2B100" stroke-width="2.5"/>
+<text x="152" y="234" font-size="13" font-weight="700">Alternative Konfiguration:</text>
+<text x="152" y="260" font-family="Consolas, monospace" font-size="14">192.168.1.50</text>
+<text x="152" y="284" font-family="Consolas, monospace" font-size="14">255.255.255.0</text>
+<text x="152" y="308" font-size="13">Gateway <tspan font-family="Consolas, monospace" font-size="14">192.168.1.1</tspan></text>
+
+<!-- ===== Windows-Fenster (vereinfacht) ===== -->
+<rect x="10" y="354" width="380" height="136" rx="6" fill="#fff" stroke="#555" stroke-width="2"/>
+<path d="M10,382 v-22 a6,6 0 0 1 6,-6 h368 a6,6 0 0 1 6,6 v22 z" fill="#e0e0e0"/>
+<text x="20" y="373" font-size="13">Internetprotokoll, Version 4 (TCP/IPv4)</text>
+<rect x="20" y="392" width="84" height="26" fill="#f0f0f0" stroke="#999"/>
+<text x="62" y="410" text-anchor="middle" font-size="13">Allgemein</text>
+<rect x="106" y="390" width="190" height="28" fill="#fff" stroke="#c62828" stroke-width="2.5"/>
+<text x="201" y="409" text-anchor="middle" font-size="13" font-weight="700">Alternative Konfiguration</text>
+<rect x="20" y="418" width="360" height="62" fill="#fff" stroke="#999"/>
+<text x="30" y="440" font-size="13" fill="#444">Register erscheint nur, wenn unter „Allgemein“ gilt:</text>
+<circle cx="38" cy="461" r="7" fill="#fff" stroke="#222" stroke-width="1.5"/><circle cx="38" cy="461" r="3.5" fill="#222"/>
+<text x="52" y="466" font-size="13" font-weight="700">IP-Adresse automatisch beziehen</text>
+</svg>
