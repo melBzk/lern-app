@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shortcuts</title>
+<!-- Eigener Einstieg: Als Symbol auf dem Home-Bildschirm öffnet er direkt die Shortcut-Übersicht der Lern-App (start_url im eigenen Manifest) -->
+<link rel="manifest" href="shortcuts.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Shortcuts">
+<style>
+  body { margin:0; font-family:-apple-system,"Segoe UI",Arial,sans-serif; background:#f4f1ee; color:#1e1e1e; font-size:18px; line-height:1.45; }
+  .wrap { max-width:520px; margin:0 auto; padding:28px 20px; }
+  h1 { font-size:24px; margin:0 0 6px; }
+  a.btn { display:block; text-align:center; background:#d45f7b; color:#fff; text-decoration:none; font-weight:700; border-radius:12px; padding:16px; margin:20px 0; }
+  .tipp { background:#fff; border-radius:12px; padding:14px 16px; }
+</style>
+<script>
+  // Vom Home-Bildschirm gestartet → sofort zur Übersicht
+  if (navigator.standalone || matchMedia("(display-mode: standalone)").matches) location.replace("index.html#shortcuts");
+</script>
+</head>
+<body><div class="wrap">
+  <h1>⌨️ Shortcuts und Wege</h1>
+  <p>Tastenkürzel und Wege zu Task-Manager, Defender, BIOS &amp; Co. – auf einen Blick.</p>
+  <a class="btn" href="index.html#shortcuts">Übersicht öffnen</a>
+  <div class="tipp"><b>Als eigenes Symbol aufs iPhone:</b><br>In Safari unten auf <b>Teilen</b> (□↑) tippen → <b>„Zum Home-Bildschirm“</b> → Hinzufügen. Danach öffnet das Symbol direkt die Übersicht.</div>
+</div></body>
+</html>

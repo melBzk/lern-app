@@ -252,6 +252,7 @@ function homeView() {
   const kf = FAECHER.find(klausurAktiv);
   app.innerHTML = `
     ${kf ? `<div class="card klausur-karte"><button class="btn primary" id="klausur">🎯 Klausur ${esc(kf.name)}: ${esc(kf.klausur.text)} <small>${tageText(kf)} · nur die ${kernModule(kf).length} Klausur-Themen lernen</small></button></div>` : ""}
+    ${nachschlageModule().map(m => `<div class="card"><button class="btn ghost" data-nachschlag="${esc(m.nr)}">⌨️ ${esc(m.titel.split("–")[0].replace(/^Übersicht:\s*/, "").trim())} <small>Nachschlagen: Tastenkürzel und Wege zu Task-Manager, Defender, BIOS & Co.</small></button></div>`).join("")}
     <div class="card">
       <div class="stats">
         <div class="stat hl"><div class="num">${streak()}🔥</div><div class="lbl">Tage in Folge</div></div>
@@ -299,6 +300,8 @@ function homeView() {
     </details>`;
 
   on("wissen", () => go(wissenView));
+  app.querySelectorAll("[data-nachschlag]").forEach(el => el.onclick = () =>
+    go(nachschlagView, nachschlageModule().find(m => m.nr === el.dataset.nachschlag)));
   on("klausur", () => go(klausurView, kf));
   on("wdh", () => {
     const list = heuteRunde(20);
@@ -529,8 +532,11 @@ function modulGruppen(f) {
     ms.forEach(m => genutzt.add(m));
     return { name: b.name, datum: b.datum, ikon: tagIkon(b), module: ms.filter(m => !m.extra), extra: ms.filter(m => m.extra) };
   }).filter(g => g.module.length + g.extra.length).reverse();
-  const rest = alle.filter(m => !genutzt.has(m));
+  // Nachschlage-Module (Kennung T00-…, z. B. Shortcuts und Wege) ganz oben, damit man sie schnell findet
+  const nachschlagen = alle.filter(m => !genutzt.has(m) && /^T00-/.test(m.nr));
+  const rest = alle.filter(m => !genutzt.has(m) && !nachschlagen.includes(m));
   if (rest.length) gr.push({ name: "Weitere Themen", module: rest.filter(m => !m.extra), extra: rest.filter(m => m.extra) });
+  if (nachschlagen.length) gr.unshift({ name: "📌 Zum Nachschlagen", module: nachschlagen, extra: [] });
   return gr;
 }
 function modulZeile(m) {
@@ -807,6 +813,27 @@ const KARTENTYP = { Vorab: "🤔 Rate mal", Begriffe: "🔤 Neue Wörter", Bild:
   Erklärung: "💬 Erklärung", Beispiel: "✏️ Beispiel", Merke: "⭐ Merke", Verwechslung: "⚖️ Nicht verwechseln",
   Wozu: "🎯 Wofür brauche ich das?", Praxisfall: "🛠 Praxisfall", Warum: "❓ Erklär es dir selbst", Auflösung: "✅ Auflösung" };
 
+// ---------- Nachschlagen: Übersicht (Kennung T00-…) als EINE Seite mit Sprungmenü ----------
+const nachschlageModule = () => MODULE.filter(m => /^T00-/.test(m.nr));
+function nachschlagView(m) {
+  // nur die Nachschlage-Karten (Erklärungen, Merke, Verwechslung) – Rate-mal/Begriffe/Bild/Warum weglassen
+  const karten = m.karten.filter(k => /^##\s*(Erklärung|Merke|Verwechslung)\s*:/.test(k));
+  const titel = k => (k.split("\n")[0].match(/^##\s+[^:]+:\s*(.*)/) || [])[1] || "";
+  setTitle("Nachschlagen", m.titel);
+  document.body.classList.toggle("quellen", !!state.prefs.quellen);
+  app.innerHTML = `
+    <div class="card"><b>Springe zu:</b>
+      ${karten.map((k, i) => `<div class="row" data-sprung="${i}"><div class="name">${inline(titel(k))}</div><div class="chev">›</div></div>`).join("")}
+    </div>
+    ${karten.map((k, i) => `<div class="card lernkarte md" id="ns-${i}" style="scroll-margin-top:100px">${karteHtml(k)}
+      <p style="text-align:right;margin:8px 0 0"><a href="#" class="ns-oben">↑ nach oben</a></p></div>`).join("")}
+    <div class="card"><button class="btn ghost" id="ns-ganz">📖 Als Lernkarten lesen <small>mit Rate-mal, Bild und Übungsfragen</small></button></div>`;
+  app.querySelectorAll("[data-sprung]").forEach(el => el.onclick = () =>
+    document.getElementById("ns-" + el.dataset.sprung).scrollIntoView({ behavior: "smooth", block: "start" }));
+  app.querySelectorAll(".ns-oben").forEach(a => a.onclick = e => { e.preventDefault(); window.scrollTo({ top: 0, behavior: "smooth" }); });
+  on("ns-ganz", () => go(kartenView, m));
+  window.scrollTo(0, 0);
+}
 function karteHtml(text) {
   const lines = text.split("\n");
   const m = (lines[0] || "").match(/^##\s+([^:]+):\s*(.*)/);
@@ -1232,4 +1259,7 @@ function start() {
     navigator.serviceWorker.register("sw.js");
   }
   go(homeView);
+  // Direktlink …/lern-app/#shortcuts öffnet gleich die Übersicht (z. B. als Symbol auf dem Home-Bildschirm)
+  const ns = nachschlageModule()[0];
+  if (location.hash === "#shortcuts" && ns) go(nachschlagView, ns);
 }
