@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 420" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Vergleich aus dem Alltag: Büroregal mit drei Fächern. Oben 1 Monatsheft, Schild: Monatsheft – lange. Mitte 4 dicke Wochenendausgaben, Schild: Wochenendausgabe – 4 Wochen. Unten 6 Tageszeitungen Montag bis Samstag, Schild: Tageszeitung – 1 Woche. Rechts eine Altpapierkiste, eine alte Tageszeitung fällt hinein: nach einer Woche raus.</title>
+<rect width="400" height="420" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Das Zeitungsregal im Büro</text>
+
+<!-- Regal: Seitenwände und Rückwand -->
+<rect x="10" y="40" width="282" height="316" fill="#efebe9"/>
+<rect x="10" y="40" width="8" height="316" fill="#6d4c41"/>
+<rect x="284" y="40" width="8" height="316" fill="#6d4c41"/>
+<rect x="10" y="36" width="282" height="8" fill="#6d4c41"/>
+
+<!-- Böden als Schilder -->
+<g fill="#6d4c41">
+<rect x="10" y="122" width="282" height="26"/>
+<rect x="10" y="226" width="282" height="26"/>
+<rect x="10" y="330" width="282" height="26"/>
+</g>
+<g fill="#fff" font-size="14" font-weight="700" text-anchor="middle">
+<text x="151" y="140">Monatsheft – lange</text>
+<text x="151" y="244">Wochenendausgabe – 4 Wochen</text>
+<text x="151" y="348">Tageszeitung – 1 Woche</text>
+</g>
+
+<!-- Oberes Fach: 1 Monatsheft -->
+<rect x="123" y="54" width="56" height="68" rx="3" fill="#6a1b9a"/>
+<rect x="129" y="62" width="44" height="14" fill="#e1bee7"/>
+<text x="151" y="98" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Monat</text>
+
+<!-- Mittleres Fach: 4 Wochenendausgaben (dick) -->
+<g fill="#0d47a1">
+<rect x="32" y="160" width="52" height="66"/><rect x="96" y="160" width="52" height="66"/>
+<rect x="160" y="160" width="52" height="66"/><rect x="224" y="160" width="52" height="66"/>
+</g>
+<g fill="#fff" stroke="#1565c0" stroke-width="2">
+<rect x="27" y="156" width="52" height="70"/><rect x="91" y="156" width="52" height="70"/>
+<rect x="155" y="156" width="52" height="70"/><rect x="219" y="156" width="52" height="70"/>
+</g>
+<g fill="#1565c0">
+<rect x="27" y="156" width="52" height="14"/><rect x="91" y="156" width="52" height="14"/>
+<rect x="155" y="156" width="52" height="14"/><rect x="219" y="156" width="52" height="14"/>
+</g>
+<g fill="#1565c0" font-size="13" font-weight="700" text-anchor="middle">
+<text x="53" y="192">Woche</text><text x="117" y="192">Woche</text><text x="181" y="192">Woche</text><text x="245" y="192">Woche</text>
+<text x="53" y="212" font-size="15">1</text><text x="117" y="212" font-size="15">2</text><text x="181" y="212" font-size="15">3</text><text x="245" y="212" font-size="15">4</text>
+</g>
+
+<!-- Unteres Fach: 6 Tageszeitungen -->
+<g fill="#fff" stroke="#2e7d32" stroke-width="2">
+<rect x="23" y="268" width="36" height="62"/><rect x="67" y="268" width="36" height="62"/><rect x="111" y="268" width="36" height="62"/>
+<rect x="155" y="268" width="36" height="62"/><rect x="199" y="268" width="36" height="62"/><rect x="243" y="268" width="36" height="62"/>
+</g>
+<g fill="#a5d6a7">
+<rect x="24" y="269" width="34" height="10"/><rect x="68" y="269" width="34" height="10"/><rect x="112" y="269" width="34" height="10"/>
+<rect x="156" y="269" width="34" height="10"/><rect x="200" y="269" width="34" height="10"/><rect x="244" y="269" width="34" height="10"/>
+</g>
+<g fill="#1b5e20" font-size="14" font-weight="700" text-anchor="middle">
+<text x="41" y="306">Mo</text><text x="85" y="306">Di</text><text x="129" y="306">Mi</text>
+<text x="173" y="306">Do</text><text x="217" y="306">Fr</text><text x="261" y="306">Sa</text>
+</g>
+
+<!-- Alte Zeitung fliegt raus -->
+<text x="348" y="160" text-anchor="middle" font-size="13" font-weight="700" fill="#c62828">nach einer</text>
+<text x="348" y="177" text-anchor="middle" font-size="13" font-weight="700" fill="#c62828">Woche raus</text>
+<g transform="translate(348,222) rotate(18)">
+<rect x="-17" y="-28" width="34" height="56" fill="#f5f5f5" stroke="#888" stroke-width="2"/>
+<rect x="-16" y="-27" width="32" height="9" fill="#ccc"/>
+<text x="0" y="8" text-anchor="middle" font-size="13" font-weight="700" fill="#666">alt</text>
+</g>
+<line x1="348" y1="256" x2="348" y2="276" stroke="#c62828" stroke-width="4"/>
+<polygon points="348,292 338,274 358,274" fill="#c62828"/>
+
+<!-- Altpapierkiste -->
+<path d="M304,296 h88 l-8,60 h-72 Z" fill="#90a4ae" stroke="#455a64" stroke-width="2"/>
+<text x="348" y="332" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Altpapier</text>
+
+<!-- Boden und Merksatz -->
+<line x1="4" y1="357" x2="396" y2="357" stroke="#555" stroke-width="2"/>
+<text x="200" y="388" text-anchor="middle" font-size="14">Neue Zeitung rein – die älteste fliegt raus.</text>
+<text x="200" y="408" text-anchor="middle" font-size="13" fill="#555">Bei Datenträgern: überschreiben statt wegwerfen.</text>
+</svg>

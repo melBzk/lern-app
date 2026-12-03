@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 540" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Vergleich aus dem Alltag: Eine Assistentin nimmt jede Stunde eine Kopie der Mappe vom Schreibtisch, stempelt die Uhrzeit darauf, zum Beispiel 10:00 und 11:00, und legt sie in den Archivschrank. Darunter ein Bürogebäude mit großem Fragezeichen: Das ganze Büro? Nicht im Schrank! Für das ganze System braucht man eine Image-Sicherung.</title>
+<rect width="400" height="540" fill="#fff"/>
+<text x="200" y="26" font-size="17" font-weight="700" text-anchor="middle">Jede Stunde eine Kopie ins Archiv</text>
+<!-- Schreibtisch mit Mappe -->
+<rect x="40" y="132" width="62" height="30" rx="3" fill="#3a6ed8"/>
+<text x="71" y="122" font-size="14" font-weight="700" text-anchor="middle">Mappe</text>
+<rect x="15" y="162" width="112" height="12" fill="#a1887f"/>
+<g stroke="#795548" stroke-width="5"><line x1="24" y1="174" x2="24" y2="230"/><line x1="118" y1="174" x2="118" y2="230"/></g>
+<text x="71" y="252" font-size="13" fill="#555" text-anchor="middle">Schreibtisch</text>
+<!-- Assistentin -->
+<circle cx="190" cy="96" r="17" fill="#ffe0b2" stroke="#222" stroke-width="2"/>
+<path d="M166,190 v-50 q0,-24 24,-24 q24,0 24,24 v50 Z" fill="#e65100"/>
+<g stroke="#222" stroke-width="5" stroke-linecap="round"><line x1="180" y1="190" x2="180" y2="232"/><line x1="200" y1="190" x2="200" y2="232"/></g>
+<rect x="206" y="138" width="40" height="30" rx="2" fill="#fff" stroke="#3a6ed8" stroke-width="2"/>
+<rect x="210" y="146" width="32" height="14" fill="#fff" stroke="#c62828" stroke-width="2"/>
+<text x="226" y="158" font-size="11" font-weight="700" fill="#c62828" text-anchor="middle">11:00</text>
+<text x="190" y="254" font-size="13" fill="#555" text-anchor="middle">Assistentin</text>
+<!-- Pfeile -->
+<line x1="106" y1="138" x2="147.0" y2="138.0" stroke="#555" stroke-width="3"/><polygon points="158.0,138.0 144.0,146.0 144.0,130.0" fill="#555"/>
+<text x="130" y="157" font-size="13" font-weight="700" text-anchor="middle">1 kopieren</text>
+<line x1="250" y1="152" x2="273.0" y2="152.0" stroke="#555" stroke-width="3"/><polygon points="284.0,152.0 270.0,160.0 270.0,144.0" fill="#555"/>
+<!-- Archivschrank -->
+<text x="335" y="62" font-size="14" font-weight="700" text-anchor="middle">Archiv</text>
+<rect x="290" y="72" width="92" height="170" rx="4" fill="#cfd8dc" stroke="#555" stroke-width="2"/>
+<g fill="#fff" stroke="#555" stroke-width="2">
+<rect x="298" y="82" width="76" height="44" rx="3"/><rect x="298" y="134" width="76" height="44" rx="3"/><rect x="298" y="186" width="76" height="44" rx="3"/>
+</g>
+<g font-size="14" font-weight="700" fill="#c62828" text-anchor="middle">
+<text x="336" y="110">10:00</text><text x="336" y="162">11:00</text>
+</g>
+<text x="336" y="214" font-size="14" fill="#555" text-anchor="middle">…</text>
+<text x="222" y="200" font-size="13" font-weight="700">2 stempeln,</text>
+<text x="222" y="216" font-size="13" font-weight="700">ablegen</text>
+<text x="200" y="290" font-size="15" font-weight="700" fill="#2e7d32" text-anchor="middle">Vertan? Sie holt die Fassung von 10 Uhr.</text>
+<line x1="20" y1="314" x2="380" y2="314" stroke="#bbb" stroke-width="2" stroke-dasharray="6 6"/>
+<!-- Gebäude -->
+<rect x="35" y="352" width="120" height="160" fill="#eceff1" stroke="#555" stroke-width="3"/>
+<g fill="#90caf9">
+<rect x="50" y="368" width="24" height="24"/><rect x="83" y="368" width="24" height="24"/><rect x="116" y="368" width="24" height="24"/>
+<rect x="50" y="404" width="24" height="24"/><rect x="83" y="404" width="24" height="24"/><rect x="116" y="404" width="24" height="24"/>
+<rect x="50" y="440" width="24" height="24"/><rect x="116" y="440" width="24" height="24"/>
+</g>
+<rect x="83" y="472" width="24" height="40" fill="#795548"/>
+<text x="95" y="532" font-size="13" fill="#555" text-anchor="middle">ganzes Büro</text>
+<text x="205" y="430" font-size="72" font-weight="700" fill="#c62828" text-anchor="middle">?</text>
+<text x="240" y="392" font-size="16" font-weight="700" fill="#c62828">Das ganze Büro?</text>
+<text x="240" y="414" font-size="16" font-weight="700" fill="#c62828">Nicht im</text>
+<text x="240" y="436" font-size="16" font-weight="700" fill="#c62828">Schrank!</text>
+<text x="240" y="472" font-size="13" fill="#555">dafür braucht es eine</text>
+<text x="240" y="490" font-size="13" fill="#555">Image-Sicherung</text>
+</svg>

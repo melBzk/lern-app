@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 610" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Warum sichern und was ein Sicherungsprogramm kann. Oben zwei Gefahren mit Blitz: eine Festplatte mit Riss, nicht reparierbarer Festplattenfehler, und ein Käfer für Schadcode. Beide können zu Datenverlust führen, darum regelmäßig sichern. Darunter die drei Aufgaben eines Sicherungsprogramms als Kette: 1 Sicherungskopie erstellen, ein Ordner wird auf die externe Festplatte kopiert. 2 Vergleichen, eine Lupe prüft Original und Kopie, Häkchen. 3 Wiederherstellen, ein Pfeil führt von der Kopie zurück zum PC.</title>
+<rect width="400" height="610" fill="#fff"/>
+<text x="200" y="24" text-anchor="middle" font-size="17" font-weight="700">Warum sichern?</text>
+
+<!-- Gefahren -->
+<rect x="10" y="38" width="380" height="150" rx="10" fill="#ffebee" stroke="#c62828" stroke-width="2"/>
+<!-- Blitze -->
+<g fill="#F2B100" stroke="#222" stroke-width="1.2" stroke-linejoin="round">
+<polygon points="40,52 28,76 38,76 30,98 52,68 42,68 50,52"/>
+<polygon points="226,52 214,76 224,76 216,98 238,68 228,68 236,52"/>
+</g>
+<!-- kaputte Festplatte -->
+<rect x="62" y="56" width="84" height="58" rx="7" fill="#546e7a"/>
+<circle cx="96" cy="85" r="20" fill="#90a4ae"/>
+<circle cx="96" cy="85" r="4" fill="#546e7a"/>
+<polyline points="112,56 104,74 116,84 102,100 110,114" fill="none" stroke="#c62828" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="104" y="138" text-anchor="middle" font-size="13">nicht reparierbarer</text>
+<text x="104" y="154" text-anchor="middle" font-size="13">Festplattenfehler</text>
+<!-- Käfer -->
+<g stroke="#222" stroke-width="2.5" stroke-linecap="round">
+<line x1="282" y1="72" x2="266" y2="64"/><line x1="282" y1="86" x2="264" y2="86"/><line x1="282" y1="100" x2="266" y2="110"/>
+<line x1="318" y1="72" x2="334" y2="64"/><line x1="318" y1="86" x2="336" y2="86"/><line x1="318" y1="100" x2="334" y2="110"/>
+<line x1="294" y1="60" x2="288" y2="50"/><line x1="306" y1="60" x2="312" y2="50"/>
+</g>
+<ellipse cx="300" cy="90" rx="20" ry="26" fill="#c62828"/>
+<circle cx="300" cy="64" r="9" fill="#333"/>
+<line x1="300" y1="70" x2="300" y2="116" stroke="#222" stroke-width="2"/>
+<text x="300" y="138" text-anchor="middle" font-size="13">Schadcode</text>
+<text x="200" y="178" text-anchor="middle" font-size="14" font-weight="700" fill="#c62828">→ Datenverlust. Darum regelmäßig sichern!</text>
+
+<text x="200" y="216" text-anchor="middle" font-size="16" font-weight="700">Sicherungsprogramm: 3 Aufgaben</text>
+
+<!-- Schritt-Kästen -->
+<g fill="#f5f5f5" stroke="#bbb" stroke-width="1.5">
+<rect x="10" y="228" width="380" height="110" rx="10"/>
+<rect x="10" y="358" width="380" height="110" rx="10"/>
+<rect x="10" y="488" width="380" height="110" rx="10"/>
+</g>
+<g fill="#3a6ed8"><circle cx="34" cy="252" r="14"/><circle cx="34" cy="382" r="14"/><circle cx="34" cy="512" r="14"/></g>
+<g fill="#fff" font-size="15" font-weight="700" text-anchor="middle"><text x="34" y="257">1</text><text x="34" y="387">2</text><text x="34" y="517">3</text></g>
+<g font-size="15" font-weight="700">
+<text x="56" y="257">Sicherungskopie erstellen</text>
+<text x="56" y="387">Vergleichen</text>
+<text x="56" y="517">Wiederherstellen</text>
+</g>
+
+<!-- 1: Ordner -> externe Festplatte -->
+<path d="M80,276 L100,276 L105,283 L150,283 L150,322 L80,322 Z" fill="#F2B100"/>
+<text x="115" y="308" text-anchor="middle" font-size="13" font-weight="700">Original</text>
+<line x1="162" y1="300" x2="226" y2="300" stroke="#3a6ed8" stroke-width="5"/>
+<polygon points="240,300 224,290 224,310" fill="#3a6ed8"/>
+<text x="195" y="290" text-anchor="middle" font-size="13">kopieren</text>
+<rect x="252" y="274" width="96" height="52" rx="7" fill="#546e7a"/>
+<text x="300" y="305" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Kopie</text>
+
+<!-- 2: Original | Lupe | Kopie -->
+<path d="M80,406 L100,406 L105,413 L150,413 L150,452 L80,452 Z" fill="#F2B100"/>
+<text x="115" y="438" text-anchor="middle" font-size="13" font-weight="700">Original</text>
+<rect x="252" y="404" width="96" height="52" rx="7" fill="#546e7a"/>
+<text x="300" y="435" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Kopie</text>
+<circle cx="196" cy="424" r="18" fill="#fff" stroke="#333" stroke-width="5"/>
+<line x1="209" y1="437" x2="224" y2="452" stroke="#333" stroke-width="7" stroke-linecap="round"/>
+<path d="M187,424 l6,7 l12,-14" fill="none" stroke="#2e7d32" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="196" y="400" text-anchor="middle" font-size="13">gleich?</text>
+
+<!-- 3: Kopie -> PC -->
+<rect x="252" y="534" width="96" height="52" rx="7" fill="#546e7a"/>
+<text x="300" y="565" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Kopie</text>
+<line x1="240" y1="560" x2="172" y2="560" stroke="#2e7d32" stroke-width="5"/>
+<polygon points="158,560 174,550 174,570" fill="#2e7d32"/>
+<text x="206" y="550" text-anchor="middle" font-size="13">zurück</text>
+<rect x="70" y="530" width="80" height="52" rx="3" fill="#333"/>
+<rect x="75" y="535" width="70" height="42" fill="#9fb3cf"/>
+<path d="M95,544 L105,544 L108,548 L126,548 L126,568 L95,568 Z" fill="#F2B100"/>
+<rect x="104" y="582" width="12" height="5" fill="#555"/>
+<rect x="94" y="587" width="32" height="4" rx="2" fill="#555"/>
+</svg>

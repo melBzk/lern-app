@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 600" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Alltagsvergleich Wochenordner im Büro, drei Spalten. Vollsicherung: Sonntag bis Mittwoch wird jeden Tag der ganze Ordner kopiert. Inkrementell: Sonntag der ganze Ordner, Montag, Dienstag, Mittwoch je ein Blatt, nur die Blätter von heute. Differenziell: Sonntag der ganze Ordner, Montag 1 Blatt, Dienstag 2 Blätter, Mittwoch 3 Blätter, alles seit Sonntag. Unten: Donnerstag früh ist der Ordner verbrannt, was brauche ich? Vollsicherung: nur den letzten Stapel vom Mittwoch, 1 Stück. Inkrementell: Sonntag plus Montag, Dienstag und Mittwoch, also alle, 4 Stück. Differenziell: Sonntag plus nur Mittwoch, 2 Stück.</title>
+<defs>
+<g id="ordner"><rect width="34" height="40" rx="3" fill="#3a6ed8"/><rect width="8" height="40" rx="2" fill="#2a4f9e"/><rect x="15" y="8" width="13" height="10" fill="#fff"/></g>
+<g id="blatt"><rect width="20" height="26" fill="#fff8e1" stroke="#9a6d00" stroke-width="1.5"/><g stroke="#9a6d00" stroke-width="1.5"><line x1="4" y1="8" x2="16" y2="8"/><line x1="4" y1="13" x2="16" y2="13"/><line x1="4" y1="18" x2="13" y2="18"/></g></g>
+</defs>
+<rect width="400" height="600" fill="#fff"/>
+<text x="200" y="24" text-anchor="middle" font-size="17" font-weight="700">Der Wochenordner im Büro</text>
+
+<!-- Spalten -->
+<g fill="#f2f5fa"><rect x="6" y="36" width="124" height="274" rx="10"/><rect x="138" y="36" width="124" height="274" rx="10"/><rect x="270" y="36" width="124" height="274" rx="10"/></g>
+<g text-anchor="middle" font-size="15" font-weight="700"><text x="68" y="60">Vollsicherung</text><text x="200" y="60">inkrementell</text><text x="332" y="60">differenziell</text></g>
+<g text-anchor="middle" font-size="13" fill="#555"><text x="68" y="78">jeden Tag alles</text><text x="200" y="78">nur heute</text><text x="332" y="78">alles seit So</text></g>
+<g stroke="#d5dbe6" stroke-width="1.5"><line x1="12" y1="140" x2="124" y2="140"/><line x1="12" y1="190" x2="124" y2="190"/><line x1="12" y1="240" x2="124" y2="240"/><line x1="144" y1="140" x2="256" y2="140"/><line x1="144" y1="190" x2="256" y2="190"/><line x1="144" y1="240" x2="256" y2="240"/><line x1="276" y1="140" x2="388" y2="140"/><line x1="276" y1="190" x2="388" y2="190"/><line x1="276" y1="240" x2="388" y2="240"/></g>
+
+<!-- Tageskürzel -->
+<g font-size="13" font-weight="700">
+<text x="14" y="120">So</text><text x="14" y="170">Mo</text><text x="14" y="220">Di</text><text x="14" y="270">Mi</text>
+<text x="146" y="120">So</text><text x="146" y="170">Mo</text><text x="146" y="220">Di</text><text x="146" y="270">Mi</text>
+<text x="278" y="120">So</text><text x="278" y="170">Mo</text><text x="278" y="220">Di</text><text x="278" y="270">Mi</text>
+</g>
+
+<!-- Vollsicherung: jeden Tag ganzer Ordner -->
+<use xlink:href="#ordner" href="#ordner" x="44" y="95"/><use xlink:href="#ordner" href="#ordner" x="44" y="145"/><use xlink:href="#ordner" href="#ordner" x="44" y="195"/><use xlink:href="#ordner" href="#ordner" x="44" y="245"/>
+<g font-size="13"><text x="86" y="120">ganz</text><text x="86" y="170">ganz</text><text x="86" y="220">ganz</text><text x="86" y="270">ganz</text></g>
+
+<!-- inkrementell -->
+<use xlink:href="#ordner" href="#ordner" x="176" y="95"/><text x="218" y="120" font-size="13">ganz</text>
+<use xlink:href="#blatt" href="#blatt" x="183" y="152"/><use xlink:href="#blatt" href="#blatt" x="183" y="202"/><use xlink:href="#blatt" href="#blatt" x="183" y="252"/>
+<g font-size="13"><text x="212" y="170">1 Blatt</text><text x="212" y="220">1 Blatt</text><text x="212" y="270">1 Blatt</text></g>
+
+<!-- differenziell -->
+<use xlink:href="#ordner" href="#ordner" x="302" y="95"/><text x="344" y="120" font-size="13">ganz</text>
+<use xlink:href="#blatt" href="#blatt" x="302" y="152"/>
+<use xlink:href="#blatt" href="#blatt" x="302" y="204"/><use xlink:href="#blatt" href="#blatt" x="308" y="200"/>
+<use xlink:href="#blatt" href="#blatt" x="302" y="256"/><use xlink:href="#blatt" href="#blatt" x="308" y="252"/><use xlink:href="#blatt" href="#blatt" x="314" y="248"/>
+<g font-size="13"><text x="338" y="170">1 Blatt</text><text x="338" y="220">2 Blätter</text><text x="338" y="270">3 Blätter</text></g>
+
+<!-- Ordner verbrannt -->
+<rect x="6" y="322" width="388" height="266" rx="10" fill="#fff" stroke="#c62828" stroke-width="2.5"/>
+<text x="200" y="350" text-anchor="middle" font-size="16" font-weight="700" fill="#c62828">Do früh: Ordner verbrannt!</text>
+<text x="200" y="372" text-anchor="middle" font-size="15" font-weight="700">Was brauche ich?</text>
+<g stroke="#ddd" stroke-width="1.5"><line x1="134" y1="386" x2="134" y2="572"/><line x1="266" y1="386" x2="266" y2="572"/></g>
+
+<!-- links: Vollsicherung -->
+<use xlink:href="#ordner" href="#ordner" x="51" y="394"/>
+<text x="68" y="452" text-anchor="middle" font-size="13" font-weight="700">Mi</text>
+<g text-anchor="middle" font-size="13"><text x="68" y="482">nur den</text><text x="68" y="500">letzten Stapel</text></g>
+<text x="68" y="546" text-anchor="middle" font-size="18" font-weight="700">1 Stück</text>
+
+<!-- Mitte: inkrementell -->
+<use xlink:href="#ordner" href="#ordner" x="144" y="394"/>
+<use xlink:href="#blatt" href="#blatt" x="184" y="401"/><use xlink:href="#blatt" href="#blatt" x="208" y="401"/><use xlink:href="#blatt" href="#blatt" x="232" y="401"/>
+<g text-anchor="middle" font-size="13" font-weight="700"><text x="161" y="452">So</text><text x="194" y="452">Mo</text><text x="218" y="452">Di</text><text x="242" y="452">Mi</text></g>
+<text x="200" y="482" text-anchor="middle" font-size="16" font-weight="700" fill="#c62828">alle!</text>
+<text x="200" y="500" text-anchor="middle" font-size="13">jede Tageskopie</text>
+<text x="200" y="546" text-anchor="middle" font-size="18" font-weight="700">4 Stück</text>
+
+<!-- rechts: differenziell -->
+<use xlink:href="#ordner" href="#ordner" x="284" y="394"/>
+<use xlink:href="#blatt" href="#blatt" x="330" y="405"/><use xlink:href="#blatt" href="#blatt" x="336" y="401"/><use xlink:href="#blatt" href="#blatt" x="342" y="397"/>
+<g text-anchor="middle" font-size="13" font-weight="700"><text x="301" y="452">So</text><text x="346" y="452">Mi</text></g>
+<g text-anchor="middle" font-size="13"><text x="332" y="482">So + nur Mi</text><text x="332" y="500">(die letzte Kopie)</text></g>
+<text x="332" y="546" text-anchor="middle" font-size="18" font-weight="700">2 Stück</text>
+</svg>

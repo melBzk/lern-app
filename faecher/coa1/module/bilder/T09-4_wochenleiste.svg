@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Ausgangslage: Wochenleiste Montag bis Sonntag, unter jedem Tag eine externe Festplatte mit 1 TB. Ein roter Pfeil vom nächsten Montag zurück auf die Montags-Festplatte: wird überschrieben. Darunter fragt eine Person: Datei vor 2 Wochen gelöscht? Antwort: Kein Datenträger hat sie mehr.</title>
+<rect width="400" height="400" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Ausgangslage: je Tag ein Datenträger</text>
+
+<!-- Tage -->
+<g fill="#eceff1">
+<rect x="13" y="42" width="50" height="26" rx="4"/><rect x="67" y="42" width="50" height="26" rx="4"/><rect x="121" y="42" width="50" height="26" rx="4"/>
+<rect x="175" y="42" width="50" height="26" rx="4"/><rect x="229" y="42" width="50" height="26" rx="4"/><rect x="283" y="42" width="50" height="26" rx="4"/>
+<rect x="337" y="42" width="50" height="26" rx="4"/>
+</g>
+<g font-size="15" font-weight="700" text-anchor="middle">
+<text x="38" y="61">Mo</text><text x="92" y="61">Di</text><text x="146" y="61">Mi</text><text x="200" y="61">Do</text>
+<text x="254" y="61">Fr</text><text x="308" y="61">Sa</text><text x="362" y="61">So</text>
+</g>
+
+<!-- Festplatten -->
+<g fill="#546e7a">
+<rect x="15" y="78" width="46" height="40" rx="6"/><rect x="69" y="78" width="46" height="40" rx="6"/><rect x="123" y="78" width="46" height="40" rx="6"/>
+<rect x="177" y="78" width="46" height="40" rx="6"/><rect x="231" y="78" width="46" height="40" rx="6"/><rect x="285" y="78" width="46" height="40" rx="6"/>
+<rect x="339" y="78" width="46" height="40" rx="6"/>
+</g>
+<g fill="#fff" font-size="13" font-weight="700" text-anchor="middle">
+<text x="38" y="103">1 TB</text><text x="92" y="103">1 TB</text><text x="146" y="103">1 TB</text><text x="200" y="103">1 TB</text>
+<text x="254" y="103">1 TB</text><text x="308" y="103">1 TB</text><text x="362" y="103">1 TB</text>
+</g>
+
+<!-- Nächster Montag, roter Pfeil zurück -->
+<rect x="272" y="140" width="120" height="30" rx="6" fill="#ffebee" stroke="#c62828" stroke-width="2"/>
+<text x="332" y="160" text-anchor="middle" font-size="13" font-weight="700" fill="#c62828">nächster Montag</text>
+<path d="M272,155 C190,215 60,215 38,138" fill="none" stroke="#c62828" stroke-width="4"/>
+<polygon points="37,122 28,142 47,140" fill="#c62828"/>
+<text x="160" y="222" text-anchor="middle" font-size="15" font-weight="700" fill="#c62828">wird überschrieben</text>
+
+<!-- Person mit Frage -->
+<circle cx="36" cy="262" r="14" fill="#78909c"/>
+<path d="M14,316 a22,26 0 0 1 44,0 Z" fill="#78909c"/>
+<path d="M78,244 h306 a6,6 0 0 1 6,6 v34 a6,6 0 0 1 -6,6 h-306 a6,6 0 0 1 -6,-6 v-12 l-10,-6 l10,-6 v-10 a6,6 0 0 1 6,-6 Z" fill="#fff" stroke="#555" stroke-width="2"/>
+<text x="231" y="273" text-anchor="middle" font-size="15" font-weight="700">Datei vor 2 Wochen gelöscht?</text>
+
+<!-- Antwort -->
+<rect x="72" y="320" width="318" height="50" rx="8" fill="#ffebee" stroke="#c62828" stroke-width="2"/>
+<text x="231" y="351" text-anchor="middle" font-size="15" font-weight="700" fill="#c62828">Kein Datenträger hat sie mehr.</text>
+</svg>

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Die Cloud: Speicher, den du nicht selbst verwaltest. Oben dein Haus mit PC. Ein langer Pfeil durch das Internet führt nach unten zu einem großen Rechenzentrum mit Wolke darüber. Daneben eine Weltkugel: Standort irgendwo auf der Welt. Am Rechenzentrum ein Schild: Anbieter verwaltet, und ein Vertragsblatt mit Paragrafenzeichen: Vertrag regelt, was der Anbieter darf. Unten zwei Fahnen ohne echte Länderflaggen: EU-Recht mit DSGVO, und anderes Land mit anderen Gesetzen.</title>
+<rect width="400" height="600" fill="#fff"/>
+<text x="200" y="24" text-anchor="middle" font-size="17" font-weight="700">Die Cloud: Speicher beim Anbieter</text>
+
+<!-- Haus mit PC -->
+<polygon points="110,42 180,74 40,74" fill="#e3f2fd" stroke="#3a6ed8" stroke-width="3" stroke-linejoin="round"/>
+<rect x="50" y="74" width="120" height="74" fill="#e3f2fd" stroke="#3a6ed8" stroke-width="3"/>
+<rect x="80" y="86" width="60" height="40" rx="2" fill="#333"/>
+<rect x="84" y="90" width="52" height="32" fill="#9fb3cf"/>
+<rect x="104" y="126" width="12" height="5" fill="#555"/><rect x="96" y="131" width="28" height="4" rx="2" fill="#555"/>
+<text x="196" y="102" font-size="14" font-weight="700">du</text>
+<text x="196" y="122" font-size="13">lädst deine Sicherung hoch</text>
+
+<!-- Pfeil Internet -->
+<line x1="110" y1="156" x2="110" y2="258" stroke="#3a6ed8" stroke-width="6" stroke-dasharray="10 6"/>
+<polygon points="110,276 96,254 124,254" fill="#3a6ed8"/>
+<rect x="124" y="194" width="84" height="28" rx="14" fill="#fff" stroke="#3a6ed8" stroke-width="2"/>
+<text x="166" y="213" text-anchor="middle" font-size="14" font-weight="700" fill="#1a3f8f">Internet</text>
+
+<!-- Weltkugel -->
+<circle cx="312" cy="232" r="34" fill="#e3f2fd" stroke="#3a6ed8" stroke-width="2.5"/>
+<ellipse cx="312" cy="232" rx="14" ry="34" fill="none" stroke="#3a6ed8" stroke-width="2"/>
+<line x1="278" y1="232" x2="346" y2="232" stroke="#3a6ed8" stroke-width="2"/>
+<path d="M284,214 h56 M284,250 h56" stroke="#3a6ed8" stroke-width="1.5"/>
+<text x="300" y="168" text-anchor="middle" font-size="13">Standort:</text>
+<text x="300" y="184" text-anchor="middle" font-size="13" font-weight="700">irgendwo auf der Welt</text>
+
+<!-- Wolke + Rechenzentrum -->
+<path d="M58,330 a22,22 0 0 1 6,-42 a32,32 0 0 1 60,-12 a26,26 0 0 1 44,20 a18,18 0 0 1 -2,34 Z" fill="#e3f2fd" stroke="#3a6ed8" stroke-width="3"/>
+<rect x="40" y="336" width="150" height="104" rx="4" fill="#cfd8dc" stroke="#555" stroke-width="2"/>
+<g fill="#555">
+<rect x="52" y="348" width="34" height="80" rx="2"/><rect x="98" y="348" width="34" height="80" rx="2"/><rect x="144" y="348" width="34" height="80" rx="2"/>
+</g>
+<g stroke="#9e9e9e" stroke-width="3">
+<line x1="57" y1="362" x2="81" y2="362"/><line x1="57" y1="378" x2="81" y2="378"/><line x1="57" y1="394" x2="81" y2="394"/><line x1="57" y1="410" x2="81" y2="410"/>
+<line x1="103" y1="362" x2="127" y2="362"/><line x1="103" y1="378" x2="127" y2="378"/><line x1="103" y1="394" x2="127" y2="394"/><line x1="103" y1="410" x2="127" y2="410"/>
+<line x1="149" y1="362" x2="173" y2="362"/><line x1="149" y1="378" x2="173" y2="378"/><line x1="149" y1="394" x2="173" y2="394"/><line x1="149" y1="410" x2="173" y2="410"/>
+</g>
+<text x="115" y="460" text-anchor="middle" font-size="13">Rechenzentrum</text>
+
+<!-- Schild Anbieter verwaltet -->
+<rect x="212" y="280" width="170" height="52" rx="8" fill="#F2B100"/>
+<text x="297" y="302" text-anchor="middle" font-size="15" font-weight="700">Anbieter verwaltet</text>
+<text x="297" y="322" text-anchor="middle" font-size="13">nicht du</text>
+<line x1="212" y1="306" x2="190" y2="350" stroke="#8a6100" stroke-width="2.5"/>
+
+<!-- Vertrag -->
+<g transform="translate(-14,0)"><path d="M232,346 h56 l14,14 v74 h-70 Z" fill="#fff" stroke="#555" stroke-width="2"/>
+<path d="M288,346 v14 h14" fill="none" stroke="#555" stroke-width="2"/>
+<text x="267" y="392" text-anchor="middle" font-size="26" font-weight="700" fill="#3a6ed8">§</text>
+<g stroke="#9e9e9e" stroke-width="2"><line x1="244" y1="406" x2="290" y2="406"/><line x1="244" y1="416" x2="290" y2="416"/><line x1="244" y1="426" x2="276" y2="426"/></g></g>
+<text x="300" y="372" font-size="14" font-weight="700">Vertrag</text>
+<text x="300" y="392" font-size="13">regelt, was</text>
+<text x="300" y="408" font-size="13">der Anbieter</text>
+<text x="300" y="424" font-size="13">darf</text>
+
+<!-- Zwei Fahnen -->
+<rect x="10" y="478" width="380" height="114" rx="10" fill="#f5f5f5" stroke="#bbb" stroke-width="1.5"/>
+<text x="200" y="500" text-anchor="middle" font-size="14" font-weight="700">Wo steht das Rechenzentrum?</text>
+<g stroke="#555" stroke-width="3"><line x1="40" y1="514" x2="40" y2="580"/><line x1="226" y1="514" x2="226" y2="580"/></g>
+<path d="M40,514 h44 l-8,14 l8,14 h-44 Z" fill="#3a6ed8"/>
+<path d="M226,514 h44 l-8,14 l8,14 h-44 Z" fill="#9e9e9e"/>
+<text x="92" y="532" font-size="14" font-weight="700">EU-Recht</text>
+<text x="92" y="552" font-size="13">(DSGVO)</text>
+<text x="278" y="532" font-size="14" font-weight="700">anderes Land</text>
+<text x="278" y="552" font-size="13">andere</text>
+<text x="278" y="570" font-size="13">Gesetze</text>
+</svg>

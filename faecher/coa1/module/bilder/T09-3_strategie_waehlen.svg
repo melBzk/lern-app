@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 590" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Eine Backup-Strategie wählen. Zwei Wochenpläne: Strategie 1 Sonntag Normal, Montag bis Freitag inkrementell. Strategie 2 Sonntag Normal, Montag bis Freitag differenziell. Normal bedeutet Vollsicherung. Welche passt, hängt ab von: 1. Wie viele und welche Datenträger? 2. Wie viel Zeit für die tägliche Sicherung? 3. Wie schnell sind die Daten nach einer Havarie wieder da?</title>
+<rect width="400" height="590" fill="#fff"/>
+<text x="200" y="24" text-anchor="middle" font-size="17" font-weight="700">Welche Strategie passt?</text>
+
+<!-- Karten -->
+<g fill="#f2f5fa" stroke="#bfc8d6" stroke-width="1.5"><rect x="10" y="40" width="185" height="236" rx="10"/><rect x="205" y="40" width="185" height="236" rx="10"/></g>
+<g fill="#555"><path d="M10,50 a10,10 0 0 1 10,-10 h165 a10,10 0 0 1 10,10 v24 h-185 Z"/><path d="M205,50 a10,10 0 0 1 10,-10 h165 a10,10 0 0 1 10,10 v24 h-185 Z"/></g>
+<g text-anchor="middle" font-size="15" font-weight="700" fill="#fff"><text x="102" y="63">Strategie 1</text><text x="297" y="63">Strategie 2</text></g>
+
+<!-- Tage -->
+<g font-size="14" font-weight="700">
+<text x="20" y="100">So</text><text x="20" y="130">Mo</text><text x="20" y="160">Di</text><text x="20" y="190">Mi</text><text x="20" y="220">Do</text><text x="20" y="250">Fr</text>
+<text x="215" y="100">So</text><text x="215" y="130">Mo</text><text x="215" y="160">Di</text><text x="215" y="190">Mi</text><text x="215" y="220">Do</text><text x="215" y="250">Fr</text>
+</g>
+<g fill="#3a6ed8"><rect x="54" y="82" width="130" height="24" rx="6"/><rect x="249" y="82" width="130" height="24" rx="6"/></g>
+<g fill="#F2B100">
+<rect x="54" y="112" width="130" height="24" rx="6"/><rect x="54" y="142" width="130" height="24" rx="6"/><rect x="54" y="172" width="130" height="24" rx="6"/><rect x="54" y="202" width="130" height="24" rx="6"/><rect x="54" y="232" width="130" height="24" rx="6"/>
+<rect x="249" y="112" width="130" height="24" rx="6"/><rect x="249" y="142" width="130" height="24" rx="6"/><rect x="249" y="172" width="130" height="24" rx="6"/><rect x="249" y="202" width="130" height="24" rx="6"/><rect x="249" y="232" width="130" height="24" rx="6"/>
+</g>
+<g text-anchor="middle" font-size="13" font-weight="700">
+<text x="119" y="99" fill="#fff">Normal</text><text x="314" y="99" fill="#fff">Normal</text>
+<text x="119" y="129">inkrementell</text><text x="119" y="159">inkrementell</text><text x="119" y="189">inkrementell</text><text x="119" y="219">inkrementell</text><text x="119" y="249">inkrementell</text>
+<text x="314" y="129">differenziell</text><text x="314" y="159">differenziell</text><text x="314" y="189">differenziell</text><text x="314" y="219">differenziell</text><text x="314" y="249">differenziell</text>
+</g>
+<text x="200" y="298" text-anchor="middle" font-size="13" fill="#555">Normal = Vollsicherung (die Basis)</text>
+
+<text x="200" y="332" text-anchor="middle" font-size="15" font-weight="700">Welche passt? Das hängt ab von:</text>
+
+<!-- Frage-Schilder -->
+<g fill="#fff8e1" stroke="#F2B100" stroke-width="2"><rect x="10" y="346" width="380" height="70" rx="10"/><rect x="10" y="426" width="380" height="70" rx="10"/><rect x="10" y="506" width="380" height="70" rx="10"/></g>
+<g text-anchor="middle" font-size="28" font-weight="700" fill="#9a6d00"><text x="366" y="391">?</text><text x="366" y="471">?</text><text x="366" y="551">?</text></g>
+
+<!-- 1 Datenträger-Stapel -->
+<g fill="#ccd8ee" stroke="#555" stroke-width="2">
+<rect x="32" y="392" width="40" height="10"/><ellipse cx="52" cy="402" rx="20" ry="5"/><ellipse cx="52" cy="392" rx="20" ry="5"/>
+<rect x="32" y="377" width="40" height="10"/><ellipse cx="52" cy="387" rx="20" ry="5"/><ellipse cx="52" cy="377" rx="20" ry="5"/>
+<rect x="32" y="362" width="40" height="10"/><ellipse cx="52" cy="372" rx="20" ry="5"/><ellipse cx="52" cy="362" rx="20" ry="5"/>
+</g>
+<g font-size="14"><text x="92" y="376"><tspan font-weight="700">Wie viele</tspan> und welche</text><text x="92" y="396">Datenträger?</text></g>
+
+<!-- 2 Uhr -->
+<circle cx="52" cy="461" r="20" fill="#fff" stroke="#555" stroke-width="3"/>
+<g stroke="#555" stroke-width="3" stroke-linecap="round"><line x1="52" y1="461" x2="52" y2="447"/><line x1="52" y1="461" x2="62" y2="466"/></g>
+<g font-size="14"><text x="92" y="456">Wie viel <tspan font-weight="700">Zeit</tspan> für die</text><text x="92" y="476">tägliche Sicherung?</text></g>
+
+<!-- 3 Blitz Havarie -->
+<polygon points="58,516 38,546 50,546 42,568 68,536 56,536 66,516" fill="#c62828"/>
+<g font-size="14"><text x="92" y="536">Wie <tspan font-weight="700">schnell</tspan> nach einer</text><text x="92" y="556">Havarie wieder da?</text></g>
+</svg>

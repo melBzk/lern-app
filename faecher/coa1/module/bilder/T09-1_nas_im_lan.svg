@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 590" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Das NAS im eigenen Netz. Ein Haus steht für dein lokales Netz, das LAN. Darin: ein PC und ein Laptop, beide mit Pfeilen zum Router. Vom Router führt ein Netzwerkkabel, meist Gigabit-Ethernet, zum NAS. Das NAS ist ein kleiner Kasten, ein Mini-Server, mit Einschüben für Festplatten. Außerhalb des Hauses eine durchgestrichene Wolke: Internet nicht nötig.</title>
+<rect width="400" height="590" fill="#fff"/>
+<text x="200" y="24" text-anchor="middle" font-size="17" font-weight="700">Das NAS: Mini-Server im eigenen Netz</text>
+
+<!-- Haus -->
+<polygon points="200,46 384,120 16,120" fill="#e3f2fd" stroke="#3a6ed8" stroke-width="4" stroke-linejoin="round"/>
+<rect x="30" y="120" width="340" height="350" fill="#e3f2fd" stroke="#3a6ed8" stroke-width="4"/>
+<text x="200" y="106" text-anchor="middle" font-size="15" font-weight="700" fill="#1a3f8f">dein lokales Netz (LAN)</text>
+
+<!-- PC -->
+<rect x="56" y="138" width="84" height="56" rx="3" fill="#333"/>
+<rect x="61" y="143" width="74" height="46" fill="#9fb3cf"/>
+<rect x="92" y="194" width="12" height="6" fill="#555"/><rect x="80" y="200" width="36" height="5" rx="2" fill="#555"/>
+<text x="98" y="224" text-anchor="middle" font-size="13">PC</text>
+<!-- Laptop -->
+<rect x="268" y="144" width="80" height="50" rx="3" fill="#333"/>
+<rect x="273" y="149" width="70" height="40" fill="#9fb3cf"/>
+<path d="M258,194 h100 l-8,10 h-84 Z" fill="#555"/>
+<text x="308" y="224" text-anchor="middle" font-size="13">Laptop</text>
+
+<!-- Router -->
+<rect x="160" y="262" width="80" height="28" rx="5" fill="#555"/>
+<line x1="172" y1="262" x2="166" y2="242" stroke="#555" stroke-width="4" stroke-linecap="round"/>
+<line x1="228" y1="262" x2="234" y2="242" stroke="#555" stroke-width="4" stroke-linecap="round"/>
+<g fill="#81c784"><circle cx="180" cy="276" r="3"/><circle cx="192" cy="276" r="3"/><circle cx="204" cy="276" r="3"/></g>
+<text x="200" y="308" text-anchor="middle" font-size="13" font-weight="700">Router</text>
+
+<!-- Pfeile PC/Laptop -> Router -->
+<g stroke="#2e7d32" stroke-width="4">
+<line x1="112" y1="232" x2="148" y2="258"/>
+<line x1="290" y1="232" x2="254" y2="258"/>
+</g>
+<g fill="#2e7d32">
+<polygon points="158,266 142,263 151,251"/>
+<polygon points="244,266 251,251 260,263"/>
+</g>
+
+<!-- Kabel Router -> NAS -->
+<line x1="200" y1="314" x2="200" y2="358" stroke="#2e7d32" stroke-width="5"/>
+<polygon points="200,372 190,356 210,356" fill="#2e7d32"/>
+<text x="210" y="334" font-size="13">Netzwerkkabel, meist</text>
+<text x="210" y="351" font-size="13" font-weight="700">Gigabit-Ethernet</text>
+
+<!-- NAS -->
+<rect x="160" y="376" width="80" height="82" rx="8" fill="#333"/>
+<g fill="#9e9e9e">
+<rect x="167" y="386" width="54" height="14" rx="2"/>
+<rect x="167" y="404" width="54" height="14" rx="2"/>
+<rect x="167" y="422" width="54" height="14" rx="2"/>
+</g>
+<g fill="#81c784"><circle cx="230" cy="393" r="3"/><circle cx="230" cy="411" r="3"/><circle cx="230" cy="429" r="3"/></g>
+<text x="200" y="452" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">NAS</text>
+<!-- Etikett Festplatten -->
+<line x1="174" y1="411" x2="150" y2="411" stroke="#F2B100" stroke-width="2.5"/>
+<circle cx="174" cy="411" r="3.5" fill="#F2B100"/>
+<text x="144" y="407" text-anchor="end" font-size="13">Einschübe für</text>
+<text x="144" y="424" text-anchor="end" font-size="13" font-weight="700">Festplatten</text>
+
+<!-- Außerhalb: durchgestrichene Wolke -->
+<path d="M150,560 a18,18 0 0 1 4,-34 a26,26 0 0 1 48,-10 a22,22 0 0 1 36,16 a15,15 0 0 1 -2,28 Z" fill="#f5f5f5" stroke="#9e9e9e" stroke-width="2.5"/>
+
+<line x1="140" y1="566" x2="250" y2="504" stroke="#c62828" stroke-width="5" stroke-linecap="round"/>
+<text x="200" y="584" text-anchor="middle" font-size="14" font-weight="700" fill="#c62828">Internet nicht nötig</text>
+</svg>

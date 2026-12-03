@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Vier Sicherungsziele im Vergleich, vier Spalten: externe Festplatte, NAS, Cloud, USB-Stick. Zeile Wo steht es: externe Festplatte bei dir, per Kabel am PC. NAS im eigenen Netz. Cloud beim Anbieter, über das Internet. USB-Stick bei dir. Zeile Wer verwaltet: externe Festplatte du, NAS du, Cloud der Anbieter, USB-Stick du. Zeile Wofür: externe Festplatte grün, Sicherung. NAS grün, Sicherung für mehrere Geräte. Cloud gelb, Sicherung, aber Vertrag und Datenschutz beachten. USB-Stick rot, nur Transport.</title>
+<rect width="400" height="560" fill="#fff"/>
+<text x="200" y="24" text-anchor="middle" font-size="17" font-weight="700">Vier Sicherungsziele im Vergleich</text>
+
+<!-- Spaltenköpfe -->
+<g fill="#f5f5f5" stroke="#bbb" stroke-width="1.5">
+<rect x="8" y="38" width="92" height="110" rx="8"/>
+<rect x="104" y="38" width="92" height="110" rx="8"/>
+<rect x="200" y="38" width="92" height="110" rx="8"/>
+<rect x="296" y="38" width="96" height="110" rx="8"/>
+</g>
+<!-- Icon externe Festplatte -->
+<rect x="24" y="52" width="60" height="40" rx="6" fill="#546e7a"/>
+<rect x="30" y="58" width="48" height="28" rx="3" fill="#78909c"/>
+<circle cx="72" cy="80" r="2.5" fill="#81c784"/>
+<!-- Icon NAS -->
+<rect x="132" y="48" width="36" height="48" rx="4" fill="#333"/>
+<g fill="#9e9e9e"><rect x="137" y="54" width="26" height="9" rx="1.5"/><rect x="137" y="67" width="26" height="9" rx="1.5"/></g>
+<circle cx="160" cy="88" r="2.5" fill="#81c784"/>
+<!-- Icon Cloud -->
+<path d="M222,92 a12,12 0 0 1 3,-22 a17,17 0 0 1 32,-6 a14,14 0 0 1 24,10 a10,10 0 0 1 -1,18 Z" fill="#e3f2fd" stroke="#3a6ed8" stroke-width="2.5"/>
+<!-- Icon USB-Stick -->
+<rect x="312" y="62" width="46" height="20" rx="4" fill="#3a6ed8"/>
+<rect x="358" y="66" width="13" height="12" fill="#ccc" stroke="#555" stroke-width="1.5"/>
+<g font-size="13" font-weight="700" text-anchor="middle">
+<text x="54" y="116">externe</text><text x="54" y="133">Festplatte</text>
+<text x="150" y="124">NAS</text>
+<text x="246" y="124">Cloud</text>
+<text x="344" y="124">USB-Stick</text>
+</g>
+
+<!-- Zeile 1: Wo steht es? -->
+<rect x="8" y="160" width="384" height="26" rx="6" fill="#3a6ed8"/>
+<text x="20" y="178" font-size="14" font-weight="700" fill="#fff">Wo steht es?</text>
+<g font-size="13" text-anchor="middle">
+<text x="54" y="208">bei dir,</text><text x="54" y="225">per Kabel</text><text x="54" y="242">am PC</text>
+<text x="150" y="208">im</text><text x="150" y="225">eigenen</text><text x="150" y="242">Netz</text>
+<text x="246" y="208" font-weight="700">beim</text><text x="246" y="225" font-weight="700">Anbieter,</text><text x="246" y="242">übers</text><text x="246" y="259">Internet</text>
+<text x="344" y="208">bei dir</text>
+</g>
+
+<!-- Zeile 2: Wer verwaltet? -->
+<rect x="8" y="276" width="384" height="26" rx="6" fill="#3a6ed8"/>
+<text x="20" y="294" font-size="14" font-weight="700" fill="#fff">Wer verwaltet?</text>
+<!-- Personen-Icons -->
+<g fill="#78909c">
+<circle cx="54" cy="322" r="8"/><path d="M41,350 a13,13 0 0 1 26,0 Z"/>
+<circle cx="150" cy="322" r="8"/><path d="M137,350 a13,13 0 0 1 26,0 Z"/>
+<circle cx="344" cy="322" r="8"/><path d="M331,350 a13,13 0 0 1 26,0 Z"/>
+</g>
+<circle cx="246" cy="322" r="8" fill="#8a6100"/><path d="M233,350 a13,13 0 0 1 26,0 Z" fill="#8a6100"/>
+<g font-size="14" font-weight="700" text-anchor="middle">
+<text x="54" y="372">du</text>
+<text x="150" y="372">du</text>
+<text x="246" y="372" fill="#8a6100">Anbieter</text>
+<text x="344" y="372">du</text>
+</g>
+
+<!-- Zeile 3: Wofür? -->
+<rect x="8" y="392" width="384" height="26" rx="6" fill="#3a6ed8"/>
+<text x="20" y="410" font-size="14" font-weight="700" fill="#fff">Wofür?</text>
+<g stroke="#222" stroke-width="1.5">
+<circle cx="54" cy="442" r="11" fill="#2e7d32"/>
+<circle cx="150" cy="442" r="11" fill="#2e7d32"/>
+<circle cx="246" cy="442" r="11" fill="#F2B100"/>
+<circle cx="344" cy="442" r="11" fill="#c62828"/>
+</g>
+<g font-size="13" text-anchor="middle">
+<text x="54" y="474" font-weight="700">Sicherung</text><text x="54" y="491">„besser</text><text x="54" y="508">geeignet“</text>
+<text x="150" y="474" font-weight="700">Sicherung</text><text x="150" y="491">für mehrere</text><text x="150" y="508">Geräte</text>
+<text x="246" y="474" font-weight="700">Sicherung,</text><text x="246" y="491">aber Vertrag</text><text x="246" y="508">und Daten-</text><text x="246" y="525">schutz</text><text x="246" y="542">beachten</text>
+<text x="344" y="474" font-weight="700" fill="#c62828">nur</text><text x="344" y="491" font-weight="700" fill="#c62828">Transport</text>
+</g>
+
+<!-- Spaltentrenner -->
+<g stroke="#ddd" stroke-width="1.5">
+<line x1="102" y1="192" x2="102" y2="270"/><line x1="198" y1="192" x2="198" y2="270"/><line x1="294" y1="192" x2="294" y2="270"/>
+<line x1="102" y1="308" x2="102" y2="386"/><line x1="198" y1="308" x2="198" y2="386"/><line x1="294" y1="308" x2="294" y2="386"/>
+<line x1="102" y1="424" x2="102" y2="550"/><line x1="198" y1="424" x2="198" y2="550"/><line x1="294" y1="424" x2="294" y2="550"/>
+</g>
+</svg>

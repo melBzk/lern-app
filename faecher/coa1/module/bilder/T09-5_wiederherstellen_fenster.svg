@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 540" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Skizze des Fensters Dateiversionsverlauf zum Wiederherstellen. Es erinnert an einen Browser. Oben links die Schaltflächen Zurück und Hoch, daneben die Anzeige des Sicherungsdatums. In der Mitte die gesicherten Ordner Dokumente und Bilder. Unten: Pfeil links für eine ältere Sicherung, in der Mitte der große grüne runde Knopf Wiederherstellen, Pfeil rechts für eine neuere Sicherung. Schritt 1: Sicherungsdatum wählen. Schritt 2: Wiederherstellen.</title>
+<rect width="400" height="540" fill="#fff"/>
+<text x="200" y="26" font-size="17" font-weight="700" text-anchor="middle">Alte Version zurückholen</text>
+<!-- Fenster -->
+<rect x="14" y="40" width="372" height="360" rx="8" fill="#fff" stroke="#222" stroke-width="3"/>
+<path d="M14,48 a8,8 0 0 1 8,-8 h356 a8,8 0 0 1 8,8 v28 h-372 Z" fill="#3a6ed8"/>
+<text x="28" y="65" font-size="15" font-weight="700" fill="#fff">Dateiversionsverlauf</text>
+<!-- Leiste -->
+<rect x="14" y="76" width="372" height="48" fill="#eceff1"/>
+<rect x="24" y="86" width="62" height="28" rx="5" fill="#fff" stroke="#555" stroke-width="2"/>
+<text x="55" y="105" font-size="13" text-anchor="middle">Zurück</text>
+<rect x="92" y="86" width="50" height="28" rx="5" fill="#fff" stroke="#555" stroke-width="2"/>
+<text x="117" y="105" font-size="13" text-anchor="middle">Hoch</text>
+<rect x="152" y="86" width="224" height="28" rx="5" fill="#fff3e0" stroke="#e65100" stroke-width="3"/>
+<text x="264" y="105" font-size="13" font-weight="700" fill="#e65100" text-anchor="middle">Datum der Sicherung</text>
+<line x1="264" y1="142" x2="264.0" y2="129.0" stroke="#e65100" stroke-width="3"/><polygon points="264.0,118.0 272.0,132.0 256.0,132.0" fill="#e65100"/>
+<text x="264" y="158" font-size="13" font-weight="700" fill="#e65100" text-anchor="middle">Sicherungsdatum</text>
+<!-- Ordner -->
+<g fill="#ffca28" stroke="#b28704" stroke-width="2">
+<path d="M70,170 h26 l8,10 h46 v60 h-80 Z"/>
+<path d="M230,170 h26 l8,10 h46 v60 h-80 Z"/>
+</g>
+<text x="110" y="262" font-size="14" font-weight="700" text-anchor="middle">Dokumente</text>
+<text x="270" y="262" font-size="14" font-weight="700" text-anchor="middle">Bilder</text>
+<!-- Knopfleiste -->
+<rect x="14" y="296" width="372" height="104" fill="#eceff1"/>
+<circle cx="90" cy="334" r="20" fill="#fff" stroke="#555" stroke-width="2"/>
+<path d="M98,322 l-14,12 l14,12" fill="none" stroke="#222" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="200" cy="334" r="28" fill="#2e7d32"/>
+<path d="M188,334 a12,12 0 1 0 4,-9" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+<path d="M186,318 l6,8 l-9,2 Z" fill="#fff" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="310" cy="334" r="20" fill="#fff" stroke="#555" stroke-width="2"/>
+<path d="M302,322 l14,12 l-14,12" fill="none" stroke="#222" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="90" y="376" font-size="13" text-anchor="middle">ältere</text>
+<text x="90" y="391" font-size="13" text-anchor="middle">Sicherung</text>
+<text x="200" y="384" font-size="14" font-weight="700" fill="#2e7d32" text-anchor="middle">Wiederherstellen</text>
+<text x="310" y="376" font-size="13" text-anchor="middle">neuere</text>
+<text x="310" y="391" font-size="13" text-anchor="middle">Sicherung</text>
+<!-- Erklärung -->
+<line x1="80" y1="436" x2="80.0" y2="417.0" stroke="#e65100" stroke-width="3"/><polygon points="80.0,406.0 88.0,420.0 72.0,420.0" fill="#e65100"/>
+<line x1="320" y1="436" x2="320.0" y2="417.0" stroke="#e65100" stroke-width="3"/><polygon points="320.0,406.0 328.0,420.0 312.0,420.0" fill="#e65100"/>
+<circle cx="34" cy="460" r="14" fill="#e65100"/><text x="34" y="466" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text x="56" y="458" font-size="15" font-weight="700" fill="#e65100">Sicherungsdatum wählen</text>
+<text x="56" y="476" font-size="13" fill="#555">mit den Pfeilen: Datum oben ändert sich</text>
+<circle cx="34" cy="508" r="14" fill="#2e7d32"/><text x="34" y="514" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text x="56" y="506" font-size="15" font-weight="700" fill="#2e7d32">Wiederherstellen klicken</text>
+<text x="56" y="524" font-size="13" fill="#555">Nur eine Datei? Ordner öffnen, Datei markieren</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 530" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Wippe zwischen Sicherung und Wiederherstellung: keine Sicherungsart ist in allem am besten. Vollsicherung: Sicherung dauert am längsten und braucht viel Platz (rot), Wiederherstellung aus 1 Satz schnell (grün). Inkrementell: Sicherung schnell und wenig Platz (grün), Wiederherstellung braucht VS und alle Sätze, aufwendig (rot). Differenziell: Sicherung wird täglich länger und wächst (gelb), Wiederherstellung VS plus letzte, schneller als inkrementell (grün und gelb).</title>
+<rect width="400" height="530" fill="#fff"/>
+<text x="200" y="24" text-anchor="middle" font-size="17" font-weight="700">Sichern oder Zurückholen?</text>
+
+<!-- Wippe -->
+<rect x="30" y="132" width="340" height="10" rx="5" fill="#555"/>
+<polygon points="200,142 176,176 224,176" fill="#999"/>
+<!-- links: Uhr + Speicher -->
+<circle cx="64" cy="82" r="18" fill="#fff" stroke="#555" stroke-width="3"/>
+<g stroke="#555" stroke-width="3" stroke-linecap="round"><line x1="64" y1="82" x2="64" y2="70"/><line x1="64" y1="82" x2="73" y2="86"/></g>
+<rect x="98" y="70" width="34" height="26" fill="#ccd8ee" stroke="#555" stroke-width="2"/>
+<ellipse cx="115" cy="96" rx="17" ry="5" fill="#ccd8ee" stroke="#555" stroke-width="2"/>
+<ellipse cx="115" cy="70" rx="17" ry="5" fill="#e6edf8" stroke="#555" stroke-width="2"/>
+<text x="90" y="124" text-anchor="middle" font-size="15" font-weight="700">Sicherung</text>
+<!-- rechts: Uhr -->
+<circle cx="320" cy="82" r="18" fill="#fff" stroke="#555" stroke-width="3"/>
+<g stroke="#555" stroke-width="3" stroke-linecap="round"><line x1="320" y1="82" x2="320" y2="70"/><line x1="320" y1="82" x2="329" y2="86"/></g>
+<text x="310" y="124" text-anchor="middle" font-size="15" font-weight="700">Wiederherstellung</text>
+<text x="200" y="202" text-anchor="middle" font-size="14" font-weight="700">Keine Art ist in allem am besten.</text>
+
+<!-- Tabellenkopf -->
+<g text-anchor="middle" font-size="14" font-weight="700" fill="#555"><text x="185" y="232">Sicherung</text><text x="324" y="232">Wiederherstellung</text></g>
+
+<!-- Zeilen -->
+<g fill="#f2f5fa"><rect x="10" y="242" width="380" height="84" rx="8"/><rect x="10" y="334" width="380" height="84" rx="8"/><rect x="10" y="426" width="380" height="84" rx="8"/></g>
+<g stroke="#d5dbe6" stroke-width="1.5"><line x1="114" y1="250" x2="114" y2="318"/><line x1="256" y1="250" x2="256" y2="318"/><line x1="114" y1="342" x2="114" y2="410"/><line x1="256" y1="342" x2="256" y2="410"/><line x1="114" y1="434" x2="114" y2="502"/><line x1="256" y1="434" x2="256" y2="502"/></g>
+<g font-size="15" font-weight="700"><text x="20" y="289">Voll</text><text x="20" y="381">inkrementell</text><text x="20" y="473">differenziell</text></g>
+
+<!-- Voll -->
+<circle cx="130" cy="284" r="9" fill="#c62828"/>
+<g font-size="13"><text x="146" y="279">am längsten,</text><text x="146" y="297">viel Platz</text></g>
+<circle cx="272" cy="284" r="9" fill="#2e7d32"/>
+<g font-size="13"><text x="288" y="279">1 Satz,</text><text x="288" y="297">schnell</text></g>
+
+<!-- inkrementell -->
+<circle cx="130" cy="376" r="9" fill="#2e7d32"/>
+<g font-size="13"><text x="146" y="371">schnell,</text><text x="146" y="389">wenig Platz</text></g>
+<circle cx="272" cy="376" r="9" fill="#c62828"/>
+<g font-size="13"><text x="288" y="371">VS + alle,</text><text x="288" y="389">aufwendig</text></g>
+
+<!-- differenziell -->
+<circle cx="130" cy="468" r="9" fill="#F2B100"/>
+<g font-size="13"><text x="146" y="463">wird täglich</text><text x="146" y="481">länger, wächst</text></g>
+<path d="M272,459 a9,9 0 0 0 0,18 Z" fill="#2e7d32"/><path d="M272,459 a9,9 0 0 1 0,18 Z" fill="#F2B100"/>
+<g font-size="13"><text x="288" y="454">VS + letzte,</text><text x="288" y="472">schneller als</text><text x="288" y="490">inkrementell</text></g>
+</svg>

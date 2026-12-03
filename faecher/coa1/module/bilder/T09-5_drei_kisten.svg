@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Drei Kisten im Vergleich. Kiste 1 Dateiversionsverlauf: enthält nur persönliche Dateien wie Dokumente und Fotos. Kiste 2 Systemwiederherstellung: enthält Programme und Einstellungen; deine Dateien bleiben unberührt. Kiste 3 Systemabbild oder Image: enthält die ganze Festplatte mit Windows, Programmen und Dateien.</title>
+<rect width="400" height="560" fill="#fff"/>
+<text x="200" y="26" font-size="17" font-weight="700" text-anchor="middle">Was steckt in welcher Kiste?</text>
+<!-- Kiste 1 -->
+<rect x="14" y="44" width="372" height="150" rx="10" fill="#e3f2fd" stroke="#3a6ed8" stroke-width="3"/>
+<text x="30" y="72" font-size="17" font-weight="700" fill="#1a4fb4">1 Dateiversionsverlauf</text>
+<path d="M40,92 h40 l14,14 v64 h-54 Z" fill="#fff" stroke="#555" stroke-width="2"/>
+<g stroke="#999" stroke-width="2"><line x1="48" y1="120" x2="86" y2="120"/><line x1="48" y1="132" x2="86" y2="132"/><line x1="48" y1="144" x2="76" y2="144"/></g>
+<rect x="110" y="98" width="74" height="60" rx="4" fill="#fff" stroke="#555" stroke-width="2"/>
+<path d="M116,152 l20,-26 l14,16 l10,-10 l18,20 Z" fill="#81c784"/><circle cx="166" cy="114" r="7" fill="#ffca28"/>
+<text x="204" y="122" font-size="15" font-weight="700">nur persönliche</text>
+<text x="204" y="142" font-size="15" font-weight="700">Dateien</text>
+<text x="204" y="164" font-size="13" fill="#555">Texte, Fotos …</text>
+<!-- Kiste 2 -->
+<rect x="14" y="210" width="372" height="150" rx="10" fill="#fff3e0" stroke="#e65100" stroke-width="3"/>
+<text x="30" y="238" font-size="17" font-weight="700" fill="#b23c00">2 Systemwiederherstellung</text>
+<g transform="translate(70,300)">
+<g fill="#555">
+<rect x="-7" y="-34" width="14" height="68" rx="2"/>
+<rect x="-7" y="-34" width="14" height="68" rx="2" transform="rotate(45)"/>
+<rect x="-7" y="-34" width="14" height="68" rx="2" transform="rotate(90)"/>
+<rect x="-7" y="-34" width="14" height="68" rx="2" transform="rotate(135)"/>
+<circle r="26"/>
+</g>
+<circle r="10" fill="#fff3e0"/>
+</g>
+<text x="120" y="290" font-size="15" font-weight="700">Programme und</text>
+<text x="120" y="310" font-size="15" font-weight="700">Einstellungen</text>
+<rect x="250" y="274" width="124" height="54" rx="8" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<text x="312" y="297" font-size="13" font-weight="700" fill="#2e7d32" text-anchor="middle">deine Dateien</text>
+<text x="312" y="315" font-size="13" font-weight="700" fill="#2e7d32" text-anchor="middle">bleiben</text>
+<!-- Kiste 3 -->
+<rect x="14" y="376" width="372" height="170" rx="10" fill="#eceff1" stroke="#222" stroke-width="3"/>
+<text x="30" y="404" font-size="17" font-weight="700">3 Systemabbild (Image)</text>
+<rect x="34" y="418" width="230" height="110" rx="10" fill="#cfd8dc" stroke="#555" stroke-width="2"/>
+<rect x="46" y="430" width="206" height="24" rx="4" fill="#3a6ed8"/>
+<text x="149" y="447" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">Windows</text>
+<rect x="46" y="460" width="206" height="24" rx="4" fill="#e65100"/>
+<text x="149" y="477" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">Programme</text>
+<rect x="46" y="490" width="206" height="24" rx="4" fill="#2e7d32"/>
+<text x="149" y="507" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">Dateien</text>
+<text x="278" y="462" font-size="15" font-weight="700">die ganze</text>
+<text x="278" y="482" font-size="15" font-weight="700">Festplatte</text>
+</svg>

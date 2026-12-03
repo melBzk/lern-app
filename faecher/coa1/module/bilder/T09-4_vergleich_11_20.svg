@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 310" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Vergleich der Anzahl Datenträger als zwei Balken aus Kästchen. Oben Unterricht: 6 grüne Sohn-, 4 blaue Vater- und 1 violettes Großvater-Kästchen gleich 11. Unten Variante 5-Tage-Woche mit 1 Jahr Aufbewahrung: 4 Sohn, 4 Vater und 12 Großvater gleich 20. Ein Pfeil zeigt auf die 12 violetten Kästchen: Hier kommt der Unterschied her.</title>
+<rect width="400" height="310" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">11 oder 20 Datenträger?</text>
+<text x="14" y="58" font-size="15" font-weight="700">Unterricht</text>
+<text x="390" y="58" text-anchor="end" font-size="13" fill="#555">(gilt für die Klausur)</text>
+<rect x="14" y="66" width="15" height="30" rx="2" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1.2"/>
+<rect x="31" y="66" width="15" height="30" rx="2" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1.2"/>
+<rect x="48" y="66" width="15" height="30" rx="2" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1.2"/>
+<rect x="65" y="66" width="15" height="30" rx="2" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1.2"/>
+<rect x="82" y="66" width="15" height="30" rx="2" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1.2"/>
+<rect x="99" y="66" width="15" height="30" rx="2" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1.2"/>
+<rect x="116" y="66" width="15" height="30" rx="2" fill="#1e66c8"/>
+<rect x="133" y="66" width="15" height="30" rx="2" fill="#1e66c8"/>
+<rect x="150" y="66" width="15" height="30" rx="2" fill="#1e66c8"/>
+<rect x="167" y="66" width="15" height="30" rx="2" fill="#1e66c8"/>
+<rect x="184" y="66" width="15" height="30" rx="2" fill="#6a1b9a"/>
+<text x="208" y="89" font-size="20" font-weight="700">= 11</text>
+<g font-size="13" font-weight="700">
+<text x="64" y="114" text-anchor="middle" fill="#2e7d32">6 Sohn</text>
+<text x="149" y="114" text-anchor="middle" fill="#1565c0">4 Vater</text>
+<text x="184" y="114" fill="#6a1b9a">1 Großvater</text>
+</g>
+<line x1="10" y1="134" x2="390" y2="134" stroke="#ccc" stroke-width="1"/>
+<text x="14" y="160" font-size="15" font-weight="700">Variante: 5-Tage-Woche, 1 Jahr</text>
+<text x="14" y="180" font-size="13" fill="#555">Annahme: Mo–Fr, Monatssicherungen 1 Jahr aufheben</text>
+<rect x="14" y="192" width="15" height="30" rx="2" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1.2"/>
+<rect x="31" y="192" width="15" height="30" rx="2" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1.2"/>
+<rect x="48" y="192" width="15" height="30" rx="2" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1.2"/>
+<rect x="65" y="192" width="15" height="30" rx="2" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1.2"/>
+<rect x="82" y="192" width="15" height="30" rx="2" fill="#1e66c8"/>
+<rect x="99" y="192" width="15" height="30" rx="2" fill="#1e66c8"/>
+<rect x="116" y="192" width="15" height="30" rx="2" fill="#1e66c8"/>
+<rect x="133" y="192" width="15" height="30" rx="2" fill="#1e66c8"/>
+<rect x="150" y="192" width="15" height="30" rx="2" fill="#6a1b9a"/>
+<rect x="167" y="192" width="15" height="30" rx="2" fill="#6a1b9a"/>
+<rect x="184" y="192" width="15" height="30" rx="2" fill="#6a1b9a"/>
+<rect x="201" y="192" width="15" height="30" rx="2" fill="#6a1b9a"/>
+<rect x="218" y="192" width="15" height="30" rx="2" fill="#6a1b9a"/>
+<rect x="235" y="192" width="15" height="30" rx="2" fill="#6a1b9a"/>
+<rect x="252" y="192" width="15" height="30" rx="2" fill="#6a1b9a"/>
+<rect x="269" y="192" width="15" height="30" rx="2" fill="#6a1b9a"/>
+<rect x="286" y="192" width="15" height="30" rx="2" fill="#6a1b9a"/>
+<rect x="303" y="192" width="15" height="30" rx="2" fill="#6a1b9a"/>
+<rect x="320" y="192" width="15" height="30" rx="2" fill="#6a1b9a"/>
+<rect x="337" y="192" width="15" height="30" rx="2" fill="#6a1b9a"/>
+<rect x="147" y="188" width="208" height="38" rx="4" fill="none" stroke="#c62828" stroke-width="2.5"/>
+<text x="360" y="215" font-size="18" font-weight="700">= 20</text>
+<g font-size="13" font-weight="700">
+<text x="47" y="244" text-anchor="middle" fill="#2e7d32">4 Sohn</text>
+<text x="115" y="244" text-anchor="middle" fill="#1565c0">4 Vater</text>
+<text x="230" y="244" text-anchor="middle" fill="#6a1b9a">12 Großvater</text>
+</g>
+<line x1="330" y1="272" x2="330" y2="244" stroke="#c62828" stroke-width="3.5"/>
+<polygon points="330,228 321,246 339,246" fill="#c62828"/>
+<text x="392" y="292" text-anchor="end" font-size="15" font-weight="700" fill="#c62828">Hier kommt der Unterschied her</text>
+</svg>

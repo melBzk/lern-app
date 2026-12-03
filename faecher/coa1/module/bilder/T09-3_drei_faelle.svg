@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Drei Fälle der Wiederherstellung. Nur Vollsicherung: die letzte Vollsicherung (VS) wird zum PC zurückgespielt. VS plus inkrementell: VS und alle inkrementellen Sicherungen Montag, Dienstag, Mittwoch werden zurückgespielt, in der Reihenfolge 1 bis 4. VS plus differenziell: nur VS und die letzte, größte differenzielle Sicherung vom Mittwoch werden zurückgespielt; Montag und Dienstag sind grau durchgestrichen. Immer zuerst die Vollsicherung, dann der Reihe nach.</title>
+<rect width="400" height="600" fill="#fff"/>
+<text x="200" y="24" text-anchor="middle" font-size="17" font-weight="700">Was spiele ich zurück?</text>
+
+<!-- Zeilen-Hintergründe -->
+<g fill="#f2f5fa"><rect x="10" y="38" width="380" height="166" rx="10"/><rect x="10" y="214" width="380" height="166" rx="10"/><rect x="10" y="390" width="380" height="166" rx="10"/></g>
+<g font-size="16" font-weight="700"><text x="22" y="64">Nur Vollsicherung</text><text x="22" y="240">VS + inkrementell</text><text x="22" y="416">VS + differenziell</text></g>
+
+<!-- PC-Symbole -->
+<g>
+<rect x="320" y="82" width="64" height="40" rx="4" fill="#555"/><rect x="325" y="87" width="54" height="30" fill="#dfe9fb"/><rect x="346" y="122" width="12" height="8" fill="#555"/><rect x="336" y="130" width="32" height="4" rx="2" fill="#555"/>
+<rect x="320" y="258" width="64" height="40" rx="4" fill="#555"/><rect x="325" y="263" width="54" height="30" fill="#dfe9fb"/><rect x="346" y="298" width="12" height="8" fill="#555"/><rect x="336" y="306" width="32" height="4" rx="2" fill="#555"/>
+<rect x="320" y="434" width="64" height="40" rx="4" fill="#555"/><rect x="325" y="439" width="54" height="30" fill="#dfe9fb"/><rect x="346" y="474" width="12" height="8" fill="#555"/><rect x="336" y="482" width="32" height="4" rx="2" fill="#555"/>
+</g>
+<g text-anchor="middle" font-size="14" font-weight="700"><text x="352" y="107">PC</text><text x="352" y="283">PC</text><text x="352" y="459">PC</text></g>
+
+<!-- Zeile 1 -->
+<rect x="20" y="98" width="80" height="44" rx="4" fill="#3a6ed8"/>
+<text x="60" y="126" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">VS</text>
+<g stroke="#2e7d32" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"><polyline points="60,142 60,162 352,162 352,146"/></g>
+<polygon points="352,136 343,149 361,149" fill="#2e7d32"/>
+<circle cx="60" cy="84" r="10" fill="#2e7d32"/><text x="60" y="89" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">1</text>
+<text x="22" y="190" font-size="15">die <tspan font-weight="700">letzte</tspan> Vollsicherung</text>
+
+<!-- Zeile 2: inkrementell -->
+<rect x="20" y="274" width="60" height="44" rx="4" fill="#3a6ed8"/>
+<g fill="#F2B100"><rect x="92" y="274" width="36" height="44" rx="4"/><rect x="136" y="274" width="36" height="44" rx="4"/><rect x="180" y="274" width="36" height="44" rx="4"/></g>
+<g text-anchor="middle" font-weight="700"><text x="50" y="302" font-size="15" fill="#fff">VS</text><text x="110" y="301" font-size="13">Mo</text><text x="154" y="301" font-size="13">Di</text><text x="198" y="301" font-size="13">Mi</text></g>
+<g stroke="#2e7d32" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"><polyline points="50,318 50,338 352,338 352,322"/><line x1="110" y1="318" x2="110" y2="338"/><line x1="154" y1="318" x2="154" y2="338"/><line x1="198" y1="318" x2="198" y2="338"/></g>
+<polygon points="352,312 343,325 361,325" fill="#2e7d32"/>
+<g fill="#2e7d32"><circle cx="50" cy="260" r="10"/><circle cx="110" cy="260" r="10"/><circle cx="154" cy="260" r="10"/><circle cx="198" cy="260" r="10"/></g>
+<g text-anchor="middle" font-size="13" font-weight="700" fill="#fff"><text x="50" y="265">1</text><text x="110" y="265">2</text><text x="154" y="265">3</text><text x="198" y="265">4</text></g>
+<text x="22" y="366" font-size="15">VS + <tspan font-weight="700" fill="#c62828">ALLE</tspan> inkrementellen</text>
+
+<!-- Zeile 3: differenziell -->
+<rect x="20" y="450" width="60" height="44" rx="4" fill="#3a6ed8"/>
+<g fill="#e0e0e0" stroke="#999" stroke-width="1.5"><rect x="92" y="450" width="24" height="44" rx="4"/><rect x="124" y="450" width="38" height="44" rx="4"/></g>
+<rect x="170" y="450" width="56" height="44" rx="4" fill="#F2B100"/>
+<g text-anchor="middle" font-weight="700"><text x="50" y="478" font-size="15" fill="#fff">VS</text><text x="104" y="477" font-size="13" fill="#888">Mo</text><text x="143" y="477" font-size="13" fill="#888">Di</text><text x="198" y="477" font-size="13">Mi</text></g>
+<g stroke="#777" stroke-width="3" stroke-linecap="round"><line x1="94" y1="490" x2="114" y2="454"/><line x1="127" y1="490" x2="159" y2="454"/></g>
+<g stroke="#2e7d32" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"><polyline points="50,494 50,514 352,514 352,498"/><line x1="198" y1="494" x2="198" y2="514"/></g>
+<polygon points="352,488 343,501 361,501" fill="#2e7d32"/>
+<g fill="#2e7d32"><circle cx="50" cy="436" r="10"/><circle cx="198" cy="436" r="10"/></g>
+<g text-anchor="middle" font-size="13" font-weight="700" fill="#fff"><text x="50" y="441">1</text><text x="198" y="441">2</text></g>
+<text x="22" y="542" font-size="15">VS + nur die <tspan font-weight="700" fill="#c62828">LETZTE</tspan> differenzielle</text>
+
+<text x="200" y="584" text-anchor="middle" font-size="14" font-weight="700">Immer zuerst die VS, dann der Reihe nach.</text>
+</svg>

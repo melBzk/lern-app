@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Zeitstrahl, rechts heute, nach links früher. Direkt vor heute 6 dichte grüne Punkte: letzte Woche, jeder Tag, Söhne. Weiter links 4 blaue Punkte im Wochenabstand: letzte 4 Wochen, je Sonntag, Väter. Ganz links 1 violetter Punkt: Monatsstand, Großvater. Darüber: je älter, desto gröber.</title>
+<rect width="400" height="300" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Wie weit kannst du zurück?</text>
+
+<!-- je älter, desto gröber -->
+<text x="200" y="66" text-anchor="middle" font-size="15" font-weight="700" fill="#c62828">je älter, desto gröber</text>
+<line x1="300" y1="80" x2="116" y2="80" stroke="#c62828" stroke-width="3"/>
+<polygon points="100,80 118,72 118,88" fill="#c62828"/>
+
+<!-- Zeitachse -->
+<line x1="26" y1="130" x2="374" y2="130" stroke="#555" stroke-width="3"/>
+<polygon points="10,130 28,122 28,138" fill="#555"/>
+<text x="12" y="112" font-size="13" font-weight="700" fill="#555">früher</text>
+<line x1="378" y1="116" x2="378" y2="144" stroke="#222" stroke-width="3"/>
+<text x="392" y="112" text-anchor="end" font-size="14" font-weight="700">heute</text>
+
+<!-- Punkte -->
+<circle cx="40" cy="130" r="9" fill="#6a1b9a"/>
+<g fill="#1e66c8"><circle cx="105" cy="130" r="8"/><circle cx="150" cy="130" r="8"/><circle cx="195" cy="130" r="8"/><circle cx="240" cy="130" r="8"/></g>
+<g fill="#43a047"><circle cx="290" cy="130" r="6"/><circle cx="304" cy="130" r="6"/><circle cx="318" cy="130" r="6"/><circle cx="332" cy="130" r="6"/><circle cx="346" cy="130" r="6"/><circle cx="360" cy="130" r="6"/></g>
+
+<!-- Klammern -->
+<g fill="none" stroke-width="2.5">
+<path d="M30,150 v8 h20 v-8" stroke="#6a1b9a"/>
+<path d="M95,150 v8 h155 v-8" stroke="#1565c0"/>
+<path d="M282,150 v8 h86 v-8" stroke="#2e7d32"/>
+<line x1="40" y1="158" x2="40" y2="168" stroke="#6a1b9a"/>
+<line x1="172" y1="158" x2="172" y2="168" stroke="#1565c0"/>
+<line x1="325" y1="158" x2="325" y2="168" stroke="#2e7d32"/>
+</g>
+
+<!-- Beschriftungen -->
+<g font-size="14" text-anchor="middle">
+<text x="325" y="188" font-weight="700" fill="#2e7d32">letzte Woche</text>
+<text x="325" y="207">jeder Tag</text>
+<text x="325" y="226" font-weight="700" fill="#2e7d32">(Söhne)</text>
+<text x="172" y="188" font-weight="700" fill="#1565c0">letzte 4 Wochen</text>
+<text x="172" y="207">je Sonntag</text>
+<text x="172" y="226" font-weight="700" fill="#1565c0">(Väter)</text>
+</g>
+<g font-size="14">
+<text x="10" y="188" font-weight="700" fill="#6a1b9a">Monats-</text>
+<text x="10" y="207">stand</text>
+<text x="10" y="226" font-weight="700" fill="#6a1b9a">(Groß-</text>
+<text x="10" y="245" font-weight="700" fill="#6a1b9a">vater)</text>
+</g>
+
+<text x="200" y="282" text-anchor="middle" font-size="13" fill="#555">Abstände nicht maßstabsgetreu</text>
+</svg>

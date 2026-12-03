@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 580" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Der USB-Stick: nur zum Transport. Oben ein USB-Stick mit Koffer und grünem Häkchen: Transport, Daten von A nach B bringen, okay. In der Mitte derselbe Stick in einer Schublade, daneben ein Kalender mit Jahre später und ein Warndreieck: Er kann ohne Vorwarnung ausfallen. Rotes Kreuz: nicht zum dauerhaften Archivieren. Ein Pfeil nach unten zur externen Festplatte: besser.</title>
+<rect width="400" height="580" fill="#fff"/>
+<text x="200" y="24" text-anchor="middle" font-size="17" font-weight="700">Der USB-Stick: nur zum Transport</text>
+
+<!-- Teil 1 Transport okay -->
+<rect x="10" y="38" width="380" height="150" rx="10" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<text x="24" y="62" font-size="15" font-weight="700">Transport: okay</text>
+<!-- A -> B mit Stick und Koffer -->
+<text x="36" y="122" font-size="22" font-weight="700" fill="#555">A</text>
+<rect x="66" y="96" width="50" height="22" rx="4" fill="#3a6ed8"/>
+<rect x="116" y="101" width="14" height="12" fill="#ccc" stroke="#555" stroke-width="1.5"/>
+<rect x="140" y="90" width="64" height="46" rx="6" fill="#8d6e63"/>
+<path d="M160,90 v-8 h24 v8" fill="none" stroke="#5d4037" stroke-width="4"/>
+<line x1="140" y1="108" x2="204" y2="108" stroke="#5d4037" stroke-width="2"/>
+<line x1="212" y1="114" x2="252" y2="114" stroke="#555" stroke-width="4"/>
+<polygon points="266,114 250,104 250,124" fill="#555"/>
+<text x="272" y="122" font-size="22" font-weight="700" fill="#555">B</text>
+<circle cx="342" cy="112" r="24" fill="#2e7d32"/>
+<path d="M330,113 l8,9 l16,-19" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="200" y="172" text-anchor="middle" font-size="13">Daten von A nach B bringen</text>
+
+<!-- Teil 2 Aufbewahren nein -->
+<rect x="10" y="202" width="380" height="226" rx="10" fill="#ffebee" stroke="#c62828" stroke-width="2"/>
+<text x="24" y="226" font-size="15" font-weight="700">Aufbewahren: nein</text>
+<!-- Schublade mit Stick -->
+<rect x="28" y="244" width="150" height="90" rx="4" fill="#bcaaa4" stroke="#5d4037" stroke-width="2.5"/>
+<rect x="38" y="284" width="130" height="42" rx="3" fill="#a1887f" stroke="#5d4037" stroke-width="2"/>
+<rect x="84" y="300" width="38" height="7" rx="3" fill="#5d4037"/>
+<rect x="66" y="258" width="50" height="22" rx="4" fill="#3a6ed8"/>
+<rect x="116" y="263" width="14" height="12" fill="#ccc" stroke="#555" stroke-width="1.5"/>
+<!-- Warndreieck am Stick -->
+<polygon points="160,236 184,278 136,278" fill="#F2B100" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<text x="160" y="274" text-anchor="middle" font-size="20" font-weight="700">!</text>
+<!-- Kalender -->
+<rect x="212" y="246" width="72" height="72" rx="6" fill="#fff" stroke="#555" stroke-width="2"/>
+<rect x="212" y="246" width="72" height="20" rx="6" fill="#c62828"/>
+<rect x="212" y="258" width="72" height="8" fill="#c62828"/>
+<g fill="#bbb"><rect x="222" y="276" width="10" height="8"/><rect x="238" y="276" width="10" height="8"/><rect x="254" y="276" width="10" height="8"/><rect x="270" y="276" width="6" height="8"/><rect x="222" y="292" width="10" height="8"/><rect x="238" y="292" width="10" height="8"/><rect x="254" y="292" width="10" height="8"/></g>
+<text x="248" y="336" text-anchor="middle" font-size="13">Jahre später …</text>
+<!-- rotes Kreuz -->
+<g stroke="#c62828" stroke-width="8" stroke-linecap="round">
+<line x1="316" y1="256" x2="364" y2="304"/><line x1="364" y1="256" x2="316" y2="304"/>
+</g>
+<text x="200" y="372" text-anchor="middle" font-size="14" font-weight="700" fill="#c62828">kann ohne Vorwarnung ausfallen</text>
+<text x="200" y="398" text-anchor="middle" font-size="13">darum nicht zum dauerhaften</text>
+<text x="200" y="415" text-anchor="middle" font-size="13">Archivieren</text>
+
+<!-- Pfeil zu besser -->
+<line x1="200" y1="434" x2="200" y2="458" stroke="#2e7d32" stroke-width="5"/>
+<polygon points="200,472 189,454 211,454" fill="#2e7d32"/>
+
+<!-- Teil 3 besser -->
+<rect x="10" y="478" width="380" height="94" rx="10" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<rect x="44" y="496" width="92" height="56" rx="7" fill="#546e7a"/>
+<rect x="52" y="503" width="76" height="42" rx="4" fill="#78909c"/>
+<circle cx="120" cy="538" r="3" fill="#81c784"/>
+<text x="160" y="518" font-size="16" font-weight="700" fill="#2e7d32">besser:</text>
+<text x="160" y="542" font-size="15" font-weight="700">externe Festplatte</text>
+</svg>

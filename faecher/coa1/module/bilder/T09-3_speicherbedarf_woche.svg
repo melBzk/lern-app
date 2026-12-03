@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 650" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Speicherbedarf einer Woche, drei Balken auf gleicher Skala 0 bis 7 TB. A: jeden Tag Vollsicherung, 7 Blöcke zu 1 TB, 7 mal 1000 GB gleich 7 TB. B: Sonntag Vollsicherung 1 TB plus Montag bis Samstag inkrementell je 50 GB, 6 mal 50 gleich 300 GB, zusammen 1300 GB gleich 1,3 TB. C: Sonntag Vollsicherung 1 TB plus Montag bis Samstag differenziell 50, 100, 150, 200, 250, 300 GB, zusammen 1050 GB, insgesamt 2050 GB gleich 2,05 TB. Annahme: 1 TB Daten, täglich 50 GB geändert, jeden Tag andere Dateien, 1 TB gleich 1000 GB, keine Kompression, alle Sätze der Woche bleiben.</title>
+<rect width="400" height="650" fill="#fff"/>
+<text x="200" y="24" text-anchor="middle" font-size="17" font-weight="700">Speicherbedarf einer Woche</text>
+
+<!-- Skala -->
+<line x1="20" y1="66" x2="370" y2="66" stroke="#555" stroke-width="1.5"/>
+<g stroke="#555" stroke-width="1.5"><line x1="20" y1="62" x2="20" y2="70"/><line x1="70" y1="62" x2="70" y2="70"/><line x1="120" y1="62" x2="120" y2="70"/><line x1="170" y1="62" x2="170" y2="70"/><line x1="220" y1="62" x2="220" y2="70"/><line x1="270" y1="62" x2="270" y2="70"/><line x1="320" y1="62" x2="320" y2="70"/><line x1="370" y1="62" x2="370" y2="70"/></g>
+<g text-anchor="middle" font-size="13" fill="#555"><text x="20" y="56">0</text><text x="70" y="56">1</text><text x="120" y="56">2</text><text x="170" y="56">3</text><text x="220" y="56">4</text><text x="270" y="56">5</text><text x="320" y="56">6</text><text x="370" y="56" text-anchor="end">7 TB</text></g>
+
+<!-- A -->
+<text x="20" y="94" font-size="15" font-weight="700">A  Jeden Tag Voll (7×)</text>
+<g fill="#3a6ed8" stroke="#fff" stroke-width="2"><rect x="20" y="102" width="50" height="30"/><rect x="70" y="102" width="50" height="30"/><rect x="120" y="102" width="50" height="30"/><rect x="170" y="102" width="50" height="30"/><rect x="220" y="102" width="50" height="30"/><rect x="270" y="102" width="50" height="30"/><rect x="320" y="102" width="50" height="30"/></g>
+<g text-anchor="middle" font-size="13" font-weight="700" fill="#fff"><text x="45" y="122">1 TB</text><text x="95" y="122">1 TB</text><text x="145" y="122">1 TB</text><text x="195" y="122">1 TB</text><text x="245" y="122">1 TB</text><text x="295" y="122">1 TB</text><text x="345" y="122">1 TB</text></g>
+<text x="380" y="156" text-anchor="end" font-size="15" font-weight="700">7 × 1000 GB = <tspan fill="#c62828" font-size="17">7 TB</tspan></text>
+
+<!-- B -->
+<text x="20" y="190" font-size="15" font-weight="700">B  So Voll + Mo–Sa inkrementell</text>
+<rect x="20" y="198" width="50" height="30" fill="#3a6ed8"/>
+<text x="45" y="218" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">1 TB</text>
+<rect x="70" y="198" width="15" height="30" fill="#F2B100"/>
+<g stroke="#fff" stroke-width="0.8"><line x1="72.5" y1="198" x2="72.5" y2="228"/><line x1="75" y1="198" x2="75" y2="228"/><line x1="77.5" y1="198" x2="77.5" y2="228"/><line x1="80" y1="198" x2="80" y2="228"/><line x1="82.5" y1="198" x2="82.5" y2="228"/></g>
+<text x="96" y="220" font-size="18" font-weight="700" fill="#c62828">= 1,3 TB</text>
+<!-- Lupe B -->
+<rect x="14" y="238" width="372" height="96" rx="8" fill="#f2f5fa"/>
+<text x="24" y="258" font-size="13" fill="#555">vergrößert: Mo–Sa</text>
+<text x="380" y="258" text-anchor="end" font-size="13">6 × 50 GB = 300 GB</text>
+<g fill="#F2B100"><rect x="110" y="292.5" width="30" height="7.5"/><rect x="148" y="292.5" width="30" height="7.5"/><rect x="186" y="292.5" width="30" height="7.5"/><rect x="224" y="292.5" width="30" height="7.5"/><rect x="262" y="292.5" width="30" height="7.5"/><rect x="300" y="292.5" width="30" height="7.5"/></g>
+<g text-anchor="middle" font-size="13"><text x="125" y="287">50</text><text x="163" y="287">50</text><text x="201" y="287">50</text><text x="239" y="287">50</text><text x="277" y="287">50</text><text x="315" y="287">50</text></g>
+<g text-anchor="middle" font-size="13" fill="#555"><text x="125" y="318">Mo</text><text x="163" y="318">Di</text><text x="201" y="318">Mi</text><text x="239" y="318">Do</text><text x="277" y="318">Fr</text><text x="315" y="318">Sa</text></g>
+<text x="24" y="300" font-size="13" fill="#555">GB</text>
+<text x="380" y="356" text-anchor="end" font-size="14" font-weight="700">1000 + 300 = 1300 GB</text>
+
+<!-- C -->
+<text x="20" y="390" font-size="15" font-weight="700">C  So Voll + Mo–Sa differenziell</text>
+<rect x="20" y="398" width="50" height="30" fill="#3a6ed8"/>
+<text x="45" y="418" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">1 TB</text>
+<rect x="70" y="398" width="52.5" height="30" fill="#F2B100"/>
+<g stroke="#fff" stroke-width="0.8"><line x1="72.5" y1="398" x2="72.5" y2="428"/><line x1="77.5" y1="398" x2="77.5" y2="428"/><line x1="85" y1="398" x2="85" y2="428"/><line x1="95" y1="398" x2="95" y2="428"/><line x1="107.5" y1="398" x2="107.5" y2="428"/></g>
+<text x="134" y="420" font-size="18" font-weight="700" fill="#c62828">= 2,05 TB</text>
+<!-- Lupe C -->
+<rect x="14" y="438" width="372" height="116" rx="8" fill="#f2f5fa"/>
+<text x="24" y="455" font-size="13" fill="#555">vergrößert: Mo–Sa</text>
+<text x="380" y="455" text-anchor="end" font-size="13">zusammen 1050 GB</text>
+<g fill="#F2B100"><rect x="110" y="512.5" width="30" height="7.5"/><rect x="148" y="505" width="30" height="15"/><rect x="186" y="497.5" width="30" height="22.5"/><rect x="224" y="490" width="30" height="30"/><rect x="262" y="482.5" width="30" height="37.5"/><rect x="300" y="475" width="30" height="45"/></g>
+<g text-anchor="middle" font-size="13"><text x="125" y="507">50</text><text x="163" y="500">100</text><text x="201" y="492">150</text><text x="239" y="485">200</text><text x="277" y="477">250</text><text x="315" y="470">300</text></g>
+<g text-anchor="middle" font-size="13" fill="#555"><text x="125" y="538">Mo</text><text x="163" y="538">Di</text><text x="201" y="538">Mi</text><text x="239" y="538">Do</text><text x="277" y="538">Fr</text><text x="315" y="538">Sa</text></g>
+<text x="24" y="520" font-size="13" fill="#555">GB</text>
+<text x="380" y="576" text-anchor="end" font-size="14" font-weight="700">1000 + 1050 = 2050 GB</text>
+
+<!-- Annahme -->
+<rect x="10" y="588" width="380" height="56" rx="10" fill="#fff8e1" stroke="#F2B100" stroke-width="2"/>
+<g font-size="13"><text x="22" y="609"><tspan font-weight="700">Annahme:</tspan> 1 TB Daten, täglich 50 GB geändert,</text><text x="22" y="629">jeden Tag andere Dateien; 1 TB = 1000 GB</text></g>
+</svg>

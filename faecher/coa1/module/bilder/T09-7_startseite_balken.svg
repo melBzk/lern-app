@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Skizze der Startseite eines Backup-Programms. Oben: Letzte Sicherung erfolgreich, mit Umfang der Sicherung. In der Mitte ein Balkendiagramm mit sieben Balken, einer hoch, sechs niedrig: unterschiedlich hohe Balken bedeuten verschiedene Sicherungsmethoden. Darunter der Knopf Backup Now, damit sichert man jetzt von Hand. Unten rechts in der Taskleiste ein kleines Programmsymbol: Doppelklick öffnet das Programm.</title>
+<rect width="400" height="600" fill="#fff"/>
+<!-- Fenster -->
+<rect x="14" y="14" width="372" height="430" rx="8" fill="#fff" stroke="#222" stroke-width="3"/>
+<path d="M14,22 a8,8 0 0 1 8,-8 h356 a8,8 0 0 1 8,8 v20 h-372 Z" fill="#555"/>
+<text x="28" y="35" font-size="13" font-weight="700" fill="#fff">Backup-Programm · Startseite</text>
+<rect x="28" y="54" width="344" height="58" rx="6" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<path d="M42,84 l6,7 l12,-14" fill="none" stroke="#2e7d32" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="70" y="78" font-size="15" font-weight="700">Letzte Sicherung: erfolgreich</text>
+<text x="70" y="100" font-size="14" fill="#555">Umfang der Sicherung</text>
+<!-- Balken -->
+<line x1="40" y1="270" x2="360" y2="270" stroke="#555" stroke-width="2"/>
+<g fill="#3a6ed8">
+<rect x="52" y="140" width="30" height="130"/>
+<rect x="98" y="244" width="30" height="26"/>
+<rect x="144" y="250" width="30" height="20"/>
+<rect x="190" y="240" width="30" height="30"/>
+<rect x="236" y="248" width="30" height="22"/>
+<rect x="282" y="242" width="30" height="28"/>
+<rect x="328" y="246" width="30" height="24"/>
+</g>
+<text x="96" y="162" font-size="13" font-weight="700" fill="#1a4fb4">unterschiedlich hoch =</text>
+<text x="96" y="180" font-size="13" font-weight="700" fill="#1a4fb4">verschiedene Sicherungsmethoden</text>
+<text x="96" y="198" font-size="13" fill="#555">(nicht jedes Mal alles gesichert)</text>
+<!-- Backup Now -->
+<rect x="90" y="300" width="220" height="56" rx="28" fill="#e65100"/>
+<text x="200" y="335" font-size="19" font-weight="700" fill="#fff" text-anchor="middle">Backup Now</text>
+<text x="200" y="384" font-size="15" font-weight="700" fill="#b23c00" text-anchor="middle">= jetzt von Hand sichern</text>
+<text x="200" y="420" font-size="13" fill="#555" text-anchor="middle">Auftrag ändern: über das Menü</text>
+<!-- Taskleiste -->
+<rect x="0" y="540" width="400" height="44" fill="#263238"/>
+<rect x="12" y="550" width="24" height="24" rx="3" fill="#90a4ae"/>
+<rect x="290" y="550" width="24" height="24" rx="4" fill="#e65100"/>
+<path d="M296,566 v-8 l6,-4 l6,4 v8 Z" fill="#fff"/>
+<text x="384" y="567" font-size="13" fill="#fff" text-anchor="end">12:00</text>
+<line x1="302" y1="508" x2="302.0" y2="535.0" stroke="#555" stroke-width="3"/><polygon points="302.0,546.0 294.0,532.0 310.0,532.0" fill="#555"/>
+<text x="20" y="476" font-size="14" font-weight="700">Symbol in der Taskleiste (unten rechts):</text>
+<text x="20" y="498" font-size="14" font-weight="700" fill="#b23c00">Doppelklick öffnet das Programm</text>
+</svg>

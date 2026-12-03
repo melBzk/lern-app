@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 410" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Ein Monat im Kalender mit 4 Wochen und den Tagen Montag bis Sonntag. Montag bis Samstag grün: in jeder Woche dieselben Sohn-Datenträger S-Mo bis S-Sa, sie werden nächste Woche überschrieben. Sonntag blau: Woche 1 V1, Woche 2 V2, Woche 3 V3, Woche 4 V4. Nach Woche 4 ein violetter Kasten: G, die Monatssicherung. Unten: grün gleich Sohn, blau gleich Vater, violett gleich Großvater.</title>
+<rect width="400" height="410" fill="#fff"/>
+<text x="200" y="24" text-anchor="middle" font-size="17" font-weight="700">Ein Monat: die Rotation</text>
+<g font-size="14" font-weight="700" text-anchor="middle" fill="#555">
+<text x="53.5" y="56">Mo</text>
+<text x="94.5" y="56">Di</text>
+<text x="135.5" y="56">Mi</text>
+<text x="176.5" y="56">Do</text>
+<text x="217.5" y="56">Fr</text>
+<text x="258.5" y="56">Sa</text>
+<text x="299.5" y="56">So</text>
+</g>
+<g font-size="14" font-weight="700" text-anchor="middle" fill="#555">
+<text x="17" y="93">W1</text>
+<text x="17" y="143">W2</text>
+<text x="17" y="193">W3</text>
+<text x="17" y="243">W4</text>
+</g>
+<rect x="34" y="66" width="39" height="44" rx="4" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1.2"/>
+<text x="53.5" y="85" text-anchor="middle" font-size="13" font-weight="700" fill="#1b5e20">S-Mo</text>
+<path d="M59.5,98 a6,6 0 1 1 -2,-4.5" fill="none" stroke="#c62828" stroke-width="2"/>
+<polygon points="58.5,89 59.5,96 52.5,94" fill="#c62828"/>
+<rect x="75" y="66" width="39" height="44" rx="4" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1.2"/>
+<text x="94.5" y="85" text-anchor="middle" font-size="13" font-weight="700" fill="#1b5e20">S-Di</text>
+<rect x="116" y="66" width="39" height="44" rx="4" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1.2"/>
+<text x="135.5" y="85" text-anchor="middle" font-size="13" font-weight="700" fill="#1b5e20">S-Mi</text>
+<rect x="157" y="66" width="39" height="44" rx="4" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1.2"/>
+<text x="176.5" y="85" text-anchor="middle" font-size="13" font-weight="700" fill="#1b5e20">S-Do</text>
+<rect x="198" y="66" width="39" height="44" rx="4" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1.2"/>
+<text x="217.5" y="85" text-anchor="middle" font-size="13" font-weight="700" fill="#1b5e20">S-Fr</text>
+<rect x="239" y="66" width="39" height="44" rx="4" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1.2"/>
+<text x="258.5" y="85" text-anchor="middle" font-size="13" font-weight="700" fill="#1b5e20">S-Sa</text>
+<rect x="280" y="66" width="39" height="44" rx="4" fill="#1e66c8"/>
+<text x="299.5" y="93" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">V1</text>
+<rect x="34" y="116" width="39" height="44" rx="4" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1.2"/>
+<text x="53.5" y="135" text-anchor="middle" font-size="13" font-weight="700" fill="#1b5e20">S-Mo</text>
+<path d="M59.5,148 a6,6 0 1 1 -2,-4.5" fill="none" stroke="#c62828" stroke-width="2"/>
+<polygon points="58.5,139 59.5,146 52.5,144" fill="#c62828"/>
+<rect x="75" y="116" width="39" height="44" rx="4" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1.2"/>
+<text x="94.5" y="135" text-anchor="middle" font-size="13" font-weight="700" fill="#1b5e20">S-Di</text>
+<rect x="116" y="116" width="39" height="44" rx="4" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1.2"/>
+<text x="135.5" y="135" text-anchor="middle" font-size="13" font-weight="700" fill="#1b5e20">S-Mi</text>
+<rect x="157" y="116" width="39" height="44" rx="4" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1.2"/>
+<text x="176.5" y="135" text-anchor="middle" font-size="13" font-weight="700" fill="#1b5e20">S-Do</text>
+<rect x="198" y="116" width="39" height="44" rx="4" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1.2"/>
+<text x="217.5" y="135" text-anchor="middle" font-size="13" font-weight="700" fill="#1b5e20">S-Fr</text>
+<rect x="239" y="116" width="39" height="44" rx="4" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1.2"/>
+<text x="258.5" y="135" text-anchor="middle" font-size="13" font-weight="700" fill="#1b5e20">S-Sa</text>
+<rect x="280" y="116" width="39" height="44" rx="4" fill="#1e66c8"/>
+<text x="299.5" y="143" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">V2</text>
+<rect x="34" y="166" width="39" height="44" rx="4" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1.2"/>
+<text x="53.5" y="185" text-anchor="middle" font-size="13" font-weight="700" fill="#1b5e20">S-Mo</text>
+<path d="M59.5,198 a6,6 0 1 1 -2,-4.5" fill="none" stroke="#c62828" stroke-width="2"/>
+<polygon points="58.5,189 59.5,196 52.5,194" fill="#c62828"/>
+<rect x="75" y="166" width="39" height="44" rx="4" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1.2"/>
+<text x="94.5" y="185" text-anchor="middle" font-size="13" font-weight="700" fill="#1b5e20">S-Di</text>
+<rect x="116" y="166" width="39" height="44" rx="4" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1.2"/>
+<text x="135.5" y="185" text-anchor="middle" font-size="13" font-weight="700" fill="#1b5e20">S-Mi</text>
+<rect x="157" y="166" width="39" height="44" rx="4" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1.2"/>
+<text x="176.5" y="185" text-anchor="middle" font-size="13" font-weight="700" fill="#1b5e20">S-Do</text>
+<rect x="198" y="166" width="39" height="44" rx="4" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1.2"/>
+<text x="217.5" y="185" text-anchor="middle" font-size="13" font-weight="700" fill="#1b5e20">S-Fr</text>
+<rect x="239" y="166" width="39" height="44" rx="4" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1.2"/>
+<text x="258.5" y="185" text-anchor="middle" font-size="13" font-weight="700" fill="#1b5e20">S-Sa</text>
+<rect x="280" y="166" width="39" height="44" rx="4" fill="#1e66c8"/>
+<text x="299.5" y="193" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">V3</text>
+<rect x="34" y="216" width="39" height="44" rx="4" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1.2"/>
+<text x="53.5" y="235" text-anchor="middle" font-size="13" font-weight="700" fill="#1b5e20">S-Mo</text>
+<path d="M59.5,248 a6,6 0 1 1 -2,-4.5" fill="none" stroke="#c62828" stroke-width="2"/>
+<polygon points="58.5,239 59.5,246 52.5,244" fill="#c62828"/>
+<rect x="75" y="216" width="39" height="44" rx="4" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1.2"/>
+<text x="94.5" y="235" text-anchor="middle" font-size="13" font-weight="700" fill="#1b5e20">S-Di</text>
+<rect x="116" y="216" width="39" height="44" rx="4" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1.2"/>
+<text x="135.5" y="235" text-anchor="middle" font-size="13" font-weight="700" fill="#1b5e20">S-Mi</text>
+<rect x="157" y="216" width="39" height="44" rx="4" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1.2"/>
+<text x="176.5" y="235" text-anchor="middle" font-size="13" font-weight="700" fill="#1b5e20">S-Do</text>
+<rect x="198" y="216" width="39" height="44" rx="4" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1.2"/>
+<text x="217.5" y="235" text-anchor="middle" font-size="13" font-weight="700" fill="#1b5e20">S-Fr</text>
+<rect x="239" y="216" width="39" height="44" rx="4" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1.2"/>
+<text x="258.5" y="235" text-anchor="middle" font-size="13" font-weight="700" fill="#1b5e20">S-Sa</text>
+<rect x="280" y="216" width="39" height="44" rx="4" fill="#1e66c8"/>
+<text x="299.5" y="243" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">V4</text>
+<line x1="319" y1="238" x2="322" y2="238" stroke="#6a1b9a" stroke-width="3"/>
+<polygon points="330,238 321,232 321,244" fill="#6a1b9a"/>
+<rect x="330" y="198" width="66" height="80" rx="6" fill="#6a1b9a"/>
+<text x="363" y="226" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">G</text>
+<text x="363" y="248" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Monats-</text>
+<text x="363" y="265" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">sicherung</text>
+<line x1="53.5" y1="261" x2="53.5" y2="290" stroke="#c62828" stroke-width="2"/>
+<text x="34" y="306" font-size="14" font-weight="700" fill="#c62828">Söhne: nächste Woche überschrieben</text>
+<text x="34" y="330" font-size="14" font-weight="700" fill="#1565c0">Väter: nach Woche 4 wieder V1</text>
+<line x1="10" y1="350" x2="390" y2="350" stroke="#ccc" stroke-width="1"/>
+<rect x="14" y="366" width="18" height="18" rx="3" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1.2"/><text x="38" y="380" font-size="14">Sohn</text>
+<rect x="110" y="366" width="18" height="18" rx="3" fill="#1e66c8"/><text x="134" y="380" font-size="14">Vater</text>
+<rect x="208" y="366" width="18" height="18" rx="3" fill="#6a1b9a"/><text x="232" y="380" font-size="14">Großvater</text>
+</svg>

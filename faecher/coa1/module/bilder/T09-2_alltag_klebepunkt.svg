@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Vergleich aus dem Büro, der rote Klebepunkt. Feld 1: Wer ein Blatt ändert, klebt einen roten Punkt darauf. Danach je nach Art: Inkrementell: Blätter mit Punkt kopieren und den Punkt abziehen, beim nächsten Mal sind sie nicht mehr dabei. Differenziell: Blätter mit Punkt kopieren, der Punkt bleibt kleben, beim nächsten Mal sind sie wieder dabei. Unten: Vollsicherung heißt alles kopieren und alle Punkte ab. Im PC setzt Windows den Punkt selbst, das ist das Archivbit.</title>
+<rect width="400" height="560" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Der rote Klebepunkt im Büro</text>
+
+<!-- Feld 1: Ändern -->
+<rect x="10" y="40" width="380" height="120" rx="10" fill="#f3f3f3"/>
+<circle cx="32" cy="62" r="13" fill="#555"/>
+<text x="32" y="67" fill="#fff" font-size="15" font-weight="700" text-anchor="middle">1</text>
+<path d="M58,56 h44 l14,14 v70 h-58 Z" fill="#fff" stroke="#555" stroke-width="2"/>
+<g stroke="#999" stroke-width="2"><line x1="66" y1="84" x2="106" y2="84"/><line x1="66" y1="96" x2="106" y2="96"/><line x1="66" y1="108" x2="106" y2="108"/><line x1="66" y1="120" x2="96" y2="120"/></g>
+<circle cx="100" cy="122" r="10" fill="#d32f2f"/>
+<!-- Stift -->
+<g transform="translate(120,72) rotate(40)">
+<rect x="0" y="-5" width="46" height="10" fill="#f2b100" stroke="#555" stroke-width="1.5"/>
+<polygon points="0,-5 -12,0 0,5" fill="#e0c9a6" stroke="#555" stroke-width="1.5"/>
+</g>
+<text x="176" y="94" font-size="17" font-weight="700">Blatt ändern</text>
+<text x="176" y="118" font-size="14">geändert = <tspan fill="#d32f2f" font-weight="700">Punkt drauf</tspan></text>
+
+<!-- Verzweigung -->
+<g stroke="#555" stroke-width="3"><line x1="103" y1="160" x2="103" y2="182"/><line x1="297" y1="160" x2="297" y2="182"/></g>
+<g fill="#555"><polygon points="103,195 95,181 111,181"/><polygon points="297,195 289,181 305,181"/></g>
+<text x="200" y="183" text-anchor="middle" font-size="13" fill="#555">danach, je nach Art:</text>
+
+<!-- Feld 2: Inkrementell -->
+<rect x="10" y="198" width="186" height="230" rx="10" fill="#fff3e0" stroke="#e67e22" stroke-width="2"/>
+<text x="103" y="224" text-anchor="middle" font-size="16" font-weight="700" fill="#d35400">Inkrementell</text>
+<!-- Original ohne Punkt -->
+<path d="M24,240 h30 l10,10 v44 h-40 Z" fill="#fff" stroke="#555" stroke-width="2"/>
+<g stroke="#999" stroke-width="2"><line x1="30" y1="260" x2="58" y2="260"/><line x1="30" y1="270" x2="58" y2="270"/></g>
+<circle cx="52" cy="282" r="8" fill="none" stroke="#999" stroke-width="2" stroke-dasharray="3 3"/>
+<circle cx="80" cy="244" r="7" fill="#d32f2f"/>
+<path d="M58,276 q8,-22 16,-28" fill="none" stroke="#d32f2f" stroke-width="2"/>
+<!-- Kopierpfeil -->
+<line x1="72" y1="270" x2="106" y2="270" stroke="#555" stroke-width="3"/>
+<polygon points="118,270 105,262 105,278" fill="#555"/>
+<!-- Kopie -->
+<path d="M124,240 h30 l10,10 v44 h-40 Z" fill="#fff" stroke="#555" stroke-width="2"/>
+<g stroke="#999" stroke-width="2"><line x1="130" y1="260" x2="158" y2="260"/><line x1="130" y1="270" x2="158" y2="270"/></g>
+<g font-size="13" fill="#555" text-anchor="middle"><text x="44" y="312">Original</text><text x="144" y="312">Kopie</text></g>
+<text x="103" y="346" text-anchor="middle" font-size="15" font-weight="700">kopieren +</text>
+<text x="103" y="366" text-anchor="middle" font-size="15" font-weight="700" fill="#d35400">Punkt ab</text>
+<text x="103" y="396" text-anchor="middle" font-size="13">nächstes Mal</text>
+<text x="103" y="414" text-anchor="middle" font-size="13">nicht mehr dabei</text>
+
+<!-- Feld 3: Differenziell -->
+<rect x="204" y="198" width="186" height="230" rx="10" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<text x="297" y="224" text-anchor="middle" font-size="16" font-weight="700" fill="#2e7d32">Differenziell</text>
+<!-- Original mit Punkt -->
+<path d="M218,240 h30 l10,10 v44 h-40 Z" fill="#fff" stroke="#555" stroke-width="2"/>
+<g stroke="#999" stroke-width="2"><line x1="224" y1="260" x2="252" y2="260"/><line x1="224" y1="270" x2="252" y2="270"/></g>
+<circle cx="246" cy="282" r="8" fill="#d32f2f"/>
+<!-- Kopierpfeil -->
+<line x1="266" y1="270" x2="300" y2="270" stroke="#555" stroke-width="3"/>
+<polygon points="312,270 299,262 299,278" fill="#555"/>
+<!-- Kopie -->
+<path d="M318,240 h30 l10,10 v44 h-40 Z" fill="#fff" stroke="#555" stroke-width="2"/>
+<g stroke="#999" stroke-width="2"><line x1="324" y1="260" x2="352" y2="260"/><line x1="324" y1="270" x2="352" y2="270"/></g>
+<g font-size="13" fill="#555" text-anchor="middle"><text x="238" y="312">Original</text><text x="338" y="312">Kopie</text></g>
+<text x="297" y="346" text-anchor="middle" font-size="15" font-weight="700">kopieren –</text>
+<text x="297" y="366" text-anchor="middle" font-size="15" font-weight="700" fill="#2e7d32">Punkt bleibt</text>
+<text x="297" y="396" text-anchor="middle" font-size="13">nächstes Mal</text>
+<text x="297" y="414" text-anchor="middle" font-size="13">wieder dabei</text>
+
+<!-- Vollsicherung -->
+<rect x="10" y="444" width="380" height="66" rx="10" fill="#e8f0fd" stroke="#1f5bc4" stroke-width="2"/>
+<text x="24" y="470" font-size="15" font-weight="700" fill="#1f5bc4">Vollsicherung:</text>
+<text x="24" y="494" font-size="15"><tspan font-weight="700">alles</tspan> kopieren + <tspan font-weight="700">alle</tspan> Punkte ab</text>
+
+<text x="200" y="538" text-anchor="middle" font-size="13" fill="#555">Im PC setzt Windows den „Punkt“ selbst:</text>
+<text x="200" y="555" text-anchor="middle" font-size="13" fill="#555">das <tspan font-weight="700">Archivbit</tspan>.</text>
+</svg>

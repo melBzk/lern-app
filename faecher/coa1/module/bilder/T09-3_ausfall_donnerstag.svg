@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 470" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Ausfall am Donnerstag früh. Kalenderstreifen Sonntag bis Donnerstag, gesichert wird jeweils abends. Sonntag Vollsicherung (VS). Inkrementell: Montag, Dienstag, Mittwoch gleich schmale Sicherungen; zurückgespielt werden VS plus Montag plus Dienstag plus Mittwoch, also 4 Sätze. Differenziell: Montag schmal, Dienstag breiter, Mittwoch am breitesten; Montag und Dienstag sind nicht nötig; zurückgespielt werden VS plus Mittwoch, also 2 Sätze. Annahme: Ausfall Donnerstag früh, vor der Donnerstags-Sicherung.</title>
+<rect width="400" height="470" fill="#fff"/>
+<text x="200" y="24" text-anchor="middle" font-size="17" font-weight="700">Ausfall am Donnerstag früh</text>
+<text x="200" y="46" text-anchor="middle" font-size="13" fill="#555">gesichert wird jeweils abends</text>
+
+<!-- Spalten -->
+<g fill="#f2f5fa"><rect x="20" y="58" width="70" height="236" rx="6"/><rect x="96" y="58" width="58" height="236" rx="6"/><rect x="160" y="58" width="58" height="236" rx="6"/><rect x="224" y="58" width="58" height="236" rx="6"/></g>
+<rect x="288" y="58" width="92" height="236" rx="6" fill="#fdecea"/>
+<g text-anchor="middle" font-size="15" font-weight="700"><text x="55" y="78">So</text><text x="125" y="78">Mo</text><text x="189" y="78">Di</text><text x="253" y="78">Mi</text><text x="334" y="78" fill="#c62828">Do</text></g>
+
+<!-- inkrementell -->
+<text x="26" y="104" font-size="15" font-weight="700">inkrementell</text>
+<rect x="24" y="112" width="62" height="40" rx="4" fill="#3a6ed8" stroke="#2e7d32" stroke-width="3"/>
+<text x="55" y="137" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">VS</text>
+<g fill="#F2B100" stroke="#2e7d32" stroke-width="3"><rect x="114" y="112" width="22" height="40" rx="3"/><rect x="178" y="112" width="22" height="40" rx="3"/><rect x="242" y="112" width="22" height="40" rx="3"/></g>
+<rect x="20" y="164" width="262" height="36" rx="8" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<text x="151" y="188" text-anchor="middle" font-size="15" font-weight="700">VS + Mo + Di + Mi = 4 Sätze</text>
+
+<!-- differenziell -->
+<text x="26" y="234" font-size="15" font-weight="700">differenziell</text>
+<text x="128" y="234" font-size="13" fill="#777">(Mo, Di nicht nötig)</text>
+<rect x="24" y="244" width="62" height="40" rx="4" fill="#3a6ed8" stroke="#2e7d32" stroke-width="3"/>
+<text x="55" y="269" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">VS</text>
+<g fill="#e0e0e0" stroke="#999" stroke-width="1.5"><rect x="118" y="244" width="14" height="40" rx="3"/><rect x="174" y="244" width="30" height="40" rx="3"/></g>
+<rect x="230" y="244" width="46" height="40" rx="3" fill="#F2B100" stroke="#2e7d32" stroke-width="3"/>
+<rect x="20" y="300" width="262" height="36" rx="8" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<text x="151" y="324" text-anchor="middle" font-size="15" font-weight="700">VS + Mi = 2 Sätze</text>
+
+<!-- Blitz Ausfall -->
+<polygon points="348,92 314,190 334,190 318,276 360,168 340,168 360,92" fill="#c62828"/>
+<g text-anchor="middle" font-size="15" font-weight="700" fill="#c62828"><text x="334" y="316">Ausfall</text><text x="334" y="334">Do früh</text></g>
+
+<!-- Annahme -->
+<rect x="10" y="356" width="380" height="96" rx="10" fill="#fff8e1" stroke="#F2B100" stroke-width="2"/>
+<text x="24" y="380" font-size="14" font-weight="700">Annahme</text>
+<g font-size="13"><text x="24" y="400">So Vollsicherung (VS), Mo–Mi je abends</text><text x="24" y="418">eine Teilsicherung. Ausfall Do früh,</text><text x="24" y="436">also vor der Donnerstags-Sicherung.</text></g>
+</svg>

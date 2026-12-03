@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 545" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Eine Woche, drei Sicherungsarten, Spalten Sonntag bis Samstag; die Breite eines Kastens steht für die Menge der gesicherten Daten. Zeile 1 Vollsicherung: jeden Tag ein gleich breiter blauer Kasten, jeden Tag wird alles gesichert. Zeile 2 Inkrementell: Sonntag Vollsicherung, Montag bis Samstag sechs gleich schmale orange Kästen, nur seit der letzten Sicherung. Zeile 3 Differenziell: Sonntag Vollsicherung, Montag bis Samstag grüne Kästen, die jeden Tag breiter werden, alles seit der Vollsicherung. Unten: Inkrementell und differenziell brauchen immer eine Vollsicherung als Basis.</title>
+<rect width="400" height="545" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Eine Woche, drei Sicherungsarten</text>
+<text x="200" y="47" text-anchor="middle" font-size="13" fill="#555">Breite des Kastens = Menge der gesicherten Daten</text>
+
+<!-- Tage -->
+<g font-size="15" font-weight="700" text-anchor="middle">
+<text x="48" y="76">So</text><text x="101" y="76">Mo</text><text x="154" y="76">Di</text><text x="207" y="76">Mi</text><text x="260" y="76">Do</text><text x="313" y="76">Fr</text><text x="366" y="76">Sa</text>
+</g>
+<line x1="10" y1="84" x2="390" y2="84" stroke="#bbb" stroke-width="1.5"/>
+
+<!-- Zeile 1: Vollsicherung -->
+<text x="10" y="108" font-size="16" font-weight="700" fill="#1f5bc4">1  Vollsicherung</text>
+<g fill="#1f5bc4">
+<rect x="25" y="118" width="46" height="44" rx="4"/><rect x="78" y="118" width="46" height="44" rx="4"/><rect x="131" y="118" width="46" height="44" rx="4"/><rect x="184" y="118" width="46" height="44" rx="4"/><rect x="237" y="118" width="46" height="44" rx="4"/><rect x="290" y="118" width="46" height="44" rx="4"/><rect x="343" y="118" width="46" height="44" rx="4"/>
+</g>
+<g fill="#fff" font-size="13" font-weight="700" text-anchor="middle">
+<text x="48" y="145">alles</text><text x="101" y="145">alles</text><text x="154" y="145">alles</text><text x="207" y="145">alles</text><text x="260" y="145">alles</text><text x="313" y="145">alles</text><text x="366" y="145">alles</text>
+</g>
+<text x="10" y="184" font-size="14" fill="#1f5bc4">jeden Tag wieder alles</text>
+
+<!-- Zeile 2: Inkrementell -->
+<text x="10" y="222" font-size="16" font-weight="700" fill="#d35400">2  Inkrementell</text>
+<rect x="25" y="232" width="46" height="44" rx="4" fill="#1f5bc4"/>
+<text x="48" y="259" fill="#fff" font-size="13" font-weight="700" text-anchor="middle">VS</text>
+<g fill="#e67e22">
+<rect x="93" y="232" width="16" height="44" rx="3"/><rect x="146" y="232" width="16" height="44" rx="3"/><rect x="199" y="232" width="16" height="44" rx="3"/><rect x="252" y="232" width="16" height="44" rx="3"/><rect x="305" y="232" width="16" height="44" rx="3"/><rect x="358" y="232" width="16" height="44" rx="3"/>
+</g>
+<text x="10" y="298" font-size="14" fill="#d35400"><tspan font-weight="700">gleich schmal:</tspan> nur seit der letzten Sicherung</text>
+
+<!-- Zeile 3: Differenziell -->
+<text x="10" y="338" font-size="16" font-weight="700" fill="#2e7d32">3  Differenziell</text>
+<rect x="25" y="348" width="46" height="44" rx="4" fill="#1f5bc4"/>
+<text x="48" y="375" fill="#fff" font-size="13" font-weight="700" text-anchor="middle">VS</text>
+<g fill="#2e7d32">
+<rect x="78" y="348" width="14" height="44" rx="3"/><rect x="131" y="348" width="20" height="44" rx="3"/><rect x="184" y="348" width="26" height="44" rx="3"/><rect x="237" y="348" width="32" height="44" rx="3"/><rect x="290" y="348" width="38" height="44" rx="3"/><rect x="343" y="348" width="44" height="44" rx="3"/>
+</g>
+<!-- wachsender Pfeil -->
+<polygon points="80,410 360,402 360,418" fill="#a5d6a7"/>
+<polygon points="358,396 386,410 358,424" fill="#2e7d32"/>
+<text x="10" y="446" font-size="14" fill="#2e7d32"><tspan font-weight="700">wächst</tspan> – alles seit der Vollsicherung</text>
+
+<!-- Hinweis -->
+<rect x="10" y="464" width="380" height="68" rx="10" fill="#e8f0fd" stroke="#1f5bc4" stroke-width="2"/>
+<text x="24" y="491" font-size="14"><tspan font-weight="700">VS</tspan> = Vollsicherung. Inkrementell und</text>
+<text x="24" y="515" font-size="14">differenziell brauchen sie <tspan font-weight="700">immer als Basis</tspan>.</text>
+</svg>

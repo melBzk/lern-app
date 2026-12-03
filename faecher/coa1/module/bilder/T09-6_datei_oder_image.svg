@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 620" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Datei-Sicherung oder Image-Sicherung. Oben Datei-Sicherung: Aus der Festplatte werden nur einzelne Dateien, ein Dokument und ein Foto, herausgenommen und in einen Koffer gelegt. Unten Image-Sicherung, also Systemabbild: Die ganze Festplatte mit Windows, Programmen und Dokumenten wird als Ganzes auf eine externe Festplatte kopiert, ein 1:1-Abbild der ganzen Platte. Ganz unten: Beim Totalausfall bringt nur das Image Windows, Programme und Daten zurück.</title>
+<rect width="400" height="620" fill="#fff"/>
+<!-- Datei-Sicherung -->
+<rect x="10" y="10" width="380" height="230" rx="10" fill="#e3f2fd"/>
+<text x="24" y="38" font-size="18" font-weight="700" fill="#1a4fb4">Datei-Sicherung</text>
+<text x="24" y="58" font-size="13" fill="#555">nur einzelne Dateien</text>
+<rect x="24" y="74" width="150" height="130" rx="10" fill="#cfd8dc" stroke="#555" stroke-width="2"/>
+<rect x="34" y="84" width="130" height="30" rx="4" fill="#90a4ae"/>
+<text x="99" y="104" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">Windows</text>
+<rect x="34" y="120" width="130" height="30" rx="4" fill="#90a4ae"/>
+<text x="99" y="140" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">Programme</text>
+<path d="M44,158 h18 l7,7 v32 h-25 Z" fill="#fff" stroke="#3a6ed8" stroke-width="2"/>
+<rect x="80" y="162" width="36" height="30" rx="3" fill="#fff" stroke="#3a6ed8" stroke-width="2"/>
+<path d="M83,189 l10,-13 l8,8 l5,-5 l8,10 Z" fill="#81c784"/>
+<text x="99" y="224" font-size="13" fill="#555" text-anchor="middle">Festplatte</text>
+<path d="M120,176 C180,176 200,150 239.0,150.0" fill="none" stroke="#3a6ed8" stroke-width="4"/><polygon points="250.0,150.0 236.0,158.0 236.0,142.0" fill="#3a6ed8"/>
+<!-- Koffer -->
+<path d="M290,100 v-14 a6,6 0 0 1 6,-6 h28 a6,6 0 0 1 6,6 v14" fill="none" stroke="#795548" stroke-width="5"/>
+<rect x="258" y="100" width="114" height="90" rx="10" fill="#a1887f" stroke="#795548" stroke-width="3"/>
+<path d="M276,116 h18 l7,7 v32 h-25 Z" fill="#fff" stroke="#3a6ed8" stroke-width="2"/>
+<rect x="314" y="120" width="40" height="32" rx="3" fill="#fff" stroke="#3a6ed8" stroke-width="2"/>
+<path d="M317,149 l11,-14 l9,9 l5,-5 l9,10 Z" fill="#81c784"/>
+<text x="315" y="214" font-size="13" font-weight="700" text-anchor="middle">nur Dokument + Foto</text>
+<!-- Image-Sicherung -->
+<rect x="10" y="252" width="380" height="250" rx="10" fill="#fff3e0"/>
+<text x="24" y="280" font-size="18" font-weight="700" fill="#b23c00">Image-Sicherung</text>
+<text x="24" y="300" font-size="13" fill="#555">Systemabbild: die gesamte Festplatte</text>
+<g id="platte">
+<rect x="24" y="316" width="150" height="130" rx="10" fill="#cfd8dc" stroke="#555" stroke-width="2"/>
+<rect x="34" y="326" width="130" height="30" rx="4" fill="#3a6ed8"/>
+<text x="99" y="346" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">Windows</text>
+<rect x="34" y="362" width="130" height="30" rx="4" fill="#e65100"/>
+<text x="99" y="382" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">Programme</text>
+<rect x="34" y="398" width="130" height="30" rx="4" fill="#2e7d32"/>
+<text x="99" y="418" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">Dokumente</text>
+</g>
+<text x="99" y="466" font-size="13" fill="#555" text-anchor="middle">Festplatte</text>
+<line x1="180" y1="381" x2="207.0" y2="381.0" stroke="#e65100" stroke-width="5"/><polygon points="218.0,381.0 204.0,389.0 204.0,373.0" fill="#e65100"/>
+<rect x="224" y="310" width="160" height="142" rx="12" fill="#eceff1" stroke="#222" stroke-width="3"/>
+<g transform="translate(205,0)"><rect x="34" y="326" width="130" height="30" rx="4" fill="#3a6ed8"/>
+<text x="99" y="346" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">Windows</text>
+<rect x="34" y="362" width="130" height="30" rx="4" fill="#e65100"/>
+<text x="99" y="382" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">Programme</text>
+<rect x="34" y="398" width="130" height="30" rx="4" fill="#2e7d32"/>
+<text x="99" y="418" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">Dokumente</text></g>
+<text x="384" y="472" font-size="13" text-anchor="end">externe Festplatte</text>
+<text x="384" y="490" font-size="13" font-weight="700" fill="#b23c00" text-anchor="end">1:1-Abbild der ganzen Platte</text>
+<!-- Totalausfall -->
+<rect x="10" y="516" width="380" height="94" rx="10" fill="#ffebee" stroke="#c62828" stroke-width="3"/>
+<polygon points="40,540 58,572 22,572" fill="#c62828"/><text x="40" y="568" font-size="18" font-weight="700" fill="#fff" text-anchor="middle">!</text>
+<text x="70" y="544" font-size="16" font-weight="700" fill="#c62828">Totalausfall der Festplatte:</text>
+<text x="70" y="566" font-size="15" font-weight="700">nur das Image bringt</text>
+<text x="70" y="588" font-size="15" font-weight="700">Windows + Programme + Daten zurück</text>
+</svg>

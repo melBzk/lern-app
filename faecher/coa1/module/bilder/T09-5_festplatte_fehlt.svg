@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 540" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Wenn die externe Festplatte fehlt: Bild 1: Die Festplatte ist nicht angeschlossen, das Kabel ist durchgestrichen. Windows legt die geänderten Dateien im Laptop in einen Zwischenspeicher. Bild 2: Die Festplatte ist wieder angesteckt. Die Dateien aus dem Zwischenspeicher kommen auf die Festplatte – entweder manuell ausführen oder der Zeitplan läuft automatisch weiter.</title>
+<rect width="400" height="540" fill="#fff"/>
+<text x="200" y="26" font-size="17" font-weight="700" text-anchor="middle">Externe Festplatte fehlt – was nun?</text>
+<!-- Bild 1 -->
+<rect x="10" y="42" width="380" height="226" rx="10" fill="#fff3e0"/>
+<circle cx="34" cy="68" r="14" fill="#e65100"/><text x="34" y="74" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text x="56" y="74" font-size="16" font-weight="700">Festplatte nicht angeschlossen</text>
+<rect x="30" y="94" width="170" height="112" rx="6" fill="#e3f2fd" stroke="#222" stroke-width="3"/>
+<path d="M18,206 h194 l-10,14 h-174 Z" fill="#555"/>
+<rect x="42" y="108" width="146" height="86" rx="6" fill="#fff" stroke="#e65100" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="115" y="128" font-size="13" font-weight="700" fill="#e65100" text-anchor="middle">Zwischenspeicher:</text>
+<g fill="#fff" stroke="#555" stroke-width="2">
+<path d="M62,138 h18 l7,7 v30 h-25 Z"/><path d="M100,138 h18 l7,7 v30 h-25 Z"/><path d="M138,138 h18 l7,7 v30 h-25 Z"/>
+</g>
+<text x="115" y="248" font-size="14" font-weight="700" text-anchor="middle">geänderte Dateien warten</text>
+<path d="M200,150 C240,150 250,150 290,150" fill="none" stroke="#999" stroke-width="4" stroke-dasharray="8 6"/>
+<g stroke="#c62828" stroke-width="5" stroke-linecap="round"><line x1="232" y1="132" x2="262" y2="168"/><line x1="262" y1="132" x2="232" y2="168"/></g>
+<rect x="296" y="118" width="80" height="64" rx="8" fill="#cfd8dc" stroke="#999" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="336" y="204" font-size="13" fill="#555" text-anchor="middle">externe</text>
+<text x="336" y="220" font-size="13" fill="#555" text-anchor="middle">Festplatte</text>
+<!-- Bild 2 -->
+<rect x="10" y="284" width="380" height="244" rx="10" fill="#e8f5e9"/>
+<circle cx="34" cy="310" r="14" fill="#2e7d32"/><text x="34" y="316" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text x="56" y="316" font-size="16" font-weight="700">Festplatte wieder angesteckt</text>
+<rect x="30" y="336" width="170" height="112" rx="6" fill="#e3f2fd" stroke="#222" stroke-width="3"/>
+<path d="M18,448 h194 l-10,14 h-174 Z" fill="#555"/>
+<rect x="42" y="350" width="146" height="86" rx="6" fill="#fff" stroke="#e65100" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="115" y="370" font-size="13" font-weight="700" fill="#e65100" text-anchor="middle">Zwischenspeicher:</text>
+<g fill="#fff" stroke="#555" stroke-width="2">
+<path d="M62,380 h18 l7,7 v30 h-25 Z"/><path d="M100,380 h18 l7,7 v30 h-25 Z"/><path d="M138,380 h18 l7,7 v30 h-25 Z"/>
+</g>
+<line x1="200" y1="392" x2="279.0" y2="392.0" stroke="#2e7d32" stroke-width="5"/><polygon points="290.0,392.0 276.0,400.0 276.0,384.0" fill="#2e7d32"/>
+<rect x="296" y="360" width="80" height="64" rx="8" fill="#cfd8dc" stroke="#555" stroke-width="2"/>
+<circle cx="362" cy="412" r="5" fill="#2e7d32"/>
+<text x="336" y="444" font-size="13" text-anchor="middle">externe</text>
+<text x="336" y="460" font-size="13" text-anchor="middle">Festplatte</text>
+<text x="24" y="490" font-size="14" font-weight="700" fill="#2e7d32">manuell ausführen</text>
+<text x="24" y="512" font-size="14" font-weight="700" fill="#2e7d32">oder Zeitplan läuft weiter</text>
+</svg>

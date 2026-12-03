@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Totalausfall: Die Festplatte ist kaputt, eine neue Festplatte ist eingebaut. Linker Weg mit klassischem Backup-Programm: 1. Windows neu installieren, 2. Backup-Programm installieren, 3. Daten zurückspielen. Rechter Weg mit Image: 1. PC von einem Startmedium starten, 2. Image zurückspielen – fertig. Der linke Weg ist deutlich länger.</title>
+<rect width="400" height="560" fill="#fff"/>
+<rect x="20" y="12" width="360" height="62" rx="10" fill="#ffebee" stroke="#c62828" stroke-width="3"/>
+<text x="200" y="38" font-size="16" font-weight="700" fill="#c62828" text-anchor="middle">Festplatte kaputt</text>
+<text x="200" y="60" font-size="15" text-anchor="middle">neue, leere Festplatte eingebaut</text>
+<line x1="110" y1="76" x2="110.0" y2="93.0" stroke="#555" stroke-width="3"/><polygon points="110.0,104.0 102.0,90.0 118.0,90.0" fill="#555"/>
+<line x1="290" y1="76" x2="290.0" y2="93.0" stroke="#555" stroke-width="3"/><polygon points="290.0,104.0 282.0,90.0 298.0,90.0" fill="#555"/>
+<!-- links -->
+<text x="110" y="128" font-size="15" font-weight="700" text-anchor="middle">klassisches</text>
+<text x="110" y="147" font-size="15" font-weight="700" text-anchor="middle">Backup-Programm</text>
+<g fill="#eceff1" stroke="#555" stroke-width="2">
+<rect x="20" y="162" width="180" height="70" rx="8"/>
+<rect x="20" y="262" width="180" height="70" rx="8"/>
+<rect x="20" y="362" width="180" height="70" rx="8"/>
+</g>
+<g fill="#555"><circle cx="42" cy="197" r="13"/><circle cx="42" cy="297" r="13"/><circle cx="42" cy="397" r="13"/></g>
+<g font-size="15" font-weight="700" fill="#fff" text-anchor="middle"><text x="42" y="202">1</text><text x="42" y="302">2</text><text x="42" y="402">3</text></g>
+<text x="62" y="193" font-size="14" font-weight="700">Windows neu</text>
+<text x="62" y="212" font-size="14" font-weight="700">installieren</text>
+<text x="62" y="293" font-size="14" font-weight="700">Backup-Programm</text>
+<text x="62" y="312" font-size="14" font-weight="700">installieren</text>
+<text x="62" y="393" font-size="14" font-weight="700">Daten</text>
+<text x="62" y="412" font-size="14" font-weight="700">zurückspielen</text>
+<line x1="110" y1="234" x2="110.0" y2="247.0" stroke="#555" stroke-width="3"/><polygon points="110.0,258.0 102.0,244.0 118.0,244.0" fill="#555"/>
+<line x1="110" y1="334" x2="110.0" y2="347.0" stroke="#555" stroke-width="3"/><polygon points="110.0,358.0 102.0,344.0 118.0,344.0" fill="#555"/>
+<text x="110" y="462" font-size="13" fill="#555" text-anchor="middle">keine eigene</text>
+<text x="110" y="480" font-size="13" fill="#555" text-anchor="middle">Startumgebung</text>
+<text x="110" y="508" font-size="14" font-weight="700" fill="#c62828" text-anchor="middle">lang</text>
+<!-- rechts -->
+<text x="290" y="128" font-size="15" font-weight="700" fill="#b23c00" text-anchor="middle">Image</text>
+<text x="290" y="147" font-size="13" fill="#555" text-anchor="middle">(Systemabbild)</text>
+<g fill="#fff3e0" stroke="#e65100" stroke-width="2">
+<rect x="210" y="162" width="170" height="70" rx="8"/>
+<rect x="210" y="262" width="170" height="70" rx="8"/>
+</g>
+<g fill="#e65100"><circle cx="232" cy="197" r="13"/><circle cx="232" cy="297" r="13"/></g>
+<g font-size="15" font-weight="700" fill="#fff" text-anchor="middle"><text x="232" y="202">1</text><text x="232" y="302">2</text></g>
+<text x="252" y="193" font-size="14" font-weight="700">PC von Start-</text>
+<text x="252" y="212" font-size="14" font-weight="700">medium starten</text>
+<text x="252" y="293" font-size="14" font-weight="700">Image</text>
+<text x="252" y="312" font-size="14" font-weight="700">zurückspielen</text>
+<line x1="295" y1="234" x2="295.0" y2="247.0" stroke="#555" stroke-width="3"/><polygon points="295.0,258.0 287.0,244.0 303.0,244.0" fill="#555"/>
+<line x1="295" y1="334" x2="295.0" y2="347.0" stroke="#2e7d32" stroke-width="3"/><polygon points="295.0,358.0 287.0,344.0 303.0,344.0" fill="#2e7d32"/>
+<rect x="225" y="362" width="140" height="48" rx="24" fill="#2e7d32"/>
+<text x="295" y="393" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">fertig!</text>
+<text x="295" y="436" font-size="13" fill="#555" text-anchor="middle">Windows + Programme</text>
+<text x="295" y="454" font-size="13" fill="#555" text-anchor="middle">+ Daten sind zurück</text>
+<text x="295" y="508" font-size="14" font-weight="700" fill="#2e7d32" text-anchor="middle">kurz</text>
+<line x1="204" y1="96" x2="204" y2="540" stroke="#bbb" stroke-width="2" stroke-dasharray="6 6"/>
+</svg>
