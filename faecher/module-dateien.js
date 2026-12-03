@@ -1,5 +1,6 @@
 // Automatisch erzeugt von werkzeuge/module-uebernehmen.py – Bilder der Lernmodule für den Offline-Speicher
 self.MODULE_DATEIEN = [
+ "faecher/coa1/module/bilder/T00-1_drei_startrampen.svg",
  "faecher/coa1/module/bilder/T01-10_anschluesse_analog_digital.svg",
  "faecher/coa1/module/bilder/T01-10_begriffe.svg",
  "faecher/coa1/module/bilder/T01-10_blickwinkel.svg",

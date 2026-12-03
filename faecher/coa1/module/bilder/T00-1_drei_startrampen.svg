@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 730" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Drei Startrampen für fast alles in Windows. 1 Suchen: Windows-Taste drücken und den Namen eintippen, zum Beispiel Firewall, cmd, msconfig oder Ressourcenmonitor. 2 Ausführen: Windows-Taste plus R drücken und einen Kurzbefehl eintippen, zum Beispiel msinfo32, winver, ncpa.cpl oder rstrui. 3 Rechtsklick auf Start: die rechte Maustaste auf dem Start-Knopf öffnet eine Liste mit Geräte-Manager, Computerverwaltung und Netzwerkverbindungen. Unten der Notausgang, wenn Windows nicht richtig startet: Umschalttaste halten und Neu starten führt zum blauen Bildschirm Option auswählen mit Problembehandlung.</title>
+<rect width="400" height="730" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Drei Startrampen für fast alles</text>
+<text x="200" y="45" text-anchor="middle" font-size="13" fill="#555">Win = Windows-Taste</text>
+<rect x="10" y="54" width="380" height="150" rx="10" fill="#e8f0fe"/>
+<circle cx="32" cy="79" r="13" fill="#555"/><text x="32" y="84" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">1</text>
+<text x="54" y="85" font-size="17" font-weight="700">Suchen</text>
+<rect x="22" y="110" width="60" height="44" rx="7" fill="#bbb"/>
+<rect x="22" y="106" width="60" height="44" rx="7" fill="#fff" stroke="#c62828" stroke-width="2.5"/>
+<text x="52.0" y="134.0" text-anchor="middle" font-size="17" font-weight="700">Win</text>
+<text x="146" y="120" font-size="14" font-weight="700">Namen eintippen</text>
+<rect x="146" y="132" width="72" height="28" rx="5" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<text x="182.0" y="151" text-anchor="middle" font-size="13">Firewall</text>
+<rect x="226" y="132" width="46" height="28" rx="5" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<text x="249.0" y="151" text-anchor="middle" font-size="13" font-family="Consolas, monospace">cmd</text>
+<rect x="280" y="132" width="80" height="28" rx="5" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<text x="320.0" y="151" text-anchor="middle" font-size="13" font-family="Consolas, monospace">msconfig</text>
+<rect x="146" y="166" width="142" height="28" rx="5" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<text x="217.0" y="185" text-anchor="middle" font-size="13">Ressourcenmonitor</text>
+<rect x="10" y="216" width="380" height="150" rx="10" fill="#fff8e1"/>
+<circle cx="32" cy="241" r="13" fill="#555"/><text x="32" y="246" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">2</text>
+<text x="54" y="247" font-size="17" font-weight="700">Ausführen</text>
+<rect x="18" y="272" width="58" height="44" rx="7" fill="#bbb"/>
+<rect x="18" y="268" width="58" height="44" rx="7" fill="#fff" stroke="#c62828" stroke-width="2.5"/>
+<text x="47.0" y="296.0" text-anchor="middle" font-size="17" font-weight="700">Win</text>
+<text x="86" y="297" text-anchor="middle" font-size="20" font-weight="700">+</text>
+<rect x="96" y="272" width="40" height="44" rx="7" fill="#bbb"/>
+<rect x="96" y="268" width="40" height="44" rx="7" fill="#fff" stroke="#c62828" stroke-width="2.5"/>
+<text x="116.0" y="296.0" text-anchor="middle" font-size="17" font-weight="700">R</text>
+<text x="146" y="282" font-size="14" font-weight="700">Kurzbefehl eintippen</text>
+<rect x="146" y="294" width="76" height="28" rx="5" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<text x="184.0" y="313" text-anchor="middle" font-size="13" font-family="Consolas, monospace">msinfo32</text>
+<rect x="230" y="294" width="62" height="28" rx="5" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<text x="261.0" y="313" text-anchor="middle" font-size="13" font-family="Consolas, monospace">winver</text>
+<rect x="300" y="294" width="76" height="28" rx="5" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<text x="338.0" y="313" text-anchor="middle" font-size="13" font-family="Consolas, monospace">ncpa.cpl</text>
+<rect x="146" y="328" width="62" height="28" rx="5" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<text x="177.0" y="347" text-anchor="middle" font-size="13" font-family="Consolas, monospace">rstrui</text>
+<rect x="10" y="378" width="380" height="150" rx="10" fill="#e8f5e9"/>
+<circle cx="32" cy="403" r="13" fill="#555"/><text x="32" y="408" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">3</text>
+<text x="54" y="409" font-size="17" font-weight="700">Rechtsklick auf Start</text>
+<rect x="20" y="428" width="58" height="40" rx="6" fill="#fff" stroke="#555" stroke-width="2"/>
+<text x="49" y="454" text-anchor="middle" font-size="15" font-weight="700">Win</text>
+<text x="49" y="486" text-anchor="middle" font-size="13">Start</text>
+<path d="M106,460 V438 A20,20 0 0 1 126,458 V460 Z" fill="#c62828"/>
+<rect x="86" y="438" width="40" height="62" rx="20" fill="none" stroke="#222" stroke-width="2.5"/>
+<line x1="86" y1="460" x2="126" y2="460" stroke="#222" stroke-width="2"/><line x1="106" y1="438" x2="106" y2="460" stroke="#222" stroke-width="2"/>
+<text x="106" y="520" text-anchor="middle" font-size="13" fill="#c62828" font-weight="700">rechts</text>
+<rect x="146" y="422" width="232" height="96" rx="5" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<text x="158" y="443" font-size="14" font-weight="700">Geräte-Manager</text>
+<line x1="146" y1="454" x2="378" y2="454" stroke="#ccc" stroke-width="1"/>
+<text x="158" y="475" font-size="14" font-weight="700">Computerverwaltung</text>
+<line x1="146" y1="486" x2="378" y2="486" stroke="#ccc" stroke-width="1"/>
+<text x="158" y="507" font-size="14" font-weight="700">Netzwerkverbindungen</text>
+<rect x="10" y="544" width="380" height="54" rx="8" fill="#fdecea" stroke="#c62828" stroke-width="2.5"/>
+<text x="200" y="564" text-anchor="middle" font-size="13">Notfall: Windows startet nicht richtig</text>
+<text x="200" y="587" text-anchor="middle" font-size="15" font-weight="700" fill="#c62828">Umschalttaste halten + Neu starten</text>
+<line x1="200" y1="600" x2="200" y2="610" stroke="#222" stroke-width="3"/><polygon points="200,622 193,610 207,610" fill="#222"/>
+<rect x="60" y="626" width="280" height="96" rx="6" fill="#1565c0" stroke="#222" stroke-width="2"/>
+<text x="200" y="656" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">Option auswählen</text>
+<rect x="105" y="672" width="190" height="34" rx="3" fill="#1e88e5" stroke="#fff" stroke-width="1.5"/>
+<text x="200" y="694" text-anchor="middle" font-size="14" fill="#fff">Problembehandlung</text>
+</svg>
