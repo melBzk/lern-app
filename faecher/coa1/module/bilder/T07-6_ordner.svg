@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
-<title>Ordnerbaum: Ordner Virtualisierung mit zwei Unterordnern. VMs: hier liegen die VMs. Festplatten: hier liegen die Festplatten-Dateien. Grüner Haken: alles an einem Ort. Darunter rot durchgestrichen: versteckter Windows-Systemordner, dort bleiben beim Löschen Reste.</title>
+<title>Ordnerbaum: Ordner Virtualisierung mit zwei Unterordnern. VMs: hier liegen die VMs. Festplatten: hier liegen die Festplatten-Dateien. Grüner Haken: alles an einem Ort. Darunter rot Standardordner VirtualBox VMs im Benutzerordner, nicht selbst gewählt.</title>
 <rect width="400" height="440" fill="#fff"/>
 <text x="200" y="28" text-anchor="middle" font-size="17" font-weight="700">Zuerst eigene Ordner anlegen</text>
 
@@ -37,10 +37,9 @@
 <text x="200" y="320" text-anchor="middle" font-size="14" fill="#555">ohne eigene Ordner:</text>
 <rect x="20" y="334" width="360" height="84" rx="8" fill="#fff" stroke="#9aa5ad" stroke-width="1.5" stroke-dasharray="5 4"/>
 <path d="M36,352 h11 l4,5 h22 v25 h-37 z" fill="#dfe5e8" stroke="#90a4ae" stroke-width="1.5"/>
-<text x="86" y="370" font-size="15" fill="#455a64">versteckter Systemordner</text>
-<line x1="82" y1="365" x2="270" y2="365" stroke="#c62828" stroke-width="2.5"/>
+<text x="86" y="370" font-size="15" fill="#455a64">Standardordner „VirtualBox VMs“</text>
 <circle cx="340" cy="376" r="20" fill="#c62828"/>
 <line x1="331" y1="367" x2="349" y2="385" stroke="#fff" stroke-width="4"/>
 <line x1="349" y1="367" x2="331" y2="385" stroke="#fff" stroke-width="4"/>
-<text x="86" y="406" font-size="14" font-weight="700" fill="#c62828">beim Löschen bleiben Reste</text>
+<text x="86" y="406" font-size="14" font-weight="700" fill="#c62828">nicht selbst gewählt</text>
 </svg>
