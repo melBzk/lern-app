@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Beispiel aus der IT. Oben die IT-Firma mit Vertrag und Geldschein: Die Firma stellt dich ein, schließt den Vertrag und zahlt die Vergütung, sie ist der Ausbildende. Darunter ein Schreibtisch mit Bildschirm: Die Systemadministratorin zeigt dir, wie man ein Netzwerk einrichtet, sie ist die Ausbilderin. Du sitzt am Rechner und lernst, du bist die Auszubildende.</title>
+<rect width="400" height="500" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Beispiel aus der IT</text>
+
+<!-- Firmengebäude -->
+<rect x="30" y="52" width="120" height="110" fill="#DCE6F5" stroke="#102E69" stroke-width="2"/>
+<rect x="40" y="60" width="100" height="22" rx="3" fill="#102E69"/>
+<text x="90" y="76" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">IT-FIRMA</text>
+<g fill="#102E69"><rect x="46" y="92" width="22" height="16"/><rect x="79" y="92" width="22" height="16"/><rect x="112" y="92" width="22" height="16"/>
+<rect x="46" y="116" width="22" height="16"/><rect x="112" y="116" width="22" height="16"/><rect x="79" y="132" width="22" height="30"/></g>
+<!-- Vertrag -->
+<path d="M166,70 H198 L208,80 V122 H166 Z" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<g stroke="#9aa7bd" stroke-width="2"><line x1="173" y1="88" x2="200" y2="88"/><line x1="173" y1="98" x2="200" y2="98"/><line x1="173" y1="108" x2="192" y2="108"/></g>
+<!-- Geld -->
+<rect x="166" y="132" width="42" height="24" rx="3" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2"/>
+<text x="187" y="149" text-anchor="middle" font-size="14" font-weight="700" fill="#2F7A22">€</text>
+<text x="222" y="86" font-size="15" font-weight="700" fill="#102E69">Firma</text>
+<text x="222" y="106" font-size="15" font-weight="700" fill="#102E69">= Ausbildender</text>
+<text x="222" y="126" font-size="13" fill="#444">stellt dich ein,</text>
+<text x="222" y="143" font-size="13" fill="#444">Vertrag mit ihr,</text>
+<text x="222" y="160" font-size="13" fill="#444">zahlt dir Vergütung</text>
+
+<!-- Pfeil: beauftragt -->
+<line x1="90" y1="168" x2="90" y2="214" stroke="#102E69" stroke-width="2"/>
+<path d="M83,206 L90,218 L97,206 Z" fill="#102E69"/>
+<text x="102" y="196" font-size="13" fill="#102E69">beauftragt</text>
+
+<!-- Schreibtisch mit Bildschirm -->
+<rect x="150" y="222" width="100" height="64" rx="4" fill="#102E69"/>
+<rect x="157" y="229" width="86" height="50" fill="#DCE6F5"/>
+<g stroke="#102E69" stroke-width="2" fill="#fff"><rect x="170" y="240" width="16" height="11"/><rect x="214" y="240" width="16" height="11"/><rect x="192" y="260" width="16" height="11"/></g>
+<g stroke="#102E69" stroke-width="1.5"><line x1="186" y1="246" x2="214" y2="246"/><line x1="178" y1="251" x2="196" y2="260"/><line x1="222" y1="251" x2="204" y2="260"/></g>
+<rect x="194" y="286" width="12" height="12" fill="#102E69"/>
+<rect x="60" y="298" width="280" height="10" rx="3" fill="#8a6a45"/>
+<!-- Ausbilderin (grün), links stehend -->
+<g fill="#2F7A22"><circle cx="90" cy="236" r="12"/><path d="M70,298 V266 A20,16 0 0 1 110,266 V298 Z"/></g>
+<line x1="110" y1="268" x2="150" y2="252" stroke="#2F7A22" stroke-width="4" stroke-linecap="round"/>
+<!-- Azubi (orange), rechts sitzend -->
+<g fill="#D9690B"><circle cx="300" cy="250" r="12"/><path d="M280,298 V280 A20,16 0 0 1 320,280 V298 Z"/></g>
+
+<!-- Zuordnung -->
+<text x="90" y="336" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">Systemadministratorin</text>
+<text x="90" y="355" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">= Ausbilderin</text>
+<text x="90" y="374" text-anchor="middle" font-size="13" fill="#444">zeigt dir, wie es geht</text>
+<text x="300" y="336" text-anchor="middle" font-size="15" font-weight="700" fill="#B35A00">du</text>
+<text x="300" y="355" text-anchor="middle" font-size="15" font-weight="700" fill="#B35A00">= Auszubildende</text>
+<text x="300" y="374" text-anchor="middle" font-size="13" fill="#444">lernst am Rechner</text>
+
+<!-- Merksatz -->
+<rect x="14" y="400" width="372" height="84" rx="10" fill="#EEF2F8" stroke="#102E69" stroke-width="1.5"/>
+<text x="200" y="426" text-anchor="middle" font-size="14" fill="#222">Ausbilden<tspan font-weight="700">der</tspan> = <tspan font-weight="700">der</tspan> Betrieb (Vertrag, Geld)</text>
+<text x="200" y="450" text-anchor="middle" font-size="14" fill="#222">Ausbild<tspan font-weight="700">er</tspan> = <tspan font-weight="700">er</tspan>/sie, ein Mensch (bringt bei)</text>
+<text x="200" y="474" text-anchor="middle" font-size="14" fill="#222">Aus<tspan font-weight="700">zu</tspan>bildende = du (lernst)</text>
+</svg>
