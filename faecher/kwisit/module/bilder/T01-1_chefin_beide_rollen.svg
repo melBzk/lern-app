@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 330" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Sonderfall: Eine Person, zwei Rollen. In der Mitte Frau Kaya, Inhaberin eines kleinen IT-Service. Links ein Pfeil zu: stellt Tom ein und schließt den Vertrag, also Ausbildende. Rechts ein Pfeil zu: bringt Tom alles selbst bei, also Ausbilderin. Unten: erlaubt nach Paragraf 14 Absatz 1 Nummer 2 BBiG.</title>
+<rect width="400" height="330" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Eine Person – zwei Rollen</text>
+
+<!-- Frau Kaya -->
+<g fill="#5B4A9E"><circle cx="200" cy="82" r="20"/><path d="M166,160 V128 A34,26 0 0 1 234,128 V160 Z"/></g>
+<text x="200" y="182" text-anchor="middle" font-size="15" font-weight="700" fill="#5B4A9E">Frau Kaya</text>
+<text x="200" y="200" text-anchor="middle" font-size="13" fill="#444">Inhaberin, kleiner IT-Service</text>
+
+<!-- Pfeile -->
+<line x1="160" y1="120" x2="96" y2="150" stroke="#102E69" stroke-width="2.5"/>
+<path d="M100,142 L88,154 L105,156 Z" fill="#102E69"/>
+<line x1="240" y1="120" x2="304" y2="150" stroke="#2F7A22" stroke-width="2.5"/>
+<path d="M300,142 L312,154 L295,156 Z" fill="#2F7A22"/>
+
+<!-- Rolle 1 -->
+<rect x="14" y="214" width="176" height="74" rx="10" fill="#DCE6F5" stroke="#102E69" stroke-width="2"/>
+<text x="102" y="238" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">Ausbildende</text>
+<text x="102" y="258" text-anchor="middle" font-size="13" fill="#222">stellt Tom ein,</text>
+<text x="102" y="276" text-anchor="middle" font-size="13" fill="#222">schließt Vertrag</text>
+<!-- Rolle 2 -->
+<rect x="210" y="214" width="176" height="74" rx="10" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2"/>
+<text x="298" y="238" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">Ausbilderin</text>
+<text x="298" y="258" text-anchor="middle" font-size="13" fill="#222">bringt ihm alles</text>
+<text x="298" y="276" text-anchor="middle" font-size="13" fill="#222">selbst bei</text>
+
+<text x="200" y="314" text-anchor="middle" font-size="13" fill="#444">erlaubt, wenn geeignet: § 14 Abs. 1 Nr. 2, § 28 BBiG</text>
+</svg>

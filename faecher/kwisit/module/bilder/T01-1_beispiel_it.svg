@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
-<title>Beispiel aus der IT. Oben die IT-Firma mit Vertrag und Geldschein: Die Firma stellt dich ein, schließt den Vertrag und zahlt die Vergütung, sie ist der Ausbildende. Darunter ein Schreibtisch mit Bildschirm: Die Systemadministratorin zeigt dir, wie man ein Netzwerk einrichtet, sie ist die Ausbilderin. Du sitzt am Rechner und lernst, du bist die Auszubildende.</title>
+<title>Beispiel aus der IT. Oben die IT-Firma mit Vertrag und Geldschein: Die Firma stellt Lena ein, schließt den Vertrag und zahlt ihr die Vergütung, sie ist der Ausbildende. Darunter ein Schreibtisch mit Bildschirm: Die Systemadministratorin zeigt Lena, wie man ein Netzwerk einrichtet, sie ist die Ausbilderin. Lena sitzt am Rechner und lernt, sie ist die Auszubildende.</title>
 <rect width="400" height="500" fill="#fff"/>
 <text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Beispiel aus der IT</text>
 
@@ -17,9 +17,9 @@
 <text x="187" y="149" text-anchor="middle" font-size="14" font-weight="700" fill="#2F7A22">€</text>
 <text x="222" y="86" font-size="15" font-weight="700" fill="#102E69">Firma</text>
 <text x="222" y="106" font-size="15" font-weight="700" fill="#102E69">= Ausbildender</text>
-<text x="222" y="126" font-size="13" fill="#444">stellt dich ein,</text>
-<text x="222" y="143" font-size="13" fill="#444">Vertrag mit ihr,</text>
-<text x="222" y="160" font-size="13" fill="#444">zahlt dir Vergütung</text>
+<text x="222" y="126" font-size="13" fill="#444">stellt Lena ein,</text>
+<text x="222" y="143" font-size="13" fill="#444">schließt Vertrag,</text>
+<text x="222" y="160" font-size="13" fill="#444">zahlt ihr Vergütung</text>
 
 <!-- Pfeil: beauftragt -->
 <line x1="90" y1="168" x2="90" y2="214" stroke="#102E69" stroke-width="2"/>
@@ -42,14 +42,14 @@
 <!-- Zuordnung -->
 <text x="90" y="336" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">Systemadministratorin</text>
 <text x="90" y="355" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">= Ausbilderin</text>
-<text x="90" y="374" text-anchor="middle" font-size="13" fill="#444">zeigt dir, wie es geht</text>
-<text x="300" y="336" text-anchor="middle" font-size="15" font-weight="700" fill="#B35A00">du</text>
+<text x="90" y="374" text-anchor="middle" font-size="13" fill="#444">zeigt ihr, wie es geht</text>
+<text x="300" y="336" text-anchor="middle" font-size="15" font-weight="700" fill="#B35A00">Lena</text>
 <text x="300" y="355" text-anchor="middle" font-size="15" font-weight="700" fill="#B35A00">= Auszubildende</text>
-<text x="300" y="374" text-anchor="middle" font-size="13" fill="#444">lernst am Rechner</text>
+<text x="300" y="374" text-anchor="middle" font-size="13" fill="#444">lernt am Rechner</text>
 
 <!-- Merksatz -->
 <rect x="14" y="400" width="372" height="84" rx="10" fill="#EEF2F8" stroke="#102E69" stroke-width="1.5"/>
-<text x="200" y="426" text-anchor="middle" font-size="14" fill="#222">Ausbilden<tspan font-weight="700">der</tspan> = <tspan font-weight="700">der</tspan> Betrieb (Vertrag, Geld)</text>
-<text x="200" y="450" text-anchor="middle" font-size="14" fill="#222">Ausbild<tspan font-weight="700">er</tspan> = <tspan font-weight="700">er</tspan>/sie, ein Mensch (bringt bei)</text>
-<text x="200" y="474" text-anchor="middle" font-size="14" fill="#222">Aus<tspan font-weight="700">zu</tspan>bildende = du (lernst)</text>
+<text x="200" y="426" text-anchor="middle" font-size="14" fill="#222">Ausbilden<tspan font-weight="700">der</tspan> = <tspan font-weight="700">der</tspan> Vertragspartner (meist Betrieb)</text>
+<text x="200" y="450" text-anchor="middle" font-size="14" fill="#222">Ausbild<tspan font-weight="700">er</tspan> = <tspan font-weight="700">er</tspan>/sie, der Mensch, der anleitet</text>
+<text x="200" y="474" text-anchor="middle" font-size="14" fill="#222">Aus<tspan font-weight="700">zu</tspan>bildende = Lena (lernt)</text>
 </svg>
