@@ -358,3 +358,37 @@ details.mini summary{cursor:pointer;color:var(--rose);font-weight:600;font-size:
 .schnipsel{font-size:13px;color:#444;margin-top:3px;line-height:1.35;}
 .schnipsel mark, .treffer mark{background:#ffe9a8;color:inherit;border-radius:3px;padding:0 1px;}
 .top h1{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;line-height:1.15;font-size:22px;}
+
+/* ===================== Farben Navy + Grün (wie Praxis-Hilfe und COA1-Quiz), ab v46 ===================== */
+:root{
+  --ink:#102E69;        /* Navy: Kopfzeile, dunkle Knöpfe, Kennzeichen */
+  --text:#1E2A44;
+  --bg:#F7F8FB;
+  --rose:#2F7A22;       /* Grün: Hauptknöpfe, Hervorhebungen (Name bleibt aus Kompatibilität) */
+  --rose-soft:#E9F4E4;
+  --gruen-hell:#A9DB97;
+  --grey:#646C7E;
+  --line:#E4E8F0;
+}
+body{color:var(--text);font-family:Calibri, "Segoe UI", -apple-system, BlinkMacSystemFont, Arial, sans-serif;}
+.top h1, .stat .num, .worum, .lf-badge{font-family:"Trebuchet MS", Calibri, "Segoe UI", sans-serif;}
+.eyebrow{color:var(--gruen-hell);}
+.card{box-shadow:none;border:1px solid var(--line);}
+.btn.primary{background:var(--rose);}
+.btn.dark{background:var(--ink);}
+.segment{background:#E7EBF4;}
+.lf-badge.spaeter, .archiv-badge{background:#E7EBF4;color:var(--ink);}
+.tabbar button.an{color:var(--ink);}
+.tabbar button.an svg{stroke:var(--rose);}
+.btn.primary .ik-klein{background:#fff;}
+
+/* Quiz-Auswahl auf der Startseite */
+.wahl-titel{font-size:13px;font-weight:600;color:var(--grey);margin:14px 0 6px;}
+.wahl-titel:first-of-type{margin-top:4px;}
+.chips{display:flex;flex-wrap:wrap;gap:6px;}
+.chips button{border:1.5px solid var(--line);background:var(--paper);border-radius:20px;padding:7px 12px;font-size:14px;cursor:pointer;color:var(--text);}
+.chips button.an{background:var(--ink);border-color:var(--ink);color:#fff;font-weight:600;}
+.chips button.leer{opacity:.5;}
+.chips button small{font-size:11.5px;opacity:.8;margin-left:3px;}
+.quiz-info{font-size:13px;color:var(--grey);margin:12px 2px 0;}
+.mehr-link{background:none;border:0;color:var(--rose);font-weight:600;font-size:14.5px;padding:10px 0 0;cursor:pointer;}

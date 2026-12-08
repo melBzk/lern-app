@@ -1263,4 +1263,5 @@ function start() {
   // Direktlink …/lern-app/#shortcuts öffnet gleich die Übersicht (z. B. als Symbol auf dem Home-Bildschirm)
   const ns = nachschlageModule()[0];
   if (location.hash === "#shortcuts" && ns) go(nachschlagView, ns);
+  if (location.hash === "#nachschlagen" && typeof tab === "function") { window.history.replaceState(null, "", location.pathname); tab("nachschlagen"); }
 }

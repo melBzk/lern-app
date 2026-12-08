@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Praxis-Hilfe · Linux-Terminal</title>
+<meta name="theme-color" content="#102E69">
+<link rel="apple-touch-icon" href="../icon-180.png">
+<style>
+/* Praxis-Hilfe Linux-Terminal – Nachschlagen in der Lern-App (Navy + Grün wie die App).
+   Inhalt übernommen aus der Seite „Praxis-Hilfe IT“ der Nutzerin (Stand 07.12.2026). */
+:root{color-scheme:light dark;
+--navy:#102E69;--green-d:#2F7A22;
+--bg:light-dark(#F7F8FB,#0f1626);--card:light-dark(#fff,#172036);--ink:light-dark(#1E2A44,#E6EAF3);
+--fix:light-dark(#102E69,#DCE4F7);--muted:light-dark(#646C7E,#A3ADC4);--line:light-dark(#E4E8F0,#26324f);
+--code:light-dark(#F1F4F9,#0b1220);--ph:light-dark(#2F7A22,#8FD17A);--ph-bg:light-dark(#E9F4E4,#1b2e1c);
+--amber:light-dark(#8A5A0B,#F0C36A);--accent:light-dark(#102E69,#8FA3CC)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Calibri,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+code,.cmd{font-family:Consolas,"DejaVu Sans Mono",monospace;overflow-wrap:anywhere}
+.ph{font-style:italic;color:var(--ph);background:var(--ph-bg);border-radius:5px;padding:0 5px;font-weight:400}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+header{background:var(--navy);color:#fff;padding:calc(14px + env(safe-area-inset-top)) max(4vw,16px) 16px}
+.wrap{max-width:780px;margin:0 auto}
+.kopf{display:flex;align-items:center;gap:10px}
+.zurueck{color:#fff;text-decoration:none;font-size:34px;line-height:1;padding:0 8px 4px 0}
+.kicker{color:#A9DB97;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+h1{font-family:"Trebuchet MS",Calibri,sans-serif;margin:2px 0 0;font-size:clamp(22px,4vw,30px);line-height:1.15;font-weight:700}
+.bereich{margin-top:8px;font-size:15px;color:#C5CEE0}
+.bereich b{color:#fff}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px max(4vw,16px) 0;border-bottom:1px solid var(--line)}
+.search{display:flex;gap:8px}
+.search input{flex:1;font:inherit;font-size:16px;padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);min-height:46px}
+.search input:focus{outline:2px solid var(--accent);outline-offset:1px}
+.x{border:1px solid var(--line);background:var(--card);color:var(--muted);border-radius:10px;min-width:46px;min-height:46px;font:inherit;font-size:20px;cursor:pointer}
+.tabs{display:flex;gap:2px;overflow-x:auto;margin-top:8px;scrollbar-width:none}
+.tab{flex:none;border:0;border-bottom:3px solid transparent;background:none;color:var(--muted);padding:8px 10px;font:inherit;font-size:15px;cursor:pointer;min-height:44px;white-space:nowrap}
+.tab.on{color:var(--fix);border-bottom-color:var(--ph);font-weight:700}
+main{padding:14px max(4vw,16px) 56px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:15px;color:var(--muted);padding:10px 14px;background:var(--card);border:1px solid var(--line);border-radius:10px}
+.legend .cmd{color:var(--fix);font-weight:700}
+.quick{font-size:15px;color:var(--muted);margin:12px 0 0}
+.quick button{border:0;background:none;color:var(--accent);font:inherit;font-size:15px;padding:4px 2px;margin-right:8px;cursor:pointer;text-decoration:underline;text-underline-offset:3px;min-height:36px}
+h2{font-family:"Trebuchet MS",Calibri,sans-serif;color:var(--fix);font-size:21px;margin:30px 0 2px;line-height:1.2;font-weight:700}
+.lead{color:var(--muted);margin:0 0 8px;font-size:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:8px 0;display:grid;grid-template-columns:38px minmax(0,1fr);gap:2px 12px}
+.ic{width:38px;height:38px;border-radius:50%;background:var(--code);display:grid;place-items:center;font-size:19px;grid-row:span 5}
+.cmd{font-size:18px;color:var(--fix);font-weight:700;line-height:1.6}
+.sf{font-size:15px;color:var(--muted)}
+.sf b{color:var(--ink);font-weight:700}
+.tx{margin:4px 0 0}
+.ex{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:6px;font-size:15px;color:var(--muted)}
+.ex code{background:var(--code);border-radius:6px;padding:2px 8px;color:var(--ink);font-size:15px}
+.cp{border:1px solid var(--line);background:none;color:var(--muted);border-radius:8px;font:inherit;font-size:13px;padding:2px 10px;cursor:pointer;min-height:32px}
+.cp.ok{color:var(--ph);border-color:var(--ph)}
+.warn{color:var(--amber);font-size:15px;margin-top:4px}
+.empty{padding:24px;text-align:center;color:var(--muted)}
+mark{background:light-dark(#FFF0A8,#5a4b00);color:inherit;border-radius:3px}
+.calc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:8px 0}
+.calc h3{margin:0 0 2px;font-size:17px;color:var(--fix)}
+.grid{display:grid;grid-template-columns:minmax(0,1.5fr) repeat(3,minmax(0,1fr));gap:2px 6px;align-items:center;margin:10px 0;font-size:15px}
+.grid .h{text-align:center;color:var(--muted)}
+.grid label{display:flex;justify-content:center;align-items:center;min-height:44px;cursor:pointer}
+.grid input{width:22px;height:22px;accent-color:var(--navy)}
+.out{display:flex;gap:18px;flex-wrap:wrap;align-items:baseline}
+.big{font-family:"Trebuchet MS",Calibri,sans-serif;font-size:clamp(36px,8vw,48px);font-weight:700;color:var(--fix);line-height:1}
+.rwx{font-family:Consolas,monospace;font-size:21px;color:var(--muted)}
+.vals{font-size:15px;color:var(--muted);margin-top:8px}
+table.err{width:100%;border-collapse:collapse;font-size:15px;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+table.err th{text-align:left;padding:9px 12px;color:var(--muted);font-weight:700;border-bottom:1px solid var(--line)}
+table.err td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+table.err td code{color:var(--fix);font-weight:700}
+@media(max-width:600px){body{font-size:16px}.card{grid-template-columns:32px minmax(0,1fr);padding:12px 13px}.ic{width:32px;height:32px;font-size:16px}.cmd{font-size:17px}
+.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 12px;padding-inline-start:7.5em}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7em;color:var(--muted)}}
+</style>
+</head>
+<body>
+<header><div class="wrap kopf">
+  <a class="zurueck" href="../index.html#nachschlagen" aria-label="Zurück zur Lern-App">‹</a>
+  <div>
+    <div class="kicker">Praxis-Hilfe · Nachschlagen</div>
+    <h1>Wie war das nochmal?</h1>
+    <div class="bereich">Bereich: <b>Linux-Terminal</b></div>
+  </div>
+</div></header>
+
+<div class="bar"><div class="wrap">
+  <div class="search">
+    <input id="s" type="search" placeholder="Was willst du tun? z. B. Ordner löschen" autocomplete="off" aria-label="Suchen">
+    <button class="x" id="clr" aria-label="Suche leeren">×</button>
+  </div>
+  <nav class="tabs" id="tabs" aria-label="Themen"></nav>
+</div></div>
+
+<main><div class="wrap">
+  <div class="legend"><span><span class="cmd">cd</span> = fester Befehl, tippst du genau so</span><span><span class="ph">Ordnername</span> = Platzhalter, setzt du selbst ein</span></div>
+  <p class="quick" id="quick">Ich will … </p>
+  <div id="list"></div>
+</div></main>
+
+<script>
+{
+const KAT=[
+ {id:"nav",n:"🧭 Navigation",l:"Herausfinden, wo du bist, und dich zwischen Ordnern bewegen."},
+ {id:"neu",n:"✏️ Anlegen & Anzeigen",l:"Ordner und Dateien erstellen, hineinschauen und weiterschreiben."},
+ {id:"weg",n:"📦 Kopieren & Löschen",l:"Kein Papierkorb im Terminal: Was mit rm gelöscht ist, ist weg."},
+ {id:"rechte",n:"🔐 Rechte",l:"Rechte lesen mit ls -l, ändern mit chmod. Prüfungsrelevant."},
+ {id:"hilfe",n:"🛟 Hilfe & Tricks",l:"Wenn du nicht weiterweißt oder schneller sein willst."},
+ {id:"fehler",n:"⚠️ Fehler",l:"Eine Fehlermeldung heißt nur: Der Befehl wurde nicht ausgeführt. Kaputt ist nichts."}];
+// c = Befehl ({…} = Platzhalter), s = steht für, t = was es tut, ex = Beispiel, w = Warnung, q = Suchwörter, key = Taste statt Befehl
+const C=[
+ {k:"nav",i:"📍",c:"pwd",s:"<b>p</b>rint <b>w</b>orking <b>d</b>irectory",t:"Zeigt, in welchem Ordner du gerade bist. Du bleibst dabei, wo du bist.",ex:"pwd",q:"wo bin ich aktueller ordner pfad anzeigen"},
+ {k:"nav",i:"👀",c:"ls",s:"<b>l</b>i<b>s</b>t",t:"Listet auf, was im aktuellen Ordner liegt. Ordner sind meist blau, Dateien weiß.",ex:"ls",q:"inhalt anzeigen was liegt im ordner auflisten dateien sehen"},
+ {k:"nav",i:"🔍",c:"ls -l",s:"<b>l</b>i<b>s</b>t, <b>l</b>ong",t:"Ausführliche Liste mit Rechten, Besitzer, Größe und Datum. Erstes Zeichen: d = Ordner, - = Datei.",ex:"ls -l",q:"details rechte sehen datei oder ordner größe datum"},
+ {k:"nav",i:"🚪",c:"cd {Ordnername}",s:"<b>c</b>hange <b>d</b>irectory",t:"Wechselt in einen Ordner. Er muss dort liegen, wo du gerade bist. Großschreibung beachten.",ex:"cd Test",q:"ordner wechseln hineingehen öffnen"},
+ {k:"nav",i:"⬆️",c:"cd ..",s:"<b>c</b>hange <b>d</b>irectory, eine Ebene hoch",t:"Geht einen Ordner nach oben.",ex:"cd ..",q:"zurück nach oben eine ebene ordner verlassen"},
+ {k:"nav",i:"🏠",c:"cd",s:"<b>c</b>hange <b>d</b>irectory, nach Hause",t:"Ohne Ordnernamen bringt dich cd in deinen Home-Ordner (/home/dein-benutzername). Gleichbedeutend: cd ~",ex:"cd",q:"nach hause home ordner tilde startpunkt"},
+ {k:"nav",i:"🔎",c:"find {Startordner} -name {Dateiname}",s:"find = finden",t:"Sucht ab dem Startordner in allen Unterordnern und zeigt, wo die Datei liegt. ~ steht für deinen Home-Ordner, * ist ein Joker.",ex:"find ~ -name notiz.txt",q:"datei suchen finden wo liegt verloren"},
+ {k:"neu",i:"📁",c:"mkdir {Ordnername}",s:"<b>m</b>a<b>k</b>e <b>dir</b>ectory",t:"Legt einen neuen Ordner an.",ex:"mkdir Test",q:"ordner anlegen erstellen neu verzeichnis"},
+ {k:"neu",i:"📄",c:"touch {Dateiname}",s:"touch = berühren",t:"Legt eine leere Datei an. Gibt es sie schon, wird nur das Datum aktualisiert.",ex:"touch notiz.txt",q:"datei anlegen erstellen neu leer textdatei"},
+ {k:"neu",i:"💬",c:"echo \"{Text}\"",s:"echo = Echo",t:"Gibt den Text auf dem Bildschirm aus.",ex:"echo \"Hallo\"",q:"text ausgeben anzeigen"},
+ {k:"neu",i:"➡️",c:"echo \"{Text}\" > {Dateiname}",s:"Echo, umgeleitet in eine Datei",t:"Schreibt Text in eine Datei. Gibt es sie noch nicht, wird sie angelegt.",w:"Ein > überschreibt den alten Inhalt komplett.",ex:"echo \"Hallo\" > notiz.txt",q:"text in datei schreiben datei mit inhalt anlegen überschreiben"},
+ {k:"neu",i:"➕",c:"echo \"{Text}\" >> {Dateiname}",s:"Echo, angehängt",t:"Hängt eine Zeile unten an die Datei an. Der alte Inhalt bleibt.",ex:"echo \"Noch eine Zeile\" >> notiz.txt",q:"weiterschreiben anhängen zeile hinzufügen ergänzen"},
+ {k:"neu",i:"🐱",c:"cat {Dateiname}",s:"con<b>cat</b>enate = aneinanderhängen",t:"Zeigt den Inhalt einer Datei an. Merkhilfe: Die Katze liest dir die Datei vor.",ex:"cat notiz.txt",q:"datei anschauen lesen inhalt anzeigen öffnen"},
+ {k:"neu",i:"📝",c:"nano {Dateiname}",s:"nano = winzig (kleiner Texteditor)",t:"Öffnet die Datei zum Bearbeiten. Speichern: Strg+O, dann Enter. Beenden: Strg+X.",ex:"nano notiz.txt",q:"datei bearbeiten editor ändern weiterschreiben speichern"},
+ {k:"weg",i:"📑",c:"cp {Quelle} {Ziel}",s:"<b>c</b>o<b>p</b>y",t:"Kopiert eine Datei. Quelle = Original, Ziel = Name der Kopie.",ex:"cp notiz.txt kopie.txt",q:"kopieren duplizieren"},
+ {k:"weg",i:"🚚",c:"mv {alter Name} {neuer Name}",s:"<b>m</b>o<b>v</b>e",t:"Benennt eine Datei um oder verschiebt sie.",ex:"mv kopie.txt neu.txt",q:"umbenennen verschieben name ändern"},
+ {k:"weg",i:"🗑️",c:"rm {Dateiname}",s:"<b>r</b>e<b>m</b>ove",t:"Löscht eine Datei. Bei schreibgeschützten Dateien fragt Linux nach: mit j bestätigen.",w:"Endgültig, kein Papierkorb.",ex:"rm neu.txt",q:"datei löschen entfernen"},
+ {k:"weg",i:"📂",c:"rmdir {Ordnername}",s:"<b>r</b>e<b>m</b>ove <b>dir</b>ectory",t:"Löscht nur einen leeren Ordner. Ist etwas drin, verweigert es den Befehl.",ex:"rmdir Test",q:"leeren ordner löschen entfernen"},
+ {k:"weg",i:"💥",c:"rm -r {Ordnername}",s:"<b>r</b>e<b>m</b>ove, <b>r</b>ekursiv",t:"Löscht einen Ordner samt Inhalt. Vorher mit cd .. aus dem Ordner herausgehen.",w:"Löscht alles darin endgültig.",ex:"rm -r Test",q:"ordner löschen mit inhalt entfernen"},
+ {k:"weg",i:"❓",c:"rm -ri {Ordnername}",s:"<b>r</b>e<b>m</b>ove, <b>r</b>ekursiv, <b>i</b>nteraktiv",t:"Wie rm -r, fragt aber bei jeder Datei nach. j = löschen, n = überspringen.",ex:"rm -ri Test",q:"ordner löschen sicher nachfragen"},
+ {k:"rechte",i:"🔧",c:"chmod {Zahl} {Dateiname}",s:"<b>ch</b>ange <b>mod</b>e",t:"Setzt alle Rechte auf einmal per Zahl. Die Zahl kannst du unten im Rechner zusammenklicken.",ex:"chmod 644 notiz.txt",q:"rechte ändern zahl oktal berechtigung"},
+ {k:"rechte",i:"➕",c:"chmod {Gruppe}+{Recht} {Dateiname}",s:"<b>ch</b>ange <b>mod</b>e, Recht hinzufügen",t:"Gruppe: u = ich, g = Gruppe, o = andere, a = alle. Recht: r, w oder x.",ex:"chmod u+x hello.sh",q:"recht hinzufügen ausführbar machen"},
+ {k:"rechte",i:"➖",c:"chmod {Gruppe}-{Recht} {Dateiname}",s:"<b>ch</b>ange <b>mod</b>e, Recht wegnehmen",t:"Nimmt einer Gruppe ein Recht weg.",ex:"chmod g-w notiz.txt",q:"recht wegnehmen entziehen schreibschutz"},
+ {k:"rechte",i:"🎯",c:"chmod {Gruppe}={Rechte} {Dateiname}",s:"<b>ch</b>ange <b>mod</b>e, Rechte genau setzen",t:"Setzt die Rechte einer Gruppe genau so. Alles andere fällt für diese Gruppe weg.",ex:"chmod o=r notiz.txt",q:"rechte genau setzen"},
+ {k:"rechte",i:"🚀",c:"./{Dateiname}",s:". = hier in diesem Ordner",t:"Führt ein Skript im aktuellen Ordner aus. Braucht das x-Recht.",ex:"./hello.sh",q:"skript starten ausführen programm"},
+ {k:"hilfe",i:"🧹",c:"clear",s:"clear = aufräumen",t:"Leert den Bildschirm. Die alten Befehle bleiben im Verlauf.",ex:"clear",q:"bildschirm leeren aufräumen"},
+ {k:"hilfe",i:"❔",c:"{Befehl} --help",s:"help = Hilfe",t:"Kurze Hilfe zu einem Befehl.",ex:"ls --help",q:"hilfe anleitung optionen"},
+ {k:"hilfe",i:"📖",c:"man {Befehl}",s:"<b>man</b>ual = Handbuch",t:"Ausführliche Anleitung. Blättern mit Pfeiltasten, beenden mit q.",ex:"man chmod",q:"handbuch anleitung hilfe"},
+ {k:"hilfe",i:"⇥",c:"Tab-Taste",key:1,s:"Autovervollständigung",t:"Ergänzt angefangene Namen. Zweimal Tab zeigt alle Möglichkeiten.",q:"schneller tippen vervollständigen"},
+ {k:"hilfe",i:"⏫",c:"Pfeil nach oben",key:1,s:"Verlauf",t:"Holt deine letzten Befehle zurück.",q:"letzter befehl wiederholen verlauf"},
+ {k:"hilfe",i:"✋",c:"Strg + C",key:1,s:"Abbrechen",t:"Bricht einen laufenden Befehl ab. Im Terminal ist das nicht Kopieren.",q:"abbrechen stoppen hängt"},
+ {k:"hilfe",i:"📋",c:"Strg + Umschalt + C / V",key:1,s:"Kopieren / Einfügen",t:"Kopieren und Einfügen im Terminal.",q:"kopieren einfügen"}];
+const ERR=[
+ ["Ist kein Verzeichnis","Ein Ordner-Befehl (z. B. rmdir oder cd) wurde auf eine Datei angewendet.","Bei Dateien rm nehmen. Mit ls -l prüfen: d = Ordner."],
+ ["Verzeichnis nicht leer","rmdir löscht nur leere Ordner.","rm -r nehmen, wenn der Inhalt mit weg soll."],
+ ["Datei oder Verzeichnis nicht gefunden","Name falsch geschrieben oder du bist im falschen Ordner.","Mit pwd und ls prüfen, Groß-/Kleinschreibung beachten, Tab nutzen."],
+ ["Keine Berechtigung / Permission denied","Dir fehlt das nötige Recht (r, w oder x).","Mit ls -l die Rechte prüfen, ggf. mit chmod ändern."],
+ ["schreibgeschützte reguläre Datei entfernen?","Die Datei hat kein w-Recht, rm fragt deshalb nach.","Mit j bestätigen oder mit n abbrechen."],
+ ["Befehl nicht gefunden","Tippfehler oder Programm nicht installiert.","Schreibweise prüfen, auf Leerzeichen achten (cd Test, nicht cd-Test)."]];
+const QUICK=[["wissen, wo ich bin","wo bin ich"],["einen Ordner löschen","ordner löschen"],["eine Datei suchen","suchen"],["eine Datei bearbeiten","bearbeiten"],["Rechte ändern","rechte ändern"]];
+
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+const plain=s=>s.replace(/<[^>]+>/g,"").replace(/[{}]/g,"");
+const reEsc=t=>t.replace(/[.*+?^${}()|[\]\\]/g,"\\$&");
+let kat="alle";
+try{kat=localStorage.getItem("ph-kat")||"alle"}catch(e){}
+
+$("tabs").innerHTML=[{id:"alle",n:"Alle"}].concat(KAT).map(k=>`<button class="tab" data-k="${k.id}">${esc(k.n)}</button>`).join("");
+$("quick").innerHTML+=QUICK.map(([l,v])=>`<button data-v="${esc(v)}">${esc(l)}</button>`).join("");
+
+function hl(text,terms){let h=esc(text);for(const t of terms){if(t.length<2)continue;h=h.replace(new RegExp("("+reEsc(esc(t))+")(?![^<]*>)","gi"),"<mark>$1</mark>")}return h}
+function cmd(c,terms){return c.split(/(\{[^}]+\})/).map(p=>p.startsWith("{")?`<span class="ph">${hl(p.slice(1,-1),terms)}</span>`:hl(p,terms)).join("")}
+function card(x,terms){return `<div class="card"><div class="ic" aria-hidden="true">${x.i}</div>
+ <div class="cmd">${x.key?`<span style="font-family:Calibri,'Segoe UI',sans-serif">${hl(x.c,terms)}</span>`:cmd(x.c,terms)}</div>
+ <div class="sf">Steht für: ${x.s}</div>
+ <p class="tx">${hl(x.t,terms)}</p>
+ ${x.w?`<div class="warn">⚠️ ${esc(x.w)}</div>`:""}
+ ${x.ex?`<div class="ex">Beispiel: <code>${esc(x.ex)}</code><button class="cp" data-c="${esc(x.ex)}">Kopieren</button></div>`:""}</div>`}
+function calc(){return `<div class="calc" id="calc"><h3>🧮 Rechte-Rechner</h3>
+ <div class="sf">Häkchen setzen, Zahl ablesen. r = 4, w = 2, x = 1, pro Gruppe zusammengezählt.</div>
+ <div class="grid"><span></span><span class="h">r (4)</span><span class="h">w (2)</span><span class="h">x (1)</span>
+ ${["u – ich","g – Gruppe","o – andere"].map((g,gi)=>`<span>${g}</span>`+[4,2,1].map(v=>`<label><input type="checkbox" data-g="${gi}" data-v="${v}" aria-label="${g}, ${v}"></label>`).join("")).join("")}</div>
+ <div class="out"><div class="big" id="num">000</div><div class="rwx" id="rwx">---------</div></div>
+ <div class="vals" id="cmdout"></div></div>`}
+function errTable(terms){const rows=ERR.filter(r=>!terms.length||terms.every(t=>r.join(" ").toLowerCase().includes(t)));
+ if(!rows.length)return"";return `<table class="err stack"><thead><tr><th>Meldung</th><th>Bedeutung</th><th>Lösung</th></tr></thead><tbody>${rows.map(r=>`<tr><td data-l="Meldung"><code>${hl(r[0],terms)}</code></td><td data-l="Bedeutung">${hl(r[1],terms)}</td><td data-l="Lösung">${hl(r[2],terms)}</td></tr>`).join("")}</tbody></table>`}
+
+function render(){
+ const terms=$("s").value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+ document.querySelectorAll(".tab").forEach(b=>b.classList.toggle("on",b.dataset.k===kat));
+ let html="";
+ for(const k of KAT){
+  if(kat!=="alle"&&kat!==k.id)continue;
+  if(k.id==="fehler"){const t=errTable(terms);if(t)html+=`<h2>${esc(k.n)}</h2><p class="lead">${esc(k.l)}</p>`+t;continue}
+  const items=C.filter(x=>x.k===k.id&&(!terms.length||terms.every(t=>(plain(x.c)+" "+plain(x.s)+" "+x.t+" "+(x.ex||"")+" "+x.q).toLowerCase().includes(t))));
+  const showCalc=k.id==="rechte"&&(!terms.length||terms.some(t=>"rechte rechner zahl chmod oktal".includes(t)));
+  if(!items.length&&!showCalc)continue;
+  html+=`<h2>${esc(k.n)}</h2><p class="lead">${esc(k.l)}</p>`+items.map(x=>card(x,terms)).join("")+(showCalc?calc():"");
+ }
+ $("list").innerHTML=html||`<div class="empty">Nichts gefunden. Versuch ein anderes Wort oder wähle „Alle“.</div>`;
+ if($("calc"))upd();
+}
+function upd(){const s=[0,0,0];let r="";
+ document.querySelectorAll("#calc input").forEach(i=>{if(i.checked)s[+i.dataset.g]+=+i.dataset.v});
+ for(const n of s)r+=(n&4?"r":"-")+(n&2?"w":"-")+(n&1?"x":"-");
+ $("num").textContent=s.join("");$("rwx").textContent=r;
+ $("cmdout").innerHTML=`Befehl: <span class="cmd" style="font-size:16px">chmod ${s.join("")} <span class="ph">Dateiname</span></span>`}
+
+$("tabs").addEventListener("click",e=>{const b=e.target.closest(".tab");if(!b)return;kat=b.dataset.k;try{localStorage.setItem("ph-kat",kat)}catch(e){}render()});
+$("quick").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;$("s").value=b.dataset.v;kat="alle";render()});
+$("s").addEventListener("input",render);
+$("clr").addEventListener("click",()=>{$("s").value="";render();$("s").focus()});
+$("list").addEventListener("change",e=>{if(e.target.closest("#calc"))upd()});
+$("list").addEventListener("click",async e=>{const b=e.target.closest(".cp");if(!b)return;
+ try{await navigator.clipboard.writeText(b.dataset.c);b.textContent="Kopiert ✓";b.classList.add("ok")}catch(err){b.textContent="Bitte markieren"}
+ setTimeout(()=>{b.textContent="Kopieren";b.classList.remove("ok")},1500)});
+render();
+}
+</script>
+</body>
+</html>

@@ -88,12 +88,9 @@ function heuteView() {
         : `<p class="muted klein">Die Lernkarten zum Unterricht kommen hier hin, sobald das Material ausgewertet und geprüft ist.</p>`}
     </div>` : ""}
 
-    <div class="card">
-      <h2>Lernen und Wiederholen</h2>
-      ${nm ? `<button class="btn ${letzterTag ? "ghost" : "primary"}" id="neu">${ikonKlein(modulIkon(nm))} Weiterlesen <small>${esc(lfById(nm.fach).lfName)} · ${esc(nm.titel)} · ca. ${minuten(nm)} Min.</small></button>` : ""}
-      <button class="btn dark" id="wdh">🧠 Wiederholen <small>${due.length || weakQ.length ? `${due.length} fällig · ${weakQ.length} zuletzt falsch` : "Fragen aus allem, was du schon gelesen hast – auch aus dem Vorkurs"}</small></button>
-      ${weakQ.length ? `<button class="btn ghost" id="weak">Fehler-Stapel üben <small>${weakQ.length} Fragen, die zuletzt falsch waren${hyper.length ? ` · ${hyper.length} davon warst du dir sicher` : ""}</small></button>` : ""}
-    </div>
+    ${nm ? `<div class="card"><button class="btn ${letzterTag ? "ghost" : "primary"}" id="neu" style="margin-top:0">${ikonKlein(modulIkon(nm))} Weiterlesen <small>${esc(lfById(nm.fach).lfName)} · ${esc(nm.titel)} · ca. ${minuten(nm)} Min.</small></button></div>` : ""}
+
+    <div class="card" id="quizwahl"></div>
 
     <div class="card">
       <h2>Prüfungsziele</h2>
@@ -115,12 +112,7 @@ function heuteView() {
   on("baustein", () => go(lfView, bl));
   on("tag", () => go(blockView, letzterTag.f, letzterTag.i));
   on("neu", () => go(kartenView, nm));
-  on("wdh", () => {
-    const list = heuteRunde(20);
-    if (list.length) startQuiz("Wiederholen", list);
-    else alert("Gerade ist nichts zu wiederholen 🎉 Lies als Nächstes ein neues Thema.");
-  });
-  on("weak", () => startQuiz("Fehler-Stapel", shuffle(weakQ).sort((a, b) => isHyper(b) - isHyper(a)).slice(0, 15)));
+  quizWahl(document.getElementById("quizwahl"), bl);
   on("zerts", () => tab("pruefung"));
   app.querySelectorAll(".ziel[data-pr]").forEach(el => el.onclick = () => go(pruefungView, pruefungById(el.dataset.pr)));
   document.getElementById("pref-sicher").onchange = e => { state.prefs.sicherheit = e.target.checked; save(); };
@@ -129,6 +121,70 @@ function heuteView() {
     if (confirm("Wirklich den gesamten Lernfortschritt löschen?")) { state = { cards: {}, days: {}, read: {}, prefs: state.prefs }; save(); render(); }
   });
   modulKlicks();
+}
+
+// ---------- Quiz frei zusammenstellen (Startseite): Was · Welche Fragen · Wie viele ----------
+const QUIZ_ARTEN = [
+  { id: "klug", name: "Klug gemischt", info: "Fehler und Fällige zuerst, dann Neue aus Gelesenem" },
+  { id: "fehler", name: "Nur Fehler", info: "Fragen, die du zuletzt falsch hattest" },
+  { id: "faellig", name: "Fällig", info: "Fragen, die laut Lernkartei heute wieder dran sind" },
+  { id: "neu", name: "Neue", info: "Fragen, die du noch nie beantwortet hast" },
+  { id: "zufall", name: "Alle zufällig", info: "Bunt gemischt aus allen Fragen" }
+];
+function quizQuellen(aktLf) {
+  // aktuelles Lernfeld vorne, dann alle Lernfelder mit Fragen, dann Vorkurs-Fächer
+  const lfs = LERNFELDER.filter(l => lfFach(l) && fachFragen(lfFach(l)).length);
+  if (aktLf && !lfs.includes(aktLf)) lfs.unshift(aktLf); else if (aktLf) lfs.splice(lfs.indexOf(aktLf), 1), lfs.unshift(aktLf);
+  return [
+    { id: "alle", name: "Alles", fragen: () => ALL.filter(aktiv) },
+    ...lfs.map(l => ({ id: l.id, name: l.lfName, jetzt: l === aktLf, fragen: () => lfFach(l) ? fachFragen(lfFach(l)) : [], fach: lfFach(l) })),
+    ...FAECHER.filter(f => f.bereich === VORKURS).map(f => ({ id: f.id, name: f.name, vorkurs: true, fragen: () => fachFragen(f), fach: f }))
+  ];
+}
+function quizAuswahl(pool, art, n) {
+  const pick = {
+    fehler: () => shuffle(pool.filter(isWrongLast)).sort((a, b) => isHyper(b) - isHyper(a)),
+    faellig: () => pool.filter(isDue).sort((a, b) => card(a).box - card(b).box),
+    neu: () => { const neu = shuffle(pool.filter(isNew)); return neu.filter(neuErlaubt).concat(neu.filter(Q => !neuErlaubt(Q))); },
+    zufall: () => shuffle(pool.slice()),
+    klug: () => {
+      const rang = Q => isHyper(Q) ? 0 : isWrongLast(Q) ? 1 : isDue(Q) ? 2 : isNew(Q) ? (neuErlaubt(Q) ? 3 : 9) : 4;
+      const liste = [0, 1, 2, 3, 4].flatMap(r => shuffle(pool.filter(Q => rang(Q) === r)));
+      return liste.length >= n ? liste : liste.concat(shuffle(pool.filter(Q => rang(Q) === 9)));
+    }
+  }[art]();
+  return pick.slice(0, n);
+}
+function quizWahl(box, aktLf) {
+  const quellen = quizQuellen(aktLf);
+  const w = state.prefs.quiz = Object.assign({ q: "alle", art: "klug", n: 20 }, state.prefs.quiz || {});
+  if (!quellen.some(q => q.id === w.q)) w.q = "alle";
+  const zeichne = () => {
+    const quelle = quellen.find(q => q.id === w.q), pool = quelle.fragen();
+    const zahl = { fehler: pool.filter(isWrongLast).length, faellig: pool.filter(isDue).length, neu: pool.filter(isNew).length };
+    const runde = pool.length ? quizAuswahl(pool, w.art, w.n) : [];
+    const chips = (liste, key, text) => `<div class="chips">${liste.map(x => `<button data-${key}="${x.id}" class="${w[key] == x.id ? "an" : ""}${x.leer ? " leer" : ""}">${text(x)}</button>`).join("")}</div>`;
+    box.innerHTML = `
+      <h2>🧠 Quiz</h2>
+      <div class="wahl-titel">Was möchtest du üben?</div>
+      ${chips(quellen.filter(q => !q.vorkurs).map(q => Object.assign(q, { leer: !q.fragen().length })), "q", q => esc(q.name) + (q.jetzt ? " <small>jetzt</small>" : ""))}
+      <div class="wahl-titel">Aus dem Vorkurs</div>
+      ${chips(quellen.filter(q => q.vorkurs), "q", q => esc(q.name))}
+      <div class="wahl-titel">Welche Fragen?</div>
+      ${chips(QUIZ_ARTEN, "art", a => esc(a.name) + (zahl[a.id] !== undefined ? ` <small>${zahl[a.id]}</small>` : ""))}
+      <div class="wahl-titel">Wie viele?</div>
+      ${chips([10, 20, 40].map(n => ({ id: n })), "n", x => x.id + " Fragen")}
+      <p class="quiz-info">${pool.length ? `${esc(QUIZ_ARTEN.find(a => a.id === w.art).info)} · ${runde.length} von ${pool.length} Fragen` : "Hier gibt es noch keine Fragen – sie kommen mit den ersten ausgewerteten Unterrichtstagen."}</p>
+      <button class="btn primary" id="quiz-start" ${runde.length ? "" : "disabled"}>Quiz starten <small>${runde.length ? runde.length + " Fragen · " + esc(quelle.name) : "keine passenden Fragen – andere Auswahl probieren"}</small></button>
+      ${quelle.fach ? `<button class="mehr-link" id="quiz-genau">Genauer wählen: nach Tag oder Thema in ${esc(quelle.name)} ›</button>` : ""}`;
+    box.querySelectorAll("[data-q]").forEach(b => b.onclick = () => { w.q = b.dataset.q; save(); zeichne(); });
+    box.querySelectorAll("[data-art]").forEach(b => b.onclick = () => { w.art = b.dataset.art; save(); zeichne(); });
+    box.querySelectorAll("[data-n]").forEach(b => b.onclick = () => { w.n = +b.dataset.n; save(); zeichne(); });
+    box.querySelector("#quiz-start").onclick = () => runde.length && startQuiz(quelle.name + " · " + QUIZ_ARTEN.find(a => a.id === w.art).name, w.art === "faellig" ? runde : shuffle(runde));
+    const genau = box.querySelector("#quiz-genau");
+    if (genau) genau.onclick = () => go(uebenView, quelle.fach);
+  };
+  zeichne();
 }
 
 // ================= LERNEN =================
@@ -304,12 +360,19 @@ function nachschlagenView() {
       <div id="treffer"></div>
     </div>
     <div class="card">
-      <h2>Übersichten</h2>
-      ${ns.map(m => `<div class="row" data-ns="${esc(m.nr)}"><div class="ikon">⌨️</div><div class="name"><b>${esc(m.titel.split("–")[0].replace(/^Übersicht:\s*/, "").trim())}</b>
+      <h2>🛠 Praxis-Hilfe</h2>
+      <p class="muted klein" style="margin-top:0">Wie war das nochmal? Für die Arbeit am Rechner.</p>
+      <div class="row" id="linux"><div class="ikon">🐧</div><div class="name"><b>Linux-Terminal</b>
+        <div class="meta">Befehle mit Beispiel zum Kopieren · Rechte-Rechner (chmod) · Fehlermeldungen</div></div><div class="chev">›</div></div>
+      ${ns.map(m => `<div class="row" data-ns="${esc(m.nr)}"><div class="ikon">⊞</div><div class="name"><b>Windows: ${esc(m.titel.split("–")[0].replace(/^Übersicht:\s*/, "").trim())}</b>
         <div class="meta">Tastenkürzel und Wege zu Task-Manager, Defender, BIOS und Co. · ${m.karten.length} Karten</div></div><div class="chev">›</div></div>`).join("")}
+    </div>
+    <div class="card">
+      <h2>📚 Wissen</h2>
       <div class="row" id="wissen"><div class="ikon">📚</div><div class="name"><b>Wissensbasis Vorkurs</b><div class="meta">COA1, WISO, Englisch, Kaufm. Rechnen zum Nachlesen</div></div><div class="chev">›</div></div>
       <p class="muted klein" style="margin-top:12px">Weitere Übersichten (Befehle, Ports, Formeln, Fachbegriffe) kommen dazu, sobald sie im Unterricht dran waren.</p>
     </div>`;
+  on("linux", () => { location.href = "praxis/linux.html"; });
   app.querySelectorAll("[data-ns]").forEach(el => el.onclick = () => go(nachschlagView, ns.find(m => m.nr === el.dataset.ns)));
   on("wissen", () => go(wissenView));
   const inp = document.getElementById("suche"), out = document.getElementById("treffer");
