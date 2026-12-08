@@ -211,6 +211,7 @@ function render() {
   const [view, args] = history[history.length - 1];
   backBtn.hidden = history.length <= 1;
   view(...args);
+  if (typeof leisteAktualisieren === "function") leisteAktualisieren();
   window.scrollTo(0, 0);
 }
 backBtn.onclick = () => {
@@ -1258,7 +1259,7 @@ function start() {
   if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
     navigator.serviceWorker.register("sw.js");
   }
-  go(homeView);
+  go(typeof heuteView === "function" ? heuteView : homeView);
   // Direktlink …/lern-app/#shortcuts öffnet gleich die Übersicht (z. B. als Symbol auf dem Home-Bildschirm)
   const ns = nachschlageModule()[0];
   if (location.hash === "#shortcuts" && ns) go(nachschlagView, ns);
