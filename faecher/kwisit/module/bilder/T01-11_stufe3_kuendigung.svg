@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 540" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222" role="img">
+<title>Stufe 3 bei Kündigungen. Links: Der Arbeitgeber hört den Betriebsrat vorher an. Grüner Haken: angehört, die Kündigung ist möglich, auch wenn der Betriebsrat widerspricht. Rechts: Der Arbeitgeber übergeht den Betriebsrat. Roter Blitz: nicht angehört, die Kündigung ist unwirksam. Merke: Vergessen ist schlimmer als Widersprechen.</title>
+<defs>
+<marker id="pn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#102E69"/></marker>
+<marker id="pr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c62828"/></marker>
+</defs>
+<rect width="400" height="540" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="18" font-weight="700" fill="#102E69">Stufe 3: Kündigung</text>
+
+<!-- Kündigungsbrief -->
+<rect x="140" y="40" width="120" height="50" rx="3" fill="#fff" stroke="#555" stroke-width="2"/>
+<text x="200" y="62" text-anchor="middle" font-size="14" font-weight="700">Kündigung</text>
+<g stroke="#bbb" stroke-width="2"><line x1="156" y1="74" x2="244" y2="74"/><line x1="156" y1="82" x2="220" y2="82"/></g>
+
+<g fill="#f5f5f5" stroke="#bbb" stroke-width="1.5">
+<rect x="10" y="102" width="185" height="350" rx="10"/>
+<rect x="205" y="102" width="185" height="350" rx="10"/>
+</g>
+
+<!-- Links: angehört -->
+<text x="102" y="126" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">Betriebsrat gefragt</text>
+<circle cx="48" cy="152" r="10" fill="#102E69"/><rect x="35" y="164" width="26" height="44" rx="8" fill="#102E69"/>
+<text x="48" y="226" text-anchor="middle" font-size="13">Arbeitgeber</text>
+<circle cx="158" cy="152" r="10" fill="#2F7A22"/><rect x="145" y="164" width="26" height="44" rx="8" fill="#2F7A22"/>
+<text x="158" y="226" text-anchor="middle" font-size="13">Betriebsrat</text>
+<!-- Ohr -->
+<path d="M92,170 a12,14 0 1 1 22,8 q-6,5 -6,12 a6,6 0 0 1 -12,0" fill="none" stroke="#102E69" stroke-width="3" stroke-linecap="round"/>
+<line x1="64" y1="190" x2="86" y2="190" stroke="#102E69" stroke-width="2.5" marker-end="url(#pn)"/>
+<line x1="118" y1="190" x2="140" y2="190" stroke="#102E69" stroke-width="2.5" marker-end="url(#pn)"/>
+<text x="103" y="152" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">anhören</text>
+<!-- Haken -->
+<circle cx="102" cy="276" r="26" fill="#2F7A22"/>
+<polyline points="88,276 98,287 117,265" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="102" y="330" text-anchor="middle" font-size="14" font-weight="700">angehört →</text>
+<text x="102" y="352" text-anchor="middle" font-size="14" font-weight="700" fill="#2F7A22">Kündigung möglich,</text>
+<text x="102" y="380" text-anchor="middle" font-size="13">auch wenn der</text>
+<text x="102" y="398" text-anchor="middle" font-size="13">Betriebsrat</text>
+<text x="102" y="416" text-anchor="middle" font-size="13">widerspricht</text>
+
+<!-- Rechts: nicht angehört -->
+<text x="297" y="126" text-anchor="middle" font-size="15" font-weight="700" fill="#c62828">Betriebsrat übergangen</text>
+<circle cx="245" cy="152" r="10" fill="#102E69"/><rect x="232" y="164" width="26" height="44" rx="8" fill="#102E69"/>
+<text x="245" y="226" text-anchor="middle" font-size="13">Arbeitgeber</text>
+<g opacity="0.35"><circle cx="352" cy="166" r="10" fill="#2F7A22"/><rect x="339" y="178" width="26" height="30" rx="8" fill="#2F7A22"/></g>
+<text x="352" y="226" text-anchor="middle" font-size="13" fill="#777">Betriebsrat</text>
+<!-- Blitz -->
+<polygon points="304,248 282,282 296,282 288,306 316,268 301,268 312,248" fill="#c62828"/>
+<text x="297" y="330" text-anchor="middle" font-size="14" font-weight="700">nicht angehört →</text>
+<text x="297" y="352" text-anchor="middle" font-size="14" font-weight="700" fill="#c62828">Kündigung</text>
+<text x="297" y="372" text-anchor="middle" font-size="14" font-weight="700" fill="#c62828">unwirksam</text>
+
+<!-- Merke -->
+<rect x="10" y="464" width="380" height="64" rx="10" fill="#A9DB97" stroke="#2F7A22" stroke-width="2"/>
+<text x="200" y="490" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">Vergessen ist schlimmer</text>
+<text x="200" y="512" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">als Widersprechen.</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Vergleich WG. Eine neue Mitbewohnerin kommt mit einem Umzugskarton in die WG-Küche. An der Wand hängt ein Kalender, der erste Monat ist gelb markiert: Probemonat, passt es nicht, trennt ihr euch sofort. Daneben eine Tür mit Schild: danach gilt der Vertrag, raus nur bei etwas Schlimmem, zum Beispiel Diebstahl.</title>
+<rect width="400" height="480" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Der Probemonat in der WG</text>
+
+<!-- Kueche: Wand und Boden -->
+<rect x="10" y="40" width="380" height="260" rx="10" fill="#f6f6f6"/>
+<rect x="10" y="262" width="380" height="38" fill="#e0e0e0"/>
+
+<!-- Mitbewohnerin mit Karton -->
+<circle cx="70" cy="128" r="16" fill="#2F7A22"/>
+<path d="M42,262 l6,-90 q4,-24 22,-24 q18,0 22,24 l6,90 Z" fill="#2F7A22"/>
+<rect x="76" y="186" width="56" height="44" rx="2" fill="#d7b98a" stroke="#8d6e3f" stroke-width="2"/>
+<line x1="76" y1="200" x2="132" y2="200" stroke="#8d6e3f" stroke-width="2"/>
+<text x="84" y="286" text-anchor="middle" font-size="13" font-weight="700" fill="#2F7A22">neue Mitbewohnerin</text>
+
+<!-- Kalender -->
+<rect x="160" y="60" width="132" height="110" rx="6" fill="#fff" stroke="#102E69" stroke-width="2.5"/>
+<rect x="160" y="60" width="132" height="22" rx="5" fill="#102E69"/>
+<text x="226" y="76" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Kalender</text>
+<rect x="170" y="92" width="34" height="32" rx="3" fill="#F2B100"/>
+<g fill="#e3e3e3"><rect x="209" y="92" width="34" height="32" rx="3"/><rect x="248" y="92" width="34" height="32" rx="3"/><rect x="170" y="130" width="34" height="32" rx="3"/><rect x="209" y="130" width="34" height="32" rx="3"/><rect x="248" y="130" width="34" height="32" rx="3"/></g>
+<text x="187" y="113" text-anchor="middle" font-size="14" font-weight="700">1.</text>
+<g text-anchor="middle" font-size="13" fill="#888"><text x="226" y="113">2.</text><text x="265" y="113">3.</text><text x="187" y="151">4.</text><text x="226" y="151">5.</text><text x="265" y="151">6.</text></g>
+
+<!-- Tuer -->
+<rect x="310" y="96" width="66" height="166" rx="4" fill="#102E69"/>
+<circle cx="364" cy="184" r="4" fill="#A9DB97"/>
+<rect x="318" y="118" width="50" height="34" rx="3" fill="#fff" stroke="#c62828" stroke-width="2"/>
+<text x="343" y="141" text-anchor="middle" font-size="13" font-weight="700" fill="#c62828">Vertrag</text>
+
+<!-- Erklaerungen -->
+<rect x="10" y="314" width="380" height="70" rx="10" fill="#fff8e1" stroke="#F2B100" stroke-width="2.5"/>
+<text x="22" y="340" font-size="15" font-weight="700" fill="#8a6500">1. Monat = Probemonat</text>
+<text x="22" y="364" font-size="15">Passt es nicht? Ihr trennt euch <tspan font-weight="700">sofort</tspan>.</text>
+
+<rect x="10" y="396" width="380" height="70" rx="10" fill="#eef2fa" stroke="#102E69" stroke-width="2"/>
+<text x="22" y="422" font-size="15" font-weight="700" fill="#102E69">Danach gilt der Vertrag</text>
+<text x="22" y="446" font-size="15">Raus nur bei etwas <tspan font-weight="700" fill="#c62828">Schlimmem</tspan>, z. B. Diebstahl.</text>
+</svg>

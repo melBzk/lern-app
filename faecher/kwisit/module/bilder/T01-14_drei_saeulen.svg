@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Haus Gewerkschaft auf drei Säulen. Säule 1 Koalitionsfreiheit: offene Tür, man darf hinein und hinaus – bilden, beitreten, fernbleiben. Säule 2 Unabhängigkeit: abgeschnittene Fäden zu Staat, Arbeitgeber, Partei und Weltanschauung. Säule 3 Kampfbereitschaft: Schild Streik, notfalls Arbeitskampf. Fundament: Interessenvertretung der Arbeitnehmer.</title>
+<defs>
+<marker id="pg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#2F7A22"/></marker>
+</defs>
+<rect width="400" height="520" fill="#fff"/>
+
+<!-- Dach -->
+<polygon points="12,112 200,30 388,112" fill="#102E69" stroke="#102E69" stroke-width="2" stroke-linejoin="round"/>
+<text x="200" y="98" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">Gewerkschaft</text>
+<rect x="12" y="112" width="376" height="12" fill="#3d5a96"/>
+
+<!-- Säulen -->
+<g fill="#EAF0FA" stroke="#102E69" stroke-width="2">
+<rect x="18" y="124" width="104" height="306"/>
+<rect x="134" y="124" width="132" height="306"/>
+<rect x="278" y="124" width="104" height="306"/>
+</g>
+<g font-size="14" font-weight="700" text-anchor="middle" fill="#102E69">
+<text x="70" y="148">1 Koalitions-</text><text x="70" y="165">freiheit</text>
+<text x="200" y="148">2 Unab-</text><text x="200" y="165">hängigkeit</text>
+<text x="330" y="148">3 Kampf-</text><text x="330" y="165">bereitschaft</text>
+</g>
+
+<!-- Säule 1: offene Tür, rein und raus -->
+<rect x="44" y="188" width="44" height="76" fill="#A9DB97" stroke="#102E69" stroke-width="2.5"/>
+<polygon points="88,188 104,196 104,256 88,264" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<line x1="28" y1="212" x2="64" y2="212" stroke="#2F7A22" stroke-width="3" marker-end="url(#pg)"/>
+<line x1="68" y1="244" x2="32" y2="244" stroke="#2F7A22" stroke-width="3" marker-end="url(#pg)"/>
+<g font-size="13" text-anchor="middle">
+<text x="70" y="300">bilden</text>
+<text x="70" y="322">beitreten</text>
+<text x="70" y="344">fernbleiben</text>
+</g>
+
+<!-- Säule 2: abgeschnittene Fäden -->
+<text x="200" y="190" text-anchor="middle" font-size="13">frei von:</text>
+<g stroke="#78909c" stroke-width="2">
+<line x1="140" y1="218" x2="152" y2="218"/><line x1="140" y1="266" x2="152" y2="266"/><line x1="140" y1="314" x2="152" y2="314"/><line x1="140" y1="362" x2="152" y2="362"/>
+</g>
+<g stroke="#c62828" stroke-width="2.5" stroke-linecap="round">
+<line x1="143" y1="225" x2="149" y2="211"/><line x1="143" y1="273" x2="149" y2="259"/><line x1="143" y1="321" x2="149" y2="307"/><line x1="143" y1="369" x2="149" y2="355"/>
+</g>
+<!-- Staat: Gebäude mit Giebel -->
+<polygon points="154,212 168,202 182,212" fill="#78909c"/>
+<rect x="156" y="212" width="24" height="16" fill="#cfd8dc" stroke="#78909c" stroke-width="1.5"/>
+<g stroke="#78909c" stroke-width="2"><line x1="161" y1="214" x2="161" y2="226"/><line x1="168" y1="214" x2="168" y2="226"/><line x1="175" y1="214" x2="175" y2="226"/></g>
+<!-- Arbeitgeber: Fabrik -->
+<polygon points="155,276 155,260 163,265 163,260 171,265 171,252 178,252 178,276" fill="#cfd8dc" stroke="#78909c" stroke-width="1.5"/>
+<!-- Partei: Wahlurne -->
+<rect x="156" y="310" width="24" height="18" fill="#cfd8dc" stroke="#78909c" stroke-width="1.5"/>
+<rect x="162" y="298" width="12" height="15" fill="#fff" stroke="#78909c" stroke-width="1.2"/>
+<line x1="160" y1="310" x2="176" y2="310" stroke="#555" stroke-width="2"/>
+<!-- Weltanschauung: Sprechblase mit ? -->
+<path d="M156,350 h24 v18 h-14 l-6,6 v-6 h-4 Z" fill="#cfd8dc" stroke="#78909c" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="168" y="365" text-anchor="middle" font-size="13" font-weight="700">?</text>
+<g font-size="13">
+<text x="188" y="224">Staat</text>
+<text x="188" y="272">Arbeitgeber</text>
+<text x="188" y="320">Partei</text>
+<text x="188" y="360">Welt-</text>
+<text x="188" y="376">anschauung</text>
+</g>
+
+<!-- Säule 3: Streikschild -->
+<line x1="330" y1="232" x2="330" y2="290" stroke="#5d4037" stroke-width="5"/>
+<rect x="290" y="190" width="80" height="44" rx="4" fill="#fff" stroke="#c62828" stroke-width="3"/>
+<text x="330" y="219" text-anchor="middle" font-size="16" font-weight="700" fill="#c62828">STREIK</text>
+<text x="330" y="322" text-anchor="middle" font-size="13">notfalls</text>
+<text x="330" y="340" text-anchor="middle" font-size="13">Arbeitskampf</text>
+
+<!-- Fundament -->
+<rect x="8" y="430" width="384" height="62" rx="4" fill="#2F7A22"/>
+<text x="200" y="456" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">Interessenvertretung</text>
+<text x="200" y="478" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">der Arbeitnehmer</text>
+</svg>

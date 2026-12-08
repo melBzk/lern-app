@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Weggabelung nach der Verhandlung. Weg A grün, Schild „Einigung“: Ziel ist die Urkunde „neuer Tarifvertrag“. Weg B orange, Schild „gescheitert“: führt zum Haus „Schlichtung“ mit einer Waage über der Tür. Vom Schlichtungs-Haus gehen zwei Wege ab: grün „Einigung“ (beide Seiten stimmen dem Ergebnis zu) zum neuen Tarifvertrag und rot „gescheitert“ zur Urabstimmung.</title>
+<defs>
+<g id="urk"><rect x="-56" y="0" width="112" height="70" rx="4" fill="#fff" stroke="#2F7A22" stroke-width="3"/><circle cx="38" cy="54" r="12" fill="#2F7A22"/><path d="M32,54 l4,5 l8,-9" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+</defs>
+<rect width="400" height="520" fill="#fff"/>
+<!-- Start -->
+<rect x="120" y="10" width="160" height="40" rx="20" fill="#102E69"/>
+<text x="200" y="36" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">Verhandlung</text>
+<!-- Wege -->
+<g fill="none" stroke-linecap="round" stroke-width="16">
+<path d="M200,52 C200,90 100,100 90,150" stroke="#A9DB97"/>
+<path d="M200,52 C200,90 300,100 296,150" stroke="#FFCC80"/>
+</g>
+<!-- Wegweiser -->
+<line x1="200" y1="62" x2="200" y2="120" stroke="#8d6e63" stroke-width="5"/>
+<polygon points="196,72 130,72 118,84 130,96 196,96" fill="#2F7A22"/>
+<text x="160" y="89" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Einigung</text>
+<polygon points="204,72 274,72 286,84 274,96 204,96" fill="#E65100"/>
+<text x="243" y="89" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">gescheitert</text>
+<!-- Weg A Ziel -->
+<text x="40" y="124" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">Weg A</text>
+<use href="#urk" x="90" y="160"/>
+<text x="76" y="186" text-anchor="middle" font-size="14" font-weight="700" fill="#2F7A22">neuer</text>
+<text x="76" y="204" text-anchor="middle" font-size="14" font-weight="700" fill="#2F7A22">Tarif-</text>
+<text x="76" y="222" text-anchor="middle" font-size="14" font-weight="700" fill="#2F7A22">vertrag</text>
+<!-- Weg B Haus -->
+<text x="358" y="124" text-anchor="middle" font-size="15" font-weight="700" fill="#E65100">Weg B</text>
+<path d="M226,206 L296,154 L366,206 V290 H226 Z" fill="#FFE0B2" stroke="#E65100" stroke-width="3"/>
+<rect x="280" y="250" width="32" height="40" fill="#E65100"/>
+<!-- Waage über Tür -->
+<g stroke="#8a3200" stroke-width="2" fill="none"><line x1="296" y1="196" x2="296" y2="232"/><line x1="276" y1="200" x2="316" y2="200"/><line x1="276" y1="200" x2="276" y2="214"/><line x1="316" y1="200" x2="316" y2="214"/><line x1="286" y1="232" x2="306" y2="232"/></g>
+<g fill="#E65100"><path d="M268,214 h16 a8,5 0 0 1 -16,0 Z"/><path d="M308,214 h16 a8,5 0 0 1 -16,0 Z"/></g>
+<text x="296" y="314" text-anchor="middle" font-size="16" font-weight="700" fill="#8a3200">Schlichtung</text>
+<!-- zwei Wege vom Haus -->
+<g fill="none" stroke-linecap="round" stroke-width="14">
+<path d="M276,328 C266,360 200,370 170,402" stroke="#A9DB97"/>
+<path d="M316,328 C326,360 330,370 330,402" stroke="#f4a6a6"/>
+</g>
+<text x="196" y="356" text-anchor="middle" font-size="14" font-weight="700" fill="#2F7A22">Einigung</text>
+<text x="352" y="356" text-anchor="middle" font-size="14" font-weight="700" fill="#c62828">gescheitert</text>
+<use href="#urk" x="150" y="410"/>
+<text x="136" y="436" text-anchor="middle" font-size="14" font-weight="700" fill="#2F7A22">neuer</text>
+<text x="136" y="454" text-anchor="middle" font-size="14" font-weight="700" fill="#2F7A22">Tarif-</text>
+<text x="136" y="472" text-anchor="middle" font-size="14" font-weight="700" fill="#2F7A22">vertrag</text>
+<!-- Urabstimmung -->
+<rect x="270" y="410" width="120" height="70" rx="8" fill="#fdecea" stroke="#c62828" stroke-width="3"/>
+<rect x="323" y="414" width="14" height="16" fill="#fff" stroke="#c62828" stroke-width="1.5"/>
+<rect x="312" y="428" width="36" height="22" rx="2" fill="#c62828"/>
+<rect x="321" y="426" width="18" height="3" fill="#8a1c1c"/>
+<text x="330" y="468" text-anchor="middle" font-size="14" font-weight="700" fill="#c62828">Urabstimmung</text>
+<text x="200" y="508" text-anchor="middle" font-size="13" fill="#555">Schlichtung soll Streiks verhindern oder beenden.</text>
+</svg>

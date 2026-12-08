@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 420" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222" role="img">
+<title>Tarifvorrang. Oben ein großer Ordner Tarifvertrag, unten ein kleinerer Ordner Betriebsvereinbarung. Dazwischen eine rote Schranke: Lohn und Arbeitsbedingungen, die im Tarifvertrag stehen oder üblicherweise dort stehen, dürfen nicht in die Betriebsvereinbarung. Rechts in der Schranke eine kleine grüne Tür: nur wenn der Tarifvertrag es ausdrücklich erlaubt.</title>
+<rect width="400" height="420" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="18" font-weight="700" fill="#102E69">Der Tarifvertrag geht vor</text>
+
+<!-- großer Ordner -->
+<path d="M50,52 h90 l12,12 h198 v76 h-300 z" fill="#102E69"/>
+<text x="200" y="112" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">Tarifvertrag</text>
+
+<!-- Schranke -->
+<rect x="10" y="156" width="294" height="82" rx="4" fill="#c62828"/>
+<g stroke="#fff" stroke-width="6" opacity="0.25"><line x1="30" y1="238" x2="70" y2="156"/><line x1="110" y1="238" x2="150" y2="156"/><line x1="190" y1="238" x2="230" y2="156"/><line x1="270" y1="238" x2="304" y2="168"/></g>
+<text x="157" y="181" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Lohn und Arbeitsbedingungen,</text>
+<text x="157" y="201" text-anchor="middle" font-size="14" fill="#fff">die im Tarifvertrag stehen oder</text>
+<text x="157" y="221" text-anchor="middle" font-size="14" fill="#fff">üblicherweise dort stehen</text>
+<!-- grüne Tür -->
+<rect x="310" y="156" width="80" height="82" rx="4" fill="#fff" stroke="#2F7A22" stroke-width="2"/>
+<rect x="328" y="164" width="44" height="70" rx="2" fill="#2F7A22"/>
+<circle cx="364" cy="202" r="3.5" fill="#A9DB97"/>
+<!-- Schild zur Tür -->
+<polygon points="350,248 340,262 360,262" fill="#2F7A22"/>
+<rect x="110" y="262" width="280" height="50" rx="8" fill="#A9DB97" stroke="#2F7A22" stroke-width="2"/>
+<text x="250" y="283" text-anchor="middle" font-size="14" font-weight="700">nur wenn der Tarifvertrag es</text>
+<text x="250" y="302" text-anchor="middle" font-size="14" font-weight="700">ausdrücklich erlaubt</text>
+
+<!-- gesperrt -->
+<circle cx="32" cy="287" r="14" fill="#c62828"/>
+<g stroke="#fff" stroke-width="3.5" stroke-linecap="round"><line x1="26" y1="281" x2="38" y2="293"/><line x1="38" y1="281" x2="26" y2="293"/></g>
+<text x="52" y="282" font-size="13" font-weight="700" fill="#c62828">nicht</text>
+<text x="52" y="298" font-size="13" font-weight="700" fill="#c62828">hinein</text>
+<!-- kleiner Ordner -->
+<path d="M100,340 h60 l10,10 h130 v56 h-200 z" fill="#2F7A22"/>
+<text x="200" y="386" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">Betriebsvereinbarung</text>
+</svg>

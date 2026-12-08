@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Arbeitskampf, zwei Hälften. Links Streik: Die Beschäftigten stehen mit Schildern vor dem offenen Werkstor und sagen „Wir wollen nicht arbeiten – bis unsere Forderung erfüllt ist“. Etikett: Arbeitsvertrag bleibt bestehen. Rechts Aussperrung: Das Werkstor ist mit einem Vorhängeschloss geschlossen, dahinter steht der Chef mit Schlüssel, die Beschäftigten stehen draußen und sagen „Wir dürfen nicht arbeiten“. Etikett: Kampfmittel der Arbeitgeber.</title>
+<rect width="400" height="480" fill="#fff"/>
+<!-- Klammer Arbeitskampf -->
+<path d="M14,48 V36 H386 V48" fill="none" stroke="#102E69" stroke-width="3"/>
+<line x1="200" y1="26" x2="200" y2="36" stroke="#102E69" stroke-width="3"/>
+<rect x="132" y="6" width="136" height="26" rx="13" fill="#102E69"/>
+<text x="200" y="24" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Arbeitskampf</text>
+<line x1="200" y1="56" x2="200" y2="470" stroke="#ccc" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="100" y="76" text-anchor="middle" font-size="18" font-weight="700" fill="#c62828">Streik</text>
+<text x="300" y="76" text-anchor="middle" font-size="18" font-weight="700" fill="#102E69">Aussperrung</text>
+
+<!-- LINKS: offenes Tor -->
+<rect x="40" y="96" width="120" height="40" fill="#DCE6F5" stroke="#9e9e9e" stroke-width="1.5"/>
+<text x="100" y="121" text-anchor="middle" font-size="13" fill="#555">Werk</text>
+<g fill="#757575"><rect x="30" y="100" width="12" height="92"/><rect x="158" y="100" width="12" height="92"/></g>
+<!-- aufgeklappte Flügel -->
+<g fill="none" stroke="#757575" stroke-width="3"><path d="M42,112 L62,124 V196 L42,188 Z"/><path d="M158,112 L138,124 V196 L158,188 Z"/></g>
+<g stroke="#757575" stroke-width="2"><line x1="52" y1="118" x2="52" y2="192"/><line x1="148" y1="118" x2="148" y2="192"/></g>
+<!-- Streikende davor -->
+<g fill="#102E69"><circle cx="56" cy="216" r="9"/><path d="M42,256 V240 A14,12 0 0 1 70,240 V256 Z"/><circle cx="100" cy="216" r="9"/><path d="M86,256 V240 A14,12 0 0 1 114,240 V256 Z"/><circle cx="144" cy="216" r="9"/><path d="M130,256 V240 A14,12 0 0 1 158,240 V256 Z"/></g>
+<g stroke="#8d6e63" stroke-width="3"><line x1="74" y1="212" x2="74" y2="246"/><line x1="122" y1="212" x2="122" y2="246"/></g>
+<g fill="#fff" stroke="#c62828" stroke-width="2"><rect x="62" y="194" width="24" height="18" rx="2"/><rect x="110" y="194" width="24" height="18" rx="2"/></g>
+<g stroke="#c62828" stroke-width="2"><line x1="66" y1="203" x2="82" y2="203"/><line x1="114" y1="203" x2="130" y2="203"/></g>
+<!-- Sprechblase -->
+<path d="M14,274 H90 L100,262 L110,274 H186 V346 H14 Z" fill="#fdecea" stroke="#c62828" stroke-width="2"/>
+<text x="100" y="294" text-anchor="middle" font-size="14" font-weight="700">Wir <tspan fill="#c62828">WOLLEN</tspan></text>
+<text x="100" y="312" text-anchor="middle" font-size="14" font-weight="700">nicht arbeiten –</text>
+<text x="100" y="331" text-anchor="middle" font-size="13">bis die Forderung erfüllt ist</text>
+<!-- Etikett -->
+<rect x="14" y="372" width="172" height="52" rx="8" fill="#f4f6fa" stroke="#102E69" stroke-width="2"/>
+<text x="100" y="394" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">Arbeitsvertrag</text>
+<text x="100" y="413" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">bleibt bestehen</text>
+<text x="100" y="450" text-anchor="middle" font-size="13" fill="#555">Mittel der Beschäftigten</text>
+
+<!-- RECHTS: Werk + Chef hinter Tor -->
+<rect x="240" y="96" width="120" height="40" fill="#DCE6F5" stroke="#9e9e9e" stroke-width="1.5"/>
+<text x="268" y="121" text-anchor="middle" font-size="13" fill="#555">Werk</text>
+<g fill="#2F7A22"><circle cx="320" cy="132" r="10"/><path d="M304,178 V158 A16,14 0 0 1 336,158 V178 Z"/></g>
+<!-- Schlüssel -->
+<g fill="none" stroke="#F2B100" stroke-width="3"><circle cx="344" cy="150" r="5"/><path d="M349,150 H360 M356,150 v5 M360,150 v5"/></g>
+<!-- geschlossenes Tor -->
+<g fill="#757575"><rect x="230" y="100" width="12" height="92"/><rect x="358" y="100" width="12" height="92"/></g>
+<rect x="242" y="146" width="116" height="46" fill="none" stroke="#555" stroke-width="3"/>
+<g stroke="#555" stroke-width="3"><line x1="256" y1="146" x2="256" y2="192"/><line x1="270" y1="146" x2="270" y2="192"/><line x1="284" y1="146" x2="284" y2="192"/><line x1="298" y1="146" x2="298" y2="192"/><line x1="316" y1="146" x2="316" y2="192"/><line x1="330" y1="146" x2="330" y2="192"/><line x1="344" y1="146" x2="344" y2="192"/></g>
+<line x1="300" y1="146" x2="300" y2="192" stroke="#555" stroke-width="4"/>
+<!-- Vorhängeschloss -->
+<path d="M300,170 v-8 a8,8 0 0 1 16,0 v8" fill="none" stroke="#c62828" stroke-width="3" transform="translate(-8,0)"/>
+<rect x="287" y="170" width="26" height="22" rx="3" fill="#c62828"/>
+<circle cx="300" cy="180" r="3" fill="#fff"/>
+<!-- Beschäftigte draußen -->
+<g fill="#102E69"><circle cx="256" cy="216" r="9"/><path d="M242,256 V240 A14,12 0 0 1 270,240 V256 Z"/><circle cx="300" cy="216" r="9"/><path d="M286,256 V240 A14,12 0 0 1 314,240 V256 Z"/><circle cx="344" cy="216" r="9"/><path d="M330,256 V240 A14,12 0 0 1 358,240 V256 Z"/></g>
+<!-- Sprechblase -->
+<path d="M214,274 H290 L300,262 L310,274 H386 V346 H214 Z" fill="#DCE6F5" stroke="#102E69" stroke-width="2"/>
+<text x="300" y="300" text-anchor="middle" font-size="14" font-weight="700">Wir <tspan fill="#102E69" font-size="15">DÜRFEN</tspan></text>
+<text x="300" y="320" text-anchor="middle" font-size="14" font-weight="700">nicht arbeiten</text>
+<!-- Etikett -->
+<rect x="214" y="372" width="172" height="52" rx="8" fill="#f4f6fa" stroke="#2F7A22" stroke-width="2"/>
+<text x="300" y="394" text-anchor="middle" font-size="14" font-weight="700" fill="#2F7A22">Kampfmittel der</text>
+<text x="300" y="413" text-anchor="middle" font-size="14" font-weight="700" fill="#2F7A22">Arbeitgeber</text>
+<text x="300" y="450" text-anchor="middle" font-size="13" fill="#555">gegen den Streik</text>
+</svg>

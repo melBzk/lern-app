@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 590" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222" role="img">
+<title>Wann gibt es einen Sozialplan? 1 Eine Betriebsänderung, zum Beispiel Stilllegung oder Einschränkung, Verlegung, Zusammenschluss mit anderen Betrieben oder grundlegende Änderung von Organisation oder Anlagen. 2 Daraus entstehen Nachteile für die Beschäftigten: weniger Lohn, Versetzung, Entlassung. 3 Der Sozialplan gleicht diese Nachteile aus oder mildert sie; er ist ein Sonderfall der Betriebsvereinbarung und wird von Arbeitgeber und Betriebsrat unterschrieben.</title>
+<defs>
+<marker id="pn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#102E69"/></marker>
+</defs>
+<rect width="400" height="590" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="18" font-weight="700" fill="#102E69">Der Sozialplan – wann?</text>
+
+<!-- 1 Betriebsänderung -->
+<circle cx="22" cy="50" r="11" fill="#102E69"/><text x="22" y="55" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">1</text>
+<text x="40" y="55" font-size="15" font-weight="700">Betriebsänderung, z. B.</text>
+<g fill="#f5f5f5" stroke="#bbb" stroke-width="1.5">
+<rect x="10" y="66" width="185" height="58" rx="8"/><rect x="205" y="66" width="185" height="58" rx="8"/>
+<rect x="10" y="130" width="185" height="58" rx="8"/><rect x="205" y="130" width="185" height="58" rx="8"/>
+</g>
+<!-- Schloss an Fabrik -->
+<path d="M18,114 v-24 l10,-6 v6 l10,-6 v6 l10,-6 v30 z" fill="#78909c"/>
+<path d="M36,104 v-5 a5,5 0 0 1 10,0 v5" fill="none" stroke="#c62828" stroke-width="2.5"/>
+<rect x="33" y="103" width="16" height="12" rx="2" fill="#c62828"/>
+<text x="60" y="92" font-size="14">Stilllegung oder</text><text x="60" y="110" font-size="14">Einschränkung</text>
+<!-- Umzugswagen -->
+<rect x="214" y="84" width="30" height="22" rx="2" fill="#102E69"/>
+<path d="M244,92 h10 l6,8 v6 h-16 z" fill="#102E69"/>
+<circle cx="222" cy="108" r="4" fill="#555"/><circle cx="252" cy="108" r="4" fill="#555"/>
+<text x="270" y="101" font-size="14">Verlegung</text>
+<!-- Zusammenschluss -->
+<rect x="16" y="150" width="14" height="26" fill="#78909c"/><rect x="38" y="150" width="14" height="26" fill="#78909c"/>
+<path d="M18,145 q16,-10 32,0" fill="none" stroke="#102E69" stroke-width="2" marker-end="url(#pn)"/>
+<text x="60" y="165" font-size="14">Zusammenschluss</text>
+<!-- Zahnräder -->
+<circle cx="228" cy="152" r="10" fill="#78909c" stroke="#455a64" stroke-width="4" stroke-dasharray="4 3"/>
+<circle cx="244" cy="168" r="7" fill="#78909c" stroke="#455a64" stroke-width="3" stroke-dasharray="3 3"/>
+<text x="262" y="149" font-size="13">Organisation</text><text x="262" y="165" font-size="13">oder Anlagen</text><text x="262" y="181" font-size="13">grundlegend ändern</text>
+
+<line x1="200" y1="196" x2="200" y2="226" stroke="#102E69" stroke-width="3" marker-end="url(#pn)"/>
+
+<!-- 2 Nachteile -->
+<circle cx="22" cy="246" r="11" fill="#102E69"/><text x="22" y="251" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">2</text>
+<text x="40" y="251" font-size="15" font-weight="700">Nachteile für die Beschäftigten</text>
+<g fill="#fdecea" stroke="#c62828" stroke-width="1.5">
+<rect x="10" y="262" width="122" height="84" rx="8"/><rect x="139" y="262" width="122" height="84" rx="8"/><rect x="268" y="262" width="122" height="84" rx="8"/>
+</g>
+<!-- Geldbeutel minus -->
+<rect x="54" y="274" width="34" height="24" rx="5" fill="#8d6e63"/>
+<circle cx="80" cy="286" r="4" fill="#F2B100"/>
+<text x="96" y="294" font-size="18" font-weight="700" fill="#c62828">–</text>
+<text x="71" y="332" text-anchor="middle" font-size="14">weniger Lohn</text>
+<!-- Versetzung -->
+<circle cx="176" cy="282" r="6" fill="#78909c"/><rect x="170" y="290" width="12" height="14" rx="4" fill="#78909c"/>
+<line x1="188" y1="292" x2="212" y2="292" stroke="#102E69" stroke-width="2.5" marker-end="url(#pn)"/>
+<polygon points="216,296 226,286 236,296" fill="#cfd8dc" stroke="#555"/><rect x="218" y="296" width="16" height="10" fill="#cfd8dc" stroke="#555"/>
+<text x="200" y="332" text-anchor="middle" font-size="14">Versetzung</text>
+<!-- Entlassung: Tür -->
+<rect x="314" y="272" width="22" height="34" fill="#bcaaa4" stroke="#5d4037" stroke-width="2"/>
+<line x1="340" y1="290" x2="358" y2="290" stroke="#c62828" stroke-width="2.5" marker-end="url(#pn)"/>
+<text x="329" y="332" text-anchor="middle" font-size="14">Entlassung</text>
+
+<line x1="200" y1="352" x2="200" y2="382" stroke="#102E69" stroke-width="3" marker-end="url(#pn)"/>
+
+<!-- 3 Sozialplan -->
+<circle cx="22" cy="404" r="11" fill="#102E69"/><text x="22" y="409" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">3</text>
+<rect x="44" y="390" width="312" height="190" rx="6" fill="#fff" stroke="#2F7A22" stroke-width="3"/>
+<text x="200" y="420" text-anchor="middle" font-size="19" font-weight="700" fill="#2F7A22">Sozialplan</text>
+<text x="200" y="442" text-anchor="middle" font-size="13" fill="#555">Sonderfall der Betriebsvereinbarung</text>
+<rect x="64" y="454" width="272" height="34" rx="17" fill="#A9DB97"/>
+<text x="200" y="477" text-anchor="middle" font-size="15" font-weight="700">Nachteile ausgleichen oder mildern</text>
+<path d="M66,530 c8,-14 14,8 22,-4 s10,6 18,-2" fill="none" stroke="#102E69" stroke-width="2"/>
+<line x1="60" y1="536" x2="186" y2="536" stroke="#555"/>
+<text x="64" y="556" font-size="14" font-weight="700">Arbeitgeber</text>
+<path d="M220,530 c8,-14 14,8 22,-4 s10,6 18,-2" fill="none" stroke="#2F7A22" stroke-width="2"/>
+<line x1="214" y1="536" x2="340" y2="536" stroke="#555"/>
+<text x="218" y="556" font-size="14" font-weight="700">Betriebsrat</text>
+</svg>

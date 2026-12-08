@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Ein Tor mit IHK-Schild und drei Schlössern: Die IHK trägt den Vertrag ein, wenn 1. der Vertrag zum Berufsbildungsgesetz und zur Ausbildungsordnung passt, 2. das Ausbildungspersonal persönlich und fachlich geeignet und die Ausbildungsstätte geeignet ist, 3. nur bei unter 18-Jährigen, gestrichelt: die Bescheinigung über die ärztliche Erstuntersuchung vorliegt. Hinter dem offenen Tor führt ein Weg zur Tür Abschlussprüfung. Schild am Weg: Eintragung gleich Voraussetzung für die Zulassung, außer die Azubi kann nichts für das Fehlen.</title>
+<rect width="400" height="560" fill="#fff"/>
+<!-- Torpfosten und Schild -->
+<rect x="8" y="40" width="16" height="318" fill="#102E69"/>
+<rect x="376" y="40" width="16" height="318" fill="#102E69"/>
+<rect x="8" y="12" width="384" height="44" rx="8" fill="#102E69"/>
+<text x="200" y="41" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">IHK trägt ein, wenn …</text>
+
+<!-- Schloss 1 -->
+<rect x="34" y="68" width="332" height="78" rx="8" fill="#DCE6F5"/>
+<path d="M50,100 V90 A12,12 0 0 1 74,90 V94" fill="none" stroke="#102E69" stroke-width="4"/>
+<rect x="44" y="100" width="36" height="28" rx="4" fill="#102E69"/>
+<circle cx="62" cy="114" r="9" fill="#2F7A22"/><path d="M57,114 l3.5,3.5 l6,-7" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="94" y="100" font-size="15" font-weight="700" fill="#102E69">Vertrag passt zu BBiG</text>
+<text x="94" y="120" font-size="15" font-weight="700" fill="#102E69">+ Ausbildungsordnung</text>
+
+<!-- Schloss 2 -->
+<rect x="34" y="156" width="332" height="92" rx="8" fill="#DCE6F5"/>
+<path d="M50,190 V180 A12,12 0 0 1 74,180 V184" fill="none" stroke="#102E69" stroke-width="4"/>
+<rect x="44" y="190" width="36" height="28" rx="4" fill="#102E69"/>
+<circle cx="62" cy="204" r="9" fill="#2F7A22"/><path d="M57,204 l3.5,3.5 l6,-7" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="94" y="182" font-size="15" font-weight="700" fill="#102E69">Ausbilder persönlich +</text>
+<text x="94" y="202" font-size="15" font-weight="700" fill="#102E69">fachlich geeignet,</text>
+<text x="94" y="222" font-size="15" font-weight="700" fill="#102E69">Ausbildungsstätte geeignet</text>
+
+<!-- Schloss 3 (gestrichelt) -->
+<rect x="34" y="258" width="332" height="78" rx="8" fill="#fff" stroke="#102E69" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M50,290 V280 A12,12 0 0 1 74,280 V284" fill="none" stroke="#102E69" stroke-width="3" stroke-dasharray="4 3"/>
+<rect x="44" y="290" width="36" height="28" rx="4" fill="#fff" stroke="#102E69" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="94" y="290" font-size="15" font-weight="700" fill="#102E69">nur bei unter 18:</text>
+<text x="94" y="310" font-size="14" fill="#102E69">Bescheinigung über die</text>
+<text x="94" y="328" font-size="14" fill="#102E69">ärztliche Erstuntersuchung</text>
+
+<!-- offenes Tor -> Weg -->
+<path d="M150,358 H250 L270,500 H130 Z" fill="#A9DB97"/>
+<path d="M200,368 V488" stroke="#fff" stroke-width="3" stroke-dasharray="10 8"/>
+<!-- Schild am Weg -->
+<line x1="320" y1="440" x2="320" y2="470" stroke="#555" stroke-width="4"/>
+<rect x="262" y="372" width="132" height="72" rx="8" fill="#fff" stroke="#2F7A22" stroke-width="2"/>
+<text x="328" y="394" text-anchor="middle" font-size="14" font-weight="700" fill="#2F7A22">Eintragung =</text>
+<text x="328" y="412" text-anchor="middle" font-size="13" fill="#2F7A22">Voraussetzung für</text>
+<text x="328" y="430" text-anchor="middle" font-size="13" fill="#2F7A22">die Zulassung</text>
+<!-- Tür Abschlussprüfung -->
+<rect x="122" y="500" width="156" height="44" rx="8" fill="#2F7A22"/>
+<text x="200" y="528" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">Abschlussprüfung</text>
+<text x="14" y="390" font-size="13" fill="#555">Ausnahme:</text>
+<text x="14" y="408" font-size="13" fill="#555">Azubi kann</text>
+<text x="14" y="426" font-size="13" fill="#555">nichts dafür</text>
+</svg>

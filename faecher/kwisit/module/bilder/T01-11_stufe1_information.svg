@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 470" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222" role="img">
+<title>Stufe 1 Informationsrecht: Der Arbeitgeber reicht dem Betriebsrat einen Bauplan mit der Aufschrift „geplant“. Beispiele: Neu-, Um- und Erweiterungsbau; neue Arbeitsverfahren und veränderte Arbeitsplätze; betrieblicher Umweltschutz. Unten eine Uhr: rechtzeitig und umfassend.</title>
+<defs>
+<marker id="pn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#102E69"/></marker>
+</defs>
+<rect width="400" height="470" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="18" font-weight="700" fill="#102E69">Stufe 1: Information</text>
+
+<!-- Arbeitgeber -->
+<circle cx="46" cy="70" r="12" fill="#102E69"/>
+<rect x="28" y="86" width="36" height="62" rx="10" fill="#102E69"/>
+<polygon points="46,88 41,96 46,124 51,96" fill="#c62828"/>
+<text x="46" y="170" text-anchor="middle" font-size="14" font-weight="700">Arbeitgeber</text>
+<!-- Plan -->
+<rect x="112" y="56" width="140" height="92" rx="4" fill="#dbeefc" stroke="#102E69" stroke-width="2"/>
+<g stroke="#102E69" stroke-width="1" opacity="0.35"><line x1="112" y1="80" x2="252" y2="80"/><line x1="112" y1="104" x2="252" y2="104"/><line x1="112" y1="128" x2="252" y2="128"/><line x1="146" y1="56" x2="146" y2="148"/><line x1="180" y1="56" x2="180" y2="148"/><line x1="214" y1="56" x2="214" y2="148"/></g>
+<g stroke="#102E69" stroke-width="2.5" fill="none" stroke-linecap="round">
+<line x1="140" y1="136" x2="140" y2="70"/><line x1="128" y1="74" x2="190" y2="74"/><line x1="182" y1="74" x2="182" y2="96"/><line x1="130" y1="136" x2="152" y2="136"/>
+</g>
+<rect x="190" y="110" width="58" height="24" rx="4" fill="#fff" stroke="#2F7A22" stroke-width="2"/>
+<text x="219" y="127" text-anchor="middle" font-size="13" font-weight="700" fill="#2F7A22">geplant</text>
+<line x1="256" y1="102" x2="302" y2="102" stroke="#102E69" stroke-width="3" marker-end="url(#pn)"/>
+<!-- Betriebsrat -->
+<circle cx="336" cy="74" r="10" fill="#2F7A22"/><rect x="323" y="86" width="26" height="62" rx="8" fill="#2F7A22"/>
+<circle cx="366" cy="80" r="9" fill="#2F7A22"/><rect x="354" y="91" width="24" height="57" rx="8" fill="#2F7A22"/>
+<text x="350" y="170" text-anchor="middle" font-size="14" font-weight="700">Betriebsrat</text>
+
+<text x="20" y="208" font-size="14" font-weight="700">Beispiele:</text>
+<g fill="#f5f5f5" stroke="#bbb" stroke-width="1.5">
+<rect x="10" y="218" width="380" height="54" rx="8"/>
+<rect x="10" y="280" width="380" height="60" rx="8"/>
+<rect x="10" y="348" width="380" height="54" rx="8"/>
+</g>
+<!-- Kran -->
+<g stroke="#555" stroke-width="2.5" fill="none" stroke-linecap="round">
+<line x1="34" y1="264" x2="34" y2="228"/><line x1="26" y1="231" x2="62" y2="231"/><line x1="56" y1="231" x2="56" y2="244"/><line x1="27" y1="264" x2="41" y2="264"/>
+</g>
+<text x="82" y="250" font-size="15">Neu-, Um-, Erweiterungsbau</text>
+<!-- Zahnräder -->
+<g fill="#78909c" stroke="#455a64" stroke-width="1.5">
+<circle cx="38" cy="304" r="12" stroke-dasharray="4 3" stroke-width="5"/>
+<circle cx="38" cy="304" r="8"/>
+<circle cx="56" cy="322" r="8" stroke-dasharray="3 3" stroke-width="4"/>
+<circle cx="56" cy="322" r="5"/>
+</g>
+<text x="82" y="305" font-size="15">neue Arbeitsverfahren,</text>
+<text x="82" y="327" font-size="15">Arbeitsplätze ändern sich</text>
+<!-- Blatt -->
+<path d="M26,392 C26,368 46,358 64,358 C64,380 52,392 30,392 Z" fill="#2F7A22"/>
+<line x1="26" y1="394" x2="54" y2="368" stroke="#A9DB97" stroke-width="2"/>
+<text x="82" y="380" font-size="15">betrieblicher Umweltschutz</text>
+
+<!-- Uhr -->
+<rect x="10" y="414" width="380" height="48" rx="10" fill="#A9DB97" stroke="#2F7A22" stroke-width="2"/>
+<circle cx="40" cy="438" r="15" fill="#fff" stroke="#102E69" stroke-width="2.5"/>
+<line x1="40" y1="438" x2="40" y2="427" stroke="#102E69" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="40" y1="438" x2="48" y2="442" stroke="#102E69" stroke-width="2.5" stroke-linecap="round"/>
+<text x="68" y="444" font-size="16" font-weight="700" fill="#102E69">vorher: rechtzeitig und umfassend</text>
+</svg>

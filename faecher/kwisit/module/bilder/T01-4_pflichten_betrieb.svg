@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Die Pflichten des Betriebs. Oben ein Gebäude: Betrieb. Davor vier Schilder an einem Pfosten: Tafel für ausbilden. Werkzeugkoffer mit durchgestrichenem Euro für Ausbildungsmittel kostenlos. Schutzschild mit Kreuz für Fürsorge: Schutz und Anmeldung bei Sozial- und Unfallversicherung. Zielscheibe für nur Aufgaben, die der Ausbildung dienen. Unten klein: Freistellung, Geld und Urlaub folgen auf den nächsten Karten.</title>
+<rect width="400" height="600" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Die Pflichten des Betriebs</text>
+
+<!-- Gebäude -->
+<polygon points="140,74 200,44 260,74" fill="#102E69"/>
+<rect x="146" y="74" width="108" height="62" fill="#102E69"/>
+<g fill="#fff"><rect x="156" y="84" width="18" height="14"/><rect x="191" y="84" width="18" height="14"/><rect x="226" y="84" width="18" height="14"/><rect x="156" y="108" width="18" height="14"/><rect x="226" y="108" width="18" height="14"/></g>
+<rect x="191" y="108" width="18" height="28" fill="#A9DB97"/>
+<text x="200" y="156" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">Betrieb</text>
+<line x1="20" y1="166" x2="380" y2="166" stroke="#bdbdbd" stroke-width="2"/>
+
+<!-- Pfosten -->
+<rect x="34" y="166" width="8" height="380" fill="#9e9e9e"/>
+
+<g fill="#eef2fa" stroke="#102E69" stroke-width="2">
+<rect x="20" y="180" width="370" height="76" rx="10"/>
+<rect x="20" y="268" width="370" height="76" rx="10"/>
+<rect x="20" y="356" width="370" height="96" rx="10"/>
+<rect x="20" y="464" width="370" height="76" rx="10"/>
+</g>
+<g fill="#fff" stroke="#102E69" stroke-width="2"><rect x="30" y="188" width="70" height="60" rx="8"/><rect x="30" y="276" width="70" height="60" rx="8"/><rect x="30" y="374" width="70" height="60" rx="8"/><rect x="30" y="472" width="70" height="60" rx="8"/></g>
+
+<!-- 1 Tafel -->
+<rect x="40" y="198" width="50" height="34" fill="#2F7A22"/>
+<g stroke="#fff" stroke-width="2"><line x1="46" y1="208" x2="78" y2="208"/><line x1="46" y1="218" x2="70" y2="218"/></g>
+<line x1="52" y1="232" x2="48" y2="242" stroke="#555" stroke-width="2.5"/><line x1="78" y1="232" x2="82" y2="242" stroke="#555" stroke-width="2.5"/>
+<text x="114" y="224" font-size="17" font-weight="700">ausbilden</text>
+<text x="114" y="244" font-size="13" fill="#555">beibringen, was du für das Ziel brauchst</text>
+
+<!-- 2 Werkzeugkoffer, Euro durchgestrichen -->
+<rect x="38" y="296" width="44" height="32" rx="4" fill="#102E69"/>
+<path d="M52,296 v-6 h16 v6" fill="none" stroke="#102E69" stroke-width="3"/>
+<circle cx="84" cy="292" r="12" fill="#fff" stroke="#c62828" stroke-width="2.5"/>
+<text x="84" y="298" text-anchor="middle" font-size="15" font-weight="700" fill="#c62828">€</text>
+<line x1="75" y1="301" x2="93" y2="283" stroke="#c62828" stroke-width="2.5"/>
+<text x="114" y="296" font-size="17" font-weight="700">Ausbildungsmittel</text>
+<text x="114" y="317" font-size="15"><tspan font-weight="700" fill="#2F7A22">kostenlos</tspan> stellen</text>
+<text x="114" y="336" font-size="13" fill="#555">z. B. Werkzeug, Fachbücher</text>
+
+<!-- 3 Schild mit Kreuz -->
+<path d="M65,382 l22,8 v16 q0,18 -22,26 q-22,-8 -22,-26 v-16 Z" fill="#2F7A22"/>
+<rect x="61" y="393" width="8" height="26" fill="#fff"/><rect x="52" y="402" width="26" height="8" fill="#fff"/>
+<text x="114" y="382" font-size="17" font-weight="700">Fürsorge</text>
+<text x="114" y="402" font-size="14">vor Schäden schützen +</text>
+<text x="114" y="420" font-size="14">anmelden bei Sozial- und</text>
+<text x="114" y="438" font-size="14">Unfallversicherung</text>
+
+<!-- 4 Zielscheibe -->
+<circle cx="65" cy="502" r="22" fill="#fff" stroke="#c62828" stroke-width="4"/>
+<circle cx="65" cy="502" r="13" fill="#fff" stroke="#c62828" stroke-width="4"/>
+<circle cx="65" cy="502" r="5" fill="#c62828"/>
+<text x="114" y="496" font-size="16" font-weight="700">nur Aufgaben, die</text>
+<text x="114" y="516" font-size="16" font-weight="700">der Ausbildung dienen</text>
+<text x="114" y="533" font-size="13" fill="#555">und Ausbildungsnachweise durchsehen</text>
+
+<text x="200" y="580" text-anchor="middle" font-size="14" fill="#555">Freistellung, Geld, Urlaub → nächste Karten</text>
+</svg>

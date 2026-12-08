@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 620" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Freistellung für Schule und Prüfung. Wochenplan Montag bis Freitag. Montag, Mittwoch, Donnerstag und Freitag: Betrieb. Dienstag: Berufsschule mit 6 Stunden zu je 45 Minuten, das sind mehr als 5 Stunden; der Rest des Tages ist frei vom Betrieb, einmal pro Woche. Darunter zwei weitere Regeln: Der Arbeitstag vor der schriftlichen Abschlussprüfung ist frei. Beginnt der Unterricht vor 9 Uhr, darfst du vorher nicht in den Betrieb.</title>
+<defs>
+<marker id="mg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#2F7A22"/></marker>
+</defs>
+<rect width="400" height="620" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Freistellung: Schule und Prüfung</text>
+
+<!-- Tageskoepfe -->
+<g font-size="15" font-weight="700" text-anchor="middle"><text x="46" y="60">Mo</text><text x="123" y="60">Di</text><text x="200" y="60">Mi</text><text x="277" y="60">Do</text><text x="354" y="60">Fr</text></g>
+
+<!-- Betriebstage -->
+<g fill="#eef2fa" stroke="#102E69" stroke-width="2">
+<rect x="10" y="70" width="72" height="180" rx="8"/><rect x="164" y="70" width="72" height="180" rx="8"/><rect x="241" y="70" width="72" height="180" rx="8"/><rect x="318" y="70" width="72" height="180" rx="8"/>
+</g>
+<g fill="#102E69">
+<rect x="28" y="140" width="36" height="28"/><rect x="182" y="140" width="36" height="28"/><rect x="259" y="140" width="36" height="28"/><rect x="336" y="140" width="36" height="28"/>
+</g>
+<g fill="#fff"><rect x="34" y="146" width="8" height="7"/><rect x="50" y="146" width="8" height="7"/><rect x="188" y="146" width="8" height="7"/><rect x="204" y="146" width="8" height="7"/><rect x="265" y="146" width="8" height="7"/><rect x="281" y="146" width="8" height="7"/><rect x="342" y="146" width="8" height="7"/><rect x="358" y="146" width="8" height="7"/></g>
+<g font-size="13" text-anchor="middle" fill="#102E69"><text x="46" y="188">Betrieb</text><text x="200" y="188">Betrieb</text><text x="277" y="188">Betrieb</text><text x="354" y="188">Betrieb</text></g>
+
+<!-- Dienstag -->
+<rect x="87" y="70" width="72" height="90" rx="8" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<polygon points="106,96 123,84 140,96" fill="#102E69"/>
+<rect x="108" y="96" width="30" height="20" fill="#102E69"/>
+<rect x="119" y="104" width="8" height="12" fill="#fff"/>
+<text x="123" y="134" text-anchor="middle" font-size="13" font-weight="700">Schule</text>
+<text x="123" y="151" text-anchor="middle" font-size="13">6 Std.</text>
+<rect x="87" y="164" width="72" height="86" rx="8" fill="#2F7A22"/>
+<text x="123" y="202" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">frei</text>
+<text x="123" y="222" text-anchor="middle" font-size="13" fill="#fff">vom</text>
+<text x="123" y="238" text-anchor="middle" font-size="13" fill="#fff">Betrieb</text>
+
+<!-- Erklaerung Dienstag -->
+<line x1="123" y1="300" x2="123" y2="258" stroke="#2F7A22" stroke-width="3" marker-end="url(#mg)"/>
+<rect x="10" y="300" width="380" height="96" rx="10" fill="#f1f9ed" stroke="#2F7A22" stroke-width="2"/>
+<text x="22" y="326" font-size="15">Berufsschule <tspan font-weight="700">6 Stunden à 45 min</tspan></text>
+<text x="22" y="348" font-size="15">= mehr als 5 Stunden</text>
+<text x="22" y="374" font-size="15" font-weight="700" fill="#2F7A22">→ Rest des Tages frei vom Betrieb</text>
+<text x="22" y="390" font-size="13" fill="#555">einmal pro Woche · gilt für alle Azubis</text>
+
+<text x="200" y="432" text-anchor="middle" font-size="15" font-weight="700">Außerdem:</text>
+
+<!-- Kalenderblatt -->
+<rect x="10" y="444" width="380" height="74" rx="10" fill="#eef2fa" stroke="#102E69" stroke-width="2"/>
+<rect x="24" y="454" width="46" height="52" rx="4" fill="#fff" stroke="#102E69" stroke-width="2.5"/>
+<rect x="24" y="454" width="46" height="14" rx="3" fill="#102E69"/>
+<polyline points="35,488 44,497 60,478" fill="none" stroke="#2F7A22" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="84" y="476" font-size="15">Arbeitstag <tspan font-weight="700">vor</tspan> der schriftlichen</text>
+<text x="84" y="500" font-size="15">Abschlussprüfung <tspan font-weight="700" fill="#2F7A22">= frei</tspan></text>
+
+<!-- Uhr -->
+<rect x="10" y="528" width="380" height="74" rx="10" fill="#eef2fa" stroke="#102E69" stroke-width="2"/>
+<circle cx="47" cy="565" r="24" fill="#fff" stroke="#102E69" stroke-width="2.5"/>
+<line x1="47" y1="565" x2="47" y2="547" stroke="#102E69" stroke-width="3" stroke-linecap="round"/>
+<line x1="47" y1="565" x2="32" y2="565" stroke="#102E69" stroke-width="3" stroke-linecap="round"/>
+<text x="84" y="558" font-size="15">Unterricht beginnt <tspan font-weight="700">vor 9 Uhr</tspan></text>
+<text x="84" y="582" font-size="15" font-weight="700" fill="#2F7A22">→ vorher nicht in den Betrieb</text>
+</svg>

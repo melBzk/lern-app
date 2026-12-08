@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222" role="img">
+<title>Waage der Mitbestimmung. Links grün vier Vorteile: Interesse und Motivation steigen; Belange der Arbeitnehmer zählen; hilft bei Konflikten, Frieden im Betrieb; Einsatz für den eigenen Betrieb. Rechts rot vier Nachteile: Entscheidungen dauern länger; viel Bürokratie; eventuell fehlende Sachkenntnis; das Risiko trägt vor allem der Arbeitgeber.</title>
+<rect width="400" height="480" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="18" font-weight="700" fill="#102E69">Mitbestimmung: gut oder schlecht?</text>
+
+<!-- Waage -->
+<rect x="196" y="56" width="8" height="100" fill="#555"/>
+<polygon points="170,168 230,168 200,150" fill="#555"/>
+<circle cx="200" cy="58" r="7" fill="#555"/>
+<rect x="70" y="58" width="260" height="6" rx="3" fill="#555"/>
+<g stroke="#555" stroke-width="1.5"><line x1="80" y1="64" x2="54" y2="120"/><line x1="80" y1="64" x2="146" y2="120"/><line x1="320" y1="64" x2="254" y2="120"/><line x1="320" y1="64" x2="346" y2="120"/></g>
+<path d="M44,120 h112 a56,26 0 0 1 -112,0 z" fill="#A9DB97" stroke="#2F7A22" stroke-width="2"/>
+<path d="M244,120 h112 a56,26 0 0 1 -112,0 z" fill="#fdecea" stroke="#c62828" stroke-width="2"/>
+<text x="100" y="140" text-anchor="middle" font-size="15" font-weight="700" fill="#1f5a16">Vorteile</text>
+<text x="300" y="140" text-anchor="middle" font-size="15" font-weight="700" fill="#c62828">Nachteile</text>
+
+<g fill="#eef7ea" stroke="#2F7A22" stroke-width="1.5">
+<rect x="10" y="184" width="185" height="62" rx="8"/><rect x="10" y="254" width="185" height="62" rx="8"/>
+<rect x="10" y="324" width="185" height="62" rx="8"/><rect x="10" y="394" width="185" height="62" rx="8"/>
+</g>
+<g fill="#fdecea" stroke="#c62828" stroke-width="1.5">
+<rect x="205" y="184" width="185" height="62" rx="8"/><rect x="205" y="254" width="185" height="62" rx="8"/>
+<rect x="205" y="324" width="185" height="62" rx="8"/><rect x="205" y="394" width="185" height="62" rx="8"/>
+</g>
+<g font-size="13">
+<text x="54" y="210">Interesse und</text><text x="54" y="228">Motivation steigen</text>
+<text x="54" y="280">Belange der</text><text x="54" y="298">Arbeitnehmer zählen</text>
+<text x="54" y="350">hilft bei Konflikten,</text><text x="54" y="368">Frieden im Betrieb</text>
+<text x="54" y="420">Einsatz für den</text><text x="54" y="438">eigenen Betrieb</text>
+<text x="247" y="210">Entscheidungen</text><text x="247" y="228">dauern länger</text>
+<text x="247" y="289">viel Bürokratie</text>
+<text x="247" y="350">evtl. fehlende</text><text x="247" y="368">Sachkenntnis</text>
+<text x="247" y="420">Risiko trägt vor allem</text><text x="247" y="438">der Arbeitgeber</text>
+</g>
+<!-- Herz -->
+<path d="M32,226 C14,212 18,198 26,198 C30,198 32,202 32,204 C32,202 34,198 38,198 C46,198 50,212 32,226 Z" fill="#2F7A22"/>
+<!-- Personen -->
+<g fill="#2F7A22"><circle cx="24" cy="274" r="5"/><path d="M16,294 a8,8 0 0 1 16,0 z"/><circle cx="40" cy="274" r="5"/><path d="M32,294 a8,8 0 0 1 16,0 z"/></g>
+<!-- Taube -->
+<path d="M18,356 C24,346 36,346 40,352 L48,348 L44,356 C40,364 28,366 18,356 Z" fill="#fff" stroke="#2F7A22" stroke-width="1.8"/>
+<path d="M28,352 l6,-10 l4,8" fill="#fff" stroke="#2F7A22" stroke-width="1.5"/>
+<!-- Hände am Firmenlogo -->
+<rect x="22" y="410" width="20" height="26" fill="#fff" stroke="#2F7A22" stroke-width="1.8"/>
+<g fill="#2F7A22"><rect x="26" y="415" width="4" height="4"/><rect x="34" y="415" width="4" height="4"/><rect x="26" y="423" width="4" height="4"/><rect x="34" y="423" width="4" height="4"/></g>
+<ellipse cx="18" cy="432" rx="5" ry="4" fill="#f0c8a0" stroke="#8d6e63"/><ellipse cx="46" cy="432" rx="5" ry="4" fill="#f0c8a0" stroke="#8d6e63"/>
+<!-- Sanduhr -->
+<path d="M218,196 h24 l-12,14 l12,14 h-24 l12,-14 z" fill="#fff" stroke="#c62828" stroke-width="2"/>
+<path d="M224,220 h12 l-6,-6 z" fill="#c62828"/>
+<!-- Aktenstapel -->
+<g fill="#fff" stroke="#c62828" stroke-width="1.5"><rect x="216" y="290" width="28" height="7"/><rect x="218" y="283" width="26" height="7"/><rect x="215" y="276" width="28" height="7"/><rect x="218" y="269" width="26" height="7"/></g>
+<!-- Fragezeichen -->
+<circle cx="230" cy="355" r="13" fill="#c62828"/>
+<text x="230" y="361" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">?</text>
+<!-- Geldsack -->
+<path d="M222,410 h16 l-4,6 c10,4 12,20 0,22 h-8 c-12,-2 -10,-18 0,-22 z" fill="#F2B100" stroke="#5d4037" stroke-width="1.5"/>
+<text x="230" y="434" text-anchor="middle" font-size="13" font-weight="700" fill="#5d4037">€</text>
+</svg>

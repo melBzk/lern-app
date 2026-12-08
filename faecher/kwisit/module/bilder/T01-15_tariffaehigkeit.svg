@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 490" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Wer darf einen Tarifvertrag abschließen? Links grün: tariffähig sind die Gewerkschaft, der Arbeitgeberverband und ein einzelner Arbeitgeber, dann heißt es Haustarifvertrag. Auch der Staat ist als Arbeitgeber tariffähig, zum Beispiel der Bund beim TVöD. Rechts rot: nicht tariffähig sind ein einzelner Arbeitnehmer und der Betriebsrat. Der Staat als Gesetzgeber mischt sich nicht ein – das ist die Tarifautonomie. Hinweis: Auf der Arbeitnehmerseite steht immer eine Gewerkschaft.</title>
+<rect width="400" height="490" fill="#fff"/>
+
+<!-- Spalten -->
+<rect x="10" y="10" width="185" height="390" rx="10" fill="#EEF7EA" stroke="#2F7A22" stroke-width="2"/>
+<rect x="205" y="10" width="185" height="390" rx="10" fill="#FDECEC" stroke="#c62828" stroke-width="2"/>
+<circle cx="40" cy="36" r="13" fill="#2F7A22"/>
+<path d="M33,36 l5,5 l9,-10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="60" y="42" font-size="17" font-weight="700" fill="#2F7A22">tariffähig</text>
+<circle cx="235" cy="36" r="13" fill="#c62828"/>
+<g stroke="#fff" stroke-width="3" stroke-linecap="round"><line x1="230" y1="31" x2="240" y2="41"/><line x1="240" y1="31" x2="230" y2="41"/></g>
+<text x="255" y="42" font-size="17" font-weight="700" fill="#c62828">nicht tariffähig</text>
+
+<!-- Links 1: Gewerkschaft (Gruppe) -->
+<g fill="#102E69">
+<circle cx="30" cy="80" r="7"/><path d="M19,108 v-12 a11,11 0 0 1 22,0 v12 Z"/>
+<circle cx="56" cy="80" r="7"/><path d="M45,108 v-12 a11,11 0 0 1 22,0 v12 Z"/>
+<circle cx="43" cy="104" r="7"/><path d="M32,132 v-12 a11,11 0 0 1 22,0 v12 Z"/>
+</g>
+<text x="80" y="106" font-size="14" font-weight="700">Gewerkschaft</text>
+<!-- Links 2: Arbeitgeberverband -->
+<g fill="#2F7A22">
+<circle cx="30" cy="180" r="7"/><path d="M19,208 v-12 a11,11 0 0 1 22,0 v12 Z"/>
+<circle cx="56" cy="180" r="7"/><path d="M45,208 v-12 a11,11 0 0 1 22,0 v12 Z"/>
+<circle cx="43" cy="204" r="7"/><path d="M32,232 v-12 a11,11 0 0 1 22,0 v12 Z"/>
+</g>
+<text x="80" y="198" font-size="14" font-weight="700">Arbeitgeber-</text>
+<text x="80" y="215" font-size="14" font-weight="700">verband</text>
+<!-- Links 3: einzelner Arbeitgeber + Fabrik -->
+<circle cx="32" cy="282" r="8" fill="#2F7A22"/>
+<path d="M19,316 v-14 a13,13 0 0 1 26,0 v14 Z" fill="#2F7A22"/>
+<polygon points="48,316 48,298 56,303 56,298 64,303 64,286 70,286 70,316" fill="#A9DB97" stroke="#2F7A22" stroke-width="1.5"/>
+<text x="80" y="290" font-size="14" font-weight="700">einzelner</text>
+<text x="80" y="307" font-size="14" font-weight="700">Arbeitgeber</text>
+<text x="80" y="328" font-size="13">(Haustarif-</text>
+<text x="80" y="344" font-size="13">vertrag)</text>
+<text x="20" y="370" font-size="12" fill="#2F7A22">auch der Staat als</text>
+<text x="20" y="386" font-size="12" fill="#2F7A22">Arbeitgeber (z. B. TVöD)</text>
+
+<!-- Rechts 1: einzelner Arbeitnehmer -->
+<circle cx="236" cy="82" r="9" fill="#78909c"/>
+<path d="M221,124 v-18 a15,15 0 0 1 30,0 v18 Z" fill="#78909c"/>
+<text x="268" y="98" font-size="14" font-weight="700">einzelner</text>
+<text x="268" y="115" font-size="14" font-weight="700">Arbeitnehmer</text>
+<!-- Rechts 2: Betriebsrat (Gruppe im Betrieb) -->
+<rect x="216" y="172" width="44" height="46" fill="#cfd8dc" stroke="#555" stroke-width="1.5"/>
+<g fill="#78909c">
+<circle cx="228" cy="188" r="5"/><path d="M221,206 v-6 a7,7 0 0 1 14,0 v6 Z"/>
+<circle cx="248" cy="188" r="5"/><path d="M241,206 v-6 a7,7 0 0 1 14,0 v6 Z"/>
+</g>
+<text x="268" y="206" font-size="14" font-weight="700">Betriebsrat</text>
+<!-- Rechts 3: Staat als Gesetzgeber (mischt nicht mit) -->
+<polygon points="214,284 238,268 262,284" fill="#78909c"/>
+<rect x="217" y="284" width="42" height="30" fill="#cfd8dc" stroke="#78909c" stroke-width="1.5"/>
+<g stroke="#78909c" stroke-width="3"><line x1="225" y1="288" x2="225" y2="312"/><line x1="238" y1="288" x2="238" y2="312"/><line x1="251" y1="288" x2="251" y2="312"/></g>
+<text x="268" y="290" font-size="14" font-weight="700">Staat als</text>
+<text x="268" y="307" font-size="14" font-weight="700">Gesetzgeber</text>
+<text x="268" y="326" font-size="12">mischt nicht mit</text>
+<text x="268" y="342" font-size="12">(Tarifautonomie)</text>
+
+<!-- Hinweis -->
+<rect x="10" y="414" width="380" height="64" rx="10" fill="#102E69"/>
+<text x="200" y="441" text-anchor="middle" font-size="14" fill="#fff">Auf der Arbeitnehmerseite steht</text>
+<text x="200" y="463" text-anchor="middle" font-size="15" font-weight="700" fill="#A9DB97">immer eine Gewerkschaft.</text>
+</svg>

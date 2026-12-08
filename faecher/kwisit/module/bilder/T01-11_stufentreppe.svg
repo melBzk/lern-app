@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 620" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222" role="img">
+<title>Die Treppe der Mitbestimmung, vier Stufen von oben nach unten, nach unten wird das Recht des Betriebsrats stärker. Je höher die Nummer der Stufe, desto stärker das Recht. Stufe 1 Informationsrecht: Der Betriebsrat wird nur informiert und entscheidet nicht mit, laut Buch zum Beispiel ein geplanter Neubau; Achtung, das Gesetz verlangt bei geplanten Bauten sogar auch Beratung. Stufe 2 Beratungsrecht: Der Betriebsrat sagt seine Meinung, vor allem in wirtschaftlichen Angelegenheiten, zum Beispiel Personalplanung. Stufe 3 Widerspruch oder Zustimmung verweigern: Nein, aber das Arbeitsgericht kann es aufheben, vor allem bei personellen Einzelmaßnahmen, zum Beispiel Einstellung. Stufe 4 Mitbestimmung: nur mit Ja des Betriebsrats, vor allem in sozialen Angelegenheiten, zum Beispiel Arbeitszeit.</title>
+<defs>
+<marker id="pg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker>
+</defs>
+<rect width="400" height="620" fill="#fff"/>
+<text x="200" y="28" text-anchor="middle" font-size="18" font-weight="700" fill="#102E69">Die Treppe der Mitbestimmung</text>
+
+<!-- dicker Pfeil links -->
+<rect x="18" y="50" width="16" height="520" fill="#102E69"/>
+<polygon points="8,566 44,566 26,604" fill="#102E69"/>
+<text transform="rotate(-90 54 320)" x="54" y="320" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">mehr Macht für den Betriebsrat</text>
+
+<!-- Stufe 1 -->
+<rect x="64" y="50" width="220" height="104" rx="8" fill="#f5f5f5" stroke="#bbb" stroke-width="1.5"/>
+<circle cx="84" cy="74" r="13" fill="#102E69"/><text x="84" y="79" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">1</text>
+<text x="104" y="79" font-size="15" font-weight="700">Informationsrecht</text>
+<text x="78" y="104" font-size="13">wird nur informiert</text>
+<text x="78" y="124" font-size="13" fill="#555">z. B. Neubau (Buch)</text>
+<text x="78" y="143" font-size="11.5" font-weight="700" fill="#c62828">⚠ Gesetz: auch Beratung</text>
+<!-- Info-Symbol -->
+<circle cx="262" cy="74" r="12" fill="#fff" stroke="#102E69" stroke-width="2.5"/>
+<text x="262" y="80" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">i</text>
+<!-- Kran -->
+<g stroke="#555" stroke-width="2.5" fill="none" stroke-linecap="round">
+<line x1="244" y1="146" x2="244" y2="100"/><line x1="234" y1="104" x2="276" y2="104"/>
+<line x1="270" y1="104" x2="270" y2="120"/><path d="M266,120 h8 v6"/>
+<line x1="236" y1="146" x2="252" y2="146"/>
+</g>
+
+<!-- Stufe 2 -->
+<rect x="64" y="162" width="265" height="126" rx="8" fill="#eef7ea" stroke="#bbb" stroke-width="1.5"/>
+<circle cx="84" cy="186" r="13" fill="#102E69"/><text x="84" y="191" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">2</text>
+<text x="104" y="191" font-size="15" font-weight="700">Beratungsrecht</text>
+<text x="78" y="216">Betriebsrat sagt seine Meinung</text>
+<text x="78" y="240" font-size="13" font-weight="700" fill="#2F7A22">vor allem wirtschaftliche</text>
+<text x="78" y="257" font-size="13" font-weight="700" fill="#2F7A22">Angelegenheiten</text>
+<text x="78" y="279" font-size="13" fill="#555">z. B. Personalplanung</text>
+<!-- zwei Sprechblasen -->
+<rect x="262" y="168" width="34" height="20" rx="6" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<path d="M270,188 l-4,7 l10,-7" fill="#fff" stroke="#102E69" stroke-width="2" stroke-linejoin="round"/>
+<rect x="284" y="184" width="34" height="20" rx="6" fill="#A9DB97" stroke="#2F7A22" stroke-width="2"/>
+<!-- Personaltabelle -->
+<g stroke="#555" stroke-width="1.5" fill="#fff">
+<rect x="266" y="236" width="50" height="42"/>
+<line x1="266" y1="250" x2="316" y2="250"/><line x1="266" y1="264" x2="316" y2="264"/><line x1="284" y1="236" x2="284" y2="278"/>
+</g>
+<rect x="266" y="236" width="50" height="14" fill="#102E69"/>
+
+<!-- Stufe 3 -->
+<rect x="64" y="296" width="305" height="170" rx="8" fill="#ddefd4" stroke="#bbb" stroke-width="1.5"/>
+<circle cx="84" cy="320" r="13" fill="#102E69"/><text x="84" y="325" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">3</text>
+<text x="104" y="325" font-size="15" font-weight="700">Widerspruch /</text>
+<text x="104" y="344" font-size="15" font-weight="700">Zustimmung verweigern</text>
+<text x="78" y="370">Nein – aber das</text>
+<text x="78" y="388">Arbeitsgericht kann</text>
+<text x="78" y="406">es aufheben</text>
+<text x="78" y="428" font-size="13" font-weight="700" fill="#2F7A22">vor allem personelle</text>
+<text x="78" y="445" font-size="13" font-weight="700" fill="#2F7A22">Einzelmaßnahmen</text>
+<text x="210" y="445" font-size="13" fill="#555">z. B. Einstellung</text>
+<!-- Stopp-Schild -->
+<polygon points="318,299 336,299 349,312 349,330 336,343 318,343 305,330 305,312" fill="#c62828"/>
+<text x="327" y="326" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">NEIN</text>
+<!-- gestrichelter Pfeil zum Hammer -->
+<line x1="327" y1="346" x2="327" y2="368" stroke="#555" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#pg)"/>
+<!-- Gerichts-Hammer -->
+<g transform="rotate(-30 320 384)">
+<rect x="306" y="372" width="30" height="14" rx="3" fill="#8d6e63" stroke="#5d4037" stroke-width="1.5"/>
+<rect x="318" y="386" width="6" height="22" fill="#8d6e63" stroke="#5d4037" stroke-width="1.5"/>
+</g>
+<rect x="334" y="398" width="26" height="6" fill="#5d4037"/>
+<!-- Person mit Namensschild neu -->
+<circle cx="236" cy="384" r="9" fill="#78909c"/>
+<path d="M222,418 v-8 a14,14 0 0 1 28,0 v8 Z" fill="#78909c"/>
+<rect x="216" y="404" width="40" height="18" rx="3" fill="#fff" stroke="#102E69" stroke-width="1.5"/>
+<text x="236" y="418" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">neu</text>
+
+<!-- Stufe 4 -->
+<rect x="64" y="474" width="328" height="132" rx="8" fill="#A9DB97" stroke="#2F7A22" stroke-width="3"/>
+<circle cx="84" cy="498" r="13" fill="#102E69"/><text x="84" y="503" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">4</text>
+<text x="104" y="504" font-size="17" font-weight="700">Mitbestimmung</text>
+<text x="78" y="532" font-size="15" font-weight="700" fill="#102E69">nur mit Ja des Betriebsrats</text>
+<text x="78" y="558" font-size="13" font-weight="700" fill="#1f5a16">vor allem soziale Angelegenheiten</text>
+<text x="78" y="586" font-size="13" fill="#333">z. B. Arbeitszeit</text>
+<!-- Schlüssel mit zwei Händen -->
+<circle cx="330" cy="498" r="10" fill="#F2B100" stroke="#222" stroke-width="1.5"/>
+<rect x="340" y="495" width="34" height="6" fill="#F2B100" stroke="#222" stroke-width="1.5"/>
+<rect x="364" y="501" width="5" height="8" fill="#F2B100" stroke="#222" stroke-width="1.2"/>
+<ellipse cx="322" cy="488" rx="8" ry="6" fill="#f0c8a0" stroke="#8d6e63" stroke-width="1.2"/>
+<ellipse cx="338" cy="510" rx="8" ry="6" fill="#f0c8a0" stroke="#8d6e63" stroke-width="1.2"/>
+<!-- Uhr -->
+<circle cx="200" cy="582" r="14" fill="#fff" stroke="#102E69" stroke-width="2.5"/>
+<line x1="200" y1="582" x2="200" y2="572" stroke="#102E69" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="200" y1="582" x2="207" y2="586" stroke="#102E69" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

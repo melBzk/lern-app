@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 464" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Lohnquote ausrechnen mit ausgedachten Zahlen. Kuchen Volkseinkommen gleich 2.000 Milliarden Euro gleich 100 Prozent. Großes Stück 70 Prozent: Arbeitnehmereinkommen 1.400 Milliarden Euro. Kleines Stück 30 Prozent: übrige Einkommen aus Unternehmen und Vermögen, 600 Milliarden Euro. Rechnung: 1.400 geteilt durch 2.000 mal 100 gleich 70 Prozent gleich Lohnquote.</title>
+<rect width="400" height="464" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="16" font-weight="700">Volkseinkommen = 2.000 Mrd. € = 100 %</text>
+
+<!-- Kuchen -->
+<path d="M200,190 L200,95 A95,95 0 1 1 109.65,219.36 Z" fill="#102E69" stroke="#fff" stroke-width="3"/>
+<path d="M200,190 L109.65,219.36 A95,95 0 0 1 200,95 Z" fill="#cfd8dc" stroke="#fff" stroke-width="3"/>
+<text x="160" y="168" text-anchor="middle" font-size="18" font-weight="700">30 %</text>
+<g fill="#fff" text-anchor="middle">
+<text x="232" y="196" font-size="24" font-weight="700">70 %</text>
+<text x="212" y="222" font-size="13">Arbeitnehmer-</text>
+<text x="212" y="239" font-size="13">einkommen</text>
+<text x="212" y="260" font-size="14" font-weight="700">1.400 Mrd. €</text>
+</g>
+<!-- Beschriftung graues Stück -->
+<line x1="132" y1="146" x2="96" y2="118" stroke="#78909c" stroke-width="1.5"/>
+<g font-size="13">
+<text x="10" y="60">übrige</text>
+<text x="10" y="76">Einkommen</text>
+<text x="10" y="92" font-weight="700">600 Mrd. €</text>
+<text x="10" y="112" fill="#555">(Unternehmen,</text>
+<text x="10" y="128" fill="#555">Vermögen)</text>
+</g>
+
+<!-- Rechnung -->
+<rect x="20" y="304" width="360" height="86" rx="10" fill="#EEF7EA" stroke="#2F7A22" stroke-width="2"/>
+<text x="200" y="336" text-anchor="middle" font-size="18" font-weight="700">1.400 ÷ 2.000 × 100 = 70 %</text>
+<text x="200" y="370" text-anchor="middle" font-size="19" font-weight="700" fill="#2F7A22">= Lohnquote</text>
+<text x="200" y="414" text-anchor="middle" font-size="13">Lohnquote = Anteil der Arbeitnehmer-</text>
+<text x="200" y="431" text-anchor="middle" font-size="13">einkommen am Volkseinkommen</text>
+<text x="380" y="452" text-anchor="end" font-size="13" fill="#666">ausgedachte Zahlen</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Azubi und Umschülerin. Oben ein Banner über beiden: In der IHK-WiSo-Prüfung wird das Ausbildungsrecht gefragt. Links ein Ordner Azubi mit den Etiketten Berufsausbildungsvertrag und BBiG Paragrafen 10 bis 26: Pflichten, Vergütung, Probezeit und mehr. Rechts ein Ordner Umschülerin mit dem Etikett Umschulungsvertrag; das Etikett BBiG Paragrafen 10 bis 26 ist rot durchgestrichen.</title>
+<rect width="400" height="440" fill="#fff"/>
+
+<!-- Banner -->
+<rect x="10" y="10" width="380" height="64" rx="10" fill="#102E69"/>
+<text x="200" y="36" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">IHK-WiSo-Prüfung:</text>
+<text x="200" y="58" text-anchor="middle" font-size="15" fill="#fff">gefragt wird das <tspan font-weight="700" fill="#A9DB97">Ausbildungsrecht</tspan></text>
+
+<!-- Ordner links -->
+<path d="M12,112 v-14 a6,6 0 0 1 6,-6 h56 l10,12 h96 a6,6 0 0 1 6,6 v300 a6,6 0 0 1 -6,6 h-162 a6,6 0 0 1 -6,-6 Z" fill="#f1f9ed" stroke="#2F7A22" stroke-width="2.5"/>
+<text x="99" y="138" text-anchor="middle" font-size="17" font-weight="700" fill="#2F7A22">Azubi</text>
+<rect x="24" y="156" width="150" height="62" rx="6" fill="#fff" stroke="#2F7A22" stroke-width="2"/>
+<text x="99" y="182" text-anchor="middle" font-size="14" font-weight="700">Berufsausbildungs-</text>
+<text x="99" y="202" text-anchor="middle" font-size="14" font-weight="700">vertrag</text>
+<text x="99" y="244" text-anchor="middle" font-size="20" font-weight="700" fill="#2F7A22">+</text>
+<rect x="24" y="258" width="150" height="132" rx="6" fill="#fff" stroke="#2F7A22" stroke-width="2"/>
+<text x="99" y="284" text-anchor="middle" font-size="15" font-weight="700">BBiG §§ 10–26</text>
+<g font-size="13" fill="#555" text-anchor="middle">
+<text x="99" y="310">Pflichten</text>
+<text x="99" y="330">Vergütung</text>
+<text x="99" y="350">Probezeit</text>
+<text x="99" y="370">…</text>
+</g>
+
+<!-- Ordner rechts -->
+<path d="M212,112 v-14 a6,6 0 0 1 6,-6 h56 l10,12 h96 a6,6 0 0 1 6,6 v300 a6,6 0 0 1 -6,6 h-162 a6,6 0 0 1 -6,-6 Z" fill="#eef2fa" stroke="#102E69" stroke-width="2.5"/>
+<text x="299" y="138" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Umschülerin</text>
+<rect x="224" y="156" width="150" height="62" rx="6" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<text x="299" y="182" text-anchor="middle" font-size="14" font-weight="700">Umschulungs-</text>
+<text x="299" y="202" text-anchor="middle" font-size="14" font-weight="700">vertrag</text>
+<text x="299" y="236" text-anchor="middle" font-size="13" fill="#102E69">regelt deine Rechte</text>
+<text x="299" y="252" text-anchor="middle" font-size="13" fill="#102E69">und Pflichten</text>
+<rect x="224" y="272" width="150" height="50" rx="6" fill="#f5f5f5" stroke="#bdbdbd" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="299" y="303" text-anchor="middle" font-size="15" font-weight="700" fill="#999">BBiG §§ 10–26</text>
+<line x1="232" y1="318" x2="366" y2="276" stroke="#c62828" stroke-width="4" stroke-linecap="round"/>
+<text x="299" y="350" text-anchor="middle" font-size="14" font-weight="700" fill="#c62828">gelten nicht</text>
+<text x="299" y="370" text-anchor="middle" font-size="13" fill="#555">für Umschüler</text>
+<text x="299" y="388" text-anchor="middle" font-size="13" fill="#555">(Bundesarbeitsgericht)</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 526" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Gesundheitsschutz, drei Beispiel-Gesetze. 1 Uhr: Arbeitszeitgesetz ArbZG, für Arbeitnehmer ohne Sonderregel, auch Azubis; für unter 18-Jährige gilt das Jugendarbeitsschutzgesetz. 2 schwangere Frau mit Kinderwagen: Mutterschutzgesetz MuSchG, für alle beschäftigten Frauen. 3 Arztkoffer und Schutzhelm: Arbeitssicherheitsgesetz ASiG, Betriebsarzt und Fachkraft für Arbeitssicherheit. Darunter Warnhinweis mit zwei Ordnern: Arbeitsschutzgesetz aus T01-6 ist nicht das Arbeitssicherheitsgesetz.</title>
+<rect width="400" height="526" fill="#fff"/>
+<text x="200" y="28" text-anchor="middle" font-size="18" font-weight="700" fill="#102E69">Gesundheitsschutz – drei Beispiel-Gesetze</text>
+
+<g fill="#fff" stroke="#102E69" stroke-width="2">
+<rect x="6" y="44" width="388" height="116" rx="12"/>
+<rect x="6" y="170" width="388" height="96" rx="12"/>
+<rect x="6" y="276" width="388" height="96" rx="12"/>
+</g>
+
+<!-- 1 Uhr -->
+<circle cx="52" cy="102" r="30" fill="#eef3fb" stroke="#102E69" stroke-width="4"/>
+<path d="M52,82 V102 L66,110" fill="none" stroke="#102E69" stroke-width="4" stroke-linecap="round"/>
+<g fill="#102E69"><circle cx="52" cy="78" r="2"/><circle cx="76" cy="102" r="2"/><circle cx="52" cy="126" r="2"/><circle cx="28" cy="102" r="2"/></g>
+<text x="98" y="72" font-size="15" font-weight="700" fill="#102E69">Arbeitszeitgesetz (ArbZG)</text>
+<text x="98" y="94" font-size="14">für Arbeitnehmer ohne</text>
+<text x="98" y="112" font-size="14">Sonderregel, auch Azubis</text>
+<text x="98" y="140" font-size="14" font-weight="700" fill="#c62828">unter 18: Jugendarbeitsschutzgesetz</text>
+
+<!-- 2 Mutterschutz -->
+<circle cx="34" cy="192" r="8" fill="#ffe0b2" stroke="#102E69" stroke-width="2"/>
+<path d="M28,202 h12 C44,210 54,220 50,234 C48,240 44,242 42,244 L44,256 H24 L26,226 C24,216 26,206 28,202 Z" fill="#A9DB97" stroke="#2F7A22" stroke-width="2"/>
+<path d="M58,226 a14,14 0 0 0 28,0 Z" fill="#102E69"/>
+<path d="M86,226 L90,212" stroke="#102E69" stroke-width="3" stroke-linecap="round"/>
+<circle cx="63" cy="248" r="5" fill="none" stroke="#102E69" stroke-width="2.5"/><circle cx="82" cy="248" r="5" fill="none" stroke="#102E69" stroke-width="2.5"/>
+<path d="M66,239 L63,243 M79,239 L82,243" stroke="#102E69" stroke-width="2.5"/>
+<text x="98" y="206" font-size="15" font-weight="700" fill="#102E69">Mutterschutzgesetz (MuSchG)</text>
+<text x="98" y="230" font-size="14">für alle beschäftigten Frauen</text>
+
+<!-- 3 ASiG -->
+<rect x="20" y="320" width="56" height="42" rx="6" fill="#2F7A22"/>
+<path d="M38,320 v-8 h20 v8" fill="none" stroke="#2F7A22" stroke-width="4"/>
+<path d="M44,330 h8 v8 h8 v8 h-8 v8 h-8 v-8 h-8 v-8 h8 Z" fill="#fff"/>
+<path d="M62,310 a14,12 0 0 1 28,0 Z" fill="#F9C80E" stroke="#222" stroke-width="1.5"/>
+<rect x="58" y="309" width="36" height="5" rx="2" fill="#F9C80E" stroke="#222" stroke-width="1.5"/>
+<text x="98" y="306" font-size="15" font-weight="700" fill="#102E69">Arbeitssicherheitsgesetz (ASiG)</text>
+<text x="98" y="330" font-size="14">Betriebsarzt +</text>
+<text x="98" y="348" font-size="14">Fachkraft für Arbeitssicherheit</text>
+
+<!-- Warnhinweis -->
+<g transform="translate(0,-14)">
+<rect x="6" y="400" width="388" height="132" rx="12" fill="#fff8e1" stroke="#c62828" stroke-width="2"/>
+<text x="200" y="424" text-anchor="middle" font-size="15" font-weight="700" fill="#c62828">⚠ Nicht verwechseln!</text>
+<path d="M40,446 h30 l8,8 h62 v46 h-100 Z" fill="#A9DB97" stroke="#2F7A22" stroke-width="2"/>
+<text x="90" y="484" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">ArbSchG</text>
+<text x="200" y="488" text-anchor="middle" font-size="32" font-weight="700" fill="#c62828">≠</text>
+<path d="M260,446 h30 l8,8 h62 v46 h-100 Z" fill="#eef3fb" stroke="#102E69" stroke-width="2"/>
+<text x="310" y="484" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">ASiG</text>
+<text x="90" y="522" text-anchor="middle" font-size="13" fill="#2F7A22">Arbeitsschutzgesetz (T01-6)</text>
+<text x="310" y="522" text-anchor="middle" font-size="13" fill="#102E69">Arbeitssicherheitsgesetz</text>
+</g>
+</svg>

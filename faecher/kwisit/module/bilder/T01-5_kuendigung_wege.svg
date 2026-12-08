@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Kündigen nach der Probezeit: drei Türen. Tür 1, rot: wichtiger Grund, sofort und ohne Frist; Betrieb und Azubi dürfen das; Beispiel Betrieb kündigt wegen Unterschlagung, Azubi kündigt wegen ständigem Mobbing. Tür 2, orange, nur für den Azubi: 4 Wochen Frist, um die Ausbildung aufzugeben oder den Beruf zu wechseln. Tür 3, grün, Betrieb und Azubi gemeinsam: Aufhebungsvertrag, beide sind einverstanden, keine Kündigung, sondern Einigung. Darunter ein Stempel: Kündigung schriftlich und mit Grund, keine E-Mail.</title>
+<rect width="400" height="600" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Kündigen nach der Probezeit</text>
+
+<!-- Tuer 1 -->
+<rect x="10" y="42" width="380" height="150" rx="10" fill="#fdecea" stroke="#c62828" stroke-width="2"/>
+<path d="M22,180 v-90 a32,32 0 0 1 64,0 v90 Z" fill="#c62828"/>
+<circle cx="76" cy="134" r="4" fill="#fff"/>
+<text x="54" y="96" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">1</text>
+<text x="100" y="68" font-size="16" font-weight="700" fill="#c62828">wichtiger Grund</text>
+<text x="100" y="90" font-size="14"><tspan font-weight="700">sofort</tspan>, ohne Frist</text>
+<rect x="100" y="102" width="66" height="24" rx="12" fill="#102E69"/><text x="133" y="119" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Betrieb</text>
+<rect x="174" y="102" width="60" height="24" rx="12" fill="#2F7A22"/><text x="204" y="119" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Azubi</text>
+<text x="100" y="152" font-size="13">Betrieb kündigt: z. B. <tspan font-weight="700">Unterschlagung</tspan></text>
+<text x="100" y="174" font-size="13">Azubi kündigt: z. B. <tspan font-weight="700">ständiges Mobbing</tspan></text>
+
+<!-- Tuer 2 -->
+<rect x="10" y="202" width="380" height="140" rx="10" fill="#fff3e0" stroke="#E07B00" stroke-width="2"/>
+<path d="M22,330 v-90 a32,32 0 0 1 64,0 v90 Z" fill="#E07B00"/>
+<circle cx="76" cy="284" r="4" fill="#fff"/>
+<text x="54" y="256" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">2</text>
+<rect x="100" y="216" width="86" height="24" rx="12" fill="#2F7A22"/><text x="143" y="233" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">nur Azubi</text>
+<text x="100" y="266" font-size="16" font-weight="700" fill="#b35f00">4 Wochen Frist</text>
+<text x="100" y="292" font-size="14">um die Ausbildung <tspan font-weight="700">aufzugeben</tspan></text>
+<text x="100" y="314" font-size="14">oder den <tspan font-weight="700">Beruf zu wechseln</tspan></text>
+
+<!-- Tuer 3 -->
+<rect x="10" y="352" width="380" height="140" rx="10" fill="#f1f9ed" stroke="#2F7A22" stroke-width="2"/>
+<path d="M22,480 v-90 a32,32 0 0 1 64,0 v90 Z" fill="#2F7A22"/>
+<circle cx="76" cy="434" r="4" fill="#fff"/>
+<text x="54" y="406" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">3</text>
+<rect x="100" y="366" width="66" height="24" rx="12" fill="#102E69"/><text x="133" y="383" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Betrieb</text>
+<text x="176" y="384" text-anchor="middle" font-size="16" font-weight="700">+</text>
+<rect x="186" y="366" width="60" height="24" rx="12" fill="#2F7A22"/><text x="216" y="383" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Azubi</text>
+<text x="100" y="416" font-size="16" font-weight="700" fill="#2F7A22">Aufhebungsvertrag</text>
+<text x="100" y="442" font-size="14"><tspan font-weight="700">beide</tspan> einverstanden</text>
+<text x="100" y="464" font-size="13" fill="#555">keine Kündigung, sondern Einigung</text>
+
+<!-- Stempel -->
+<rect x="30" y="508" width="340" height="80" rx="8" fill="#fff" stroke="#c62828" stroke-width="3" stroke-dasharray="8 5"/>
+<text x="200" y="538" text-anchor="middle" font-size="16" font-weight="700" fill="#c62828">Kündigung: schriftlich + mit Grund</text>
+<text x="200" y="564" text-anchor="middle" font-size="14" fill="#c62828">keine E-Mail, keine Messenger-Nachricht</text>
+</svg>

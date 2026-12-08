@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Nicht verwechseln. Gewerkschaft, Symbol erhobene Faust: Verein der Arbeitnehmer, über den einzelnen Betrieb hinaus, darf streiken. Arbeitgeberverband, Symbol Aktenkoffer: Verein der Arbeitgeber, nach Branche oder Region, Gegenmittel Aussperrung. Betriebsrat, Symbol ein einzelnes Firmengebäude mit Wahlurne: gewählt in einem einzigen Betrieb von der Belegschaft, kein Streik.</title>
+<rect width="400" height="500" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Drei, die man verwechselt</text>
+
+<!-- Zeile 1: Gewerkschaft -->
+<rect x="10" y="42" width="380" height="140" rx="10" fill="#EAF0FA" stroke="#102E69" stroke-width="2"/>
+<!-- Faust -->
+<rect x="44" y="132" width="30" height="36" rx="4" fill="#f1c9a5" stroke="#8d6e63" stroke-width="2"/>
+<rect x="36" y="78" width="46" height="58" rx="10" fill="#f1c9a5" stroke="#8d6e63" stroke-width="2"/>
+<g stroke="#8d6e63" stroke-width="2"><line x1="36" y1="92" x2="82" y2="92"/><line x1="36" y1="106" x2="82" y2="106"/><line x1="36" y1="120" x2="70" y2="120"/></g>
+<path d="M82,108 q12,4 4,24" fill="none" stroke="#8d6e63" stroke-width="2"/>
+<rect x="38" y="160" width="42" height="12" fill="#102E69"/>
+<text x="110" y="70" font-size="18" font-weight="700" fill="#102E69">Gewerkschaft</text>
+<text x="110" y="96" font-size="14">Verein der Arbeitnehmer</text>
+<text x="110" y="118" font-size="14">über den Betrieb hinaus</text>
+<text x="110" y="140" font-size="14">Dach: DGB</text>
+<text x="110" y="166" font-size="15" font-weight="700" fill="#2F7A22">Streik: ja</text>
+
+<!-- Zeile 2: Arbeitgeberverband -->
+<rect x="10" y="194" width="380" height="140" rx="10" fill="#EEF7EA" stroke="#2F7A22" stroke-width="2"/>
+<rect x="28" y="250" width="64" height="46" rx="5" fill="#5d4037"/>
+<path d="M48,250 v-10 h24 v10" fill="none" stroke="#5d4037" stroke-width="5"/>
+<line x1="28" y1="268" x2="92" y2="268" stroke="#3e2723" stroke-width="2"/>
+<rect x="55" y="263" width="10" height="10" fill="#F2B100"/>
+<text x="110" y="222" font-size="18" font-weight="700" fill="#2F7A22">Arbeitgeberverband</text>
+<text x="110" y="248" font-size="14">Verein der Arbeitgeber</text>
+<text x="110" y="270" font-size="14">nach Branche oder Region</text>
+<text x="110" y="292" font-size="14">Dach: BDA</text>
+<text x="110" y="318" font-size="14">Gegenmittel: Aussperrung</text>
+
+<!-- Zeile 3: Betriebsrat -->
+<rect x="10" y="346" width="380" height="140" rx="10" fill="#f5f5f5" stroke="#78909c" stroke-width="2"/>
+<rect x="18" y="378" width="52" height="66" fill="#cfd8dc" stroke="#555" stroke-width="2"/>
+<g fill="#fff" stroke="#555" stroke-width="1"><rect x="26" y="388" width="12" height="12"/><rect x="50" y="388" width="12" height="12"/><rect x="26" y="410" width="12" height="12"/><rect x="50" y="410" width="12" height="12"/></g>
+<rect x="38" y="430" width="12" height="14" fill="#555"/>
+<!-- Wahlurne -->
+<rect x="78" y="440" width="28" height="24" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<rect x="84" y="426" width="16" height="18" fill="#fff" stroke="#102E69" stroke-width="1.5"/>
+<line x1="82" y1="440" x2="102" y2="440" stroke="#102E69" stroke-width="3"/>
+<text x="110" y="374" font-size="18" font-weight="700" fill="#455a64">Betriebsrat</text>
+<text x="110" y="400" font-size="14">gewählt in EINEM Betrieb</text>
+<text x="110" y="422" font-size="14">Wahl durch die Belegschaft</text>
+<text x="110" y="444" font-size="14">kein Tarifpartner</text>
+<text x="110" y="470" font-size="15" font-weight="700" fill="#c62828">Streik: nein</text>
+</svg>

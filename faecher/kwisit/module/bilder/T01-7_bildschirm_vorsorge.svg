@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 640" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Vorsorge bei Bildschirmarbeit. Oben sagt der Arbeitgeber: Ich biete dir eine Untersuchung von Augen und Sehvermögen an. Etikett: Angebot gleich Pflicht für den Arbeitgeber, und zwar vor Beginn der Bildschirmarbeit und regelmäßig. Darunter eine Person am Monitor mit dem Etikett: Teilnahme gleich freiwillig für dich. Zwei Wege: Weg 1 Ja führt zum Sehtest beim Betriebsarzt; reicht die normale Brille nicht, gibt es eine Bildschirmbrille, die stellt der Arbeitgeber. Weg 2 Nein, danke: Das Angebot kommt später wieder.</title>
+<defs>
+<marker id="pf" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker>
+<marker id="pg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#2F7A22"/></marker>
+</defs>
+<rect width="400" height="640" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="18" font-weight="700" fill="#102E69">Augen-Vorsorge am Bildschirm</text>
+
+<!-- Arbeitgeber -->
+<circle cx="42" cy="60" r="14" fill="#ffe0b2" stroke="#102E69" stroke-width="2"/>
+<path d="M14,120 C14,90 27,78 42,78 C57,78 70,90 70,120 Z" fill="#102E69"/>
+<path d="M42,82 L38,100 L42,106 L46,100 Z" fill="#c62828"/>
+<text x="42" y="138" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">Arbeitgeber</text>
+
+<!-- Sprechblase -->
+<path d="M96,44 H384 a8,8 0 0 1 8,8 V94 a8,8 0 0 1 -8,8 H104 a8,8 0 0 1 -8,-8 V76 L80,70 L96,62 V52 a8,8 0 0 1 8,-8 Z" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<text x="242" y="68" text-anchor="middle" font-size="14">„Ich biete dir eine Untersuchung</text>
+<text x="242" y="88" text-anchor="middle" font-size="14" font-weight="700">von Augen und Sehvermögen an.“</text>
+
+<!-- Pflicht-Etikett -->
+<rect x="96" y="112" width="296" height="28" rx="6" fill="#102E69"/>
+<text x="244" y="131" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Angebot = Pflicht für den Arbeitgeber</text>
+
+<!-- Wann -->
+<rect x="96" y="148" width="296" height="44" rx="6" fill="#fff" stroke="#102E69" stroke-width="1.5" stroke-dasharray="4 3"/>
+<circle cx="116" cy="170" r="11" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<path d="M116,163 V170 L121,174" fill="none" stroke="#102E69" stroke-width="2" stroke-linecap="round"/>
+<text x="136" y="166" font-size="13">vor Beginn der Bildschirmarbeit</text>
+<text x="136" y="184" font-size="13" font-weight="700">+ regelmäßig</text>
+
+<!-- Person am Monitor -->
+<rect x="210" y="210" width="90" height="60" rx="5" fill="#DCE6F5" stroke="#102E69" stroke-width="3"/>
+<rect x="246" y="270" width="18" height="12" fill="#102E69"/>
+<rect x="232" y="282" width="46" height="5" rx="2" fill="#102E69"/>
+<line x1="100" y1="288" x2="320" y2="288" stroke="#555" stroke-width="3"/>
+<circle cx="150" cy="226" r="14" fill="#ffe0b2" stroke="#102E69" stroke-width="2"/>
+<path d="M124,288 C124,258 136,244 150,244 C164,244 176,258 176,288 Z" fill="#2F7A22"/>
+<path d="M170,264 L204,276" stroke="#2F7A22" stroke-width="7" stroke-linecap="round"/>
+<path d="M164,222 L210,236" stroke="#102E69" stroke-width="1.5" stroke-dasharray="3 3"/>
+
+<!-- Freiwillig-Etikett -->
+<rect x="70" y="300" width="260" height="30" rx="15" fill="#2F7A22"/>
+<text x="200" y="320" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Teilnahme = freiwillig für dich</text>
+
+<!-- Weggabelung -->
+<path d="M200,332 L104,386" stroke="#2F7A22" stroke-width="4" marker-end="url(#pg)"/>
+<path d="M200,332 L296,386" stroke="#555" stroke-width="4" marker-end="url(#pf)"/>
+<circle cx="132" cy="352" r="11" fill="#2F7A22"/>
+<text x="132" y="357" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">1</text>
+<text x="112" y="380" text-anchor="end" font-size="15" font-weight="700" fill="#2F7A22">Ja</text>
+<circle cx="268" cy="352" r="11" fill="#555"/>
+<text x="268" y="357" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">2</text>
+<text x="296" y="366" font-size="15" font-weight="700" fill="#555">Nein, danke</text>
+
+<!-- Weg 1: Sehtest -->
+<rect x="8" y="396" width="192" height="96" rx="10" fill="#fff" stroke="#2F7A22" stroke-width="2"/>
+<rect x="18" y="406" width="44" height="54" rx="3" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<text x="40" y="426" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">E</text>
+<text x="40" y="442" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">F P</text>
+<path d="M27,452 h26" stroke="#102E69" stroke-width="3" stroke-dasharray="4 3"/>
+<path d="M18,476 Q40,462 62,476 Q40,490 18,476 Z" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<circle cx="40" cy="476" r="5" fill="#102E69"/>
+<text x="72" y="436" font-size="14" font-weight="700">Sehtest beim</text>
+<text x="72" y="454" font-size="14" font-weight="700">Betriebsarzt</text>
+
+<!-- kleiner Pfeil -->
+<line x1="40" y1="494" x2="40" y2="534" stroke="#555" stroke-width="3" marker-end="url(#pf)"/>
+<text x="54" y="510" font-size="13">normale Brille</text>
+<text x="54" y="527" font-size="13">reicht nicht?</text>
+
+<!-- Bildschirmbrille -->
+<rect x="8" y="540" width="192" height="90" rx="10" fill="#fff" stroke="#2F7A22" stroke-width="2"/>
+<g fill="#DCE6F5" stroke="#102E69" stroke-width="2.5">
+<rect x="20" y="556" width="26" height="20" rx="6"/>
+<rect x="54" y="556" width="26" height="20" rx="6"/>
+</g>
+<path d="M46,564 Q50,560 54,564" fill="none" stroke="#102E69" stroke-width="2.5"/>
+<text x="90" y="572" font-size="14" font-weight="700" fill="#102E69">Bildschirm-</text>
+<text x="90" y="589" font-size="14" font-weight="700" fill="#102E69">brille</text>
+<rect x="18" y="598" width="172" height="24" rx="12" fill="#A9DB97"/>
+<text x="104" y="615" text-anchor="middle" font-size="13" font-weight="700" fill="#1f5516">stellt der Arbeitgeber</text>
+
+<!-- Weg 2: später wieder -->
+<rect x="210" y="396" width="182" height="96" rx="10" fill="#fff" stroke="#555" stroke-width="2"/>
+<path d="M248,430 a16,16 0 1 1 -4,-12" fill="none" stroke="#555" stroke-width="3" marker-end="url(#pf)"/>
+<text x="275" y="432" font-size="14" font-weight="700">Angebot</text>
+<text x="275" y="450" font-size="14" font-weight="700">kommt</text>
+<text x="275" y="468" font-size="14" font-weight="700">später wieder</text>
+</svg>

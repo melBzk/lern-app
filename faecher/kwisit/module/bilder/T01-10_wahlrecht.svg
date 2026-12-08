@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Wählen und gewählt werden beim Betriebsrat. Links: Eine Person wirft einen Stimmzettel in die Wahlurne. Aktives Wahlrecht heißt: ich wähle. Ab 16 Jahren. Rechts: Eine Person steht auf einem Podest und ist gewählt. Passives Wahlrecht heißt: ich werde gewählt. Ab 18 Jahren und 6 Monate im Betrieb. Unten: Amtszeit 4 Jahre. Der Betriebsrat wählt aus seiner Mitte den Vorsitz und die Stellvertretung.</title>
+<rect width="400" height="560" fill="#fff"/>
+
+<!-- LINKS: aktiv -->
+<rect x="6" y="6" width="190" height="362" rx="12" fill="#f2f5fa" stroke="#102E69" stroke-width="2"/>
+<g transform="translate(30,66) scale(2.2,2.222)" fill="#102E69"><circle cx="10" cy="7" r="6.5"/><path d="M0,36 v-13 a10,10 0 0 1 20,0 v13 Z"/></g>
+<!-- Stimmzettel -->
+<g transform="rotate(-8 128 64)">
+<rect x="112" y="40" width="34" height="44" rx="2" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<circle cx="121" cy="52" r="4" fill="none" stroke="#102E69" stroke-width="1.5"/>
+<path d="M131,49 l8,8 M139,49 l-8,8" stroke="#2F7A22" stroke-width="2.5"/>
+<line x1="118" y1="70" x2="140" y2="70" stroke="#9fb0cc" stroke-width="2"/>
+</g>
+<path d="M129,88 v12" stroke="#102E69" stroke-width="2.5" stroke-dasharray="3 3"/>
+<!-- Wahlurne -->
+<rect x="96" y="104" width="68" height="44" rx="4" fill="#A9DB97" stroke="#2F7A22" stroke-width="2.5"/>
+<rect x="112" y="102" width="36" height="5" rx="2" fill="#2F7A22"/>
+<text x="101" y="186" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">aktives Wahlrecht</text>
+<text x="101" y="210" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">= ICH WÄHLE</text>
+<text x="101" y="276" text-anchor="middle" font-size="40" font-weight="700" fill="#2F7A22">ab 16</text>
+<text x="101" y="304" text-anchor="middle" font-size="18" font-weight="700" fill="#2F7A22">Jahren</text>
+
+<!-- RECHTS: passiv -->
+<rect x="204" y="6" width="190" height="362" rx="12" fill="#f1f9ed" stroke="#2F7A22" stroke-width="2"/>
+<g transform="translate(268,30) scale(2.2,2.222)" fill="#2F7A22"><circle cx="10" cy="7" r="6.5"/><path d="M0,36 v-13 a10,10 0 0 1 20,0 v13 Z"/></g>
+<!-- Schärpe -->
+<path d="M275,86 l9,-8 l28,30 l-9,8 Z" fill="#F7D046"/>
+<!-- Podest -->
+<rect x="250" y="110" width="80" height="38" fill="#102E69"/>
+<text x="290" y="135" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">1</text>
+<text x="350" y="76" font-size="13" font-weight="700" fill="#2F7A22">gewählt</text>
+<line x1="348" y1="72" x2="312" y2="94" stroke="#2F7A22" stroke-width="1.5"/>
+<text x="299" y="186" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">passives Wahlrecht</text>
+<text x="299" y="210" text-anchor="middle" font-size="14" font-weight="700" fill="#2F7A22">= ICH WERDE GEWÄHLT</text>
+<text x="299" y="276" text-anchor="middle" font-size="40" font-weight="700" fill="#2F7A22">ab 18</text>
+<text x="299" y="304" text-anchor="middle" font-size="18" font-weight="700" fill="#2F7A22">Jahren</text>
+<text x="282" y="336" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">+ 6 Monate</text>
+<text x="282" y="356" text-anchor="middle" font-size="14" fill="#102E69">im Betrieb</text>
+<!-- Kalender mit 6 Blättern -->
+<g fill="#fff" stroke="#102E69" stroke-width="1.5">
+<rect x="350" y="336" width="30" height="24"/><rect x="353" y="333" width="30" height="24"/><rect x="356" y="330" width="30" height="24"/>
+<rect x="359" y="327" width="30" height="24"/><rect x="362" y="324" width="30" height="24"/>
+</g>
+<rect x="344" y="320" width="30" height="26" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<rect x="344" y="320" width="30" height="8" fill="#D64541"/>
+<text x="359" y="343" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">6</text>
+
+<!-- Amtszeit -->
+<rect x="6" y="380" width="388" height="72" rx="12" fill="#102E69"/>
+<circle cx="52" cy="416" r="24" fill="#fff"/>
+<g stroke="#102E69" stroke-width="3.5" stroke-linecap="round"><line x1="52" y1="416" x2="52" y2="400"/><line x1="52" y1="416" x2="64" y2="422"/></g>
+<text x="92" y="424" font-size="22" font-weight="700" fill="#fff">Amtszeit: 4 Jahre</text>
+
+<!-- Vorsitz -->
+<rect x="6" y="464" width="388" height="88" rx="12" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<g fill="#7f97c2"><g transform="translate(22,486) scale(1,1)"><circle cx="10" cy="7" r="6.5"/><path d="M0,36 v-13 a10,10 0 0 1 20,0 v13 Z"/></g><g transform="translate(46,486) scale(1,1)"><circle cx="10" cy="7" r="6.5"/><path d="M0,36 v-13 a10,10 0 0 1 20,0 v13 Z"/></g><g transform="translate(70,486) scale(1,1)"><circle cx="10" cy="7" r="6.5"/><path d="M0,36 v-13 a10,10 0 0 1 20,0 v13 Z"/></g></g>
+<g fill="#2F7A22"><g transform="translate(34,502) scale(1,1)"><circle cx="10" cy="7" r="6.5"/><path d="M0,36 v-13 a10,10 0 0 1 20,0 v13 Z"/></g><g transform="translate(58,502) scale(1,1)"><circle cx="10" cy="7" r="6.5"/><path d="M0,36 v-13 a10,10 0 0 1 20,0 v13 Z"/></g></g>
+<text x="108" y="496" font-size="14">Der Betriebsrat wählt aus seiner Mitte:</text>
+<text x="108" y="522" font-size="16" font-weight="700" fill="#2F7A22">Vorsitz</text>
+<text x="108" y="542" font-size="16" font-weight="700" fill="#2F7A22">+ Stellvertretung</text>
+</svg>

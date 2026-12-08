@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 506" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Azubi und Umschülerin. Oben ein Banner: In der IHK-WiSo-Prüfung wird das Ausbildungsrecht gefragt, ein Pfeil zeigt auf die linke Spalte. Links der Azubi mit Haken: Probezeit 1 bis 4 Monate nach Paragraf 20 BBiG, Kündigungsschutz nach Paragraf 22 BBiG, Zeugnis nach Paragraf 16 BBiG. Rechts die Umschülerin: Im Umschulungsvertrag stehen Probezeit und Kündigung. Eine Urkunde: Zeugnis, Anspruch nach Paragraf 630 BGB.</title>
+<defs>
+<marker id="mw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#2F7A22"/></marker>
+</defs>
+<rect width="400" height="506" fill="#fff"/>
+
+<!-- Banner -->
+<rect x="10" y="10" width="380" height="64" rx="10" fill="#102E69"/>
+<text x="200" y="36" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">IHK-WiSo-Prüfung:</text>
+<text x="200" y="58" text-anchor="middle" font-size="15" fill="#fff">gefragt wird das <tspan font-weight="700" fill="#A9DB97">Ausbildungsrecht</tspan></text>
+<line x1="100" y1="76" x2="100" y2="100" stroke="#2F7A22" stroke-width="4" marker-end="url(#mw)"/>
+<text x="112" y="96" font-size="13" font-weight="700" fill="#2F7A22">das lernen!</text>
+
+<!-- Spalte links -->
+<rect x="10" y="106" width="184" height="390" rx="10" fill="#f1f9ed" stroke="#2F7A22" stroke-width="2.5"/>
+<circle cx="102" cy="132" r="12" fill="#2F7A22"/>
+<path d="M82,178 q0,-36 20,-36 q20,0 20,36 Z" fill="#2F7A22"/>
+<text x="102" y="200" text-anchor="middle" font-size="16" font-weight="700" fill="#2F7A22">Azubi</text>
+<text x="102" y="220" text-anchor="middle" font-size="13" fill="#555">BBiG gilt:</text>
+<g fill="none" stroke="#2F7A22" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<polyline points="22,250 28,256 38,244"/><polyline points="22,320 28,326 38,314"/><polyline points="22,390 28,396 38,384"/>
+</g>
+<text x="46" y="256" font-size="14" font-weight="700">Probezeit</text>
+<text x="46" y="276" font-size="14">1–4 Monate</text>
+<text x="46" y="294" font-size="13" fill="#555">§ 20 BBiG</text>
+<text x="46" y="326" font-size="14" font-weight="700">Kündigungs-</text>
+<text x="46" y="346" font-size="14" font-weight="700">schutz</text>
+<text x="46" y="364" font-size="13" fill="#555">§ 22 BBiG</text>
+<text x="46" y="396" font-size="14" font-weight="700">Zeugnis</text>
+<text x="46" y="414" font-size="13" fill="#555">§ 16 BBiG</text>
+
+<!-- Spalte rechts -->
+<rect x="206" y="106" width="184" height="390" rx="10" fill="#eef2fa" stroke="#102E69" stroke-width="2.5"/>
+<circle cx="298" cy="132" r="12" fill="#102E69"/>
+<path d="M278,178 q0,-36 20,-36 q20,0 20,36 Z" fill="#102E69"/>
+<text x="298" y="200" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">Umschülerin</text>
+<text x="298" y="220" text-anchor="middle" font-size="13" fill="#555">BBiG §§ 10–26 gelten nicht</text>
+<!-- Dokument -->
+<path d="M218,236 h140 l20,20 v104 h-160 Z" fill="#fff" stroke="#102E69" stroke-width="2" stroke-linejoin="round"/>
+<text x="228" y="260" font-size="14" font-weight="700">Umschulungs-</text>
+<text x="228" y="279" font-size="14" font-weight="700">vertrag</text>
+<text x="228" y="306" font-size="13">Hier stehen deine</text>
+<text x="228" y="324" font-size="13"><tspan font-weight="700">Probezeit</tspan> und</text>
+<text x="228" y="342" font-size="13"><tspan font-weight="700">Kündigung</tspan>.</text>
+<!-- Urkunde -->
+<rect x="218" y="376" width="160" height="104" rx="6" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<circle cx="356" cy="458" r="10" fill="#c62828"/>
+<text x="228" y="400" font-size="14" font-weight="700">Zeugnis</text>
+<text x="228" y="424" font-size="13">trotzdem: Anspruch</text>
+<text x="228" y="442" font-size="13">nach <tspan font-weight="700">§ 630 BGB</tspan></text>
+</svg>

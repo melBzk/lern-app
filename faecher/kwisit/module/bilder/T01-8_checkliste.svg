@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Klemmbrett mit der Umweltcheckliste Büro. Spalten: Frage, entfällt, wird beachtet, in Arbeit mit Termin. Recyclingpapier im Büro: wird beachtet. Nachfüllsystem für Toner: in Arbeit, mit Termin als Beispiel 31.03. Mehrweggeschirr in der Teeküche: wird beachtet. Geräte langlebig und reparierbar: in Arbeit, mit Termin 30.06. So wird Umweltschutz überprüfbar.</title>
+<rect width="400" height="480" fill="#fff"/>
+<!-- Klemmbrett -->
+<rect x="10" y="26" width="380" height="446" rx="14" fill="#a1887f"/>
+<rect x="24" y="44" width="352" height="414" rx="4" fill="#fff"/>
+<rect x="140" y="14" width="120" height="36" rx="8" fill="#616161"/>
+<rect x="176" y="22" width="48" height="10" rx="5" fill="#a1887f"/>
+<text x="200" y="80" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Umweltcheckliste Büro</text>
+
+<!-- Tabelle -->
+<rect x="34" y="96" width="332" height="50" fill="#102E69"/>
+<rect x="302" y="146" width="64" height="240" fill="#f1f9ed"/>
+<g stroke="#9fb0cc" stroke-width="1.5" fill="none">
+<rect x="34" y="96" width="332" height="290"/>
+<line x1="34" y1="206" x2="366" y2="206"/><line x1="34" y1="266" x2="366" y2="266"/><line x1="34" y1="326" x2="366" y2="326"/>
+<line x1="188" y1="96" x2="188" y2="386"/><line x1="240" y1="96" x2="240" y2="386"/><line x1="302" y1="96" x2="302" y2="386"/>
+</g>
+<g font-size="13" font-weight="700" fill="#fff" text-anchor="middle">
+<text x="111" y="126" font-size="14">Frage</text>
+<text x="214" y="117">ent-</text><text x="214" y="134">fällt</text>
+<text x="271" y="117">wird</text><text x="271" y="134">beachtet</text>
+<text x="334" y="117">in Arbeit</text><text x="334" y="134">(Termin)</text>
+</g>
+<g font-size="14">
+<text x="42" y="172">Recyclingpapier</text><text x="42" y="190">im Büro?</text>
+<text x="42" y="232">Nachfüllsystem</text><text x="42" y="250">für Toner?</text>
+<text x="42" y="292">Mehrweggeschirr</text><text x="42" y="310">in der Teeküche?</text>
+<text x="42" y="352">Geräte langlebig</text><text x="42" y="370">und reparierbar?</text>
+</g>
+<!-- Haken -->
+<g fill="none" stroke="#2F7A22" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<polyline points="260,176 268,186 284,164"/>
+<polyline points="324,228 332,238 348,216"/>
+<polyline points="260,296 268,306 284,284"/>
+<polyline points="324,348 332,358 348,336"/>
+</g>
+<text x="334" y="258" text-anchor="middle" font-size="13" font-weight="700" fill="#2F7A22">31.03.</text>
+<text x="334" y="378" text-anchor="middle" font-size="13" font-weight="700" fill="#2F7A22">30.06.</text>
+
+<text x="200" y="414" text-anchor="middle" font-size="14" fill="#102E69">Für jeden Geschäftsbereich eine Liste:</text>
+<text x="200" y="436" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">So wird Umweltschutz überprüfbar.</text>
+</svg>

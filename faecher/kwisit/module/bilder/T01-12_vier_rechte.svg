@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222" role="img">
+<title>Vier Rechte, die jeder Beschäftigte selbst hat. 1 Unterrichtung: Was ist meine Aufgabe? Was ändert sich? Auch Gefahren am Arbeitsplatz. 2 Anhörung: gehört werden, Vorschläge machen, Lohn erklärt bekommen; ein Betriebsratsmitglied darf mitkommen. 3 Einsicht in die eigene Personalakte; ein Betriebsratsmitglied darf mitkommen. 4 Beschwerde, ohne Nachteile; der Betriebsrat nimmt Beschwerden an.</title>
+<rect width="400" height="560" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="18" font-weight="700" fill="#102E69">Vier Rechte, die du selbst hast</text>
+
+<!-- Person in der Mitte -->
+<circle cx="200" cy="54" r="12" fill="#102E69"/>
+<rect x="184" y="68" width="32" height="42" rx="10" fill="#102E69"/>
+<text x="228" y="86" font-size="15" font-weight="700">jeder Beschäftigte</text>
+<g stroke="#102E69" stroke-width="2"><line x1="186" y1="106" x2="100" y2="146"/><line x1="214" y1="106" x2="300" y2="146"/></g>
+
+<g fill="#f5f5f5" stroke="#bbb" stroke-width="1.5">
+<rect x="10" y="146" width="185" height="196" rx="10"/><rect x="205" y="146" width="185" height="196" rx="10"/>
+<rect x="10" y="352" width="185" height="196" rx="10"/><rect x="205" y="352" width="185" height="196" rx="10"/>
+</g>
+
+<!-- 1 Unterrichtung -->
+<g transform="translate(10 146)">
+<text x="12" y="26" font-size="15" font-weight="700">1 Unterrichtung</text>
+<rect x="146" y="10" width="26" height="32" rx="2" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<text x="159" y="33" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">i</text>
+<g font-size="13"><text x="12" y="66">Was ist meine Aufgabe?</text><text x="12" y="86">Was ändert sich?</text>
+<text x="12" y="114" fill="#555">auch: Gefahren am</text><text x="12" y="131" fill="#555">Arbeitsplatz</text></g>
+</g>
+
+<!-- 2 Anhörung -->
+<g transform="translate(205 146)">
+<text x="12" y="26" font-size="15" font-weight="700">2 Anhörung</text>
+<path d="M150,22 a11,13 0 1 1 20,8 q-5,4 -5,10 a5,5 0 0 1 -10,0" fill="none" stroke="#102E69" stroke-width="3" stroke-linecap="round"/>
+<g font-size="13"><text x="12" y="62">gehört werden,</text><text x="12" y="80">Vorschläge machen,</text><text x="12" y="98">Lohn erklärt bekommen</text></g>
+<rect x="8" y="142" width="169" height="44" rx="10" fill="#A9DB97" stroke="#2F7A22" stroke-width="1.5"/>
+<text x="92" y="160" text-anchor="middle" font-size="13" font-weight="700">Betriebsratsmitglied</text>
+<text x="92" y="177" text-anchor="middle" font-size="13" font-weight="700">darf mitkommen</text>
+</g>
+
+<!-- 3 Personalakte -->
+<g transform="translate(10 352)">
+<text x="12" y="26" font-size="15" font-weight="700">3 Personalakte</text>
+<rect x="140" y="10" width="22" height="32" rx="2" fill="#F2B100" stroke="#5d4037" stroke-width="1.5"/>
+<circle cx="164" cy="32" r="8" fill="#fff" fill-opacity="0.7" stroke="#102E69" stroke-width="2.5"/>
+<line x1="170" y1="38" x2="177" y2="45" stroke="#102E69" stroke-width="3" stroke-linecap="round"/>
+<g font-size="13"><text x="12" y="62">Einsicht in die</text><text x="12" y="80">eigene Personalakte</text></g>
+<rect x="8" y="142" width="169" height="44" rx="10" fill="#A9DB97" stroke="#2F7A22" stroke-width="1.5"/>
+<text x="92" y="160" text-anchor="middle" font-size="13" font-weight="700">Betriebsratsmitglied</text>
+<text x="92" y="177" text-anchor="middle" font-size="13" font-weight="700">darf mitkommen</text>
+</g>
+
+<!-- 4 Beschwerde -->
+<g transform="translate(205 352)">
+<text x="12" y="26" font-size="15" font-weight="700">4 Beschwerde</text>
+<path d="M142,22 h8 l18,-10 v30 l-18,-10 h-8 z" fill="#102E69"/>
+<rect x="146" y="32" width="5" height="10" fill="#102E69"/>
+<g font-size="13"><text x="12" y="62">sich beschweren,</text><text x="12" y="80">wenn man benachteiligt</text><text x="12" y="98">wird – <tspan font-weight="700" fill="#2F7A22">ohne Nachteile</tspan></text></g>
+<rect x="8" y="142" width="169" height="44" rx="10" fill="#A9DB97" stroke="#2F7A22" stroke-width="1.5"/>
+<text x="92" y="160" text-anchor="middle" font-size="13" font-weight="700">Betriebsrat nimmt</text>
+<text x="92" y="177" text-anchor="middle" font-size="13" font-weight="700">Beschwerden an</text>
+</g>
+</svg>

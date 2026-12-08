@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Der Arbeitstag eines Jugendlichen. 1 Wann: Leiste über 24 Stunden, grau mit Mond von 20 bis 6 Uhr: keine Arbeit; hell von 6 bis 20 Uhr: Arbeit erlaubt. 2 Wie lange: Arbeitsblock höchstens 8 Stunden am Tag. Marke bei 4 einhalb Stunden: mehr als 4 einhalb Stunden Arbeit, mindestens 30 Minuten Pause. Marke bei 6 Stunden: mehr als 6 Stunden, mindestens 60 Minuten Pause. 3 Nach Feierabend: dunkler Block mindestens 12 Stunden Freizeit bis zur nächsten Arbeit oder Schule. 4 Woche: Montag bis Freitag, 5-Tage-Woche, höchstens 40 Stunden; Samstag und Sonntag rot: frei, Ausnahme zum Beispiel Einzelhandel, nur mit Ausgleich.</title>
+<rect width="400" height="600" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="18" font-weight="700" fill="#102E69">Jugendliche: der Arbeitstag</text>
+
+<!-- 1 Wann -->
+<text x="20" y="54" font-size="15" font-weight="700" fill="#102E69">1 Wann? Nur von 6 bis 20 Uhr</text>
+<rect x="20" y="66" width="90" height="40" fill="#757575"/>
+<rect x="320" y="66" width="60" height="40" fill="#757575"/>
+<rect x="110" y="66" width="210" height="40" fill="#eef6ea" stroke="#2F7A22" stroke-width="2"/>
+<text x="215" y="92" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">Arbeit erlaubt</text>
+<path d="M60,74 a12,12 0 1 0 11,18 a9,9 0 1 1 -11,-18 Z" fill="#F9C80E"/>
+<path d="M346,74 a12,12 0 1 0 11,18 a9,9 0 1 1 -11,-18 Z" fill="#F9C80E"/>
+<g font-size="13" fill="#555" text-anchor="middle">
+<text x="20" y="122">0</text><text x="110" y="122" font-weight="700" fill="#2F7A22">6 Uhr</text><text x="320" y="122" font-weight="700" fill="#2F7A22">20 Uhr</text><text x="380" y="122">24</text>
+</g>
+<text x="65" y="142" text-anchor="middle" font-size="13" font-weight="700" fill="#555">keine Arbeit</text>
+<text x="350" y="142" text-anchor="middle" font-size="13" font-weight="700" fill="#555">keine Arbeit</text>
+
+<!-- 2 Wie lange -->
+<text x="20" y="178" font-size="15" font-weight="700" fill="#102E69">2 Wie lange? Pausen?</text>
+<text x="215" y="200" text-anchor="end" font-size="14" font-weight="700" fill="#c62828">mehr als 4½ h →</text>
+<text x="215" y="217" text-anchor="end" font-size="14" fill="#c62828">mind. 30 min Pause</text>
+<rect x="30" y="226" width="340" height="42" fill="#1565c0"/>
+<text x="120" y="253" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">höchstens 8 h</text>
+<line x1="221" y1="206" x2="221" y2="268" stroke="#c62828" stroke-width="4"/>
+<line x1="285" y1="226" x2="285" y2="306" stroke="#c62828" stroke-width="4"/>
+<g font-size="13" fill="#555" text-anchor="middle"><text x="30" y="286">0 h</text><text x="370" y="286">8 h</text></g>
+<text x="380" y="324" text-anchor="end" font-size="14" font-weight="700" fill="#c62828">mehr als 6 h →</text>
+<text x="380" y="341" text-anchor="end" font-size="14" fill="#c62828">mind. 60 min Pause</text>
+
+<!-- 3 Feierabend -->
+<text x="20" y="376" font-size="15" font-weight="700" fill="#102E69">3 Nach Feierabend</text>
+<rect x="30" y="386" width="340" height="44" rx="6" fill="#1a2340"/>
+<path d="M58,395 a13,13 0 1 0 12,20 a10,10 0 1 1 -12,-20 Z" fill="#F9C80E"/>
+<text x="210" y="414" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">mind. 12 h Freizeit</text>
+<text x="30" y="450" font-size="14" fill="#102E69">bis zur nächsten Arbeit oder Schule</text>
+
+<!-- 4 Woche -->
+<text x="20" y="484" font-size="15" font-weight="700" fill="#102E69">4 Woche</text>
+<g fill="#eef3fb" stroke="#1565c0" stroke-width="2">
+<rect x="30" y="494" width="44" height="36" rx="5"/><rect x="78" y="494" width="44" height="36" rx="5"/><rect x="126" y="494" width="44" height="36" rx="5"/><rect x="174" y="494" width="44" height="36" rx="5"/><rect x="222" y="494" width="44" height="36" rx="5"/>
+</g>
+<rect x="278" y="494" width="44" height="36" rx="5" fill="#c62828"/><rect x="326" y="494" width="44" height="36" rx="5" fill="#c62828"/>
+<g font-size="14" font-weight="700" text-anchor="middle" fill="#102E69">
+<text x="52" y="517">Mo</text><text x="100" y="517">Di</text><text x="148" y="517">Mi</text><text x="196" y="517">Do</text><text x="244" y="517">Fr</text>
+<text x="300" y="517" fill="#fff">Sa</text><text x="348" y="517" fill="#fff">So</text>
+</g>
+<path d="M30,536 v6 h236 v-6" fill="none" stroke="#1565c0" stroke-width="2"/>
+<text x="148" y="558" text-anchor="middle" font-size="14" font-weight="700" fill="#1565c0">5-Tage-Woche, höchstens 40 h</text>
+<text x="324" y="558" text-anchor="middle" font-size="14" font-weight="700" fill="#c62828">frei</text>
+<text x="380" y="586" text-anchor="end" font-size="13" fill="#c62828">Ausnahme z. B. Einzelhandel – mit Ausgleich</text>
+</svg>

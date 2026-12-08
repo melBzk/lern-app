@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Duales System gleich zwei Lernorte. Linke Säule blau: Der Ausbildungsrahmenplan, ein Teil der Ausbildungsordnung vom Staat, wird umgesetzt in den Ausbildungsplan, den der Betrieb schreibt. Er gilt im Betrieb. Rechte Säule grün: Der Rahmenlehrplan der Kultusministerkonferenz KMK ist Grundlage für die Berufsschule. Zwischen Ausbildungsrahmenplan und Rahmenlehrplan ein Doppelpfeil: abgestimmt. Unten die Auszubildende mit Pfeilen zu beiden Lernorten, Betrieb und Berufsschule.</title>
+<defs>
+<marker id="an" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#102E69"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#2F7A22"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#D9690B"/></marker>
+</defs>
+<rect width="400" height="520" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">duales System = zwei Lernorte</text>
+
+<!-- links oben: Ausbildungsrahmenplan -->
+<rect x="8" y="44" width="152" height="96" rx="8" fill="#DCE6F5" stroke="#102E69" stroke-width="3"/>
+<text x="84" y="66" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">Ausbildungs-</text>
+<text x="84" y="84" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">rahmenplan</text>
+<text x="84" y="106" text-anchor="middle" font-size="13" fill="#102E69">Teil der Ausbildungs-</text>
+<text x="84" y="124" text-anchor="middle" font-size="13" fill="#102E69">ordnung (Staat)</text>
+<!-- rechts oben: Rahmenlehrplan -->
+<rect x="240" y="44" width="152" height="96" rx="8" fill="#e8f5e3" stroke="#2F7A22" stroke-width="3"/>
+<text x="316" y="66" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">Rahmen-</text>
+<text x="316" y="84" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">lehrplan</text>
+<text x="316" y="106" text-anchor="middle" font-size="13" fill="#2F7A22">von der KMK (Kultus-</text>
+<text x="316" y="124" text-anchor="middle" font-size="13" fill="#2F7A22">ministerkonferenz)</text>
+<!-- abgestimmt -->
+<text x="200" y="82" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">abge-</text>
+<text x="200" y="97" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">stimmt</text>
+<line x1="170" y1="110" x2="230" y2="110" stroke="#102E69" stroke-width="3" marker-start="url(#an)" marker-end="url(#an)"/>
+
+<!-- links: Pfeil, Ausbildungsplan -->
+<line x1="84" y1="144" x2="84" y2="184" stroke="#102E69" stroke-width="3" marker-end="url(#an)"/>
+<text x="94" y="168" font-size="13" fill="#102E69">wird umgesetzt in</text>
+<rect x="8" y="190" width="152" height="58" rx="8" fill="#102E69"/>
+<text x="84" y="214" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Ausbildungsplan</text>
+<text x="84" y="234" text-anchor="middle" font-size="13" fill="#fff">schreibt der Betrieb</text>
+<line x1="84" y1="250" x2="84" y2="272" stroke="#102E69" stroke-width="3" marker-end="url(#an)"/>
+<!-- rechts: Pfeil Grundlage für -->
+<line x1="316" y1="144" x2="316" y2="272" stroke="#2F7A22" stroke-width="3" marker-end="url(#ag)"/>
+<text x="306" y="214" text-anchor="end" font-size="13" fill="#2F7A22">Grundlage für</text>
+
+<!-- Betrieb -->
+<g fill="#102E69"><path d="M44,346 V298 L64,284 V298 L84,284 V298 L104,284 V298 L124,298 V346 Z"/><rect x="110" y="266" width="9" height="34"/></g>
+<g fill="#fff"><rect x="54" y="308" width="12" height="10"/><rect x="78" y="308" width="12" height="10"/><rect x="102" y="308" width="12" height="10"/><rect x="76" y="326" width="16" height="20"/></g>
+<text x="84" y="370" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">Betrieb</text>
+<!-- Berufsschule -->
+<path d="M266,306 L316,280 L366,306 Z" fill="#2F7A22"/>
+<rect x="274" y="306" width="84" height="40" fill="#2F7A22"/>
+<g fill="#fff"><rect x="282" y="314" width="12" height="10"/><rect x="338" y="314" width="12" height="10"/><rect x="306" y="320" width="20" height="26"/></g>
+<text x="316" y="370" text-anchor="middle" font-size="16" font-weight="700" fill="#2F7A22">Berufsschule</text>
+
+<!-- Azubi unten mit Pfeilen -->
+<g fill="#D9690B"><circle cx="200" cy="420" r="13"/><path d="M178,486 V460 A22,18 0 0 1 222,460 V486 Z"/></g>
+<line x1="178" y1="430" x2="118" y2="390" stroke="#D9690B" stroke-width="4" marker-end="url(#ao)"/>
+<line x1="222" y1="430" x2="282" y2="390" stroke="#D9690B" stroke-width="4" marker-end="url(#ao)"/>
+<text x="200" y="508" text-anchor="middle" font-size="15" font-weight="700" fill="#B35A00">Azubi lernt an beiden Orten</text>
+</svg>

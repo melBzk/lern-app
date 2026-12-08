@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 620" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Geld in der Ausbildung. Ein Monatskalender März, Arbeitstage Montag bis Freitag, Samstag und Sonntag grau. Der 31. März, hier ein Freitag und der letzte Arbeitstag des Monats, ist grün mit Euro markiert: spätestens hier kommt die Vergütung. Darunter ein Balken über 6 Wochen mit Euro-Zeichen: krank ohne eigene Schuld, die Vergütung läuft weiter, bis zu 6 Wochen. Ein Fähnchen mit Euro: auch an Feiertagen läuft die Vergütung weiter. Ein Pfeil nach oben: die Mindestvergütung steigt jedes Jahr.</title>
+<defs>
+<marker id="mg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#2F7A22"/></marker>
+</defs>
+<rect width="400" height="620" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Geld: Vergütung und Entgeltfortzahlung</text>
+<text x="200" y="60" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">März</text>
+<text x="42" y="88" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">Mo</text>
+<text x="94" y="88" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">Di</text>
+<text x="146" y="88" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">Mi</text>
+<text x="198" y="88" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">Do</text>
+<text x="250" y="88" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">Fr</text>
+<text x="302" y="88" text-anchor="middle" font-size="13" font-weight="700" fill="#999">Sa</text>
+<text x="354" y="88" text-anchor="middle" font-size="13" font-weight="700" fill="#999">So</text>
+<rect x="122" y="96" width="48" height="30" rx="5" fill="#eef2fa" stroke="#102E69" stroke-width="1.2"/>
+<text x="146" y="116" text-anchor="middle" font-size="14" fill="#222">1</text>
+<rect x="174" y="96" width="48" height="30" rx="5" fill="#eef2fa" stroke="#102E69" stroke-width="1.2"/>
+<text x="198" y="116" text-anchor="middle" font-size="14" fill="#222">2</text>
+<rect x="226" y="96" width="48" height="30" rx="5" fill="#eef2fa" stroke="#102E69" stroke-width="1.2"/>
+<text x="250" y="116" text-anchor="middle" font-size="14" fill="#222">3</text>
+<rect x="278" y="96" width="48" height="30" rx="5" fill="#eeeeee" stroke="#cccccc" stroke-width="1.2"/>
+<text x="302" y="116" text-anchor="middle" font-size="14" fill="#999">4</text>
+<rect x="330" y="96" width="48" height="30" rx="5" fill="#eeeeee" stroke="#cccccc" stroke-width="1.2"/>
+<text x="354" y="116" text-anchor="middle" font-size="14" fill="#999">5</text>
+<rect x="18" y="132" width="48" height="30" rx="5" fill="#eef2fa" stroke="#102E69" stroke-width="1.2"/>
+<text x="42" y="152" text-anchor="middle" font-size="14" fill="#222">6</text>
+<rect x="70" y="132" width="48" height="30" rx="5" fill="#eef2fa" stroke="#102E69" stroke-width="1.2"/>
+<text x="94" y="152" text-anchor="middle" font-size="14" fill="#222">7</text>
+<rect x="122" y="132" width="48" height="30" rx="5" fill="#eef2fa" stroke="#102E69" stroke-width="1.2"/>
+<text x="146" y="152" text-anchor="middle" font-size="14" fill="#222">8</text>
+<rect x="174" y="132" width="48" height="30" rx="5" fill="#eef2fa" stroke="#102E69" stroke-width="1.2"/>
+<text x="198" y="152" text-anchor="middle" font-size="14" fill="#222">9</text>
+<rect x="226" y="132" width="48" height="30" rx="5" fill="#eef2fa" stroke="#102E69" stroke-width="1.2"/>
+<text x="250" y="152" text-anchor="middle" font-size="14" fill="#222">10</text>
+<rect x="278" y="132" width="48" height="30" rx="5" fill="#eeeeee" stroke="#cccccc" stroke-width="1.2"/>
+<text x="302" y="152" text-anchor="middle" font-size="14" fill="#999">11</text>
+<rect x="330" y="132" width="48" height="30" rx="5" fill="#eeeeee" stroke="#cccccc" stroke-width="1.2"/>
+<text x="354" y="152" text-anchor="middle" font-size="14" fill="#999">12</text>
+<rect x="18" y="168" width="48" height="30" rx="5" fill="#eef2fa" stroke="#102E69" stroke-width="1.2"/>
+<text x="42" y="188" text-anchor="middle" font-size="14" fill="#222">13</text>
+<rect x="70" y="168" width="48" height="30" rx="5" fill="#eef2fa" stroke="#102E69" stroke-width="1.2"/>
+<text x="94" y="188" text-anchor="middle" font-size="14" fill="#222">14</text>
+<rect x="122" y="168" width="48" height="30" rx="5" fill="#eef2fa" stroke="#102E69" stroke-width="1.2"/>
+<text x="146" y="188" text-anchor="middle" font-size="14" fill="#222">15</text>
+<rect x="174" y="168" width="48" height="30" rx="5" fill="#eef2fa" stroke="#102E69" stroke-width="1.2"/>
+<text x="198" y="188" text-anchor="middle" font-size="14" fill="#222">16</text>
+<rect x="226" y="168" width="48" height="30" rx="5" fill="#eef2fa" stroke="#102E69" stroke-width="1.2"/>
+<text x="250" y="188" text-anchor="middle" font-size="14" fill="#222">17</text>
+<rect x="278" y="168" width="48" height="30" rx="5" fill="#eeeeee" stroke="#cccccc" stroke-width="1.2"/>
+<text x="302" y="188" text-anchor="middle" font-size="14" fill="#999">18</text>
+<rect x="330" y="168" width="48" height="30" rx="5" fill="#eeeeee" stroke="#cccccc" stroke-width="1.2"/>
+<text x="354" y="188" text-anchor="middle" font-size="14" fill="#999">19</text>
+<rect x="18" y="204" width="48" height="30" rx="5" fill="#eef2fa" stroke="#102E69" stroke-width="1.2"/>
+<text x="42" y="224" text-anchor="middle" font-size="14" fill="#222">20</text>
+<rect x="70" y="204" width="48" height="30" rx="5" fill="#eef2fa" stroke="#102E69" stroke-width="1.2"/>
+<text x="94" y="224" text-anchor="middle" font-size="14" fill="#222">21</text>
+<rect x="122" y="204" width="48" height="30" rx="5" fill="#eef2fa" stroke="#102E69" stroke-width="1.2"/>
+<text x="146" y="224" text-anchor="middle" font-size="14" fill="#222">22</text>
+<rect x="174" y="204" width="48" height="30" rx="5" fill="#eef2fa" stroke="#102E69" stroke-width="1.2"/>
+<text x="198" y="224" text-anchor="middle" font-size="14" fill="#222">23</text>
+<rect x="226" y="204" width="48" height="30" rx="5" fill="#eef2fa" stroke="#102E69" stroke-width="1.2"/>
+<text x="250" y="224" text-anchor="middle" font-size="14" fill="#222">24</text>
+<rect x="278" y="204" width="48" height="30" rx="5" fill="#eeeeee" stroke="#cccccc" stroke-width="1.2"/>
+<text x="302" y="224" text-anchor="middle" font-size="14" fill="#999">25</text>
+<rect x="330" y="204" width="48" height="30" rx="5" fill="#eeeeee" stroke="#cccccc" stroke-width="1.2"/>
+<text x="354" y="224" text-anchor="middle" font-size="14" fill="#999">26</text>
+<rect x="18" y="240" width="48" height="30" rx="5" fill="#eef2fa" stroke="#102E69" stroke-width="1.2"/>
+<text x="42" y="260" text-anchor="middle" font-size="14" fill="#222">27</text>
+<rect x="70" y="240" width="48" height="30" rx="5" fill="#eef2fa" stroke="#102E69" stroke-width="1.2"/>
+<text x="94" y="260" text-anchor="middle" font-size="14" fill="#222">28</text>
+<rect x="122" y="240" width="48" height="30" rx="5" fill="#eef2fa" stroke="#102E69" stroke-width="1.2"/>
+<text x="146" y="260" text-anchor="middle" font-size="14" fill="#222">29</text>
+<rect x="174" y="240" width="48" height="30" rx="5" fill="#eef2fa" stroke="#102E69" stroke-width="1.2"/>
+<text x="198" y="260" text-anchor="middle" font-size="14" fill="#222">30</text>
+<rect x="226" y="240" width="48" height="30" rx="5" fill="#2F7A22"/>
+<text x="250" y="261" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">31 &#8364;</text>
+<line x1="250" y1="302" x2="250" y2="278" stroke="#2F7A22" stroke-width="3" marker-end="url(#mg)"/>
+<text x="200" y="320" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">spätestens hier: Vergütung</text>
+<text x="200" y="338" text-anchor="middle" font-size="13" fill="#555">= letzter Arbeitstag des Monats (Beispiel: Mo–Fr)</text>
+
+<rect x="10" y="352" width="380" height="118" rx="10" fill="#f1f9ed" stroke="#2F7A22" stroke-width="2"/>
+<text x="22" y="376" font-size="15" font-weight="700">krank – ohne eigene Schuld</text>
+<g fill="#A9DB97" stroke="#2F7A22" stroke-width="1.5">
+<rect x="22" y="388" width="56" height="30" rx="4"/><rect x="82" y="388" width="56" height="30" rx="4"/><rect x="142" y="388" width="56" height="30" rx="4"/><rect x="202" y="388" width="56" height="30" rx="4"/><rect x="262" y="388" width="56" height="30" rx="4"/><rect x="322" y="388" width="56" height="30" rx="4"/>
+</g>
+<g text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22"><text x="50" y="409">&#8364;</text><text x="110" y="409">&#8364;</text><text x="170" y="409">&#8364;</text><text x="230" y="409">&#8364;</text><text x="290" y="409">&#8364;</text><text x="350" y="409">&#8364;</text></g>
+<g text-anchor="middle" font-size="13" fill="#555"><text x="50" y="434">1. Wo.</text><text x="110" y="434">2.</text><text x="170" y="434">3.</text><text x="230" y="434">4.</text><text x="290" y="434">5.</text><text x="350" y="434">6. Wo.</text></g>
+<text x="22" y="458" font-size="15"><tspan font-weight="700" fill="#2F7A22">Vergütung läuft weiter</tspan> – bis zu 6 Wochen</text>
+
+<rect x="10" y="482" width="380" height="58" rx="10" fill="#eef2fa" stroke="#102E69" stroke-width="2"/>
+<line x1="30" y1="494" x2="30" y2="530" stroke="#102E69" stroke-width="3"/>
+<polygon points="31,494 56,501 31,509" fill="#c62828"/>
+<circle cx="62" cy="522" r="11" fill="#2F7A22"/><text x="62" y="527" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">&#8364;</text>
+<text x="86" y="508" font-size="15">auch an <tspan font-weight="700">Feiertagen</tspan>:</text>
+<text x="86" y="528" font-size="15">Vergütung läuft weiter</text>
+
+<rect x="10" y="552" width="380" height="58" rx="10" fill="#eef2fa" stroke="#102E69" stroke-width="2"/>
+<line x1="44" y1="600" x2="44" y2="568" stroke="#2F7A22" stroke-width="5" marker-end="url(#mg)"/>
+<text x="86" y="578" font-size="15">gesetzliche <tspan font-weight="700">Mindestvergütung</tspan></text>
+<text x="86" y="598" font-size="15">steigt jedes Jahr</text>
+</svg>

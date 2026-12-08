@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 1060" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Flussdiagramm: Der Weg zum neuen Tarifvertrag. 1: Die Gewerkschaft kündigt den Tarifvertrag und schickt Forderungen an den Arbeitgeberverband. 2: Verhandlung, jede Seite bildet eine Verhandlungskommission. 3: Friedenspflicht vorbei (durchgestrichene Friedenstaube), jetzt sind Warnstreiks, Demos und Aktionen möglich. 4: Einigung? Wenn ja: Ergebnis angenommen, neuer Tarifvertrag. Wenn nein, Scheitern erklärt: 5: Schlichtung. Bei Einigung: neuer Tarifvertrag. Wenn gescheitert: 6: erste Urabstimmung, mindestens 75 Prozent Ja, dann legt der Vorstand den Streikbeginn fest; unter 75 Prozent kein Streik. 7: Streik und Aussperrung; es wird weiter verhandelt, Schlichtung ist möglich. 8: Verhandlungsergebnis. 9: zweite Urabstimmung, mindestens 25 Prozent Ja. Dann gilt der neue Tarifvertrag. Hinweis: 75 und 25 Prozent stehen in der Satzung der Gewerkschaft, zum Beispiel IG Metall, nicht im Gesetz.</title>
+<defs>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#555"/></marker>
+<marker id="agr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#2F7A22"/></marker>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#c62828"/></marker>
+</defs>
+<rect width="400" height="1060" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Der Weg zum neuen Tarifvertrag</text>
+
+<!-- 1 -->
+<rect x="20" y="42" width="360" height="74" rx="10" fill="#102E69"/>
+<circle cx="44" cy="79" r="14" fill="#fff"/><text x="44" y="84" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">1</text>
+<text x="68" y="66" font-size="15" font-weight="700" fill="#fff">Gewerkschaft kündigt den Tarifvertrag</text>
+<text x="68" y="86" font-size="14" fill="#fff">+ schickt Forderungen an den</text>
+<text x="68" y="104" font-size="14" fill="#fff">Arbeitgeberverband</text>
+<line x1="200" y1="118" x2="200" y2="138" stroke="#555" stroke-width="3" marker-end="url(#ag)"/>
+
+<!-- 2 -->
+<rect x="20" y="144" width="360" height="58" rx="10" fill="#102E69"/>
+<circle cx="44" cy="173" r="14" fill="#fff"/><text x="44" y="178" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">2</text>
+<text x="68" y="168" font-size="15" font-weight="700" fill="#fff">Verhandlung:</text>
+<text x="68" y="188" font-size="14" fill="#fff">je eine Verhandlungskommission</text>
+<line x1="200" y1="204" x2="200" y2="224" stroke="#555" stroke-width="3" marker-end="url(#ag)"/>
+
+<!-- 3 -->
+<rect x="20" y="230" width="360" height="76" rx="10" fill="#FFF3C4" stroke="#F2B100" stroke-width="2.5"/>
+<circle cx="44" cy="268" r="14" fill="#8a6500"/><text x="44" y="273" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">3</text>
+<text x="68" y="256" font-size="15" font-weight="700" fill="#5c4300">Friedenspflicht vorbei</text>
+<text x="68" y="276" font-size="14">→ Warnstreiks, Demos,</text>
+<text x="68" y="294" font-size="14">Aktionen möglich</text>
+<!-- Taube durchgestrichen -->
+<g transform="translate(336,268)">
+<path d="M-20,5 C-10,-5 8,-5 15,0 L23,-2 L18,4 C12,12 -6,13 -20,5 Z" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<path d="M-5,0 C-3,-15 8,-18 15,-17 C8,-12 5,-5 3,0 Z" fill="#DCE6F5" stroke="#102E69" stroke-width="2"/>
+<line x1="-24" y1="16" x2="26" y2="-20" stroke="#c62828" stroke-width="4" stroke-linecap="round"/>
+</g>
+<text x="336" y="299" text-anchor="middle" font-size="11" fill="#5c4300">Friedenstaube</text>
+<line x1="130" y1="308" x2="130" y2="328" stroke="#555" stroke-width="3" marker-end="url(#ag)"/>
+
+<!-- 4 Raute -->
+<polygon points="130,334 228,384 130,434 32,384" fill="#fff" stroke="#102E69" stroke-width="3"/>
+<circle cx="88" cy="384" r="13" fill="#102E69"/><text x="88" y="389" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">4</text>
+<text x="146" y="390" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">Einigung?</text>
+<!-- ja -->
+<line x1="230" y1="384" x2="292" y2="384" stroke="#2F7A22" stroke-width="4" marker-end="url(#agr)"/>
+<text x="258" y="374" text-anchor="middle" font-size="14" font-weight="700" fill="#2F7A22">ja</text>
+<!-- grüner Kasten rechts -->
+<rect x="298" y="340" width="92" height="210" rx="10" fill="#2F7A22"/>
+<circle cx="344" cy="372" r="16" fill="#fff"/>
+<path d="M335,372 l6,7 l12,-14" fill="none" stroke="#2F7A22" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="344" y="412" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Ergebnis</text>
+<text x="344" y="430" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">angenommen</text>
+<text x="344" y="458" text-anchor="middle" font-size="14" fill="#fff">→ neuer</text>
+<text x="344" y="476" text-anchor="middle" font-size="14" fill="#fff">Tarif-</text>
+<text x="344" y="494" text-anchor="middle" font-size="14" fill="#fff">vertrag</text>
+<text x="344" y="526" text-anchor="middle" font-size="20" font-weight="700" fill="#A9DB97">✔</text>
+<!-- nein -->
+<line x1="130" y1="436" x2="130" y2="472" stroke="#c62828" stroke-width="4" marker-end="url(#ar)"/>
+<text x="120" y="450" text-anchor="end" font-size="14" font-weight="700" fill="#c62828">nein:</text>
+<text x="120" y="467" text-anchor="end" font-size="13" fill="#c62828">Scheitern erklärt</text>
+
+<!-- 5 Schlichtung -->
+<rect x="20" y="478" width="208" height="62" rx="10" fill="#FFE0B2" stroke="#E65100" stroke-width="2.5"/>
+<circle cx="44" cy="509" r="14" fill="#E65100"/><text x="44" y="514" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">5</text>
+<text x="68" y="515" font-size="16" font-weight="700" fill="#8a3200">Schlichtung</text>
+<!-- Waage -->
+<g stroke="#8a3200" stroke-width="2" fill="none"><line x1="196" y1="490" x2="196" y2="528"/><line x1="178" y1="494" x2="214" y2="494"/><line x1="178" y1="494" x2="178" y2="508"/><line x1="214" y1="494" x2="214" y2="508"/><line x1="186" y1="528" x2="206" y2="528"/></g>
+<g fill="#E65100"><path d="M171,508 h14 a7,5 0 0 1 -14,0 Z"/><path d="M207,508 h14 a7,5 0 0 1 -14,0 Z"/></g>
+<line x1="230" y1="509" x2="292" y2="509" stroke="#2F7A22" stroke-width="4" marker-end="url(#agr)"/>
+<text x="262" y="499" text-anchor="middle" font-size="13" font-weight="700" fill="#2F7A22">Einigung</text>
+<!-- gescheitert -->
+<line x1="130" y1="542" x2="130" y2="580" stroke="#c62828" stroke-width="4" marker-end="url(#ar)"/>
+<text x="120" y="566" text-anchor="end" font-size="14" font-weight="700" fill="#c62828">gescheitert</text>
+
+<!-- 6 -->
+<rect x="20" y="586" width="360" height="70" rx="10" fill="#fff" stroke="#102E69" stroke-width="2.5"/>
+<circle cx="44" cy="621" r="14" fill="#102E69"/><text x="44" y="626" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">6</text>
+<text x="68" y="613" font-size="15" font-weight="700">1. Urabstimmung: <tspan fill="#c62828">mind. 75 % Ja</tspan></text>
+<text x="68" y="634" font-size="14">→ Vorstand legt Streikbeginn fest</text>
+<!-- Urne -->
+<rect x="336" y="608" width="32" height="34" rx="3" fill="#DCE6F5" stroke="#102E69" stroke-width="2"/>
+<rect x="344" y="604" width="16" height="4" fill="#102E69"/>
+<rect x="346" y="594" width="12" height="14" fill="#fff" stroke="#102E69" stroke-width="1.5"/>
+<line x1="200" y1="658" x2="200" y2="678" stroke="#555" stroke-width="3" marker-end="url(#ag)"/>
+<text x="212" y="673" font-size="12" font-weight="700" fill="#c62828">unter 75 %: kein Streik</text>
+
+<!-- 7 -->
+<rect x="20" y="684" width="360" height="82" rx="10" fill="#fdecea" stroke="#c62828" stroke-width="2.5"/>
+<circle cx="44" cy="725" r="14" fill="#c62828"/><text x="44" y="730" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">7</text>
+<text x="68" y="710" font-size="16" font-weight="700" fill="#c62828">Streik ⇄ Aussperrung</text>
+<text x="68" y="731" font-size="14">weiter verhandeln,</text>
+<text x="68" y="750" font-size="14">Schlichtung möglich</text>
+<!-- Streikschild -->
+<line x1="296" y1="722" x2="296" y2="758" stroke="#8d6e63" stroke-width="3"/>
+<rect x="266" y="698" width="60" height="26" rx="2" fill="#fff" stroke="#c62828" stroke-width="2"/>
+<text x="296" y="716" text-anchor="middle" font-size="13" font-weight="700" fill="#c62828">STREIK</text>
+<!-- Schloss -->
+<path d="M346,724 v-8 a8,8 0 0 1 16,0 v8" fill="none" stroke="#555" stroke-width="3"/>
+<rect x="341" y="724" width="26" height="22" rx="3" fill="#555"/>
+<circle cx="354" cy="734" r="3" fill="#fff"/>
+<line x1="200" y1="768" x2="200" y2="788" stroke="#555" stroke-width="3" marker-end="url(#ag)"/>
+
+<!-- 8 -->
+<rect x="20" y="794" width="360" height="48" rx="10" fill="#fff" stroke="#102E69" stroke-width="2.5"/>
+<circle cx="44" cy="818" r="14" fill="#102E69"/><text x="44" y="823" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">8</text>
+<text x="68" y="824" font-size="15" font-weight="700">Verhandlungsergebnis</text>
+<line x1="200" y1="844" x2="200" y2="864" stroke="#555" stroke-width="3" marker-end="url(#ag)"/>
+
+<!-- 9 -->
+<rect x="20" y="870" width="360" height="56" rx="10" fill="#fff" stroke="#102E69" stroke-width="2.5"/>
+<circle cx="44" cy="898" r="14" fill="#102E69"/><text x="44" y="903" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">9</text>
+<text x="68" y="903" font-size="15" font-weight="700">2. Urabstimmung: <tspan fill="#2F7A22">mind. 25 % Ja</tspan></text>
+<rect x="336" y="890" width="32" height="30" rx="3" fill="#DCE6F5" stroke="#102E69" stroke-width="2"/>
+<rect x="344" y="886" width="16" height="4" fill="#102E69"/>
+<rect x="346" y="876" width="12" height="14" fill="#fff" stroke="#102E69" stroke-width="1.5"/>
+<line x1="200" y1="928" x2="200" y2="948" stroke="#2F7A22" stroke-width="4" marker-end="url(#agr)"/>
+
+<!-- Ziel -->
+<rect x="60" y="954" width="280" height="48" rx="24" fill="#2F7A22"/>
+<text x="200" y="984" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">neuer Tarifvertrag ✔</text>
+
+<text x="200" y="1028" text-anchor="middle" font-size="13" fill="#555">75 % / 25 %: Satzung der Gewerkschaft</text>
+<text x="200" y="1046" text-anchor="middle" font-size="13" fill="#555">(z. B. IG Metall), kein Gesetz</text>
+</svg>

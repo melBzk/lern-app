@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Alltagsvergleich Kochbuch und Speiseplan. Oben ein dickes Kochbuch mit Deutschlandflagge: Pflichtgerichte für ganz Deutschland, das entspricht der Ausbildungsordnung. Pfeil nach unten zu einer Tafel im Restaurant: Unser Speiseplan, Montag, Dienstag, Mittwoch – das entspricht dem Ausbildungsplan des Betriebs. Roter Kasten: Der Vergleich hinkt, ein Kochbuch darfst du ignorieren, die Ausbildungsordnung nicht.</title>
+<defs>
+<marker id="an" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#102E69"/></marker>
+</defs>
+<rect width="400" height="500" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Alltag: Kochbuch und Speiseplan</text>
+
+<!-- Kochbuch -->
+<rect x="44" y="50" width="16" height="140" rx="3" fill="#0b2150"/>
+<rect x="58" y="50" width="112" height="140" rx="4" fill="#102E69"/>
+<rect x="60" y="182" width="108" height="10" fill="#eee"/>
+<g><rect x="78" y="66" width="72" height="10" fill="#111"/><rect x="78" y="76" width="72" height="10" fill="#d00"/><rect x="78" y="86" width="72" height="10" fill="#ffce00"/></g>
+<text x="114" y="126" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Koch-</text>
+<text x="114" y="146" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">buch</text>
+<text x="190" y="76" font-size="15" font-weight="700" fill="#222">Pflichtgerichte</text>
+<text x="190" y="96" font-size="15" font-weight="700" fill="#222">für ganz Deutschland</text>
+<text x="190" y="130" font-size="15" font-weight="700" fill="#102E69">= Ausbildungs-</text>
+<text x="190" y="150" font-size="15" font-weight="700" fill="#102E69">ordnung</text>
+
+<line x1="114" y1="200" x2="114" y2="244" stroke="#102E69" stroke-width="4" marker-end="url(#an)"/>
+<text x="130" y="228" font-size="13" fill="#444">jedes Restaurant plant selbst</text>
+
+<!-- Tafel -->
+<rect x="30" y="252" width="168" height="132" rx="6" fill="#2b4a2b" stroke="#8a6a3d" stroke-width="6"/>
+<text x="114" y="278" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Unser Speiseplan</text>
+<text x="48" y="304" font-size="14" fill="#fff">Mo …</text>
+<text x="48" y="328" font-size="14" fill="#fff">Di …</text>
+<text x="48" y="352" font-size="14" fill="#fff">Mi …</text>
+<g stroke="#cfd8cf" stroke-width="2"><line x1="90" y1="300" x2="176" y2="300"/><line x1="90" y1="324" x2="166" y2="324"/><line x1="90" y1="348" x2="172" y2="348"/></g>
+<text x="216" y="300" font-size="15" font-weight="700" fill="#222">Speiseplan</text>
+<text x="216" y="320" font-size="15" font-weight="700" fill="#222">eines Restaurants</text>
+<text x="216" y="350" font-size="15" font-weight="700" fill="#2F7A22">= Ausbildungsplan</text>
+<text x="216" y="370" font-size="15" font-weight="700" fill="#2F7A22">des Betriebs</text>
+
+<!-- Hinkt -->
+<rect x="14" y="408" width="372" height="76" rx="10" fill="#ffebee" stroke="#c62828" stroke-width="2"/>
+<text x="28" y="434" font-size="14" font-weight="700" fill="#c62828">Hinkt:</text>
+<text x="80" y="434" font-size="14" fill="#222">Ein Kochbuch darfst du ignorieren –</text>
+<text x="28" y="460" font-size="14" font-weight="700" fill="#222">die Ausbildungsordnung nicht.</text>
+</svg>

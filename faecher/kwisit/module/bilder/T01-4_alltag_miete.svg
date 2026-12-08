@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Vergleich Mietwohnung in zwei Bildern. Oben: Die Mieterin gibt dem Vermieter einen Umschlag mit Euro-Zeichen. Pflicht der Mieterin: Miete zahlen, das ist das Recht des Vermieters. Unten: Der Vermieter repariert mit einem Schraubenschlüssel den Heizkörper, die Mieterin steht daneben. Pflicht des Vermieters: Heizung reparieren, das ist das Recht der Mieterin.</title>
+<defs>
+<marker id="mg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#2F7A22"/></marker>
+</defs>
+<rect width="400" height="520" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Die Mietwohnung</text>
+
+<!-- Feld 1 -->
+<rect x="10" y="40" width="380" height="226" rx="12" fill="#f1f9ed" stroke="#2F7A22" stroke-width="2"/>
+<circle cx="34" cy="62" r="13" fill="#2F7A22"/><text x="34" y="67" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">1</text>
+<!-- Mieterin -->
+<circle cx="90" cy="82" r="15" fill="#2F7A22"/>
+<path d="M64,170 l6,-48 q4,-20 20,-20 q16,0 20,20 l6,48 Z" fill="#2F7A22"/>
+<text x="90" y="190" text-anchor="middle" font-size="14" font-weight="700" fill="#2F7A22">Mieterin</text>
+<!-- Umschlag -->
+<line x1="110" y1="120" x2="150" y2="120" stroke="#2F7A22" stroke-width="6" stroke-linecap="round"/>
+<rect x="150" y="100" width="64" height="42" rx="3" fill="#fff" stroke="#222" stroke-width="2"/>
+<polyline points="150,100 182,124 214,100" fill="none" stroke="#222" stroke-width="2"/>
+<text x="182" y="139" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">€</text>
+<line x1="214" y1="120" x2="246" y2="120" stroke="#2F7A22" stroke-width="3" marker-end="url(#mg)"/>
+<!-- Vermieter -->
+<circle cx="300" cy="82" r="15" fill="#102E69"/>
+<path d="M274,170 q0,-68 26,-68 q26,0 26,68 Z" fill="#102E69"/>
+<text x="300" y="190" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">Vermieter</text>
+<text x="200" y="222" text-anchor="middle" font-size="15"><tspan font-weight="700" fill="#2F7A22">Pflicht der Mieterin:</tspan> Miete zahlen</text>
+<text x="200" y="246" text-anchor="middle" font-size="15">= Recht des Vermieters</text>
+
+<!-- Feld 2 -->
+<rect x="10" y="280" width="380" height="226" rx="12" fill="#eef2fa" stroke="#102E69" stroke-width="2"/>
+<circle cx="34" cy="302" r="13" fill="#102E69"/><text x="34" y="307" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">2</text>
+<!-- Heizkörper -->
+<rect x="190" y="340" width="96" height="70" rx="4" fill="#fff" stroke="#555" stroke-width="2"/>
+<g stroke="#555" stroke-width="2"><line x1="206" y1="346" x2="206" y2="404"/><line x1="222" y1="346" x2="222" y2="404"/><line x1="238" y1="346" x2="238" y2="404"/><line x1="254" y1="346" x2="254" y2="404"/><line x1="270" y1="346" x2="270" y2="404"/></g>
+<line x1="198" y1="410" x2="198" y2="420" stroke="#555" stroke-width="3"/><line x1="278" y1="410" x2="278" y2="420" stroke="#555" stroke-width="3"/>
+<text x="238" y="334" text-anchor="middle" font-size="13" fill="#555">Heizung</text>
+<!-- Vermieter mit Schlüssel -->
+<circle cx="134" cy="330" r="15" fill="#102E69"/>
+<path d="M108,418 q0,-68 26,-68 q26,0 26,68 Z" fill="#102E69"/>
+<line x1="156" y1="372" x2="190" y2="380" stroke="#102E69" stroke-width="6" stroke-linecap="round"/>
+<line x1="186" y1="379" x2="204" y2="383" stroke="#555" stroke-width="4" stroke-linecap="round"/>
+<circle cx="207" cy="384" r="6" fill="none" stroke="#555" stroke-width="3"/>
+<text x="134" y="438" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">Vermieter</text>
+<!-- Mieterin -->
+<circle cx="340" cy="330" r="15" fill="#2F7A22"/>
+<path d="M314,418 l6,-48 q4,-20 20,-20 q16,0 20,20 l6,48 Z" fill="#2F7A22"/>
+<text x="340" y="438" text-anchor="middle" font-size="14" font-weight="700" fill="#2F7A22">Mieterin</text>
+<text x="200" y="468" text-anchor="middle" font-size="15"><tspan font-weight="700" fill="#102E69">Pflicht des Vermieters:</tspan> Heizung reparieren</text>
+<text x="200" y="492" text-anchor="middle" font-size="15">= Recht der Mieterin</text>
+</svg>

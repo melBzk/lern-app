@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 590" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Sicherheitszeichen, selbst gezeichnet. 1 Verbot: rot, rund, durchgestrichen, Beispiel Feuer, offenes Licht und Rauchen verboten, Merkwort lassen. 2 Gebot: blau, rund, Beispiel Kopfschutz benutzen, Merkwort tun. 3 Warnung: gelb, Dreieck, Beispiel Warnung vor elektrischer Spannung, Merkwort aufpassen. 4 Rettung: grün, Quadrat oder Rechteck, Beispiel Rettungsweg oder Notausgang nach rechts, Merkwort hier raus. Unten eine Zusatzzeile: Außerdem Brandschutzzeichen, rot und eckig, zum Beispiel Feuerlöscher.</title>
+<rect width="400" height="590" fill="#fff"/>
+<text x="200" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#102E69">Sicherheitszeichen: Form + Farbe</text>
+
+<g fill="#fff" stroke-width="2">
+<rect x="6" y="50" width="190" height="230" rx="12" stroke="#c62828"/>
+<rect x="204" y="50" width="190" height="230" rx="12" stroke="#1565c0"/>
+<rect x="6" y="290" width="190" height="230" rx="12" stroke="#a07800"/>
+<rect x="204" y="290" width="190" height="230" rx="12" stroke="#1e7a34"/>
+</g>
+
+<!-- 1 VERBOT -->
+<text x="101" y="76" text-anchor="middle" font-size="17" font-weight="700" fill="#c62828">1 VERBOT</text>
+<text x="101" y="96" text-anchor="middle" font-size="13" fill="#555">rot · rund · durchgestrichen</text>
+<circle cx="101" cy="148" r="36" fill="#fff" stroke="#c62828" stroke-width="8"/>
+<path d="M98,166 C84,158 88,142 98,126 C99,138 110,140 108,154 C107,162 103,166 98,166 Z" fill="#222"/>
+<rect x="82" y="168" width="34" height="6" rx="2" fill="#222"/>
+<line x1="76" y1="123" x2="126" y2="173" stroke="#c62828" stroke-width="8"/>
+<g text-anchor="middle" font-size="13" fill="#333">
+<text x="101" y="208">Feuer, offenes Licht</text><text x="101" y="224">und Rauchen verboten</text>
+</g>
+<text x="101" y="262" text-anchor="middle" font-size="21" font-weight="700" fill="#c62828">lassen!</text>
+
+<!-- 2 GEBOT -->
+<text x="299" y="76" text-anchor="middle" font-size="17" font-weight="700" fill="#1565c0">2 GEBOT</text>
+<text x="299" y="96" text-anchor="middle" font-size="13" fill="#555">blau · rund</text>
+<circle cx="299" cy="148" r="40" fill="#1565c0"/>
+<path d="M277,157 a22,21 0 0 1 44,0 Z" fill="#fff"/>
+<rect x="271" y="156" width="56" height="7" rx="3" fill="#fff"/>
+<rect x="296" y="136" width="6" height="18" rx="2" fill="#1565c0"/>
+<g text-anchor="middle" font-size="13" fill="#333">
+<text x="299" y="216">Kopfschutz benutzen</text>
+</g>
+<text x="299" y="262" text-anchor="middle" font-size="21" font-weight="700" fill="#1565c0">tun!</text>
+
+<!-- 3 WARNUNG -->
+<text x="101" y="316" text-anchor="middle" font-size="17" font-weight="700" fill="#7a5c00">3 WARNUNG</text>
+<text x="101" y="336" text-anchor="middle" font-size="13" fill="#555">gelb · Dreieck</text>
+<path d="M101,348 L146,424 L56,424 Z" fill="#F9C80E" stroke="#222" stroke-width="6" stroke-linejoin="round"/>
+<path d="M106,370 L90,398 L102,398 L94,418 L114,390 L102,390 L110,370 Z" fill="#222"/>
+<g text-anchor="middle" font-size="13" fill="#333">
+<text x="101" y="448">Warnung vor</text><text x="101" y="464">elektrischer Spannung</text>
+</g>
+<text x="101" y="502" text-anchor="middle" font-size="21" font-weight="700" fill="#7a5c00">aufpassen!</text>
+
+<!-- 4 RETTUNG -->
+<text x="299" y="316" text-anchor="middle" font-size="17" font-weight="700" fill="#1e7a34">4 RETTUNG</text>
+<text x="299" y="336" text-anchor="middle" font-size="13" fill="#555">grün · Quadrat/Rechteck</text>
+<rect x="237" y="354" width="124" height="66" rx="4" fill="#1e8c3a"/>
+<circle cx="260" cy="368" r="5" fill="#fff"/>
+<path d="M259,376 L255,392 M256,392 L246,406 M256,392 L266,404 M258,380 L247,387 M258,380 L270,384" stroke="#fff" stroke-width="4" stroke-linecap="round" fill="none"/>
+<rect x="280" y="362" width="20" height="50" fill="none" stroke="#fff" stroke-width="3"/>
+<path d="M310,387 H340" stroke="#fff" stroke-width="6"/>
+<path d="M336,376 L352,387 L336,398 Z" fill="#fff"/>
+<g text-anchor="middle" font-size="13" fill="#333">
+<text x="299" y="448">Rettungsweg /</text><text x="299" y="464">Notausgang (rechts)</text>
+</g>
+<text x="299" y="502" text-anchor="middle" font-size="21" font-weight="700" fill="#1e7a34">hier raus!</text>
+
+<!-- Zusatz BRANDSCHUTZ -->
+<rect x="6" y="530" width="388" height="54" rx="12" fill="#fff" stroke="#c62828" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="20" y="539" width="36" height="36" rx="3" fill="#c62828"/>
+<rect x="33" y="548" width="11" height="22" rx="3" fill="#fff"/>
+<rect x="35" y="544" width="7" height="5" fill="#fff"/>
+<path d="M42,546 h7 v4" fill="none" stroke="#fff" stroke-width="2"/>
+<text x="68" y="554" font-size="15" font-weight="700" fill="#c62828">+ Brandschutz: rot · eckig</text>
+<text x="68" y="574" font-size="13" fill="#333">z. B. Feuerlöscher, Brandmeldetelefon</text>
+</svg>

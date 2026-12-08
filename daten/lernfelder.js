@@ -69,5 +69,5 @@ LERNFELDER.forEach(l => { l.lfName = l.lfName || "LF " + l.nr; });
 // Unterrichtsbausteine der Umschulung → Lernfeld (Zuordnung nach Inhalt; bei neuem Baustein hier ergänzen)
 // datum = erster Unterrichtstag. ordner = Unterordner im Rohmaterial (nur zur Orientierung, wird nicht angezeigt).
 const BAUSTEINE = [
-  { kuerzel: "KWISIT", name: "Wirtschafts- und Geschäftsprozesse", lf: 1, von: "2026-12-08", vorlaeufig: true }
+  { kuerzel: "KWISIT", name: "Wirtschafts- und Geschäftsprozesse", lf: 1, von: "2026-12-08" } // Fach-id = kuerzel klein (kwisit)
 ];

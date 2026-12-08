@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Alltag-Vergleich Heckenstreit in vier Stufen, jede Stufe etwas lauter. 1: Zwei Nachbarn reden ruhig am Gartenzaun über die zu hohe Hecke – passt zur Tarifverhandlung. 2: Einer klopft deutlich an die Tür: „Ich mein’s ernst!“ – Warnung, passt zum Warnstreik. 3: Eine neutrale Schiedsperson sitzt zwischen beiden und vermittelt – passt zur Schlichtung. 4: Beide verschränken die Arme: „Jetzt wird’s ernst“ – härtere Mittel, passt zu Streik und Aussperrung.</title>
+<rect width="400" height="520" fill="#fff"/>
+<text x="200" y="24" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Streit um die Hecke – Stufe für Stufe</text>
+
+<!-- Zeilen-Hintergrund -->
+<g fill="#f4f6fa"><rect x="8" y="40" width="384" height="110" rx="10"/><rect x="8" y="158" width="384" height="110" rx="10"/><rect x="8" y="276" width="384" height="110" rx="10"/><rect x="8" y="394" width="384" height="110" rx="10"/></g>
+<!-- Lautstärke-Balken (Treppe) -->
+<g fill="#F2B100"><rect x="372" y="124" width="10" height="16" rx="2"/></g>
+<g fill="#F2B100"><rect x="372" y="226" width="10" height="32" rx="2"/></g>
+<g fill="#E65100"><rect x="372" y="328" width="10" height="48" rx="2"/></g>
+<g fill="#c62828"><rect x="372" y="430" width="10" height="64" rx="2"/></g>
+
+<!-- 1 Reden -->
+<circle cx="30" cy="95" r="13" fill="#102E69"/><text x="30" y="100" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">1</text>
+<rect x="104" y="80" width="40" height="58" rx="14" fill="#2F7A22"/>
+<g fill="#102E69"><circle cx="76" cy="96" r="9"/><path d="M62,138 V120 A14,12 0 0 1 90,120 V138 Z"/></g>
+<g fill="#757575"><circle cx="172" cy="96" r="9"/><path d="M158,138 V120 A14,12 0 0 1 186,120 V138 Z"/></g>
+<g fill="#fff" stroke="#555" stroke-width="1.5"><ellipse cx="88" cy="62" rx="16" ry="10"/><ellipse cx="160" cy="62" rx="16" ry="10"/></g>
+<g fill="#555"><circle cx="82" cy="62" r="1.5"/><circle cx="88" cy="62" r="1.5"/><circle cx="94" cy="62" r="1.5"/><circle cx="154" cy="62" r="1.5"/><circle cx="160" cy="62" r="1.5"/><circle cx="166" cy="62" r="1.5"/></g>
+<text x="210" y="88" font-size="17" font-weight="700">Reden</text>
+<rect x="210" y="102" width="118" height="26" rx="13" fill="#102E69"/>
+<text x="269" y="120" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Verhandlung</text>
+
+<!-- 2 Warnung -->
+<circle cx="30" cy="213" r="13" fill="#102E69"/><text x="30" y="218" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">2</text>
+<rect x="140" y="196" width="40" height="62" fill="#8d6e63"/>
+<circle cx="172" cy="228" r="3" fill="#fff"/>
+<g fill="#102E69"><circle cx="100" cy="214" r="9"/><path d="M86,256 V238 A14,12 0 0 1 114,238 V256 Z"/></g>
+<line x1="112" y1="236" x2="136" y2="226" stroke="#102E69" stroke-width="5" stroke-linecap="round"/>
+<g stroke="#c62828" stroke-width="2" stroke-linecap="round"><line x1="128" y1="212" x2="134" y2="218"/><line x1="124" y1="220" x2="132" y2="222"/></g>
+<rect x="38" y="167" width="118" height="26" rx="8" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<text x="96" y="185" text-anchor="middle" font-size="13" font-weight="700">Ich mein’s ernst!</text>
+<text x="210" y="206" font-size="17" font-weight="700">Warnung</text>
+<rect x="210" y="220" width="118" height="26" rx="13" fill="#102E69"/>
+<text x="269" y="238" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Warnstreik</text>
+
+<!-- 3 Schiedsperson -->
+<circle cx="30" cy="331" r="13" fill="#102E69"/><text x="30" y="336" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">3</text>
+<g fill="#102E69"><circle cx="70" cy="318" r="9"/><path d="M56,358 V342 A14,12 0 0 1 84,342 V358 Z"/></g>
+<g fill="#E65100"><circle cx="122" cy="308" r="10"/><path d="M106,352 V334 A16,13 0 0 1 138,334 V352 Z"/></g>
+<g fill="#757575"><circle cx="174" cy="318" r="9"/><path d="M160,358 V342 A14,12 0 0 1 188,342 V358 Z"/></g>
+<rect x="52" y="356" width="140" height="8" rx="3" fill="#8d6e63"/>
+<text x="210" y="320" font-size="17" font-weight="700">Schiedsperson</text>
+<text x="210" y="338" font-size="14">vermittelt</text>
+<rect x="210" y="346" width="118" height="26" rx="13" fill="#102E69"/>
+<text x="269" y="364" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Schlichtung</text>
+
+<!-- 4 härtere Mittel -->
+<circle cx="30" cy="449" r="13" fill="#102E69"/><text x="30" y="454" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">4</text>
+<g fill="#102E69"><circle cx="76" cy="446" r="9"/><path d="M62,490 V472 A14,12 0 0 1 90,472 V490 Z"/></g>
+<g fill="#757575"><circle cx="168" cy="446" r="9"/><path d="M154,490 V472 A14,12 0 0 1 182,472 V490 Z"/></g>
+<g stroke="#fff" stroke-width="3" stroke-linecap="round"><line x1="64" y1="476" x2="88" y2="482"/><line x1="64" y1="482" x2="88" y2="476"/><line x1="156" y1="476" x2="180" y2="482"/><line x1="156" y1="482" x2="180" y2="476"/></g>
+<rect x="98" y="404" width="44" height="40" rx="3" fill="#fff" stroke="#c62828" stroke-width="2"/>
+<line x1="120" y1="444" x2="120" y2="492" stroke="#8d6e63" stroke-width="3"/>
+<text x="120" y="420" text-anchor="middle" font-size="13" font-weight="700" fill="#c62828">Jetzt</text>
+<text x="120" y="436" text-anchor="middle" font-size="13" font-weight="700" fill="#c62828">ernst!</text>
+<text x="210" y="430" font-size="17" font-weight="700">härtere Mittel</text>
+<rect x="210" y="444" width="150" height="26" rx="13" fill="#c62828"/>
+<text x="285" y="462" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Streik / Aussperrung</text>
+</svg>

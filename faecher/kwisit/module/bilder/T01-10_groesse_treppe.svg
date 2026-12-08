@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 620" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Wie groß ist der Betriebsrat? Eine Treppe mit sechs Stufen nach § 9 BetrVG. 5 bis 20 Arbeitnehmer: 1 Mitglied. 21 bis 50: 3 Mitglieder. 51 bis 100: 5. 101 bis 200: 7. 201 bis 400: 9. 401 bis 700: 11. Danach je Stufe 2 mehr. Merksatz: Immer eine ungerade Zahl. Ab 200 Arbeitnehmern ist mindestens 1 Mitglied freigestellt, es arbeitet nur noch für den Betriebsrat. Fußnote: bis 50 zählen nur die Wahlberechtigten.</title>
+<defs><marker id="agr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#2F7A22"/></marker></defs>
+<rect width="400" height="620" fill="#fff"/>
+<text x="200" y="24" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Wie groß ist der Betriebsrat?</text>
+<rect x="90" y="36" width="220" height="30" rx="15" fill="#2F7A22"/>
+<text x="200" y="57" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Immer eine ungerade Zahl</text>
+<text x="388" y="100" text-anchor="end" font-size="14" font-weight="700" fill="#2F7A22">… dann je Stufe +2</text>
+<line x1="330" y1="128" x2="372" y2="110" stroke="#2F7A22" stroke-width="3" marker-end="url(#agr)"/>
+<text x="14" y="282" font-size="13" fill="#102E69">jede Figur =</text>
+<text x="14" y="299" font-size="13" fill="#102E69">1 Mitglied</text>
+<rect x="14" y="400" width="62" height="60" fill="#A9DB97" stroke="#2F7A22" stroke-width="2"/>
+<text x="45" y="420" text-anchor="middle" font-size="13" font-weight="700" fill="#1f3d14">5–20*</text>
+<text x="45" y="446" text-anchor="middle" font-size="20" font-weight="700" fill="#102E69">1</text>
+<g transform="translate(19,377) scale(0.5)" fill="#102E69"><circle cx="10" cy="7" r="6.5"/><path d="M0,36 v-13 a10,10 0 0 1 20,0 v13 Z"/></g>
+<rect x="76" y="360" width="62" height="100" fill="#A9DB97" stroke="#2F7A22" stroke-width="2"/>
+<text x="107" y="380" text-anchor="middle" font-size="13" font-weight="700" fill="#1f3d14">21–50*</text>
+<text x="107" y="406" text-anchor="middle" font-size="20" font-weight="700" fill="#102E69">3</text>
+<g transform="translate(81,337) scale(0.5)" fill="#102E69"><circle cx="10" cy="7" r="6.5"/><path d="M0,36 v-13 a10,10 0 0 1 20,0 v13 Z"/></g>
+<g transform="translate(92,337) scale(0.5)" fill="#102E69"><circle cx="10" cy="7" r="6.5"/><path d="M0,36 v-13 a10,10 0 0 1 20,0 v13 Z"/></g>
+<g transform="translate(103,337) scale(0.5)" fill="#102E69"><circle cx="10" cy="7" r="6.5"/><path d="M0,36 v-13 a10,10 0 0 1 20,0 v13 Z"/></g>
+<rect x="138" y="320" width="62" height="140" fill="#A9DB97" stroke="#2F7A22" stroke-width="2"/>
+<text x="169" y="340" text-anchor="middle" font-size="13" font-weight="700" fill="#1f3d14">51–100</text>
+<text x="169" y="366" text-anchor="middle" font-size="20" font-weight="700" fill="#102E69">5</text>
+<g transform="translate(143,297) scale(0.5)" fill="#102E69"><circle cx="10" cy="7" r="6.5"/><path d="M0,36 v-13 a10,10 0 0 1 20,0 v13 Z"/></g>
+<g transform="translate(154,297) scale(0.5)" fill="#102E69"><circle cx="10" cy="7" r="6.5"/><path d="M0,36 v-13 a10,10 0 0 1 20,0 v13 Z"/></g>
+<g transform="translate(165,297) scale(0.5)" fill="#102E69"><circle cx="10" cy="7" r="6.5"/><path d="M0,36 v-13 a10,10 0 0 1 20,0 v13 Z"/></g>
+<g transform="translate(176,297) scale(0.5)" fill="#102E69"><circle cx="10" cy="7" r="6.5"/><path d="M0,36 v-13 a10,10 0 0 1 20,0 v13 Z"/></g>
+<g transform="translate(187,297) scale(0.5)" fill="#102E69"><circle cx="10" cy="7" r="6.5"/><path d="M0,36 v-13 a10,10 0 0 1 20,0 v13 Z"/></g>
+<rect x="200" y="280" width="62" height="180" fill="#A9DB97" stroke="#2F7A22" stroke-width="2"/>
+<text x="231" y="300" text-anchor="middle" font-size="13" font-weight="700" fill="#1f3d14">101–200</text>
+<text x="231" y="326" text-anchor="middle" font-size="20" font-weight="700" fill="#102E69">7</text>
+<g transform="translate(205,257) scale(0.5)" fill="#102E69"><circle cx="10" cy="7" r="6.5"/><path d="M0,36 v-13 a10,10 0 0 1 20,0 v13 Z"/></g>
+<g transform="translate(216,257) scale(0.5)" fill="#102E69"><circle cx="10" cy="7" r="6.5"/><path d="M0,36 v-13 a10,10 0 0 1 20,0 v13 Z"/></g>
+<g transform="translate(227,257) scale(0.5)" fill="#102E69"><circle cx="10" cy="7" r="6.5"/><path d="M0,36 v-13 a10,10 0 0 1 20,0 v13 Z"/></g>
+<g transform="translate(238,257) scale(0.5)" fill="#102E69"><circle cx="10" cy="7" r="6.5"/><path d="M0,36 v-13 a10,10 0 0 1 20,0 v13 Z"/></g>
+<g transform="translate(249,257) scale(0.5)" fill="#102E69"><circle cx="10" cy="7" r="6.5"/><path d="M0,36 v-13 a10,10 0 0 1 20,0 v13 Z"/></g>
+<g transform="translate(205,237) scale(0.5)" fill="#102E69"><circle cx="10" cy="7" r="6.5"/><path d="M0,36 v-13 a10,10 0 0 1 20,0 v13 Z"/></g>
+<g transform="translate(216,237) scale(0.5)" fill="#102E69"><circle cx="10" cy="7" r="6.5"/><path d="M0,36 v-13 a10,10 0 0 1 20,0 v13 Z"/></g>
+<rect x="262" y="240" width="62" height="220" fill="#A9DB97" stroke="#2F7A22" stroke-width="2"/>
+<text x="293" y="260" text-anchor="middle" font-size="13" font-weight="700" fill="#1f3d14">201–400</text>
+<text x="293" y="286" text-anchor="middle" font-size="20" font-weight="700" fill="#102E69">9</text>
+<g transform="translate(267,217) scale(0.5)" fill="#102E69"><circle cx="10" cy="7" r="6.5"/><path d="M0,36 v-13 a10,10 0 0 1 20,0 v13 Z"/></g>
+<g transform="translate(278,217) scale(0.5)" fill="#102E69"><circle cx="10" cy="7" r="6.5"/><path d="M0,36 v-13 a10,10 0 0 1 20,0 v13 Z"/></g>
+<g transform="translate(289,217) scale(0.5)" fill="#102E69"><circle cx="10" cy="7" r="6.5"/><path d="M0,36 v-13 a10,10 0 0 1 20,0 v13 Z"/></g>
+<g transform="translate(300,217) scale(0.5)" fill="#102E69"><circle cx="10" cy="7" r="6.5"/><path d="M0,36 v-13 a10,10 0 0 1 20,0 v13 Z"/></g>
+<g transform="translate(311,217) scale(0.5)" fill="#102E69"><circle cx="10" cy="7" r="6.5"/><path d="M0,36 v-13 a10,10 0 0 1 20,0 v13 Z"/></g>
+<g transform="translate(267,197) scale(0.5)" fill="#102E69"><circle cx="10" cy="7" r="6.5"/><path d="M0,36 v-13 a10,10 0 0 1 20,0 v13 Z"/></g>
+<g transform="translate(278,197) scale(0.5)" fill="#102E69"><circle cx="10" cy="7" r="6.5"/><path d="M0,36 v-13 a10,10 0 0 1 20,0 v13 Z"/></g>
+<g transform="translate(289,197) scale(0.5)" fill="#102E69"><circle cx="10" cy="7" r="6.5"/><path d="M0,36 v-13 a10,10 0 0 1 20,0 v13 Z"/></g>
+<g transform="translate(300,197) scale(0.5)" fill="#102E69"><circle cx="10" cy="7" r="6.5"/><path d="M0,36 v-13 a10,10 0 0 1 20,0 v13 Z"/></g>
+<rect x="324" y="200" width="62" height="260" fill="#A9DB97" stroke="#2F7A22" stroke-width="2"/>
+<text x="355" y="220" text-anchor="middle" font-size="13" font-weight="700" fill="#1f3d14">401–700</text>
+<text x="355" y="246" text-anchor="middle" font-size="20" font-weight="700" fill="#102E69">11</text>
+<g transform="translate(329,177) scale(0.5)" fill="#102E69"><circle cx="10" cy="7" r="6.5"/><path d="M0,36 v-13 a10,10 0 0 1 20,0 v13 Z"/></g>
+<g transform="translate(340,177) scale(0.5)" fill="#102E69"><circle cx="10" cy="7" r="6.5"/><path d="M0,36 v-13 a10,10 0 0 1 20,0 v13 Z"/></g>
+<g transform="translate(351,177) scale(0.5)" fill="#102E69"><circle cx="10" cy="7" r="6.5"/><path d="M0,36 v-13 a10,10 0 0 1 20,0 v13 Z"/></g>
+<g transform="translate(362,177) scale(0.5)" fill="#102E69"><circle cx="10" cy="7" r="6.5"/><path d="M0,36 v-13 a10,10 0 0 1 20,0 v13 Z"/></g>
+<g transform="translate(373,177) scale(0.5)" fill="#102E69"><circle cx="10" cy="7" r="6.5"/><path d="M0,36 v-13 a10,10 0 0 1 20,0 v13 Z"/></g>
+<g transform="translate(329,157) scale(0.5)" fill="#102E69"><circle cx="10" cy="7" r="6.5"/><path d="M0,36 v-13 a10,10 0 0 1 20,0 v13 Z"/></g>
+<g transform="translate(340,157) scale(0.5)" fill="#102E69"><circle cx="10" cy="7" r="6.5"/><path d="M0,36 v-13 a10,10 0 0 1 20,0 v13 Z"/></g>
+<g transform="translate(351,157) scale(0.5)" fill="#102E69"><circle cx="10" cy="7" r="6.5"/><path d="M0,36 v-13 a10,10 0 0 1 20,0 v13 Z"/></g>
+<g transform="translate(362,157) scale(0.5)" fill="#102E69"><circle cx="10" cy="7" r="6.5"/><path d="M0,36 v-13 a10,10 0 0 1 20,0 v13 Z"/></g>
+<g transform="translate(373,157) scale(0.5)" fill="#102E69"><circle cx="10" cy="7" r="6.5"/><path d="M0,36 v-13 a10,10 0 0 1 20,0 v13 Z"/></g>
+<g transform="translate(329,137) scale(0.5)" fill="#102E69"><circle cx="10" cy="7" r="6.5"/><path d="M0,36 v-13 a10,10 0 0 1 20,0 v13 Z"/></g>
+<text x="200" y="482" text-anchor="middle" font-size="13" fill="#555">kleine Zahl: Arbeitnehmer · große Zahl: Mitglieder</text>
+<rect x="6" y="494" width="388" height="94" rx="12" fill="#f2f5fa" stroke="#102E69" stroke-width="2"/>
+<g transform="translate(30,518) scale(1.4)" fill="#2F7A22"><circle cx="10" cy="7" r="6.5"/><path d="M0,36 v-13 a10,10 0 0 1 20,0 v13 Z"/></g>
+<rect x="8" y="560" width="84" height="21" rx="3" fill="#fff" stroke="#2F7A22" stroke-width="1.5"/>
+<text x="50" y="575" text-anchor="middle" font-size="13" font-weight="700" fill="#2F7A22">freigestellt</text>
+<text x="100" y="520" font-size="15" font-weight="700" fill="#102E69">ab 200 Arbeitnehmern:</text>
+<text x="100" y="542" font-size="14" font-weight="700" fill="#2F7A22">mindestens 1 Mitglied freigestellt</text>
+<text x="100" y="564" font-size="13">(arbeitet nur noch für den Betriebsrat)</text>
+<text x="10" y="610" font-size="13" fill="#555">* bis 50: nur Wahlberechtigte zählen</text>
+</svg>

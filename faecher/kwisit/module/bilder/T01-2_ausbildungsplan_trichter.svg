@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Ein Trichter. Oben hinein kommt ein großes Blatt: Ausbildungsrahmenplan für ganz Deutschland. Am Trichter steht: Betrieb setzt um. Unten kommt der Ausbildungsplan eines Beispielbetriebs heraus: 1. Halbjahr Arbeitsplätze einrichten, 2. Halbjahr Netzwerk und so weiter. Daneben drei Häkchen-Schilder, mit denen der Plan abgestimmt sein muss: Berufsbild, Ausbildungsrahmenplan, Prüfungsanforderungen.</title>
+<rect width="400" height="480" fill="#fff"/>
+<!-- großes Blatt -->
+<path d="M14,14 H220 L238,32 V128 H14 Z" fill="#DCE6F5" stroke="#102E69" stroke-width="3"/>
+<text x="126" y="44" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">Ausbildungsrahmenplan</text>
+<text x="126" y="66" text-anchor="middle" font-size="14" fill="#102E69">für ganz Deutschland</text>
+<g stroke="#9aa7bd" stroke-width="2"><line x1="34" y1="86" x2="218" y2="86"/><line x1="34" y1="98" x2="218" y2="98"/><line x1="34" y1="110" x2="190" y2="110"/></g>
+
+<!-- Trichter -->
+<path d="M14,140 H238 L146,228 V262 H106 V228 Z" fill="#102E69"/>
+<text x="126" y="170" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">Betrieb</text>
+<text x="126" y="190" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">setzt um</text>
+<path d="M118,266 L126,280 L134,266 Z" fill="#102E69"/>
+
+<!-- kleines Blatt: Ausbildungsplan -->
+<path d="M20,288 H214 L232,306 V460 H20 Z" fill="#fff" stroke="#2F7A22" stroke-width="3"/>
+<rect x="32" y="300" width="22" height="22" rx="4" fill="#2F7A22"/>
+<text x="43" y="316" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">N</text>
+<text x="62" y="317" font-size="16" font-weight="700" fill="#2F7A22">Ausbildungsplan</text>
+<text x="32" y="342" font-size="13" fill="#555">Netzwerk-Profi GmbH (Beispiel)</text>
+<line x1="32" y1="352" x2="220" y2="352" stroke="#ccc" stroke-width="2"/>
+<text x="32" y="374" font-size="14" font-weight="700">1. Halbjahr:</text>
+<text x="32" y="393" font-size="14">Arbeitsplätze einrichten</text>
+<text x="32" y="420" font-size="14" font-weight="700">2. Halbjahr:</text>
+<text x="32" y="439" font-size="14">Netzwerk …</text>
+
+<!-- abgestimmt mit -->
+<text x="320" y="300" text-anchor="middle" font-size="14" font-weight="700" fill="#2F7A22">abgestimmt mit:</text>
+<g fill="#e8f5e3" stroke="#2F7A22" stroke-width="2">
+<rect x="252" y="312" width="140" height="40" rx="8"/>
+<rect x="252" y="362" width="140" height="44" rx="8"/>
+<rect x="252" y="416" width="140" height="44" rx="8"/>
+</g>
+<g stroke="#2F7A22" stroke-width="2" stroke-dasharray="4 3"><line x1="232" y1="332" x2="252" y2="332"/><line x1="232" y1="384" x2="252" y2="384"/><line x1="232" y1="438" x2="252" y2="438"/></g>
+<g fill="#2F7A22"><circle cx="270" cy="332" r="10"/><circle cx="270" cy="384" r="10"/><circle cx="270" cy="438" r="10"/></g>
+<g fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M265,332 l4,4 l7,-8"/><path d="M265,384 l4,4 l7,-8"/><path d="M265,438 l4,4 l7,-8"/></g>
+<text x="286" y="337" font-size="14" font-weight="700" fill="#2F7A22">Berufsbild</text>
+<text x="286" y="380" font-size="14" font-weight="700" fill="#2F7A22">Ausbildungs-</text>
+<text x="286" y="397" font-size="14" font-weight="700" fill="#2F7A22">rahmenplan</text>
+<text x="286" y="434" font-size="14" font-weight="700" fill="#2F7A22">Prüfungs-</text>
+<text x="286" y="451" font-size="13" font-weight="700" fill="#2F7A22">anforderungen</text>
+</svg>

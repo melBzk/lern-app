@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 490" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Zwei Pyramiden. Links die Arbeitnehmerseite: Spitze DGB als Dachverband, darunter Einzelgewerkschaften wie IG Metall und ver.di, unten die Arbeitnehmer als freiwillige Mitglieder. Rechts die Arbeitgeberseite: Spitze BDA als Spitzenverband, darunter Arbeitgeberverbände nach Branche und Region, zum Beispiel Bundesarbeitgeberverband Chemie, unten die Unternehmen als freiwillige Mitglieder. Darunter ein grauer Kasten: Der BDI, Bundesverband der Deutschen Industrie, ist ein Wirtschaftsverband und vertritt die Industrie gegenüber der Politik – kein Arbeitgeberverband. Der Pfeil vom BDI zur BDA-Pyramide ist rot durchgekreuzt.</title>
+<defs>
+<marker id="pgr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#888"/></marker>
+</defs>
+<rect width="400" height="490" fill="#fff"/>
+<text x="102" y="24" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">Arbeitnehmerseite</text>
+<text x="298" y="24" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">Arbeitgeberseite</text>
+
+<!-- Linke Pyramide -->
+<rect x="47" y="40" width="110" height="58" rx="4" fill="#102E69"/>
+<text x="102" y="66" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">DGB</text>
+<text x="102" y="88" text-anchor="middle" font-size="13" fill="#fff">Dachverband</text>
+<rect x="27" y="98" width="150" height="106" fill="#D6DFF0" stroke="#102E69" stroke-width="1.5"/>
+<g text-anchor="middle" font-size="13">
+<text x="102" y="122" font-weight="700" font-size="14">Einzelgewerk-</text>
+<text x="102" y="139" font-weight="700" font-size="14">schaften</text>
+<text x="102" y="166">z. B. IG Metall,</text>
+<text x="102" y="183">ver.di</text>
+</g>
+<rect x="10" y="204" width="185" height="66" fill="#EAF0FA" stroke="#102E69" stroke-width="1.5"/>
+<text x="102" y="232" text-anchor="middle" font-size="15" font-weight="700">Arbeitnehmer</text>
+<text x="102" y="254" text-anchor="middle" font-size="13">freiwillig Mitglied</text>
+
+<!-- Rechte Pyramide -->
+<rect x="243" y="40" width="110" height="58" rx="4" fill="#2F7A22"/>
+<text x="298" y="66" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">BDA</text>
+<text x="298" y="88" text-anchor="middle" font-size="13" fill="#fff">Spitzenverband</text>
+<rect x="223" y="98" width="150" height="106" fill="#A9DB97" stroke="#2F7A22" stroke-width="1.5"/>
+<g text-anchor="middle" font-size="13">
+<text x="298" y="118" font-weight="700">Arbeitgeberverbände</text>
+<text x="298" y="135">nach Branche</text>
+<text x="298" y="151">und nach Region</text>
+<text x="298" y="174">z. B. Bundesarbeit-</text>
+<text x="298" y="191">geberverband Chemie</text>
+</g>
+<rect x="205" y="204" width="185" height="66" fill="#E4F4DD" stroke="#2F7A22" stroke-width="1.5"/>
+<text x="298" y="232" text-anchor="middle" font-size="15" font-weight="700">Unternehmen</text>
+<text x="298" y="254" text-anchor="middle" font-size="13">freiwillig Mitglied</text>
+
+<!-- BDI: nicht dazu -->
+<line x1="298" y1="330" x2="298" y2="280" stroke="#888" stroke-width="3" stroke-dasharray="6 4" marker-end="url(#pgr)"/>
+<g stroke="#c62828" stroke-width="5" stroke-linecap="round"><line x1="284" y1="292" x2="312" y2="318"/><line x1="312" y1="292" x2="284" y2="318"/></g>
+<rect x="20" y="332" width="360" height="146" rx="10" fill="#eeeeee" stroke="#888" stroke-width="2"/>
+<text x="200" y="360" text-anchor="middle" font-size="18" font-weight="700">BDI</text>
+<text x="200" y="380" text-anchor="middle" font-size="13">Bundesverband der Deutschen Industrie</text>
+<text x="200" y="406" text-anchor="middle" font-size="14" font-weight="700">= Wirtschaftsverband</text>
+<text x="200" y="426" text-anchor="middle" font-size="13">vertritt die Industrie gegenüber der Politik</text>
+<text x="200" y="458" text-anchor="middle" font-size="15" font-weight="700" fill="#c62828">kein Arbeitgeberverband!</text>
+</svg>

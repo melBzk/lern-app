@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 620" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Zwei Seiten derselben Münze. Links der Azubi mit Rucksack, darunter ein grüner Kasten mit den Pflichten des Azubis: Weisungen befolgen, Berufsschule besuchen, lernen, schweigen, haften bei grober Fahrlässigkeit oder Absicht, Ausbildungsnachweis wöchentlich führen. Rechts der Betrieb (der Ausbildende), darunter ein blauer Kasten mit den Pflichten des Betriebs: ausbilden, Ausbildungsmittel kostenlos stellen, Fürsorge, freistellen, Urlaub geben, Vergütung zahlen, Entgeltfortzahlung, Zeugnis ausstellen. Ein grüner Pfeil oben von links nach rechts: Pflicht des Azubis gleich Recht des Betriebs. Ein blauer Pfeil unten von rechts nach links: Pflicht des Betriebs gleich Recht des Azubis.</title>
+<defs>
+<marker id="mg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#2F7A22"/></marker>
+<marker id="mn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#102E69"/></marker>
+</defs>
+<rect width="400" height="620" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Zwei Seiten derselben Münze</text>
+
+<!-- Azubi -->
+<circle cx="100" cy="60" r="14" fill="#2F7A22"/>
+<path d="M76,118 q0,-40 24,-40 q24,0 24,40 Z" fill="#2F7A22"/>
+<rect x="120" y="84" width="14" height="28" rx="4" fill="#A9DB97" stroke="#2F7A22" stroke-width="2"/>
+<text x="100" y="140" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">Azubi</text>
+
+<!-- Spiegel-Linie -->
+<line x1="200" y1="44" x2="200" y2="150" stroke="#bdbdbd" stroke-width="2" stroke-dasharray="5 5"/>
+
+<!-- Betrieb -->
+<rect x="262" y="54" width="76" height="64" fill="#102E69"/>
+<g fill="#fff"><rect x="272" y="64" width="14" height="12"/><rect x="293" y="64" width="14" height="12"/><rect x="314" y="64" width="14" height="12"/><rect x="272" y="84" width="14" height="12"/><rect x="314" y="84" width="14" height="12"/></g>
+<rect x="292" y="96" width="16" height="22" fill="#A9DB97"/>
+<text x="300" y="140" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">Betrieb</text>
+<text x="300" y="157" text-anchor="middle" font-size="13" fill="#102E69">(Ausbildender)</text>
+
+<!-- Pfeil 1: links nach rechts -->
+<path d="M70,184 Q200,156 330,184" fill="none" stroke="#2F7A22" stroke-width="3.5" marker-end="url(#mg)"/>
+<text x="200" y="204" text-anchor="middle" font-size="14" font-weight="700" fill="#2F7A22">Pflicht des Azubis = Recht des Betriebs</text>
+
+<!-- Kasten links -->
+<rect x="10" y="216" width="184" height="310" rx="10" fill="#f1f9ed" stroke="#2F7A22" stroke-width="2"/>
+<path d="M10,248 v-22 a10,10 0 0 1 10,-10 h164 a10,10 0 0 1 10,10 v22 Z" fill="#2F7A22"/>
+<text x="102" y="238" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Pflichten des Azubis</text>
+<g fill="#2F7A22"><circle cx="24" cy="268" r="4"/><circle cx="24" cy="302" r="4"/><circle cx="24" cy="336" r="4"/><circle cx="24" cy="370" r="4"/><circle cx="24" cy="404" r="4"/><circle cx="24" cy="472" r="4"/></g>
+<g font-size="13">
+<text x="34" y="273">Weisungen befolgen</text>
+<text x="34" y="307">Berufsschule besuchen</text>
+<text x="34" y="341">lernen</text>
+<text x="34" y="375">schweigen</text>
+<text x="34" y="409">haften (bei grober</text>
+<text x="34" y="426">Fahrlässigkeit oder</text>
+<text x="34" y="443">Absicht)</text>
+<text x="34" y="477">Ausbildungsnachweis</text>
+<text x="34" y="494">wöchentlich führen</text>
+</g>
+
+<!-- Kasten rechts -->
+<rect x="206" y="216" width="184" height="310" rx="10" fill="#eef2fa" stroke="#102E69" stroke-width="2"/>
+<path d="M206,248 v-22 a10,10 0 0 1 10,-10 h164 a10,10 0 0 1 10,10 v22 Z" fill="#102E69"/>
+<text x="298" y="238" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Pflichten des Betriebs</text>
+<g fill="#102E69"><circle cx="220" cy="268" r="4"/><circle cx="220" cy="300" r="4"/><circle cx="220" cy="349" r="4"/><circle cx="220" cy="381" r="4"/><circle cx="220" cy="413" r="4"/><circle cx="220" cy="445" r="4"/><circle cx="220" cy="477" r="4"/><circle cx="220" cy="509" r="4"/></g>
+<g font-size="13">
+<text x="230" y="273">ausbilden</text>
+<text x="230" y="305">Ausbildungsmittel</text>
+<text x="230" y="322"><tspan font-weight="700">kostenlos</tspan> stellen</text>
+<text x="230" y="354">Fürsorge</text>
+<text x="230" y="386">freistellen</text>
+<text x="230" y="418">Urlaub geben</text>
+<text x="230" y="450">Vergütung zahlen</text>
+<text x="230" y="482">Entgeltfortzahlung</text>
+<text x="230" y="514">Zeugnis ausstellen</text>
+</g>
+
+<!-- Pfeil 2: rechts nach links -->
+<path d="M330,544 Q200,574 70,544" fill="none" stroke="#102E69" stroke-width="3.5" marker-end="url(#mn)"/>
+<text x="200" y="600" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">Pflicht des Betriebs = Recht des Azubis</text>
+</svg>

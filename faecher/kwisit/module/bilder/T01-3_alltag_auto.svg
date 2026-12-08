@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 540" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Alltagsvergleich Auto kaufen und zulassen. Oben gibt ein Autohändler der Kundin die Papiere: Der Kaufvertrag entspricht dem Ausbildungsvertrag. Pfeil zum Amt: Die Zulassungsstelle entspricht der IHK, ihr Register entspricht dem Verzeichnis. Pfeil zum Auto auf der Straße mit Schild: Ohne Zulassung kein Fahren, ähnlich wie ohne Eintragung in der Regel keine Prüfung. Roter Kasten: Der Vergleich hinkt, denn das Auto meldest du selbst an, den Ausbildungsvertrag meldet der Betrieb.</title>
+<defs>
+<marker id="an" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#102E69"/></marker>
+</defs>
+<rect width="400" height="540" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Alltag: Auto kaufen und zulassen</text>
+
+<!-- 1 Händler gibt Papiere -->
+<g fill="#666"><circle cx="42" cy="62" r="11"/><path d="M24,112 V96 A18,14 0 0 1 60,96 V112 Z"/></g>
+<path d="M66,78 H84 L90,84 V104 H66 Z" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<g fill="#D9690B"><circle cx="118" cy="62" r="11"/><path d="M100,112 V96 A18,14 0 0 1 136,96 V112 Z"/></g>
+<text x="160" y="80" font-size="16" font-weight="700" fill="#222">Kaufvertrag</text>
+<text x="160" y="102" font-size="16" font-weight="700" fill="#102E69">= Ausbildungsvertrag</text>
+
+<line x1="80" y1="122" x2="80" y2="152" stroke="#102E69" stroke-width="4" marker-end="url(#an)"/>
+
+<!-- 2 Amt + Register -->
+<path d="M22,182 L80,160 L138,182 Z" fill="#102E69"/>
+<rect x="26" y="182" width="108" height="5" fill="#102E69"/>
+<g fill="#102E69"><rect x="34" y="190" width="8" height="40"/><rect x="56" y="190" width="8" height="40"/><rect x="96" y="190" width="8" height="40"/><rect x="118" y="190" width="8" height="40"/></g>
+<rect x="22" y="230" width="116" height="7" fill="#102E69"/>
+<!-- Register-Buch -->
+<rect x="150" y="196" width="40" height="44" rx="3" fill="#2F7A22"/>
+<rect x="156" y="202" width="28" height="32" fill="#fff"/>
+<g stroke="#2F7A22" stroke-width="2"><line x1="160" y1="210" x2="180" y2="210"/><line x1="160" y1="218" x2="180" y2="218"/><line x1="160" y1="226" x2="176" y2="226"/></g>
+<text x="204" y="180" font-size="16" font-weight="700" fill="#222">Zulassungsstelle</text>
+<text x="204" y="200" font-size="16" font-weight="700" fill="#102E69">= IHK</text>
+<text x="204" y="226" font-size="15" font-weight="700" fill="#222">Register</text>
+<text x="204" y="245" font-size="15" font-weight="700" fill="#2F7A22">= Verzeichnis</text>
+
+<line x1="80" y1="248" x2="80" y2="278" stroke="#102E69" stroke-width="4" marker-end="url(#an)"/>
+
+<!-- 3 Auto auf der Straße + Schild -->
+<rect x="0" y="352" width="400" height="26" fill="#cfd5de"/>
+<g stroke="#fff" stroke-width="3" stroke-dasharray="14 10"><line x1="0" y1="365" x2="400" y2="365"/></g>
+<path d="M22,346 V322 L46,298 H118 L140,322 H154 V346 Z" fill="#102E69"/>
+<path d="M52,304 H84 V320 H38 Z" fill="#DCE6F5"/><path d="M90,304 H114 L128,320 H90 Z" fill="#DCE6F5"/>
+<circle cx="52" cy="348" r="11" fill="#333"/><circle cx="126" cy="348" r="11" fill="#333"/>
+<line x1="186" y1="352" x2="186" y2="296" stroke="#555" stroke-width="4"/>
+<rect x="174" y="270" width="216" height="76" rx="8" fill="#fff" stroke="#c62828" stroke-width="3"/>
+<text x="282" y="292" text-anchor="middle" font-size="13" font-weight="700" fill="#c62828">Ohne Zulassung kein Fahren</text>
+<text x="282" y="313" text-anchor="middle" font-size="14" fill="#222">≈ ohne Eintragung</text>
+<text x="282" y="333" text-anchor="middle" font-size="13" fill="#222">(in der Regel) keine Prüfung</text>
+
+<!-- Hinkt -->
+<rect x="14" y="404" width="372" height="100" rx="10" fill="#ffebee" stroke="#c62828" stroke-width="2"/>
+<text x="28" y="430" font-size="14" font-weight="700" fill="#c62828">Hinkt:</text>
+<text x="80" y="430" font-size="14" fill="#222">Das Auto meldest du selbst an.</text>
+<text x="28" y="456" font-size="14" fill="#222">Den Ausbildungsvertrag meldet</text>
+<text x="28" y="480" font-size="14" font-weight="700" fill="#222">der Betrieb (Ausbildender).</text>
+</svg>

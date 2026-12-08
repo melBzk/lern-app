@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Eignung: wer darf was? Zwei Türen. Linke Tür: Azubis einstellen, das ist der Ausbildende. Davor liegt ein Schlüssel: persönlich geeignet. Rechte Tür: Azubis ausbilden, das ist der Ausbilder. Davor liegen zwei Schlüssel: persönlich geeignet und fachlich geeignet, das heißt, er kann den Beruf. Quelle: Paragraf 28 Berufsbildungsgesetz.</title>
+<rect width="400" height="500" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Eignung: Wer darf was?</text>
+
+<!-- Schilder -->
+<rect x="14" y="44" width="178" height="52" rx="8" fill="#102E69"/>
+<text x="103" y="66" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Azubis einstellen</text>
+<text x="103" y="86" text-anchor="middle" font-size="13" fill="#fff">(Ausbildender)</text>
+<rect x="208" y="44" width="178" height="52" rx="8" fill="#2F7A22"/>
+<text x="297" y="66" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Azubis ausbilden</text>
+<text x="297" y="86" text-anchor="middle" font-size="13" fill="#fff">(Ausbilder)</text>
+
+<!-- Türen -->
+<rect x="58" y="106" width="90" height="140" rx="4" fill="#DCE6F5" stroke="#102E69" stroke-width="3"/>
+<circle cx="134" cy="180" r="5" fill="#102E69"/>
+<rect x="252" y="106" width="90" height="140" rx="4" fill="#e8f5e3" stroke="#2F7A22" stroke-width="3"/>
+<circle cx="328" cy="180" r="5" fill="#2F7A22"/>
+<line x1="200" y1="44" x2="200" y2="450" stroke="#bbb" stroke-width="2" stroke-dasharray="6 6"/>
+
+<text x="103" y="272" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">braucht 1 Schlüssel</text>
+<text x="297" y="272" text-anchor="middle" font-size="14" font-weight="700" fill="#2F7A22">braucht 2 Schlüssel</text>
+
+<!-- Schlüssel links: persönlich -->
+<g stroke="#102E69" stroke-width="4" fill="none" stroke-linecap="round"><circle cx="80" cy="300" r="10"/><line x1="90" y1="300" x2="128" y2="300"/><line x1="118" y1="300" x2="118" y2="309"/><line x1="126" y1="300" x2="126" y2="309"/></g>
+<text x="103" y="336" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">persönlich</text>
+<text x="103" y="355" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">geeignet</text>
+
+<!-- Schlüssel rechts 1: persönlich -->
+<g stroke="#102E69" stroke-width="4" fill="none" stroke-linecap="round"><circle cx="274" cy="300" r="10"/><line x1="284" y1="300" x2="322" y2="300"/><line x1="312" y1="300" x2="312" y2="309"/><line x1="320" y1="300" x2="320" y2="309"/></g>
+<text x="297" y="336" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">persönlich</text>
+<text x="297" y="355" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">geeignet</text>
+<text x="297" y="378" text-anchor="middle" font-size="16" font-weight="700" fill="#2F7A22">+</text>
+<!-- Schlüssel rechts 2: fachlich -->
+<g stroke="#2F7A22" stroke-width="4" fill="none" stroke-linecap="round"><circle cx="274" cy="396" r="10"/><line x1="284" y1="396" x2="322" y2="396"/><line x1="312" y1="396" x2="312" y2="405"/><line x1="320" y1="396" x2="320" y2="405"/></g>
+<text x="297" y="430" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">fachlich geeignet</text>
+<text x="297" y="449" text-anchor="middle" font-size="14" fill="#2F7A22">= kann den Beruf</text>
+
+<text x="200" y="486" text-anchor="middle" font-size="13" fill="#666">§ 28 BBiG</text>
+</svg>

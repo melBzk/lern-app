@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Pflichten des Azubis gleich Rechte des Betriebs. Sechs Kacheln: Haken für Weisungen befolgen. Schulgebäude für Berufsschule besuchen. Aufgeschlagenes Buch für lernen. Gesicht mit Finger vor dem Mund für schweigen. Zerbrochene Tasse mit Ausrufezeichen für haften, laut Buch bei grober Fahrlässigkeit oder Absicht. Heft mit Kalenderwoche für Ausbildungsnachweis, wöchentlich führen.</title>
+<rect width="400" height="560" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#2F7A22">Pflichten des Azubis</text>
+<text x="200" y="48" text-anchor="middle" font-size="15" fill="#102E69">= Rechte des Betriebs</text>
+
+<g fill="#f1f9ed" stroke="#2F7A22" stroke-width="2">
+<rect x="10" y="62" width="185" height="152" rx="10"/><rect x="205" y="62" width="185" height="152" rx="10"/>
+<rect x="10" y="224" width="185" height="152" rx="10"/><rect x="205" y="224" width="185" height="152" rx="10"/>
+<rect x="10" y="386" width="185" height="164" rx="10"/><rect x="205" y="386" width="185" height="164" rx="10"/>
+</g>
+
+<!-- 1 Haken -->
+<polyline points="72,118 94,140 134,92" fill="none" stroke="#2F7A22" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="102" y="180" text-anchor="middle" font-size="16" font-weight="700">befolgen</text>
+<text x="102" y="200" text-anchor="middle" font-size="13" fill="#555">Weisungen ausführen</text>
+
+<!-- 2 Schulgebäude -->
+<polygon points="252,104 297,80 342,104" fill="#102E69"/>
+<rect x="258" y="104" width="78" height="44" fill="#fff" stroke="#102E69" stroke-width="2.5"/>
+<g fill="#102E69"><rect x="266" y="112" width="12" height="12"/><rect x="316" y="112" width="12" height="12"/><rect x="290" y="124" width="14" height="24"/></g>
+<text x="297" y="180" text-anchor="middle" font-size="16" font-weight="700">Berufsschule</text>
+<text x="297" y="200" text-anchor="middle" font-size="13" fill="#555">hingehen</text>
+
+<!-- 3 Buch -->
+<path d="M102,262 q-20,-10 -44,-4 v50 q24,-6 44,4 Z" fill="#fff" stroke="#102E69" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M102,262 q20,-10 44,-4 v50 q-24,-6 -44,4 Z" fill="#fff" stroke="#102E69" stroke-width="2.5" stroke-linejoin="round"/>
+<g stroke="#A9DB97" stroke-width="3"><line x1="66" y1="272" x2="94" y2="276"/><line x1="66" y1="284" x2="94" y2="288"/><line x1="110" y1="276" x2="138" y2="272"/><line x1="110" y1="288" x2="138" y2="284"/></g>
+<text x="102" y="342" text-anchor="middle" font-size="16" font-weight="700">lernen</text>
+<text x="102" y="362" text-anchor="middle" font-size="13" fill="#555">Ausbildungsziel erreichen</text>
+
+<!-- 4 schweigen -->
+<circle cx="297" cy="282" r="30" fill="#fff" stroke="#102E69" stroke-width="2.5"/>
+<g fill="#102E69"><circle cx="286" cy="274" r="3.5"/><circle cx="308" cy="274" r="3.5"/></g>
+<line x1="285" y1="296" x2="309" y2="296" stroke="#102E69" stroke-width="2.5" stroke-linecap="round"/>
+<rect x="293" y="282" width="8" height="34" rx="4" fill="#2F7A22"/>
+<text x="297" y="342" text-anchor="middle" font-size="16" font-weight="700">schweigen</text>
+<text x="297" y="362" text-anchor="middle" font-size="13" fill="#555">Geschäftsdaten bleiben drin</text>
+
+<!-- 5 zerbrochene Tasse -->
+<path d="M64,410 h52 l-5,44 h-42 Z" fill="#fff" stroke="#102E69" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M116,420 q14,0 14,12 q0,12 -16,12" fill="none" stroke="#102E69" stroke-width="2.5"/>
+<polyline points="86,410 92,424 84,436 92,454" fill="none" stroke="#c62828" stroke-width="2.5"/>
+<rect x="146" y="404" width="9" height="34" rx="3" fill="#c62828"/><circle cx="150.5" cy="449" r="5" fill="#c62828"/>
+<text x="102" y="486" text-anchor="middle" font-size="16" font-weight="700">haften</text>
+<text x="102" y="506" text-anchor="middle" font-size="13" fill="#555">bei grober Fahrlässigkeit</text>
+<text x="102" y="523" text-anchor="middle" font-size="13" fill="#555">oder Absicht</text>
+<text x="102" y="540" text-anchor="middle" font-size="13" fill="#555">(laut Buch)</text>
+
+<!-- 6 Heft -->
+<rect x="268" y="402" width="58" height="58" rx="4" fill="#fff" stroke="#102E69" stroke-width="2.5"/>
+<rect x="268" y="402" width="58" height="16" rx="3" fill="#102E69"/>
+<text x="297" y="415" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">KW 12</text>
+<g stroke="#A9DB97" stroke-width="3"><line x1="276" y1="430" x2="318" y2="430"/><line x1="276" y1="440" x2="318" y2="440"/><line x1="276" y1="450" x2="306" y2="450"/></g>
+<text x="297" y="486" text-anchor="middle" font-size="15" font-weight="700">Ausbildungsnachweis</text>
+<text x="297" y="506" text-anchor="middle" font-size="13" fill="#555">wöchentlich führen,</text>
+<text x="297" y="523" text-anchor="middle" font-size="13" fill="#555">Ausbilder zeichnet ab</text>
+</svg>

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 610" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222" role="img">
+<title>Stufe 4 Mitbestimmungsrecht: Eine Tür „Maßnahme“ mit zwei Schlössern. Ein Schlüssel gehört dem Arbeitgeber, einer dem Betriebsrat. Die Tür geht nur mit beiden auf. Bei Streit entscheidet die Einigungsstelle. Gilt nur, soweit kein Gesetz und kein Tarifvertrag die Frage schon regelt. Vor allem soziale Angelegenheiten, zum Beispiel Arbeitszeit, Lohnauszahlung, Urlaubsplan, Zeiterfassung, Unfallverhütung, wie die Kantine als Sozialeinrichtung geführt wird und Auswahlrichtlinien.</title>
+<defs>
+<marker id="pn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#102E69"/></marker>
+</defs>
+<rect width="400" height="610" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="18" font-weight="700" fill="#102E69">Stufe 4: Mitbestimmung</text>
+
+<!-- Tür -->
+<rect x="30" y="44" width="104" height="184" rx="4" fill="#bcaaa4" stroke="#5d4037" stroke-width="3"/>
+<rect x="40" y="58" width="84" height="28" rx="4" fill="#fff" stroke="#5d4037" stroke-width="1.5"/>
+<text x="82" y="77" text-anchor="middle" font-size="14" font-weight="700">Maßnahme</text>
+<!-- Schloss 1 + Schlüssel Arbeitgeber -->
+<rect x="100" y="110" width="22" height="26" rx="3" fill="#eceff1" stroke="#555" stroke-width="1.5"/>
+<line x1="112" y1="123" x2="194" y2="123" stroke="#102E69" stroke-width="6" stroke-linecap="round"/>
+<circle cx="204" cy="123" r="13" fill="#102E69"/><circle cx="204" cy="123" r="5" fill="#fff"/>
+<text x="226" y="128" font-size="15" font-weight="700" fill="#102E69">Arbeitgeber</text>
+<!-- Schloss 2 + Schlüssel Betriebsrat -->
+<rect x="100" y="160" width="22" height="26" rx="3" fill="#eceff1" stroke="#555" stroke-width="1.5"/>
+<line x1="112" y1="173" x2="194" y2="173" stroke="#2F7A22" stroke-width="6" stroke-linecap="round"/>
+<circle cx="204" cy="173" r="13" fill="#2F7A22"/><circle cx="204" cy="173" r="5" fill="#fff"/>
+<text x="226" y="178" font-size="15" font-weight="700" fill="#2F7A22">Betriebsrat</text>
+<rect x="150" y="200" width="240" height="30" rx="15" fill="#A9DB97" stroke="#2F7A22" stroke-width="2"/>
+<text x="270" y="220" text-anchor="middle" font-size="14" font-weight="700">geht nur mit beiden auf</text>
+
+<!-- Streit -> Einigungsstelle -->
+<text x="20" y="300" font-size="15" font-weight="700">Bei Streit:</text>
+<line x1="106" y1="295" x2="168" y2="295" stroke="#102E69" stroke-width="3" marker-end="url(#pn)"/>
+<g fill="#78909c">
+<circle cx="214" cy="263" r="7"/><circle cx="242" cy="270" r="7"/><circle cx="250" cy="298" r="7"/><circle cx="238" cy="324" r="7"/><circle cx="210" cy="326" r="7"/><circle cx="184" cy="300" r="7"/><circle cx="190" cy="272" r="7"/>
+</g>
+<circle cx="216" cy="296" r="22" fill="#a1887f" stroke="#5d4037" stroke-width="2"/>
+<text x="268" y="292" font-size="15" font-weight="700" fill="#102E69">Einigungsstelle</text>
+<text x="268" y="312" font-size="14">entscheidet</text>
+
+<!-- Hinweis -->
+<rect x="10" y="346" width="380" height="50" rx="8" fill="#fff8e1" stroke="#F2B100" stroke-width="2"/>
+<text x="200" y="367" text-anchor="middle" font-size="13">Nur soweit kein Gesetz und kein Tarifvertrag</text>
+<text x="200" y="385" text-anchor="middle" font-size="13">die Frage schon regelt.</text>
+
+<text x="14" y="424" font-size="14" font-weight="700">Vor allem soziale Angelegenheiten, z. B.:</text>
+<g fill="#f5f5f5" stroke="#bbb" stroke-width="1.5">
+<rect x="10" y="434" width="185" height="36" rx="6"/><rect x="205" y="434" width="185" height="36" rx="6"/>
+<rect x="10" y="476" width="185" height="36" rx="6"/><rect x="205" y="476" width="185" height="36" rx="6"/>
+<rect x="10" y="518" width="185" height="36" rx="6"/><rect x="205" y="518" width="185" height="36" rx="6"/>
+<rect x="10" y="560" width="185" height="36" rx="6"/>
+</g>
+<g font-size="14">
+<text x="52" y="457">Arbeitszeit</text><text x="247" y="457">Lohnauszahlung</text>
+<text x="52" y="499">Urlaubsplan</text><text x="247" y="499">Zeiterfassung</text>
+<text x="52" y="541">Unfallverhütung</text><text x="247" y="541">Kantine führen</text>
+<text x="52" y="583">Auswahlrichtlinien</text>
+</g>
+<!-- Uhr -->
+<circle cx="30" cy="452" r="11" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<line x1="30" y1="452" x2="30" y2="445" stroke="#102E69" stroke-width="2"/><line x1="30" y1="452" x2="35" y2="455" stroke="#102E69" stroke-width="2"/>
+<!-- Geldschein -->
+<rect x="213" y="444" width="26" height="16" rx="2" fill="#A9DB97" stroke="#2F7A22" stroke-width="1.5"/>
+<circle cx="226" cy="452" r="4" fill="none" stroke="#2F7A22" stroke-width="1.5"/>
+<!-- Urlaub: Sonne -->
+<circle cx="30" cy="494" r="7" fill="#F2B100"/>
+<g stroke="#F2B100" stroke-width="2"><line x1="30" y1="482" x2="30" y2="485"/><line x1="30" y1="503" x2="30" y2="506"/><line x1="18" y1="494" x2="21" y2="494"/><line x1="39" y1="494" x2="42" y2="494"/></g>
+<!-- Stempeluhr -->
+<rect x="216" y="484" width="20" height="22" rx="2" fill="#eceff1" stroke="#555" stroke-width="1.5"/>
+<circle cx="226" cy="491" r="4" fill="none" stroke="#555" stroke-width="1.2"/>
+<rect x="221" y="498" width="10" height="12" fill="#fff" stroke="#102E69" stroke-width="1.2"/>
+<!-- Helm -->
+<path d="M19,542 a11,11 0 0 1 22,0 z" fill="#F2B100" stroke="#5d4037" stroke-width="1.2"/>
+<rect x="16" y="541" width="28" height="4" rx="2" fill="#F2B100" stroke="#5d4037" stroke-width="1"/>
+<!-- Teller -->
+<ellipse cx="226" cy="536" rx="12" ry="9" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<ellipse cx="226" cy="536" rx="6" ry="4" fill="#A9DB97"/>
+<!-- Checkliste -->
+<rect x="21" y="566" width="18" height="24" rx="2" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<polyline points="24,574 27,577 32,571" fill="none" stroke="#2F7A22" stroke-width="1.8"/>
+<polyline points="24,584 27,587 32,581" fill="none" stroke="#2F7A22" stroke-width="1.8"/>
+</svg>

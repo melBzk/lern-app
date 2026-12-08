@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 580" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Wie endet die Ausbildung? Drei Ausgänge aus dem Gebäude Ausbildung. Ausgang 1, Sanduhr: spätestens, wenn die Ausbildungszeit abgelaufen ist. Ausgang 2, Brief mit Haken: früher, wenn die Prüfung vorher bestanden ist, und zwar mit der Bekanntgabe des Ergebnisses. Ausgang 3, Blatt mit Unterschrift: durch Kündigung oder Aufhebungsvertrag. Nebenschild: nicht bestanden? Auf deinen Wunsch Verlängerung bis zur Wiederholungsprüfung, höchstens um 1 Jahr.</title>
+<defs>
+<marker id="mn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#102E69"/></marker>
+</defs>
+<rect width="400" height="580" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Wie endet die Ausbildung?</text>
+
+<!-- Gebaeude -->
+<polygon points="140,70 200,42 260,70" fill="#102E69"/>
+<rect x="146" y="70" width="108" height="52" fill="#102E69"/>
+<text x="200" y="102" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Ausbildung</text>
+
+<!-- Wege -->
+<g fill="none" stroke="#102E69" stroke-width="3"><polyline points="200,122 200,136 30,136 30,393"/></g>
+<g stroke="#102E69" stroke-width="3" marker-end="url(#mn)"><line x1="30" y1="197" x2="46" y2="197"/><line x1="30" y1="295" x2="46" y2="295"/><line x1="30" y1="393" x2="46" y2="393"/></g>
+
+<g fill="#eef2fa" stroke="#102E69" stroke-width="2"><rect x="52" y="154" width="338" height="86" rx="10"/><rect x="52" y="252" width="338" height="86" rx="10"/><rect x="52" y="350" width="338" height="86" rx="10"/></g>
+
+<!-- 1 Sanduhr -->
+<rect x="64" y="170" width="40" height="6" rx="2" fill="#102E69"/><rect x="64" y="218" width="40" height="6" rx="2" fill="#102E69"/>
+<path d="M70,176 h28 l-12,21 l12,21 h-28 l12,-21 Z" fill="#fff" stroke="#102E69" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M76,212 h16 l-8,-8 Z" fill="#F2B100"/>
+<text x="118" y="190" font-size="15" font-weight="700" fill="#102E69">spätestens:</text>
+<text x="118" y="212" font-size="15">Ausbildungszeit <tspan font-weight="700">abgelaufen</tspan></text>
+
+<!-- 2 Brief mit Haken -->
+<rect x="62" y="276" width="46" height="34" rx="3" fill="#fff" stroke="#102E69" stroke-width="2.5"/>
+<polyline points="62,276 85,294 108,276" fill="none" stroke="#102E69" stroke-width="2.5"/>
+<circle cx="104" cy="308" r="11" fill="#2F7A22"/>
+<polyline points="98,308 102,313 110,303" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="124" y="280" font-size="15"><tspan font-weight="700" fill="#2F7A22">früher:</tspan> Prüfung bestanden</text>
+<text x="124" y="302" font-size="14">Ende mit der <tspan font-weight="700">Bekanntgabe</tspan></text>
+<text x="124" y="322" font-size="14"><tspan font-weight="700">des Ergebnisses</tspan></text>
+
+<!-- 3 Blatt mit Unterschrift -->
+<rect x="68" y="362" width="36" height="46" rx="3" fill="#fff" stroke="#102E69" stroke-width="2.5"/>
+<g stroke="#A9DB97" stroke-width="3"><line x1="74" y1="374" x2="98" y2="374"/><line x1="74" y1="383" x2="98" y2="383"/></g>
+<path d="M73,400 q5,-8 9,0 q4,6 8,-2 q3,-4 8,2" fill="none" stroke="#102E69" stroke-width="2"/>
+<text x="118" y="388" font-size="15" font-weight="700">Kündigung</text>
+<text x="118" y="410" font-size="15">oder <tspan font-weight="700">Aufhebungsvertrag</tspan></text>
+
+<!-- Nebenschild -->
+<rect x="20" y="456" width="360" height="108" rx="10" fill="#fff8e1" stroke="#F2B100" stroke-width="2.5" stroke-dasharray="7 5"/>
+<text x="36" y="482" font-size="15" font-weight="700" fill="#8a6500">Nicht bestanden?</text>
+<text x="36" y="506" font-size="14">Auf <tspan font-weight="700">deinen Wunsch</tspan>: Verlängerung</text>
+<text x="36" y="526" font-size="14">bis zur Wiederholungsprüfung,</text>
+<text x="36" y="546" font-size="14">höchstens um <tspan font-weight="700">1 Jahr</tspan></text>
+</svg>

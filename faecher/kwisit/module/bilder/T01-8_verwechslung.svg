@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 470" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Verwechslung: Wiederverwendung oder Recycling? Links Stufe 2, Vorbereitung zur Wiederverwendung: Ein Laptop wird geprüft, gereinigt und repariert, mit Schraubenschlüssel und Putztuch. Danach ist es derselbe Laptop mit einem Herz, er wird wieder benutzt. Das Ding bleibt. Rechts Stufe 3, Recycling: Ein Laptop wird in Einzelteile zerlegt. Daraus entstehen Kunststoff-Kügelchen und Metall-Barren. Daraus wird ein neues Produkt. Nur das Material bleibt.</title>
+<defs>
+<marker id="an" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#102E69"/></marker>
+</defs>
+<rect width="400" height="470" fill="#fff"/>
+<rect x="6" y="6" width="190" height="458" rx="12" fill="#f1f9ed" stroke="#2F7A22" stroke-width="2"/>
+<rect x="204" y="6" width="190" height="458" rx="12" fill="#f2f5fa" stroke="#102E69" stroke-width="2"/>
+
+<!-- LINKS: Stufe 2 -->
+<text x="101" y="32" text-anchor="middle" font-size="16" font-weight="700" fill="#2F7A22">Stufe 2</text>
+<text x="101" y="52" text-anchor="middle" font-size="14" font-weight="700" fill="#2F7A22">Vorbereitung zur</text>
+<text x="101" y="70" text-anchor="middle" font-size="14" font-weight="700" fill="#2F7A22">Wiederverwendung</text>
+<g transform="translate(56,88) scale(1,1)"><rect x="10" y="1" width="70" height="43" rx="3" fill="#fff" stroke="#102E69" stroke-width="2.5"/><rect x="16" y="7" width="58" height="31" fill="#e3e9f4"/><path d="M1,46 h88 l-6,9 h-76 Z" fill="#102E69"/></g>
+<line x1="101" y1="152" x2="101" y2="236" stroke="#2F7A22" stroke-width="4" marker-end="url(#an)"/>
+<g text-anchor="end" font-size="13"><text x="94" y="178">prüfen,</text><text x="94" y="196">reinigen,</text><text x="94" y="214">reparieren</text></g>
+<!-- Schraubenschlüssel -->
+<g transform="translate(130,186) rotate(-45)" fill="#102E69">
+<rect x="-3.5" y="-2" width="7" height="24" rx="3"/>
+<path d="M-10,-14 a11,11 0 0 0 20,0 l0,-6 l-6,0 l0,8 l-8,0 l0,-8 l-6,0 Z"/>
+</g>
+<!-- Putztuch -->
+<path d="M152,200 l26,-6 l6,20 l-26,8 Z" fill="#A9DB97" stroke="#2F7A22" stroke-width="2" stroke-linejoin="round"/>
+<path d="M158,206 l18,-4 M161,214 l18,-5" stroke="#2F7A22" stroke-width="1.5"/>
+<!-- derselbe Laptop mit Herz -->
+<g transform="translate(56,244) scale(1,1)"><rect x="10" y="1" width="70" height="43" rx="3" fill="#fff" stroke="#102E69" stroke-width="2.5"/><rect x="16" y="7" width="58" height="31" fill="#e3e9f4"/><path d="M1,46 h88 l-6,9 h-76 Z" fill="#102E69"/></g>
+<path d="M101,282 l-11,-11 a6.5,6.5 0 0 1 11,-7 a6.5,6.5 0 0 1 11,7 Z" fill="#D64541"/>
+<text x="101" y="326" text-anchor="middle" font-size="13">derselbe Laptop,</text>
+<text x="101" y="344" text-anchor="middle" font-size="13">neuer Einsatz</text>
+<rect x="20" y="394" width="162" height="56" rx="10" fill="#2F7A22"/>
+<text x="101" y="418" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Das Ding</text>
+<text x="101" y="438" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">bleibt.</text>
+
+<!-- RECHTS: Stufe 3 -->
+<text x="299" y="32" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">Stufe 3</text>
+<text x="299" y="52" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">Recycling</text>
+<g transform="translate(254,88) scale(1,1)"><rect x="10" y="1" width="70" height="43" rx="3" fill="#fff" stroke="#102E69" stroke-width="2.5"/><rect x="16" y="7" width="58" height="31" fill="#e3e9f4"/><path d="M1,46 h88 l-6,9 h-76 Z" fill="#102E69"/></g>
+<line x1="299" y1="150" x2="299" y2="174" stroke="#102E69" stroke-width="3" marker-end="url(#an)"/>
+<text x="308" y="168" font-size="13">zerlegen</text>
+<!-- Einzelteile -->
+<g fill="#fff" stroke="#102E69" stroke-width="2">
+<rect x="236" y="182" width="40" height="26" rx="2" transform="rotate(-10 256 195)"/>
+<path d="M284,206 h40 l-4,8 h-32 Z"/>
+<rect x="334" y="184" width="22" height="16" rx="2" transform="rotate(12 345 192)"/>
+</g>
+<rect x="290" y="186" width="20" height="12" fill="#A9DB97" stroke="#2F7A22" stroke-width="1.5"/>
+<g stroke="#102E69" stroke-width="3" marker-end="url(#an)">
+<line x1="270" y1="222" x2="262" y2="246"/><line x1="328" y1="222" x2="336" y2="246"/>
+</g>
+<!-- Kunststoff-Kügelchen -->
+<g fill="#5c8fd6"><circle cx="242" cy="262" r="6"/><circle cx="256" cy="260" r="6"/><circle cx="270" cy="263" r="6"/><circle cx="249" cy="274" r="6"/><circle cx="263" cy="274" r="6"/><circle cx="277" cy="275" r="6"/></g>
+<text x="259" y="300" text-anchor="middle" font-size="13" font-weight="700">Kunststoff</text>
+<!-- Metall-Barren -->
+<g fill="#b0bec5" stroke="#607d8b" stroke-width="1.5"><path d="M318,266 h34 l-5,12 h-24 Z"/><path d="M332,254 h34 l-5,12 h-24 Z"/></g>
+<text x="342" y="300" text-anchor="middle" font-size="13" font-weight="700">Metall</text>
+<g stroke="#102E69" stroke-width="3" marker-end="url(#an)">
+<line x1="262" y1="308" x2="288" y2="334"/><line x1="338" y1="308" x2="312" y2="334"/>
+</g>
+<rect x="234" y="338" width="130" height="38" rx="8" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<text x="299" y="362" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">neues Produkt</text>
+<rect x="218" y="394" width="162" height="56" rx="10" fill="#102E69"/>
+<text x="299" y="418" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Nur das Material</text>
+<text x="299" y="438" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">bleibt.</text>
+</svg>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Zwei Arten von Tarifverträgen als Aktenordner. Links der dicke Ordner Manteltarifvertrag, auch Rahmentarifvertrag: WIE wird gearbeitet? Mehrere Jahre gültig. Inhalt: Arbeitszeit, Urlaub, Kündigungsfristen, Nachtarbeit, Sonn- und Feiertagsarbeit, Einteilung in Lohn- und Gehaltsgruppen. Rechts der dünnere Ordner Lohn- und Gehaltstarifvertrag: WIE VIEL Geld? Alle 1 bis 2 Jahre neu. Inhalt: Gruppe 1, 2, 3 je ein Betrag in Euro.</title>
+<rect width="400" height="520" fill="#fff"/>
+<text x="105" y="26" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">WIE wird gearbeitet?</text>
+<text x="310" y="26" text-anchor="middle" font-size="16" font-weight="700" fill="#2F7A22">WIE VIEL Geld?</text>
+
+<!-- Linker Ordner (dick) -->
+<rect x="20" y="42" width="170" height="186" rx="6" fill="#102E69"/>
+<rect x="38" y="58" width="134" height="100" rx="3" fill="#fff"/>
+<text x="105" y="82" text-anchor="middle" font-size="15" font-weight="700">Mantel-</text>
+<text x="105" y="100" text-anchor="middle" font-size="15" font-weight="700">tarifvertrag</text>
+<text x="105" y="124" text-anchor="middle" font-size="13">(Rahmentarif-</text>
+<text x="105" y="141" text-anchor="middle" font-size="13">vertrag)</text>
+<circle cx="105" cy="196" r="15" fill="#fff" stroke="#0a1f4a" stroke-width="2"/>
+
+<!-- Rechter Ordner (dünner) -->
+<rect x="262" y="42" width="96" height="186" rx="6" fill="#2F7A22"/>
+<rect x="272" y="58" width="76" height="100" rx="3" fill="#fff"/>
+<g text-anchor="middle" font-size="13" font-weight="700">
+<text x="310" y="80">Lohn- und</text>
+<text x="310" y="98">Gehalts-</text>
+<text x="310" y="116">tarif-</text>
+<text x="310" y="134">vertrag</text>
+</g>
+<circle cx="310" cy="196" r="13" fill="#fff" stroke="#1d5214" stroke-width="2"/>
+
+<!-- Kalender links -->
+<rect x="24" y="244" width="34" height="32" rx="3" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<rect x="24" y="244" width="34" height="9" fill="#102E69"/>
+<g fill="#102E69"><rect x="30" y="259" width="5" height="5"/><rect x="38" y="259" width="5" height="5"/><rect x="46" y="259" width="5" height="5"/><rect x="30" y="267" width="5" height="5"/><rect x="38" y="267" width="5" height="5"/></g>
+<text x="66" y="258" font-size="14" font-weight="700">mehrere Jahre</text>
+<text x="66" y="275" font-size="14" font-weight="700">gültig</text>
+
+<!-- Kalender rechts -->
+<rect x="232" y="244" width="34" height="32" rx="3" fill="#fff" stroke="#2F7A22" stroke-width="2"/>
+<rect x="232" y="244" width="34" height="9" fill="#2F7A22"/>
+<g fill="#2F7A22"><rect x="238" y="259" width="5" height="5"/><rect x="246" y="259" width="5" height="5"/><rect x="254" y="259" width="5" height="5"/><rect x="238" y="267" width="5" height="5"/></g>
+<text x="274" y="258" font-size="14" font-weight="700">alle 1–2 Jahre</text>
+<text x="274" y="275" font-size="14" font-weight="700">neu</text>
+
+<!-- Inhaltszettel links -->
+<rect x="12" y="292" width="190" height="218" rx="4" fill="#EAF0FA" stroke="#102E69" stroke-width="1.5"/>
+<text x="24" y="314" font-size="13" font-weight="700" fill="#102E69">Inhalt:</text>
+<g font-size="13">
+<text x="24" y="338">• Arbeitszeit</text>
+<text x="24" y="360">• Urlaub</text>
+<text x="24" y="382">• Kündigungsfristen</text>
+<text x="24" y="404">• Nachtarbeit</text>
+<text x="24" y="426">• Sonn- und Feiertags-</text>
+<text x="34" y="443">arbeit</text>
+<text x="24" y="465">• Einteilung in Lohn-/</text>
+<text x="34" y="482">Gehaltsgruppen</text>
+</g>
+
+<!-- Inhaltszettel rechts -->
+<rect x="214" y="292" width="176" height="128" rx="4" fill="#EEF7EA" stroke="#2F7A22" stroke-width="1.5"/>
+<text x="226" y="314" font-size="13" font-weight="700" fill="#2F7A22">Inhalt:</text>
+<g font-size="14">
+<text x="226" y="342">Gruppe 1 = … €</text>
+<text x="226" y="368">Gruppe 2 = … €</text>
+<text x="226" y="394">Gruppe 3 = … €</text>
+</g>
+</svg>

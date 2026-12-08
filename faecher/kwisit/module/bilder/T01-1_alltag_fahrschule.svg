@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 540" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Alltagsvergleich Fahrschule. Oben die Fahrschule mit einem Vertragsblatt: Die Fahrschule entspricht dem Ausbildenden, mit ihr schließt du den Vertrag. Darunter ein Fahrschulauto von vorn: Am Steuer sitzt die Fahrschülerin, sie entspricht der Auszubildenden. Daneben sitzt der Fahrlehrer, er entspricht dem Ausbilder. Roter Kasten: Der Vergleich hinkt, denn in der Fahrschule zahlst du, in der Ausbildung zahlt der Betrieb dir eine Vergütung.</title>
+<rect width="400" height="540" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Alltag: Die Fahrschule</text>
+
+<!-- Fahrschul-Gebäude -->
+<path d="M30,88 L95,50 L160,88 Z" fill="#102E69"/>
+<rect x="38" y="88" width="114" height="78" fill="#DCE6F5" stroke="#102E69" stroke-width="2"/>
+<rect x="48" y="96" width="94" height="22" rx="3" fill="#102E69"/>
+<text x="95" y="112" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">FAHRSCHULE</text>
+<rect x="82" y="132" width="26" height="34" fill="#102E69"/>
+<!-- Vertragsblatt -->
+<path d="M172,110 H206 L216,120 V166 H172 Z" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<g stroke="#9aa7bd" stroke-width="2"><line x1="179" y1="130" x2="208" y2="130"/><line x1="179" y1="140" x2="208" y2="140"/><line x1="179" y1="150" x2="200" y2="150"/></g>
+<text x="232" y="118" font-size="15" font-weight="700" fill="#102E69">Fahrschule</text>
+<text x="232" y="138" font-size="15" font-weight="700" fill="#102E69">= Ausbildender</text>
+<text x="232" y="158" font-size="13" fill="#444">Vertrag mit ihr</text>
+
+<!-- Auto von vorn -->
+<path d="M92,262 L118,206 H282 L308,262 Z" fill="#DCE6F5" stroke="#102E69" stroke-width="3"/>
+<rect x="66" y="260" width="268" height="62" rx="14" fill="#102E69"/>
+<rect x="166" y="186" width="68" height="20" rx="3" fill="#102E69"/>
+<text x="200" y="201" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">L</text>
+<circle cx="96" cy="292" r="12" fill="#FFE9A8"/><circle cx="304" cy="292" r="12" fill="#FFE9A8"/>
+<rect x="76" y="322" width="34" height="22" rx="4" fill="#333"/><rect x="290" y="322" width="34" height="22" rx="4" fill="#333"/>
+<!-- links am Steuer: Fahrschülerin (orange) -->
+<g fill="#D9690B"><circle cx="160" cy="226" r="11"/><path d="M142,260 V248 A18,14 0 0 1 178,248 V260 Z"/></g>
+<circle cx="160" cy="252" r="10" fill="none" stroke="#333" stroke-width="3"/>
+<!-- rechts daneben: Fahrlehrer (grün) -->
+<g fill="#2F7A22"><circle cx="240" cy="226" r="11"/><path d="M222,260 V248 A18,14 0 0 1 258,248 V260 Z"/></g>
+
+<!-- Zuordnung -->
+<line x1="150" y1="348" x2="120" y2="370" stroke="#B35A00" stroke-width="2"/>
+<line x1="250" y1="348" x2="280" y2="370" stroke="#2F7A22" stroke-width="2"/>
+<text x="100" y="390" text-anchor="middle" font-size="15" font-weight="700" fill="#B35A00">Fahrschülerin</text>
+<text x="100" y="409" text-anchor="middle" font-size="15" font-weight="700" fill="#B35A00">= Auszubildende</text>
+<text x="100" y="428" text-anchor="middle" font-size="13" fill="#444">am Steuer</text>
+<text x="300" y="390" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">Fahrlehrer</text>
+<text x="300" y="409" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">= Ausbilder</text>
+<text x="300" y="428" text-anchor="middle" font-size="13" fill="#444">sitzt daneben</text>
+
+<!-- Hinkt -->
+<rect x="14" y="448" width="372" height="78" rx="10" fill="#ffebee" stroke="#c62828" stroke-width="2"/>
+<text x="28" y="472" font-size="14" font-weight="700" fill="#c62828">Hinkt:</text>
+<text x="80" y="472" font-size="14" fill="#222">In der Fahrschule zahlst du.</text>
+<text x="28" y="494" font-size="14" fill="#222">In der Ausbildung zahlt der Betrieb dir</text>
+<text x="28" y="514" font-size="14" font-weight="700" fill="#222">eine Vergütung.</text>
+</svg>

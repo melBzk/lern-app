@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Vier Pläne im Vergleich, je mit Wer macht ihn und Wo gilt er. 1 Ausbildungsordnung: macht der Staat, für einen Beruf, gilt bundesweit für Betrieb und Prüfung. 2 Ausbildungsrahmenplan: Teil der Ausbildungsordnung, gilt für den Betrieb. 3 Ausbildungsplan: macht der einzelne Betrieb, gilt nur in diesem Betrieb. 4 Rahmenlehrplan: macht die KMK, gilt für die Berufsschule. Karte 2 und Karte 4 sind mit einem roten Blitz verbunden: nicht verwechseln.</title>
+<rect width="400" height="520" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Vier Pläne im Vergleich</text>
+
+<!-- Karte 1 -->
+<rect x="10" y="42" width="330" height="96" rx="10" fill="#f6f8fc" stroke="#102E69" stroke-width="2"/>
+<rect x="22" y="62" width="40" height="54" rx="4" fill="#102E69"/><rect x="30" y="74" width="24" height="10" rx="2" fill="#fff"/><circle cx="42" cy="102" r="5" fill="#fff"/>
+<text x="74" y="66" font-size="16" font-weight="700" fill="#102E69">Ausbildungsordnung</text>
+<text x="74" y="92" font-size="14"><tspan font-weight="700">Wer?</tspan> Staat – für einen Beruf</text>
+<text x="74" y="116" font-size="14"><tspan font-weight="700">Wo?</tspan> bundesweit: Betrieb + Prüfung</text>
+
+<!-- Karte 2 -->
+<rect x="10" y="148" width="330" height="96" rx="10" fill="#f6f8fc" stroke="#102E69" stroke-width="2"/>
+<rect x="22" y="170" width="40" height="38" rx="4" fill="#fff" stroke="#102E69" stroke-width="2"/><rect x="22" y="170" width="40" height="10" fill="#102E69"/>
+<path d="M32,194 l5,5 l12,-12" fill="none" stroke="#2F7A22" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="74" y="172" font-size="16" font-weight="700" fill="#102E69">Ausbildungs<tspan fill="#c62828">rahmen</tspan>plan</text>
+<text x="74" y="198" font-size="14"><tspan font-weight="700">Wer?</tspan> Teil der Ausbildungsordnung</text>
+<text x="74" y="222" font-size="14"><tspan font-weight="700">Wo?</tspan> Betrieb</text>
+
+<!-- Karte 3 -->
+<rect x="10" y="254" width="330" height="96" rx="10" fill="#f6f8fc" stroke="#102E69" stroke-width="2"/>
+<path d="M24,272 H52 L62,282 V330 H24 Z" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<rect x="30" y="280" width="12" height="12" rx="2" fill="#102E69"/>
+<g stroke="#9aa7bd" stroke-width="2"><line x1="30" y1="304" x2="56" y2="304"/><line x1="30" y1="314" x2="56" y2="314"/></g>
+<text x="74" y="278" font-size="16" font-weight="700" fill="#102E69">Ausbildungsplan</text>
+<text x="74" y="304" font-size="14"><tspan font-weight="700">Wer?</tspan> der einzelne Betrieb</text>
+<text x="74" y="328" font-size="14"><tspan font-weight="700">Wo?</tspan> nur dieser Betrieb</text>
+
+<!-- Karte 4 (Schule, grün) -->
+<rect x="10" y="360" width="330" height="96" rx="10" fill="#e8f5e3" stroke="#2F7A22" stroke-width="2"/>
+<rect x="20" y="380" width="46" height="34" rx="3" fill="#2b4a2b" stroke="#8a6a3d" stroke-width="3"/>
+<line x1="28" y1="392" x2="54" y2="392" stroke="#fff" stroke-width="2"/><line x1="28" y1="402" x2="48" y2="402" stroke="#fff" stroke-width="2"/>
+<text x="74" y="384" font-size="16" font-weight="700" fill="#2F7A22"><tspan fill="#c62828">Rahmen</tspan>lehrplan</text>
+<text x="74" y="410" font-size="14"><tspan font-weight="700">Wer?</tspan> KMK (Kultusministerkonferenz)</text>
+<text x="74" y="434" font-size="14"><tspan font-weight="700">Wo?</tspan> Berufsschule</text>
+
+<!-- Blitz zwischen Karte 2 und 4 -->
+<path d="M342,196 H370 L356,270 L384,300 L358,340 L372,350 L346,408 H340" fill="none" stroke="#c62828" stroke-width="4" stroke-linejoin="round"/>
+<path d="M346,402 L338,410 L348,414 Z" fill="#c62828"/>
+<path d="M346,202 L338,196 L346,190 Z" fill="#c62828"/>
+<rect x="10" y="468" width="380" height="42" rx="10" fill="#ffebee" stroke="#c62828" stroke-width="2"/>
+<text x="200" y="495" text-anchor="middle" font-size="15" font-weight="700" fill="#c62828">Karte 2 und 4: nicht verwechseln!</text>
+</svg>

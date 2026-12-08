@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 460" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Mitbestimmung der Arbeitnehmer auf zwei Ebenen. Links, grau und klein: Unternehmensverfassung, im Aufsichtsrat und Vorstand, nur bei Firmen wie AG oder GmbH. Symbol: Konferenztisch im Hochhaus. Hier nicht Thema. Rechts, grün hervorgehoben: Betriebsverfassung, durch den Betriebsrat, Gesetz: Betriebsverfassungsgesetz BetrVG. Symbol: Die Belegschaft steht hinter dem Betriebsrat, der mit dem Megafon zum Arbeitgeber mit Krawatte spricht. Der Betriebsrat vertritt die Arbeitnehmer gegenüber dem Arbeitgeber.</title>
+<rect width="400" height="460" fill="#fff"/>
+
+<rect x="50" y="12" width="300" height="46" rx="10" fill="#102E69"/>
+<text x="200" y="41" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">Mitbestimmung der Arbeitnehmer</text>
+<g fill="none" stroke-width="3">
+<path d="M150,58 V80 H80 V104" stroke="#9e9e9e"/>
+<path d="M250,58 V80 H276 V104" stroke="#2F7A22" stroke-width="5"/>
+</g>
+
+<!-- LINKS: Unternehmensverfassung -->
+<rect x="10" y="104" width="140" height="340" rx="12" fill="#f3f3f3" stroke="#bdbdbd" stroke-width="1.5"/>
+<g text-anchor="middle" fill="#555">
+<text x="80" y="130" font-size="15" font-weight="700">Unternehmens-</text>
+<text x="80" y="149" font-size="15" font-weight="700">verfassung</text>
+<text x="80" y="178" font-size="13">im Aufsichtsrat</text>
+<text x="80" y="195" font-size="13">und Vorstand</text>
+<text x="80" y="222" font-size="13">nur bei AG,</text>
+<text x="80" y="239" font-size="13">GmbH …</text>
+</g>
+<!-- Hochhaus mit Konferenztisch -->
+<rect x="38" y="256" width="84" height="120" fill="#e0e0e0" stroke="#9e9e9e" stroke-width="2"/>
+<g fill="#fff" stroke="#bdbdbd" stroke-width="1"><rect x="48" y="266" width="14" height="12"/><rect x="73" y="266" width="14" height="12"/><rect x="98" y="266" width="14" height="12"/><rect x="48" y="350" width="14" height="12"/><rect x="73" y="350" width="14" height="12"/><rect x="98" y="350" width="14" height="12"/></g>
+<rect x="46" y="290" width="68" height="50" fill="#fff" stroke="#9e9e9e" stroke-width="1.5"/>
+<ellipse cx="80" cy="318" rx="22" ry="8" fill="#9e9e9e"/>
+<g fill="#757575"><circle cx="58" cy="306" r="4"/><circle cx="102" cy="306" r="4"/><circle cx="72" cy="302" r="4"/><circle cx="88" cy="302" r="4"/></g>
+<rect x="20" y="396" width="120" height="34" rx="17" fill="#fff" stroke="#9e9e9e" stroke-width="1.5"/>
+<text x="80" y="418" text-anchor="middle" font-size="13" fill="#616161">hier nicht Thema</text>
+
+<!-- RECHTS: Betriebsverfassung -->
+<rect x="162" y="104" width="228" height="340" rx="12" fill="#f1f9ed" stroke="#2F7A22" stroke-width="4"/>
+<text x="276" y="136" text-anchor="middle" font-size="18" font-weight="700" fill="#2F7A22">Betriebsverfassung</text>
+<text x="276" y="164" text-anchor="middle" font-size="15">durch den Betriebsrat</text>
+<rect x="206" y="178" width="140" height="32" rx="16" fill="#2F7A22"/>
+<text x="276" y="199" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Gesetz: BetrVG</text>
+
+<!-- Szene: Belegschaft, Sprecher mit Megafon, Arbeitgeber -->
+<g transform="translate(0,-36)">
+<line x1="172" y1="362" x2="382" y2="362" stroke="#A9DB97" stroke-width="3"/>
+<g fill="#7f97c2">
+<g transform="translate(176,300) scale(1.1,1.111)"><circle cx="10" cy="7" r="6.5"/><path d="M0,36 v-13 a10,10 0 0 1 20,0 v13 Z"/></g><g transform="translate(200,296) scale(1.1,1.111)"><circle cx="10" cy="7" r="6.5"/><path d="M0,36 v-13 a10,10 0 0 1 20,0 v13 Z"/></g><g transform="translate(188,322) scale(1.1,1.111)"><circle cx="10" cy="7" r="6.5"/><path d="M0,36 v-13 a10,10 0 0 1 20,0 v13 Z"/></g><g transform="translate(212,322) scale(1.1,1.111)"><circle cx="10" cy="7" r="6.5"/><path d="M0,36 v-13 a10,10 0 0 1 20,0 v13 Z"/></g>
+</g>
+<g transform="translate(248,306) scale(1.5,1.556)" fill="#2F7A22"><circle cx="10" cy="7" r="6.5"/><path d="M0,36 v-13 a10,10 0 0 1 20,0 v13 Z"/></g>
+<!-- Megafon -->
+<path d="M276,328 l26,-12 v28 l-26,-8 Z" fill="#F4A340" stroke="#b36b14" stroke-width="1.5" stroke-linejoin="round"/>
+<g fill="none" stroke="#F4A340" stroke-width="2.5" stroke-linecap="round"><path d="M308,320 q6,10 0,20"/><path d="M314,314 q10,16 0,32"/></g>
+<!-- Arbeitgeber mit Krawatte -->
+<g transform="translate(336,306) scale(1.5,1.556)" fill="#102E69"><circle cx="10" cy="7" r="6.5"/><path d="M0,36 v-13 a10,10 0 0 1 20,0 v13 Z"/></g>
+<path d="M346,325 h10 l-5,6 Z" fill="#fff"/>
+<path d="M351,329 l-3,4 l3,16 l3,-16 Z" fill="#D64541"/>
+<g text-anchor="middle" font-size="13" font-weight="700">
+<text x="205" y="382" fill="#555">Belegschaft</text>
+<text x="264" y="400" fill="#2F7A22">Betriebsrat</text>
+<text x="351" y="382" fill="#102E69">Arbeitgeber</text>
+</g>
+</g>
+<text x="276" y="400" text-anchor="middle" font-size="14">vertritt die Arbeitnehmer</text>
+<text x="276" y="419" text-anchor="middle" font-size="14">gegenüber dem Arbeitgeber</text>
+</svg>

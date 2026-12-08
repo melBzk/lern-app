@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 510" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Primär- und Sekundärrohstoffe im Kreislauf. Aus der Natur kommen Primärrohstoffe in die Herstellung. Daraus wird ein fertiges Produkt, das Firmen und Kunden verbrauchen. Von der Herstellung und vom Verbrauch gehen Reste zum Recycling. Das Recycling liefert Sekundärrohstoffe zurück in die Herstellung. Restabfälle gehen in die Entsorgung: Deponie oder Verbrennung.</title>
+<defs>
+<marker id="an" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#102E69"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#757575"/></marker>
+<marker id="agr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#2F7A22"/></marker>
+</defs>
+<rect width="400" height="510" fill="#fff"/>
+<text x="200" y="24" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Woher kommen die Rohstoffe?</text>
+
+<!-- Natur: Baum und Berg -->
+<polygon points="114,92 142,46 170,92" fill="#9e9e9e"/>
+<path d="M136,92 v-12 a6,6 0 0 1 12,0 v12 Z" fill="#424242"/>
+<rect x="84" y="70" width="8" height="22" fill="#6d4c41"/>
+<circle cx="88" cy="60" r="18" fill="#2F7A22"/>
+<line x1="70" y1="92" x2="176" y2="92" stroke="#6d4c41" stroke-width="2"/>
+<text x="120" y="110" text-anchor="middle" font-size="15" font-weight="700">Natur</text>
+
+<!-- Hauptkette -->
+<g stroke="#102E69" stroke-width="3" marker-end="url(#an)">
+<line x1="120" y1="116" x2="120" y2="148"/>
+<line x1="120" y1="202" x2="120" y2="236"/>
+<line x1="120" y1="290" x2="120" y2="324"/>
+</g>
+<text x="130" y="138" font-size="14" font-weight="700" fill="#102E69">Primärrohstoffe</text>
+<g fill="#fff" stroke="#102E69" stroke-width="2">
+<rect x="40" y="152" width="160" height="48" rx="8"/>
+<rect x="40" y="240" width="160" height="48" rx="8"/>
+<rect x="40" y="328" width="160" height="58" rx="8"/>
+</g>
+<g text-anchor="middle" fill="#102E69">
+<text x="120" y="181" font-size="15" font-weight="700">Herstellung</text>
+<text x="120" y="269" font-size="15" font-weight="700">fertiges Produkt</text>
+<text x="120" y="352" font-size="15" font-weight="700">Verbrauch</text>
+<text x="120" y="372" font-size="13">(Firmen, Kunden)</text>
+</g>
+
+<!-- Recycling -->
+<rect x="262" y="252" width="128" height="54" rx="10" fill="#2F7A22"/>
+<text x="326" y="285" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">Recycling</text>
+<g stroke="#757575" stroke-width="3" marker-end="url(#ag)">
+<line x1="202" y1="192" x2="280" y2="248"/>
+<line x1="202" y1="360" x2="280" y2="310"/>
+</g>
+<text x="210" y="244" font-size="14" fill="#555">Reste</text>
+<text x="246" y="362" font-size="14" fill="#555">Reste</text>
+<path d="M340,250 V170 H206" fill="none" stroke="#2F7A22" stroke-width="5" marker-end="url(#agr)"/>
+<text x="296" y="160" text-anchor="middle" font-size="14" font-weight="700" fill="#2F7A22">Sekundärrohstoffe</text>
+
+<!-- Entsorgung -->
+<line x1="120" y1="388" x2="120" y2="438" stroke="#757575" stroke-width="3" marker-end="url(#ag)"/>
+<text x="130" y="418" font-size="13" fill="#555">Restabfälle</text>
+<rect x="40" y="442" width="220" height="56" rx="8" fill="#eeeeee" stroke="#9e9e9e" stroke-width="2"/>
+<text x="150" y="466" text-anchor="middle" font-size="14" font-weight="700" fill="#555">Entsorgung:</text>
+<text x="150" y="486" text-anchor="middle" font-size="14" fill="#555">Deponie, Verbrennung</text>
+</svg>

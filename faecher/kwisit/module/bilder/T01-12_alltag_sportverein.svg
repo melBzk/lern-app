@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 580" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222" role="img">
+<title>Alltagsvergleich Sportverein. 1 Die Jugendlichen sagen „Wir brauchen neue Bälle!“ und wählen eine Jugendsprecherin, sie entspricht der JAV. Die Jugendsprecherin sitzt mit am Tisch des Vereinsrats, er entspricht dem Betriebsrat. 2 Der Vereinsrat verhandelt mit dem Vorstand, er entspricht dem Arbeitgeber. So auch im Betrieb: JAV, dann Betriebsrat, dann Arbeitgeber.</title>
+<defs>
+<marker id="pn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#102E69"/></marker>
+</defs>
+<rect width="400" height="580" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="18" font-weight="700" fill="#102E69">Die Jugendgruppe im Sportverein</text>
+
+<!-- Jugendliche -->
+<g fill="#2F7A22">
+<circle cx="40" cy="92" r="8"/><rect x="30" y="102" width="20" height="30" rx="6"/>
+<circle cx="70" cy="88" r="8"/><rect x="60" y="98" width="20" height="34" rx="6"/>
+<circle cx="100" cy="92" r="8"/><rect x="90" y="102" width="20" height="30" rx="6"/>
+<circle cx="130" cy="88" r="8"/><rect x="120" y="98" width="20" height="34" rx="6"/>
+</g>
+<circle cx="156" cy="124" r="9" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<path d="M149,119 l7,3 l7,-3 M156,122 v10" fill="none" stroke="#222" stroke-width="1.2"/>
+<text x="84" y="156" text-anchor="middle" font-size="14" font-weight="700">Jugendliche</text>
+<rect x="180" y="52" width="208" height="44" rx="12" fill="#fff" stroke="#2F7A22" stroke-width="2"/>
+<path d="M186,84 l-22,8 l26,0" fill="#fff" stroke="#2F7A22" stroke-width="2" stroke-linejoin="round"/>
+<text x="284" y="79" text-anchor="middle" font-size="14" font-weight="700">„Wir brauchen neue Bälle!“</text>
+
+<!-- 1 wählen -->
+<circle cx="64" cy="184" r="11" fill="#102E69"/><text x="64" y="189" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">1</text>
+<text x="106" y="188" font-size="13" font-weight="700" fill="#102E69">wählen</text>
+
+<!-- Vereinsrat-Tisch -->
+<rect x="40" y="200" width="320" height="140" rx="10" fill="#f5f5f5" stroke="#bbb" stroke-width="1.5"/>
+<line x1="84" y1="166" x2="94" y2="212" stroke="#102E69" stroke-width="3" marker-end="url(#pn)"/>
+<circle cx="100" cy="236" r="16" fill="none" stroke="#F2B100" stroke-width="3"/>
+<circle cx="100" cy="236" r="10" fill="#2F7A22"/><rect x="87" y="248" width="26" height="40" rx="8" fill="#2F7A22"/>
+<g fill="#78909c">
+<circle cx="170" cy="244" r="10"/><rect x="157" y="256" width="26" height="32" rx="8"/>
+<circle cx="230" cy="244" r="10"/><rect x="217" y="256" width="26" height="32" rx="8"/>
+<circle cx="290" cy="244" r="10"/><rect x="277" y="256" width="26" height="32" rx="8"/>
+</g>
+<rect x="60" y="286" width="280" height="14" rx="4" fill="#a1887f" stroke="#5d4037" stroke-width="1.5"/>
+<text x="124" y="224" font-size="14" font-weight="700" fill="#2F7A22">Jugendsprecherin <tspan fill="#222">= JAV</tspan></text>
+<text x="200" y="326" text-anchor="middle" font-size="15" font-weight="700">Vereinsrat <tspan fill="#2F7A22">= Betriebsrat</tspan></text>
+
+<!-- 2 verhandelt -->
+<line x1="200" y1="344" x2="200" y2="396" stroke="#102E69" stroke-width="3" marker-start="url(#pn)" marker-end="url(#pn)"/>
+<circle cx="172" cy="370" r="11" fill="#102E69"/><text x="172" y="375" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">2</text>
+<text x="214" y="375" font-size="13" font-weight="700" fill="#102E69">verhandelt</text>
+
+<!-- Vorstand -->
+<g fill="#102E69">
+<circle cx="170" cy="414" r="10"/><rect x="157" y="426" width="26" height="44" rx="8"/>
+<circle cx="230" cy="414" r="10"/><rect x="217" y="426" width="26" height="44" rx="8"/>
+</g>
+<text x="200" y="494" text-anchor="middle" font-size="15" font-weight="700">Vorstand <tspan fill="#102E69">= Arbeitgeber</tspan></text>
+
+<rect x="10" y="512" width="380" height="56" rx="10" fill="#A9DB97" stroke="#2F7A22" stroke-width="2"/>
+<text x="200" y="534" text-anchor="middle" font-size="13">So auch im Betrieb:</text>
+<text x="200" y="556" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">JAV → Betriebsrat → Arbeitgeber</text>
+</svg>

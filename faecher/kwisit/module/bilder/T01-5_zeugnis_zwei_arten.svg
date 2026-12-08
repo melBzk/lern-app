@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Zwei Arten von Zeugnis. Links das einfache Zeugnis, das gibt es immer: Art, Dauer und Ziel der Ausbildung sowie erworbene Fertigkeiten, Kenntnisse und Fähigkeiten. Rechts das qualifizierte Zeugnis: dieselben Zeilen plus zwei hervorgehobene Zeilen mit Stern, Verhalten und Leistung. Darüber sagt die Azubi-Figur: Bitte qualifiziert! Das qualifizierte Zeugnis gibt es nur auf Wunsch.</title>
+<rect width="400" height="520" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Das Zeugnis: zwei Arten</text>
+
+<!-- Azubi mit Sprechblase -->
+<circle cx="360" cy="62" r="12" fill="#2F7A22"/>
+<path d="M340,112 q0,-38 20,-38 q20,0 20,38 Z" fill="#2F7A22"/>
+<rect x="196" y="44" width="136" height="44" rx="12" fill="#fff" stroke="#2F7A22" stroke-width="2"/>
+<polygon points="330,64 346,70 330,76" fill="#fff" stroke="#2F7A22" stroke-width="2" stroke-linejoin="round"/>
+<line x1="330" y1="66" x2="330" y2="74" stroke="#fff" stroke-width="3"/>
+<text x="264" y="72" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">Bitte qualifiziert!</text>
+
+<!-- Etiketten -->
+<rect x="10" y="126" width="180" height="30" rx="15" fill="#102E69"/>
+<text x="100" y="146" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">immer</text>
+<rect x="210" y="126" width="180" height="30" rx="15" fill="#2F7A22"/>
+<text x="300" y="146" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">nur auf Wunsch</text>
+
+<!-- Blatt links -->
+<path d="M10,166 h160 l20,20 v320 h-180 Z" fill="#fff" stroke="#102E69" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="100" y="196" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">einfaches</text>
+<text x="100" y="216" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">Zeugnis</text>
+<rect x="20" y="232" width="160" height="62" rx="6" fill="#eef2fa"/>
+<text x="28" y="256" font-size="13">Art, Dauer, Ziel</text>
+<text x="28" y="276" font-size="13">der Ausbildung</text>
+<rect x="20" y="302" width="160" height="80" rx="6" fill="#eef2fa"/>
+<text x="28" y="324" font-size="13">erworbene</text>
+<text x="28" y="344" font-size="13">Fertigkeiten,</text>
+<text x="28" y="364" font-size="13">Kenntnisse, Fähigkeiten</text>
+
+<!-- Blatt rechts -->
+<path d="M210,166 h160 l20,20 v320 h-180 Z" fill="#fff" stroke="#2F7A22" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="300" y="196" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">qualifiziertes</text>
+<text x="300" y="216" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">Zeugnis</text>
+<rect x="220" y="232" width="160" height="62" rx="6" fill="#eef2fa"/>
+<text x="228" y="256" font-size="13">Art, Dauer, Ziel</text>
+<text x="228" y="276" font-size="13">der Ausbildung</text>
+<rect x="220" y="302" width="160" height="80" rx="6" fill="#eef2fa"/>
+<text x="228" y="324" font-size="13">erworbene</text>
+<text x="228" y="344" font-size="13">Fertigkeiten,</text>
+<text x="228" y="364" font-size="13">Kenntnisse, Fähigkeiten</text>
+<text x="300" y="402" text-anchor="middle" font-size="16" font-weight="700" fill="#2F7A22">+</text>
+<rect x="220" y="410" width="160" height="38" rx="6" fill="#A9DB97" stroke="#2F7A22" stroke-width="2"/>
+<rect x="220" y="456" width="160" height="38" rx="6" fill="#A9DB97" stroke="#2F7A22" stroke-width="2"/>
+<g fill="#F2B100"><polygon points="238,420 241,427 249,427 243,432 245,440 238,435 231,440 233,432 227,427 235,427"/><polygon points="238,466 241,473 249,473 243,478 245,486 238,481 231,486 233,478 227,473 235,473"/></g>
+<text x="256" y="435" font-size="15" font-weight="700">Verhalten</text>
+<text x="256" y="481" font-size="15" font-weight="700">Leistung</text>
+</svg>

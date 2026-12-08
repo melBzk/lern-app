@@ -268,7 +268,7 @@ h2.heute{font-size:17px;margin:14px 0 8px;}
 .extra-hinweis{margin:0 0 8px;padding:8px 12px;border-radius:10px;background:#f3f4f6;color:#4b5563;font-size:14px;}
 .lernkarte .extra, #sheet-body .extra{color:#6b7280;background:#f6f7f9;border-left:3px dashed #b8bec8;padding:4px 8px;border-radius:4px;}
 .lernkarte p.extra::after, .lernkarte li.extra::after, #sheet-body p.extra::after, #sheet-body li.extra::after{
-  content:"💡 Extra";display:inline-block;margin-left:6px;font-size:11px;font-weight:600;color:#5b6472;background:#e5e7eb;border-radius:20px;padding:0 7px;}
+  content:"Zusatz";display:inline-block;margin-left:6px;font-size:11px;font-weight:600;color:#5b6472;background:#e5e7eb;border-radius:20px;padding:0 7px;}
 .extra-legende{margin:-4px 6px 10px;}
 
 /* eigene Symbole (SVG) */
@@ -392,3 +392,7 @@ body{color:var(--text);font-family:Calibri, "Segoe UI", -apple-system, BlinkMacS
 .chips button small{font-size:11.5px;opacity:.8;margin-left:3px;}
 .quiz-info{font-size:13px;color:var(--grey);margin:12px 2px 0;}
 .mehr-link{background:none;border:0;color:var(--rose);font-weight:600;font-size:14.5px;padding:10px 0 0;cursor:pointer;}
+
+/* Richtigstellungen (früher ⚠-Kästen): ruhig, nicht als Warnung */
+.md blockquote.richtig{background:#F1F4F9;border-left:3px solid #C5CEE0;color:#3a4458;font-size:.95em;}
+.richtig-titel{display:block;font-size:11.5px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:#646C7E;margin-bottom:3px;}

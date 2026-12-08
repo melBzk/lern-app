@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Drei Rollen im Betrieb. Oben der Betrieb, er ist der Ausbildende. Ein dicker Pfeil führt vom Betrieb zur Auszubildenden: Der Betrieb stellt sie ein und schließt mit ihr den Vertrag. Ein zweiter Pfeil führt vom Betrieb zum Ausbilder, einer Fachkraft: Der Betrieb beauftragt ihn. Ein waagerechter Pfeil vom Ausbilder zur Auszubildenden: Er bringt ihr den Beruf bei. Merksatz unten: Ausbildender gleich Vertragspartner, Ausbilder gleich leitet an.</title>
+<defs>
+<marker id="an" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#102E69"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#2F7A22"/></marker>
+</defs>
+<rect width="400" height="520" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Drei Rollen im Betrieb</text>
+
+<!-- Betrieb -->
+<g fill="#102E69"><path d="M150,132 V84 L172,70 V84 L194,70 V84 L216,70 V84 L250,84 V132 Z"/><rect x="226" y="52" width="10" height="34"/></g>
+<g fill="#fff"><rect x="160" y="96" width="14" height="12"/><rect x="184" y="96" width="14" height="12"/><rect x="208" y="96" width="14" height="12"/><rect x="230" y="96" width="12" height="12"/><rect x="190" y="114" width="20" height="18"/></g>
+<text x="200" y="154" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">Ausbildender</text>
+<text x="200" y="172" text-anchor="middle" font-size="14" fill="#102E69">(Betrieb)</text>
+
+<!-- Pfeil beauftragt -->
+<line x1="160" y1="182" x2="104" y2="250" stroke="#102E69" stroke-width="4" marker-end="url(#an)"/>
+<text x="20" y="214" font-size="14" font-weight="700" fill="#102E69">beauftragt</text>
+<!-- Pfeil stellt ein -->
+<line x1="240" y1="182" x2="298" y2="250" stroke="#102E69" stroke-width="7" marker-end="url(#an)"/>
+<text x="394" y="178" text-anchor="end" font-size="14" font-weight="700" fill="#102E69">stellt ein +</text>
+<text x="394" y="196" text-anchor="end" font-size="14" font-weight="700" fill="#102E69">schließt Vertrag</text>
+
+<!-- Ausbilder (grün) mit Laptop und Namensschild -->
+<g fill="#2F7A22"><circle cx="80" cy="276" r="13"/><path d="M58,344 V318 A22,18 0 0 1 102,318 V344 Z"/></g>
+<rect x="64" y="314" width="16" height="9" rx="2" fill="#fff"/>
+<rect x="100" y="314" width="30" height="20" rx="2" fill="#A9DB97" stroke="#2F7A22" stroke-width="2"/>
+<rect x="94" y="334" width="42" height="5" rx="2" fill="#2F7A22"/>
+
+<!-- Azubi (orange) mit Rucksack -->
+<rect x="334" y="304" width="14" height="30" rx="5" fill="#B35A00"/>
+<g fill="#D9690B"><circle cx="318" cy="276" r="13"/><path d="M296,344 V318 A22,18 0 0 1 340,318 V344 Z"/></g>
+
+<!-- Pfeil bringt bei -->
+<text x="210" y="300" text-anchor="middle" font-size="14" font-weight="700" fill="#2F7A22">bringt den Beruf bei</text>
+<line x1="144" y1="318" x2="284" y2="318" stroke="#2F7A22" stroke-width="5" marker-end="url(#ag)"/>
+
+<text x="86" y="370" text-anchor="middle" font-size="16" font-weight="700" fill="#2F7A22">Ausbilder</text>
+<text x="86" y="388" text-anchor="middle" font-size="14" fill="#2F7A22">(Fachkraft)</text>
+<text x="318" y="370" text-anchor="middle" font-size="16" font-weight="700" fill="#B35A00">Auszubildende</text>
+<text x="318" y="388" text-anchor="middle" font-size="14" fill="#B35A00">(Azubi)</text>
+
+<!-- Merkband -->
+<rect x="14" y="414" width="372" height="88" rx="12" fill="#DCE6F5" stroke="#102E69" stroke-width="2"/>
+<text x="200" y="440" text-anchor="middle" font-size="13" fill="#102E69">Merke:</text>
+<text x="200" y="464" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">Ausbildender = Vertragspartner</text>
+<text x="200" y="488" text-anchor="middle" font-size="16" font-weight="700" fill="#2F7A22">Ausbilder = leitet an</text>
+</svg>

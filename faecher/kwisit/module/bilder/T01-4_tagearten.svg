@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 445" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Kalendertag, Werktag, Arbeitstag. Dreimal dieselbe Woche von Montag bis Sonntag, am Donnerstag ist ein Feiertag mit Fähnchen. Kalendertag: alle 7 Tage zählen, auch der Feiertag. Werktag: Montag bis Samstag zählen, Sonntag und Feiertag sind grau; so wird der Urlaub gezählt. Arbeitstag: nur die Tage, an denen im Betrieb gearbeitet wird, im Beispiel Montag bis Freitag ohne den Feiertag; das hängt vom Betrieb ab; so wird bei Vergütung und Tag vor der Prüfung gezählt.</title>
+<rect width="400" height="445" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Kalendertag, Werktag, Arbeitstag</text>
+<text x="18" y="64" font-size="16" font-weight="700" fill="#102E69">Kalendertag</text>
+<rect x="18" y="74" width="48" height="36" rx="5" fill="#A9DB97" stroke="#2F7A22" stroke-width="1.5"/>
+<text x="42" y="97" text-anchor="middle" font-size="14" font-weight="700">Mo</text>
+<rect x="70" y="74" width="48" height="36" rx="5" fill="#A9DB97" stroke="#2F7A22" stroke-width="1.5"/>
+<text x="94" y="97" text-anchor="middle" font-size="14" font-weight="700">Di</text>
+<rect x="122" y="74" width="48" height="36" rx="5" fill="#A9DB97" stroke="#2F7A22" stroke-width="1.5"/>
+<text x="146" y="97" text-anchor="middle" font-size="14" font-weight="700">Mi</text>
+<rect x="174" y="74" width="48" height="36" rx="5" fill="#A9DB97" stroke="#2F7A22" stroke-width="1.5"/>
+<text x="198" y="97" text-anchor="middle" font-size="14" font-weight="700">Do</text>
+<line x1="212" y1="77" x2="212" y2="91" stroke="#102E69" stroke-width="1.5"/><polygon points="212,77 220,80 212,83" fill="#c62828"/>
+<rect x="226" y="74" width="48" height="36" rx="5" fill="#A9DB97" stroke="#2F7A22" stroke-width="1.5"/>
+<text x="250" y="97" text-anchor="middle" font-size="14" font-weight="700">Fr</text>
+<rect x="278" y="74" width="48" height="36" rx="5" fill="#A9DB97" stroke="#2F7A22" stroke-width="1.5"/>
+<text x="302" y="97" text-anchor="middle" font-size="14" font-weight="700">Sa</text>
+<rect x="330" y="74" width="48" height="36" rx="5" fill="#A9DB97" stroke="#2F7A22" stroke-width="1.5"/>
+<text x="354" y="97" text-anchor="middle" font-size="14" font-weight="700">So</text>
+<text x="18" y="130" font-size="14" fill="#222">jeder Tag zählt: Mo–So</text>
+<text x="18" y="166" font-size="16" font-weight="700" fill="#2F7A22">Werktag</text>
+<rect x="18" y="176" width="48" height="36" rx="5" fill="#A9DB97" stroke="#2F7A22" stroke-width="1.5"/>
+<text x="42" y="199" text-anchor="middle" font-size="14" font-weight="700">Mo</text>
+<rect x="70" y="176" width="48" height="36" rx="5" fill="#A9DB97" stroke="#2F7A22" stroke-width="1.5"/>
+<text x="94" y="199" text-anchor="middle" font-size="14" font-weight="700">Di</text>
+<rect x="122" y="176" width="48" height="36" rx="5" fill="#A9DB97" stroke="#2F7A22" stroke-width="1.5"/>
+<text x="146" y="199" text-anchor="middle" font-size="14" font-weight="700">Mi</text>
+<rect x="174" y="176" width="48" height="36" rx="5" fill="#eeeeee" stroke="#cccccc" stroke-width="1.5"/>
+<text x="198" y="199" text-anchor="middle" font-size="14" fill="#999">Do</text>
+<line x1="212" y1="179" x2="212" y2="193" stroke="#102E69" stroke-width="1.5"/><polygon points="212,179 220,182 212,185" fill="#c62828"/>
+<rect x="226" y="176" width="48" height="36" rx="5" fill="#A9DB97" stroke="#2F7A22" stroke-width="1.5"/>
+<text x="250" y="199" text-anchor="middle" font-size="14" font-weight="700">Fr</text>
+<rect x="278" y="176" width="48" height="36" rx="5" fill="#A9DB97" stroke="#2F7A22" stroke-width="1.5"/>
+<text x="302" y="199" text-anchor="middle" font-size="14" font-weight="700">Sa</text>
+<rect x="330" y="176" width="48" height="36" rx="5" fill="#eeeeee" stroke="#cccccc" stroke-width="1.5"/>
+<text x="354" y="199" text-anchor="middle" font-size="14" fill="#999">So</text>
+<text x="18" y="232" font-size="14" fill="#222">Mo–Sa, ohne Feiertage</text>
+<text x="18" y="251" font-size="13" fill="#555">→ so zählt der Urlaub</text>
+<text x="18" y="287" font-size="16" font-weight="700" fill="#c62828">Arbeitstag</text>
+<rect x="18" y="297" width="48" height="36" rx="5" fill="#A9DB97" stroke="#2F7A22" stroke-width="1.5"/>
+<text x="42" y="320" text-anchor="middle" font-size="14" font-weight="700">Mo</text>
+<rect x="70" y="297" width="48" height="36" rx="5" fill="#A9DB97" stroke="#2F7A22" stroke-width="1.5"/>
+<text x="94" y="320" text-anchor="middle" font-size="14" font-weight="700">Di</text>
+<rect x="122" y="297" width="48" height="36" rx="5" fill="#A9DB97" stroke="#2F7A22" stroke-width="1.5"/>
+<text x="146" y="320" text-anchor="middle" font-size="14" font-weight="700">Mi</text>
+<rect x="174" y="297" width="48" height="36" rx="5" fill="#eeeeee" stroke="#cccccc" stroke-width="1.5"/>
+<text x="198" y="320" text-anchor="middle" font-size="14" fill="#999">Do</text>
+<line x1="212" y1="300" x2="212" y2="314" stroke="#102E69" stroke-width="1.5"/><polygon points="212,300 220,303 212,306" fill="#c62828"/>
+<rect x="226" y="297" width="48" height="36" rx="5" fill="#A9DB97" stroke="#2F7A22" stroke-width="1.5"/>
+<text x="250" y="320" text-anchor="middle" font-size="14" font-weight="700">Fr</text>
+<rect x="278" y="297" width="48" height="36" rx="5" fill="#eeeeee" stroke="#cccccc" stroke-width="1.5"/>
+<text x="302" y="320" text-anchor="middle" font-size="14" fill="#999">Sa</text>
+<rect x="330" y="297" width="48" height="36" rx="5" fill="#eeeeee" stroke="#cccccc" stroke-width="1.5"/>
+<text x="354" y="320" text-anchor="middle" font-size="14" fill="#999">So</text>
+<text x="18" y="353" font-size="14" fill="#222">Tage, an denen im Betrieb gearbeitet wird</text>
+<text x="18" y="372" font-size="13" fill="#555">– hängt vom Betrieb ab, hier Mo–Fr</text>
+<text x="18" y="391" font-size="13" fill="#555">→ Vergütung, Tag vor der Prüfung</text>
+<polygon points="22,415 30,418 22,421" fill="#c62828"/><line x1="22" y1="413" x2="22" y2="427" stroke="#102E69" stroke-width="1.5"/><text x="36" y="425" font-size="13" fill="#555">= Feiertag (Beispiel: Donnerstag)</text>
+</svg>

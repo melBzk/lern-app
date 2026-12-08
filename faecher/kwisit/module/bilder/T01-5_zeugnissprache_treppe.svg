@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Die Zeugnissprache – Noten in Worten – als Treppe mit 6 Stufen, oben Note 1, unten Note 6, nach der Tabelle im Buch. Er oder sie hat die übertragenen Arbeiten ... Note 1: stets zu unserer vollsten Zufriedenheit erledigt. Note 2: zu unserer vollen Zufriedenheit erledigt, mit Warnschild: Buch Note 2, üblich Note 3. Note 3: stets zu unserer Zufriedenheit erledigt. Note 4: zur Zufriedenheit erledigt. Note 5: im Großen und Ganzen zu unserer Zufriedenheit erledigt. Note 6: hat sich bemüht. Die entscheidenden kleinen Wörter sind rot hervorgehoben. Unten eine Lupe: kleine Wörter, große Wirkung. Ganz unten der Hinweis: Sicher Note 2 ist stets zu unserer vollen Zufriedenheit.</title>
+<rect width="400" height="600" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Die Zeugnissprache – Noten in Worten</text>
+<text x="200" y="52" text-anchor="middle" font-size="14" fill="#555">„Er/Sie hat die übertragenen Arbeiten …“</text>
+<text x="40" y="76" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">Note</text>
+<rect x="10" y="82" width="380" height="68" fill="#e3f2dc" stroke="#ffffff" stroke-width="2"/>
+<rect x="18" y="94" width="44" height="44" rx="8" fill="#102E69"/>
+<text x="40" y="124" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">1</text>
+<text x="74" y="111" font-size="15"><tspan font-weight="700" fill="#c62828">stets</tspan> zu unserer <tspan font-weight="700" fill="#c62828">vollsten</tspan></text>
+<text x="74" y="132" font-size="15">Zufriedenheit erledigt</text>
+<rect x="22" y="150" width="368" height="68" fill="#eaf5e4" stroke="#ffffff" stroke-width="2"/>
+<rect x="30" y="162" width="44" height="44" rx="8" fill="#102E69"/>
+<text x="52" y="192" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">2</text>
+<text x="86" y="179" font-size="15">zu unserer <tspan font-weight="700" fill="#c62828">vollen</tspan></text>
+<text x="86" y="200" font-size="15">Zufriedenheit erledigt</text>
+<rect x="284" y="157" width="100" height="44" rx="6" fill="#fff3cd" stroke="#c62828" stroke-width="2"/>
+<text x="334" y="175" text-anchor="middle" font-size="12" font-weight="700" fill="#c62828">⚠ Buch: Note 2</text>
+<text x="334" y="193" text-anchor="middle" font-size="12" font-weight="700" fill="#c62828">üblich: Note 3</text>
+<rect x="34" y="218" width="356" height="68" fill="#eef2fa" stroke="#ffffff" stroke-width="2"/>
+<rect x="42" y="230" width="44" height="44" rx="8" fill="#102E69"/>
+<text x="64" y="260" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">3</text>
+<text x="98" y="247" font-size="15"><tspan font-weight="700" fill="#c62828">stets</tspan> zu unserer</text>
+<text x="98" y="268" font-size="15">Zufriedenheit erledigt</text>
+<rect x="46" y="286" width="344" height="68" fill="#f2f2f2" stroke="#ffffff" stroke-width="2"/>
+<rect x="54" y="298" width="44" height="44" rx="8" fill="#102E69"/>
+<text x="76" y="328" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">4</text>
+<text x="110" y="326" font-size="15"><tspan font-weight="700" fill="#c62828">zur</tspan> Zufriedenheit erledigt</text>
+<rect x="58" y="354" width="332" height="68" fill="#f7ebe9" stroke="#ffffff" stroke-width="2"/>
+<rect x="66" y="366" width="44" height="44" rx="8" fill="#102E69"/>
+<text x="88" y="396" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">5</text>
+<text x="122" y="383" font-size="15"><tspan font-weight="700" fill="#c62828">im Großen und Ganzen</tspan></text>
+<text x="122" y="404" font-size="15">zu unserer Zufriedenheit erledigt</text>
+<rect x="70" y="422" width="320" height="68" fill="#fbe3e0" stroke="#ffffff" stroke-width="2"/>
+<rect x="78" y="434" width="44" height="44" rx="8" fill="#102E69"/>
+<text x="100" y="464" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">6</text>
+<text x="134" y="462" font-size="15">hat sich <tspan font-weight="700" fill="#c62828">bemüht</tspan></text>
+<polyline points="10,82 10,150 22,150 22,218 34,218 34,286 46,286 46,354 58,354 58,422 70,422 70,490 82,490" fill="none" stroke="#102E69" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="60" cy="526" r="18" fill="#fff" stroke="#102E69" stroke-width="4"/>
+<line x1="73" y1="539" x2="88" y2="554" stroke="#102E69" stroke-width="7" stroke-linecap="round"/>
+<text x="104" y="532" font-size="16" font-weight="700" fill="#c62828">kleine Wörter, große Wirkung</text>
+<rect x="10" y="566" width="380" height="28" rx="6" fill="#fff3cd" stroke="#c62828" stroke-width="1.5"/>
+<text x="200" y="585" text-anchor="middle" font-size="12" fill="#222"><tspan font-weight="700" fill="#c62828">⚠ Sicher Note 2:</tspan> „<tspan font-weight="700">stets</tspan> zu unserer <tspan font-weight="700">vollen</tspan> Zufriedenheit“</text>
+</svg>

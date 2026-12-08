@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Tarifautonomie gleich selbstständig verhandeln, ohne Staat. In einem Raum sitzen Gewerkschaft und Arbeitgeberverband am Verhandlungstisch. Auf dem Tisch liegt der Tarifvertrag über Lohn, Urlaub und Arbeitszeit. Draußen vor der geschlossenen Tür steht der Staat beziehungsweise die Bundesregierung, davor eine große rote Stopp-Hand. Der Staat mischt sich nicht ein.</title>
+<rect width="400" height="400" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="18" font-weight="700">Tarifautonomie</text>
+<text x="200" y="47" text-anchor="middle" font-size="14">= selbstständig verhandeln, ohne Staat</text>
+
+<!-- Raum -->
+<rect x="10" y="66" width="250" height="264" fill="#F4F7FB" stroke="#102E69" stroke-width="3"/>
+<!-- Tür (geschlossen) in der rechten Wand -->
+<rect x="252" y="196" width="16" height="134" fill="#8d6e63" stroke="#5d4037" stroke-width="2"/>
+<circle cx="256" cy="266" r="2.5" fill="#F2B100"/>
+
+<!-- Schilder -->
+<rect x="16" y="80" width="112" height="40" rx="6" fill="#102E69"/>
+<text x="72" y="105" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Gewerkschaft</text>
+<rect x="140" y="80" width="106" height="40" rx="6" fill="#2F7A22"/>
+<text x="193" y="97" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Arbeitgeber-</text>
+<text x="193" y="113" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">verband</text>
+
+<!-- Personen -->
+<circle cx="52" cy="194" r="12" fill="#102E69"/>
+<path d="M32,268 v-40 a20,20 0 0 1 40,0 v40 Z" fill="#102E69"/>
+<circle cx="220" cy="194" r="12" fill="#2F7A22"/>
+<path d="M200,268 v-40 a20,20 0 0 1 40,0 v40 Z" fill="#2F7A22"/>
+
+<!-- Tarifvertrag auf dem Tisch -->
+<rect x="84" y="164" width="104" height="104" rx="3" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<text x="136" y="184" text-anchor="middle" font-size="13" font-weight="700">Tarifvertrag</text>
+<g font-size="13"><text x="96" y="206">• Lohn</text><text x="96" y="226">• Urlaub</text><text x="96" y="246">• Arbeitszeit</text></g>
+<!-- Tisch -->
+<rect x="24" y="268" width="226" height="12" rx="2" fill="#bcaaa4" stroke="#5d4037" stroke-width="2"/>
+<g stroke="#5d4037" stroke-width="4"><line x1="40" y1="280" x2="40" y2="326"/><line x1="234" y1="280" x2="234" y2="326"/></g>
+
+<!-- Staat draußen -->
+<rect x="276" y="136" width="118" height="40" rx="6" fill="#78909c"/>
+<text x="335" y="153" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Staat /</text>
+<text x="335" y="169" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Bundesregierung</text>
+<circle cx="352" cy="204" r="12" fill="#78909c"/>
+<path d="M332,284 v-48 a20,20 0 0 1 40,0 v48 Z" fill="#78909c"/>
+<!-- Stopp-Hand -->
+<circle cx="300" cy="262" r="28" fill="#c62828"/>
+<g fill="#fff">
+<rect x="288" y="262" width="26" height="22" rx="6"/>
+<rect x="288" y="244" width="5.5" height="22" rx="2.5"/>
+<rect x="295" y="240" width="5.5" height="26" rx="2.5"/>
+<rect x="302" y="242" width="5.5" height="24" rx="2.5"/>
+<rect x="309" y="247" width="5.5" height="19" rx="2.5"/>
+<rect x="278" y="262" width="14" height="6" rx="3" transform="rotate(-35 290 265)"/>
+</g>
+<text x="335" y="312" text-anchor="middle" font-size="15" font-weight="700" fill="#c62828">bleibt</text>
+<text x="335" y="330" text-anchor="middle" font-size="15" font-weight="700" fill="#c62828">draußen</text>
+
+<rect x="10" y="346" width="380" height="44" rx="10" fill="#EEF7EA" stroke="#2F7A22" stroke-width="2"/>
+<text x="200" y="374" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">Ergebnis: der Tarifvertrag</text>
+</svg>

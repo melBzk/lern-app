@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 450" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Vergleich Autofahren mit 17. Links ein Auto mit Schild 17, am Steuer eine junge Person, dabei eine erwachsene Begleitperson: mit 17 fahren, aber mit Extra-Regeln. Rechts dasselbe Auto ohne Beifahrer, die Person ist älter: ab 18 normale Regeln. Darunter dieselbe Idee im Betrieb: junger Azubi mit Schutzschild JArbSchG, erwachsene Person mit Schild ArbZG.</title>
+<rect width="400" height="450" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="18" font-weight="700" fill="#102E69">Wie beim Autofahren</text>
+
+<rect x="6" y="40" width="190" height="196" rx="12" fill="#eef3fb" stroke="#1565c0" stroke-width="2"/>
+<rect x="204" y="40" width="190" height="196" rx="12" fill="#eef6ea" stroke="#2F7A22" stroke-width="2"/>
+
+<!-- Auto links (fährt nach rechts) -->
+<path d="M18,148 V128 C18,120 24,116 32,116 L54,114 L74,92 H136 L162,114 L176,118 C182,120 184,124 184,130 V148 Z" fill="#1565c0"/>
+<path d="M80,98 H104 V114 H64 Z" fill="#cfe3f7"/><path d="M110,98 H132 L152,114 H110 Z" fill="#cfe3f7"/>
+<circle cx="90" cy="104" r="7" fill="#ffe0b2" stroke="#102E69" stroke-width="1.5"/>
+<circle cx="122" cy="104" r="7" fill="#ffe0b2" stroke="#102E69" stroke-width="1.5"/>
+<path d="M84,100 a7,7 0 0 1 12,-2" fill="#9e9e9e"/>
+<circle cx="50" cy="150" r="12" fill="#222"/><circle cx="50" cy="150" r="5" fill="#bbb"/>
+<circle cx="150" cy="150" r="12" fill="#222"/><circle cx="150" cy="150" r="5" fill="#bbb"/>
+<rect x="20" y="122" width="26" height="18" rx="3" fill="#fff" stroke="#c62828" stroke-width="2"/>
+<text x="33" y="136" text-anchor="middle" font-size="13" font-weight="700" fill="#c62828">17</text>
+<text x="80" y="88" text-anchor="middle" font-size="13" fill="#102E69">Begleitperson</text>
+<text x="101" y="188" text-anchor="middle" font-size="15" font-weight="700" fill="#1565c0">mit 17: fahren,</text>
+<text x="101" y="208" text-anchor="middle" font-size="14" fill="#1565c0">aber mit Extra-Regeln</text>
+
+<!-- Auto rechts -->
+<path d="M216,148 V128 C216,120 222,116 230,116 L252,114 L272,92 H334 L360,114 L374,118 C380,120 382,124 382,130 V148 Z" fill="#2F7A22"/>
+<path d="M278,98 H302 V114 H262 Z" fill="#d9efcf"/><path d="M308,98 H330 L350,114 H308 Z" fill="#d9efcf"/>
+<circle cx="320" cy="104" r="7" fill="#ffe0b2" stroke="#102E69" stroke-width="1.5"/>
+<path d="M313,102 a7,7 0 0 1 14,0 Z" fill="#6d4c41"/>
+<circle cx="248" cy="150" r="12" fill="#222"/><circle cx="248" cy="150" r="5" fill="#bbb"/>
+<circle cx="348" cy="150" r="12" fill="#222"/><circle cx="348" cy="150" r="5" fill="#bbb"/>
+<text x="299" y="188" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">ab 18:</text>
+<text x="299" y="208" text-anchor="middle" font-size="14" fill="#2F7A22">normale Regeln</text>
+
+<!-- Betrieb -->
+<text x="200" y="266" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">Bei der Arbeit genauso</text>
+<rect x="6" y="278" width="190" height="164" rx="12" fill="#eef3fb" stroke="#1565c0" stroke-width="2"/>
+<rect x="204" y="278" width="190" height="164" rx="12" fill="#eef6ea" stroke="#2F7A22" stroke-width="2"/>
+<!-- Azubi mit Schild -->
+<circle cx="64" cy="312" r="13" fill="#ffe0b2" stroke="#102E69" stroke-width="2"/>
+<path d="M52,308 a13,12 0 0 1 24,0 Z" fill="#e0a83a"/>
+<path d="M40,376 C40,346 50,332 64,332 C78,332 88,346 88,376 Z" fill="#1565c0"/>
+<path d="M98,312 h76 v30 c0,20 -22,32 -38,38 c-16,-6 -38,-18 -38,-38 Z" fill="#fff" stroke="#1565c0" stroke-width="3"/>
+<text x="136" y="340" text-anchor="middle" font-size="15" font-weight="700" fill="#1565c0">JArbSchG</text>
+<text x="101" y="412" text-anchor="middle" font-size="15" font-weight="700" fill="#1565c0">Azubi unter 18</text>
+<!-- Erwachsene mit Schild -->
+<circle cx="262" cy="310" r="14" fill="#ffe0b2" stroke="#102E69" stroke-width="2"/>
+<path d="M248,308 C246,290 278,290 276,308 C272,300 252,300 248,308 Z" fill="#6d4c41"/>
+<path d="M236,376 C236,346 246,330 262,330 C278,330 288,346 288,376 Z" fill="#2F7A22"/>
+<rect x="300" y="316" width="76" height="36" rx="6" fill="#fff" stroke="#2F7A22" stroke-width="3"/>
+<text x="338" y="340" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">ArbZG</text>
+<line x1="338" y1="352" x2="338" y2="376" stroke="#8d6e63" stroke-width="4"/>
+<text x="299" y="412" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">Erwachsene ab 18</text>
+</svg>

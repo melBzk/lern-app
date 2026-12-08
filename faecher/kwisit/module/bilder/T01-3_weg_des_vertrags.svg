@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Der Weg des Ausbildungsvertrags in 6 Schritten von oben nach unten. 1: Betrieb und Azubi schließen den Vertrag vor Ausbildungsbeginn. Die Schritte 2 bis 4 macht der Betrieb, also der Ausbildende. 2: Er hält den Inhalt in Textform fest, spätestens vor Beginn. 3: Er gibt den Vertrag der Azubi, auf Papier oder elektronisch; die Azubi bestätigt den Empfang. 4: Er beantragt unverzüglich die Eintragung bei der IHK. 5: Die IHK prüft und trägt den Vertrag ins Verzeichnis ein, kostenlos für Azubis. 6: Das öffnet die Tür zur Zulassung zur Abschlussprüfung.</title>
+<defs>
+<marker id="an" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#102E69"/></marker>
+</defs>
+<rect width="400" height="500" fill="#fff"/>
+
+<!-- Band: macht der Betrieb (Schritte 2-4) -->
+<rect x="6" y="114" width="388" height="222" rx="12" fill="#DCE6F5"/>
+<text x="388" y="132" text-anchor="end" font-size="13" font-weight="700" fill="#102E69">2–4 macht der Betrieb (Ausbildender)</text>
+
+<!-- Verbindungspfeile -->
+<g stroke="#102E69" stroke-width="3">
+<line x1="30" y1="90" x2="30" y2="144" marker-end="url(#an)"/>
+<line x1="30" y1="182" x2="30" y2="214" marker-end="url(#an)"/>
+<line x1="30" y1="252" x2="30" y2="278" marker-end="url(#an)"/>
+<line x1="30" y1="316" x2="30" y2="358" marker-end="url(#an)"/>
+<line x1="30" y1="396" x2="30" y2="428" marker-end="url(#an)"/>
+</g>
+<!-- Nummern -->
+<g fill="#102E69"><circle cx="30" cy="74" r="15"/><circle cx="30" cy="166" r="15"/><circle cx="30" cy="236" r="15"/><circle cx="30" cy="300" r="15"/><circle cx="30" cy="380" r="15"/></g>
+<circle cx="30" cy="450" r="15" fill="#2F7A22"/>
+<g font-size="16" font-weight="700" fill="#fff" text-anchor="middle"><text x="30" y="80">1</text><text x="30" y="172">2</text><text x="30" y="242">3</text><text x="30" y="306">4</text><text x="30" y="386">5</text><text x="30" y="456">6</text></g>
+
+<!-- 1 Handschlag -->
+<path d="M52,84 L72,72 L77,81 L57,93 Z" fill="#102E69"/>
+<path d="M114,84 L94,72 L89,81 L109,93 Z" fill="#D9690B"/>
+<ellipse cx="83" cy="78" rx="13" ry="8" fill="#e9b98f"/>
+<text x="122" y="70" font-size="15" font-weight="700" fill="#102E69">Vertrag schließen</text>
+<text x="122" y="90" font-size="13" fill="#333">Betrieb + Azubi, vor Ausbildungsbeginn</text>
+
+<!-- 2 Blatt + Laptop -->
+<path d="M56,146 H74 L82,154 V184 H56 Z" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<g stroke="#9aa7bd" stroke-width="2"><line x1="61" y1="162" x2="77" y2="162"/><line x1="61" y1="170" x2="77" y2="170"/></g>
+<rect x="88" y="160" width="24" height="16" rx="2" fill="#A9DB97" stroke="#102E69" stroke-width="2"/>
+<rect x="84" y="176" width="32" height="5" rx="2" fill="#102E69"/>
+<text x="122" y="162" font-size="15" font-weight="700" fill="#102E69">Inhalt in Textform festhalten</text>
+<text x="122" y="182" font-size="13" fill="#333">spätestens vor Beginn</text>
+
+<!-- 3 Blatt zur Azubi + Haken -->
+<path d="M54,220 H68 L74,226 V248 H54 Z" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<path d="M78,236 H88" stroke="#102E69" stroke-width="2"/><path d="M86,232 L92,236 L86,240 Z" fill="#102E69"/>
+<g fill="#D9690B"><circle cx="104" cy="224" r="7"/><path d="M93,252 V244 A11,9 0 0 1 115,244 V252 Z"/></g>
+<circle cx="114" cy="252" r="7" fill="#2F7A22"/><path d="M110,252 l3,3 l5,-6" fill="none" stroke="#fff" stroke-width="2"/>
+<text x="122" y="226" font-size="15" font-weight="700" fill="#102E69">Vertrag der Azubi geben</text>
+<text x="122" y="245" font-size="13" fill="#333">auf Papier oder elektronisch</text>
+<text x="122" y="263" font-size="13" fill="#333">Azubi bestätigt den Empfang</text>
+
+<!-- 4 Briefumschlag -->
+<rect x="58" y="286" width="50" height="30" rx="3" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<path d="M58,286 L83,304 L108,286" fill="none" stroke="#102E69" stroke-width="2"/>
+<text x="122" y="296" font-size="15" font-weight="700" fill="#102E69">Eintragung bei der IHK</text>
+<text x="122" y="316" font-size="13" fill="#333">beantragen – unverzüglich</text>
+
+<!-- 5 IHK-Gebäude mit Liste -->
+<path d="M54,366 L80,354 L106,366 Z" fill="#102E69"/>
+<rect x="56" y="366" width="48" height="4" fill="#102E69"/>
+<g fill="#102E69"><rect x="60" y="372" width="6" height="22"/><rect x="72" y="372" width="6" height="22"/><rect x="84" y="372" width="6" height="22"/><rect x="96" y="372" width="6" height="22"/></g>
+<rect x="54" y="394" width="52" height="5" fill="#102E69"/>
+<text x="122" y="372" font-size="15" font-weight="700" fill="#102E69">IHK prüft und trägt ins</text>
+<text x="122" y="391" font-size="15" font-weight="700" fill="#102E69">Verzeichnis ein</text>
+<text x="122" y="409" font-size="13" fill="#333">kostenlos für Azubis</text>
+
+<!-- 6 Tür -->
+<rect x="66" y="426" width="36" height="52" rx="3" fill="#e8f5e3" stroke="#2F7A22" stroke-width="3"/>
+<circle cx="94" cy="454" r="3" fill="#2F7A22"/>
+<text x="122" y="446" font-size="16" font-weight="700" fill="#2F7A22">Zulassung zur</text>
+<text x="122" y="466" font-size="16" font-weight="700" fill="#2F7A22">Abschlussprüfung</text>
+</svg>

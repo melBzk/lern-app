@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 516" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Lohn- und Gehaltsgruppen als Treppe mit vier Stufen, Gruppe 1 bis Gruppe 4. Links ein Zettel aus dem Manteltarif: Welche Tätigkeit gehört in welche Gruppe? Tätigkeitsmerkmale. Rechts oben ein Kasten Lohn- und Gehaltstarif: Betrag je Gruppe, auf jeder Stufe ein Geldschein mit Betrag. Eine Figur steht auf Stufe 2. Unten der Weg: 1 deine Tätigkeit, 2 deine Gruppe laut Manteltarif, 3 dein Betrag laut Lohn- und Gehaltstarif.</title>
+<defs>
+<marker id="pn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#102E69"/></marker>
+</defs>
+<rect width="400" height="516" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Die Gruppen – wer regelt was?</text>
+
+<g transform="translate(0,-64)">
+<!-- Zettel Manteltarif -->
+<rect x="10" y="196" width="104" height="194" rx="4" fill="#EAF0FA" stroke="#102E69" stroke-width="1.5"/>
+<rect x="10" y="196" width="104" height="28" rx="4" fill="#102E69"/>
+<text x="62" y="215" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Manteltarif</text>
+<g font-size="13">
+<text x="18" y="246">Welche</text>
+<text x="18" y="263">Tätigkeit</text>
+<text x="18" y="280">gehört in</text>
+<text x="18" y="297">welche</text>
+<text x="18" y="314">Gruppe?</text>
+<text x="18" y="344" fill="#102E69">(Tätigkeits-</text>
+<text x="18" y="361" fill="#102E69">merkmale)</text>
+</g>
+
+<!-- Kasten Lohn- und Gehaltstarif -->
+<rect x="196" y="112" width="194" height="70" rx="6" fill="#2F7A22"/>
+<text x="293" y="134" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Lohn- und Gehaltstarif</text>
+<text x="293" y="154" text-anchor="middle" font-size="13" fill="#fff">Betrag je Gruppe</text>
+<text x="293" y="172" text-anchor="middle" font-size="13" fill="#fff">(Geldscheine)</text>
+
+<!-- Treppe -->
+<g fill="#A9DB97" stroke="#2F7A22" stroke-width="2">
+<rect x="124" y="380" width="66" height="60"/>
+<rect x="190" y="320" width="66" height="120"/>
+<rect x="256" y="260" width="66" height="180"/>
+<rect x="322" y="200" width="66" height="240"/>
+</g>
+<g font-size="13" font-weight="700" text-anchor="middle" fill="#1d5214">
+<text x="157" y="397">Gruppe 1</text>
+<text x="223" y="337">Gruppe 2</text>
+<text x="289" y="277">Gruppe 3</text>
+<text x="355" y="217">Gruppe 4</text>
+</g>
+<!-- Geldscheine -->
+<g fill="#fff" stroke="#2F7A22" stroke-width="1.5">
+<rect x="135" y="405" width="44" height="24" rx="3"/>
+<rect x="267" y="285" width="44" height="24" rx="3"/>
+<rect x="333" y="225" width="44" height="24" rx="3"/>
+</g>
+<rect x="201" y="345" width="44" height="24" rx="3" fill="#fff8e1" stroke="#F2B100" stroke-width="2.5"/>
+<g font-size="13" text-anchor="middle" font-weight="700">
+<text x="157" y="422">… €</text>
+<text x="223" y="362">… €</text>
+<text x="289" y="302">… €</text>
+<text x="355" y="242">… €</text>
+</g>
+<!-- Figur auf Stufe 2 -->
+<circle cx="223" cy="272" r="10" fill="#102E69"/>
+<path d="M207,320 v-22 a16,16 0 0 1 32,0 v22 Z" fill="#102E69"/>
+<text x="168" y="282" text-anchor="end" font-size="13" font-weight="700" fill="#102E69">du</text>
+<line x1="172" y1="278" x2="204" y2="282" stroke="#102E69" stroke-width="2" marker-end="url(#pn)"/>
+
+<!-- Weg unten -->
+<g fill="#EAF0FA" stroke="#102E69" stroke-width="1.5">
+<rect x="10" y="466" width="108" height="64" rx="8"/>
+<rect x="146" y="466" width="108" height="64" rx="8"/>
+<rect x="282" y="466" width="108" height="64" rx="8"/>
+</g>
+<rect x="282" y="466" width="108" height="64" rx="8" fill="#fff8e1" stroke="#F2B100" stroke-width="2"/>
+<g text-anchor="middle">
+<text x="64" y="490" font-size="14" font-weight="700">1 deine</text>
+<text x="64" y="508" font-size="14" font-weight="700">Tätigkeit</text>
+<text x="200" y="490" font-size="14" font-weight="700">2 deine</text>
+<text x="200" y="508" font-size="14" font-weight="700">Gruppe</text>
+<text x="200" y="524" font-size="13" fill="#102E69">(Mantel)</text>
+<text x="336" y="490" font-size="14" font-weight="700">3 dein</text>
+<text x="336" y="508" font-size="14" font-weight="700">Betrag</text>
+<text x="336" y="524" font-size="13" fill="#2F7A22">(Lohn/Gehalt)</text>
+</g>
+<line x1="120" y1="498" x2="142" y2="498" stroke="#102E69" stroke-width="3" marker-end="url(#pn)"/>
+<line x1="256" y1="498" x2="278" y2="498" stroke="#102E69" stroke-width="3" marker-end="url(#pn)"/>
+<text x="200" y="560" text-anchor="middle" font-size="13">Beide Verträge arbeiten zusammen.</text>
+</g>
+</svg>

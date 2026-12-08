@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 720" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222" role="img">
+<title>Alltagsvergleich Familie: Die Eltern sind der Arbeitgeber, die Kinder der Betriebsrat. 1 Info: Die Mutter zeigt ein Plakat „Wir bauen an!“, die Kinder werden nur informiert und entscheiden nicht mit. 2 Beratung: Die Kinder sagen zu zwei Sofa-Entwürfen „Wir finden B besser“, die Eltern entscheiden. 3 Widerspruch: Ein Kind sagt Nein zum neuen Babysitter, die Oma prüft das Nein und kann es aufheben; die Oma steht für das Arbeitsgericht. 4 Mitbestimmung: Alle Hände liegen auf der Urlaubskarte, das Ziel steht erst fest, wenn alle Ja sagen; bei Streit entscheidet eine Schlichtungsrunde, sie steht für die Einigungsstelle. Wo der Vergleich hinkt: Im Betrieb legt ein Gesetz, das BetrVG, fest, welche Frage auf welche Stufe gehört.</title>
+<rect width="400" height="720" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="18" font-weight="700" fill="#102E69">Familie plant</text>
+<rect x="14" y="38" width="180" height="24" rx="12" fill="#102E69"/>
+<text x="104" y="55" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Eltern = Arbeitgeber</text>
+<rect x="206" y="38" width="180" height="24" rx="12" fill="#2F7A22"/>
+<text x="296" y="55" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Kinder = Betriebsrat</text>
+
+<g fill="#f5f5f5" stroke="#bbb" stroke-width="1.5">
+<rect x="10" y="72" width="185" height="236" rx="10"/>
+<rect x="205" y="72" width="185" height="236" rx="10"/>
+<rect x="10" y="318" width="185" height="236" rx="10"/>
+<rect x="205" y="318" width="185" height="236" rx="10"/>
+</g>
+
+<!-- 1 Info -->
+<g transform="translate(10 72)">
+<text x="12" y="24" font-size="15" font-weight="700">1 · Info</text>
+<circle cx="36" cy="80" r="10" fill="#102E69"/>
+<rect x="23" y="92" width="26" height="52" rx="8" fill="#102E69"/>
+<line x1="47" y1="100" x2="64" y2="84" stroke="#102E69" stroke-width="5" stroke-linecap="round"/>
+<rect x="60" y="42" width="116" height="40" rx="4" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<text x="118" y="67" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">Wir bauen an!</text>
+<circle cx="112" cy="122" r="8" fill="#2F7A22"/><rect x="102" y="132" width="20" height="30" rx="6" fill="#2F7A22"/>
+<circle cx="146" cy="122" r="8" fill="#2F7A22"/><rect x="136" y="132" width="20" height="30" rx="6" fill="#2F7A22"/>
+<text x="92" y="200" text-anchor="middle" font-size="13">Kinder hören nur zu –</text>
+<text x="92" y="222" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">entscheiden nicht mit</text>
+</g>
+
+<!-- 2 Beratung -->
+<g transform="translate(205 72)">
+<text x="12" y="24" font-size="15" font-weight="700">2 · Beratung</text>
+<g fill="#fff" stroke="#555" stroke-width="1.5"><rect x="10" y="38" width="50" height="44" rx="3"/><rect x="66" y="38" width="50" height="44" rx="3"/></g>
+<text x="35" y="56" text-anchor="middle" font-size="14" font-weight="700">A</text>
+<text x="91" y="56" text-anchor="middle" font-size="14" font-weight="700">B</text>
+<g fill="#a1887f"><rect x="20" y="62" width="30" height="12" rx="3"/><rect x="74" y="64" width="34" height="10" rx="3"/><rect x="74" y="60" width="8" height="14" rx="2"/><rect x="100" y="60" width="8" height="14" rx="2"/></g>
+<circle cx="158" cy="56" r="10" fill="#102E69"/><rect x="145" y="68" width="26" height="52" rx="8" fill="#102E69"/>
+<circle cx="24" cy="142" r="8" fill="#2F7A22"/><rect x="14" y="152" width="20" height="30" rx="6" fill="#2F7A22"/>
+<circle cx="48" cy="142" r="8" fill="#2F7A22"/><rect x="38" y="152" width="20" height="30" rx="6" fill="#2F7A22"/>
+<rect x="66" y="124" width="104" height="44" rx="10" fill="#fff" stroke="#2F7A22" stroke-width="2"/>
+<path d="M72,150 l-14,-2 l14,10" fill="#fff" stroke="#2F7A22" stroke-width="2" stroke-linejoin="round"/>
+<text x="118" y="142" text-anchor="middle" font-size="13">Wir finden</text>
+<text x="118" y="160" text-anchor="middle" font-size="13" font-weight="700">B besser</text>
+<text x="92" y="200" text-anchor="middle" font-size="13">Kinder sagen ihre Meinung,</text>
+<text x="92" y="222" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">Eltern entscheiden</text>
+</g>
+
+<!-- 3 Widerspruch -->
+<g transform="translate(10 318)">
+<text x="12" y="24" font-size="15" font-weight="700">3 · Widerspruch</text>
+<circle cx="26" cy="104" r="8" fill="#2F7A22"/><rect x="16" y="114" width="20" height="30" rx="6" fill="#2F7A22"/>
+<polygon points="50,62 66,62 78,74 78,90 66,102 50,102 38,90 38,74" fill="#c62828"/>
+<text x="58" y="87" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Nein</text>
+<line x1="34" y1="118" x2="46" y2="104" stroke="#2F7A22" stroke-width="4" stroke-linecap="round"/>
+<circle cx="106" cy="86" r="10" fill="#78909c"/><rect x="93" y="98" width="26" height="50" rx="8" fill="#78909c"/>
+<text x="106" y="168" text-anchor="middle" font-size="13">Babysitter</text>
+<circle cx="154" cy="86" r="10" fill="#bcaaa4"/><circle cx="154" cy="73" r="6" fill="#e0e0e0" stroke="#999"/>
+<rect x="141" y="98" width="26" height="50" rx="8" fill="#6d4c41"/>
+<rect x="160" y="88" width="12" height="6" rx="2" fill="#F2B100" stroke="#222" stroke-width="1"/>
+<text x="154" y="168" text-anchor="middle" font-size="13">Oma</text>
+<text x="92" y="200" text-anchor="middle" font-size="13">Kind sagt Nein – Oma</text>
+<text x="92" y="222" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">kann es aufheben</text>
+</g>
+
+<!-- 4 Mitbestimmung -->
+<g transform="translate(205 318)">
+<text x="12" y="24" font-size="15" font-weight="700">4 · Mitbestimmung</text>
+<rect x="34" y="56" width="118" height="80" rx="4" fill="#dbeefc" stroke="#555" stroke-width="1.5"/>
+<path d="M34,100 q30,-24 56,-6 t62,-10 v52 h-118 z" fill="#c8e6c9"/>
+<circle cx="98" cy="84" r="6" fill="#c62828"/><line x1="98" y1="90" x2="98" y2="100" stroke="#c62828" stroke-width="2.5"/>
+<!-- Hände: zwei navy (Eltern), zwei grün (Kinder) -->
+<rect x="8" y="64" width="30" height="10" rx="4" fill="#102E69"/><ellipse cx="42" cy="69" rx="8" ry="6" fill="#f0c8a0" stroke="#8d6e63"/>
+<rect x="148" y="64" width="30" height="10" rx="4" fill="#102E69"/><ellipse cx="144" cy="69" rx="8" ry="6" fill="#f0c8a0" stroke="#8d6e63"/>
+<rect x="8" y="118" width="30" height="10" rx="4" fill="#2F7A22"/><ellipse cx="42" cy="123" rx="8" ry="6" fill="#f0c8a0" stroke="#8d6e63"/>
+<rect x="148" y="118" width="30" height="10" rx="4" fill="#2F7A22"/><ellipse cx="144" cy="123" rx="8" ry="6" fill="#f0c8a0" stroke="#8d6e63"/>
+<text x="93" y="162" text-anchor="middle" font-size="13" fill="#555">Urlaubskarte</text>
+<text x="92" y="200" text-anchor="middle" font-size="13">Ziel steht erst fest,</text>
+<text x="92" y="222" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">wenn alle Ja sagen</text>
+</g>
+
+<rect x="10" y="564" width="380" height="74" rx="10" fill="#eef7ea" stroke="#2F7A22" stroke-width="2"/>
+<text x="200" y="586" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">Stufe 3: Oma = Arbeitsgericht</text>
+<text x="200" y="608" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">Stufe 4: Streit? Schlichtungsrunde</text>
+<text x="200" y="628" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">= Einigungsstelle</text>
+<rect x="10" y="648" width="380" height="64" rx="10" fill="#fff8e1" stroke="#F2B100" stroke-width="2"/>
+<text x="200" y="671" text-anchor="middle" font-size="13" font-weight="700">Wo der Vergleich hinkt:</text>
+<text x="200" y="689" text-anchor="middle" font-size="13">Im Betrieb legt ein Gesetz (BetrVG) fest,</text>
+<text x="200" y="705" text-anchor="middle" font-size="13">welche Frage auf welche Stufe gehört.</text>
+</svg>

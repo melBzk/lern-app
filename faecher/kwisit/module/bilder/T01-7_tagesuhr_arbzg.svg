@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Arbeitszeitgesetz für Erwachsene. Arbeitszeit-Leiste von 0 bis 10 Stunden: dunkelblau höchstens 8 Stunden je Werktag, hellblau bis 10 Stunden, aber nur wenn im Durchschnitt von 6 Monaten oder 24 Wochen 8 Stunden bleiben. Marke bei 6 Stunden: mehr als 6 Stunden Arbeit, mindestens 30 Minuten Pause. Marke bei 9 Stunden: mehr als 9 Stunden, mindestens 45 Minuten Pause. Nie länger als 6 Stunden am Stück ohne Pause. Nach Feierabend dunkler Block mit Mond: Ruhezeit mindestens 11 Stunden am Stück, zum Beispiel Schluss 22 Uhr, frühestens wieder 9 Uhr. Wochenleiste: Montag bis Samstag sind Werktage, Sonntag rot: Sonntagsruhe; Ausnahme: wer sonntags arbeitet, bekommt einen Ersatzruhetag innerhalb von 2 Wochen.</title>
+<rect width="400" height="560" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="18" font-weight="700" fill="#102E69">Arbeitszeitgesetz: dein Arbeitstag</text>
+
+<!-- Teil A -->
+<text x="20" y="56" font-size="15" font-weight="700" fill="#102E69">1 Arbeitszeit je Werktag</text>
+<text x="226" y="78" text-anchor="end" font-size="14" font-weight="700" fill="#c62828">mehr als 6 h →</text>
+<text x="226" y="95" text-anchor="end" font-size="14" fill="#c62828">mind. 30 min Pause</text>
+<rect x="30" y="104" width="272" height="42" fill="#102E69"/>
+<rect x="302" y="104" width="68" height="42" fill="#c5d3ee" stroke="#102E69" stroke-width="2" stroke-dasharray="5 3"/>
+<text x="166" y="131" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">höchstens 8 h</text>
+<text x="336" y="130" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">bis 10 h</text>
+<path d="M330,146 L336,138 L342,146 Z" fill="#c62828"/>
+<!-- Pausenmarken -->
+<line x1="234" y1="84" x2="234" y2="146" stroke="#c62828" stroke-width="4"/>
+<path d="M226,100 h16 v6 a8,8 0 0 1 -16,0 Z" fill="#c62828"/>
+<line x1="336" y1="146" x2="336" y2="186" stroke="#c62828" stroke-width="4"/>
+<text x="380" y="204" text-anchor="end" font-size="14" font-weight="700" fill="#c62828">mehr als 9 h →</text>
+<text x="380" y="221" text-anchor="end" font-size="14" fill="#c62828">mind. 45 min Pause</text>
+<!-- Skala -->
+<g stroke="#555" stroke-width="1.5">
+<line x1="30" y1="146" x2="30" y2="154"/><line x1="98" y1="146" x2="98" y2="152"/><line x1="166" y1="146" x2="166" y2="152"/><line x1="234" y1="146" x2="234" y2="154"/><line x1="302" y1="146" x2="302" y2="154"/><line x1="370" y1="146" x2="370" y2="154"/>
+</g>
+<g font-size="13" fill="#555" text-anchor="middle">
+<text x="30" y="170">0 h</text><text x="98" y="170">2</text><text x="166" y="170">4</text><text x="234" y="170">6</text><text x="302" y="170">8</text><text x="370" y="170">10</text>
+</g>
+<rect x="20" y="234" width="360" height="48" rx="8" fill="#eef3fb"/>
+<text x="30" y="254" font-size="13" fill="#102E69">bis 10 h nur, wenn im Durchschnitt von</text>
+<text x="30" y="272" font-size="13" fill="#102E69">6 Monaten oder 24 Wochen 8 h je Werktag bleiben</text>
+<text x="20" y="302" font-size="13" font-weight="700" fill="#c62828">Nie länger als 6 h am Stück ohne Pause.</text>
+
+<!-- Teil B -->
+<text x="20" y="334" font-size="15" font-weight="700" fill="#102E69">2 Nach Feierabend</text>
+<rect x="30" y="344" width="340" height="46" rx="6" fill="#1a2340"/>
+<path d="M58,354 a13,13 0 1 0 12,20 a10,10 0 1 1 -12,-20 Z" fill="#F9C80E"/>
+<text x="210" y="373" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">Ruhezeit mind. 11 h am Stück</text>
+<text x="30" y="410" font-size="13" fill="#555">Beispiel: Schluss 22:00 → frühestens 9:00 wieder</text>
+
+<!-- Teil C -->
+<text x="20" y="442" font-size="15" font-weight="700" fill="#102E69">3 Woche</text>
+<g fill="#eef3fb" stroke="#102E69" stroke-width="2">
+<rect x="30" y="452" width="44" height="36" rx="5"/><rect x="78" y="452" width="44" height="36" rx="5"/><rect x="126" y="452" width="44" height="36" rx="5"/><rect x="174" y="452" width="44" height="36" rx="5"/><rect x="222" y="452" width="44" height="36" rx="5"/><rect x="270" y="452" width="44" height="36" rx="5"/>
+</g>
+<rect x="326" y="452" width="44" height="36" rx="5" fill="#c62828"/>
+<g font-size="14" font-weight="700" text-anchor="middle" fill="#102E69">
+<text x="52" y="475">Mo</text><text x="100" y="475">Di</text><text x="148" y="475">Mi</text><text x="196" y="475">Do</text><text x="244" y="475">Fr</text><text x="292" y="475">Sa</text>
+<text x="348" y="475" fill="#fff">So</text>
+</g>
+<path d="M30,494 v6 h284 v-6" fill="none" stroke="#102E69" stroke-width="2"/>
+<text x="172" y="516" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">Werktage</text>
+<text x="370" y="516" text-anchor="end" font-size="14" font-weight="700" fill="#c62828">Sonntagsruhe</text>
+<text x="370" y="542" text-anchor="end" font-size="13" fill="#c62828">Ausnahme: Ersatzruhetag innerhalb von 2 Wochen</text>
+</svg>

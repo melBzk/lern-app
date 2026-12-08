@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 430" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Verkehrsschilder kennst du schon. Obere Reihe Straße: rundes weißes Schild mit rotem Rand heißt verboten, rundes blaues Schild mit weißem Pfeil heißt du musst, weißes Dreieck mit rotem Rand heißt Achtung, daneben ein Polizist mit Kelle, der kontrolliert. Untere Reihe Betrieb: rundes rotes Verbotszeichen, rundes blaues Gebotszeichen, gelbes Warndreieck mit schwarzem Rand, grünes Rettungszeichen mit Notausgang-Figur, daneben eine Kontrolleurin mit Klemmbrett. Zwischen den Reihen Gleichheitszeichen bei Kreis, Kreis und Dreieck. Beim grünen Rechteck ein Fragezeichen: gibt es auf der Straße nicht. Unterschied: Warnzeichen im Betrieb sind gelb.</title>
+<rect width="400" height="430" fill="#fff"/>
+
+<!-- Reihe Straße -->
+<rect x="6" y="6" width="388" height="176" rx="12" fill="#f3f3f3" stroke="#bdbdbd" stroke-width="1.5"/>
+<text x="18" y="30" font-size="16" font-weight="700" fill="#555">Straße</text>
+<!-- Verbot Straße -->
+<circle cx="45" cy="85" r="28" fill="#fff" stroke="#c62828" stroke-width="7"/>
+<!-- Gebot Straße -->
+<circle cx="125" cy="85" r="28" fill="#1565c0"/>
+<path d="M125,104 V74" stroke="#fff" stroke-width="6"/>
+<path d="M113,78 L125,63 L137,78 Z" fill="#fff"/>
+<!-- Achtung Straße -->
+<path d="M205,56 L236,110 L174,110 Z" fill="#fff" stroke="#c62828" stroke-width="6" stroke-linejoin="round"/>
+<rect x="202" y="74" width="6" height="20" rx="2" fill="#222"/><circle cx="205" cy="101" r="3.5" fill="#222"/>
+<!-- leer: Rettung -->
+<rect x="259" y="61" width="52" height="48" rx="4" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="285" y="95" text-anchor="middle" font-size="28" font-weight="700" fill="#9e9e9e">?</text>
+<!-- Polizist -->
+<circle cx="356" cy="66" r="11" fill="#ffe0b2" stroke="#102E69" stroke-width="2"/>
+<rect x="343" y="50" width="26" height="8" rx="3" fill="#102E69"/>
+<path d="M340,120 C340,90 346,80 356,80 C366,80 372,90 372,120 Z" fill="#102E69"/>
+<line x1="370" y1="92" x2="384" y2="74" stroke="#555" stroke-width="3"/>
+<circle cx="387" cy="66" r="9" fill="#fff" stroke="#c62828" stroke-width="5"/>
+<g text-anchor="middle" font-size="13" fill="#333">
+<text x="45" y="138">verboten</text>
+<text x="125" y="138">du musst</text>
+<text x="205" y="138">Achtung</text>
+<text x="285" y="132" fill="#757575">gibt es auf</text><text x="285" y="148" fill="#757575">der Straße</text><text x="285" y="164" fill="#757575">nicht</text>
+<text x="356" y="138">Polizei</text><text x="356" y="154">kontrolliert</text>
+</g>
+
+<!-- Gleich-Zeichen -->
+<g font-size="26" font-weight="700" fill="#2F7A22" text-anchor="middle">
+<text x="45" y="208">=</text><text x="125" y="208">=</text><text x="205" y="208">=</text><text x="356" y="208">=</text>
+</g>
+<text x="285" y="208" text-anchor="middle" font-size="24" font-weight="700" fill="#c62828">?</text>
+
+<!-- Reihe Betrieb -->
+<rect x="6" y="218" width="388" height="176" rx="12" fill="#eef3fb" stroke="#102E69" stroke-width="2"/>
+<text x="18" y="242" font-size="16" font-weight="700" fill="#102E69">Betrieb</text>
+<!-- Verbot -->
+<circle cx="45" cy="297" r="28" fill="#fff" stroke="#c62828" stroke-width="7"/>
+<line x1="25" y1="277" x2="65" y2="317" stroke="#c62828" stroke-width="7"/>
+<!-- Gebot -->
+<circle cx="125" cy="297" r="28" fill="#1565c0"/>
+<path d="M108,303 a17,16 0 0 1 34,0 Z" fill="#fff"/>
+<rect x="104" y="302" width="42" height="5" rx="2" fill="#fff"/>
+<!-- Warnung -->
+<path d="M205,268 L236,322 L174,322 Z" fill="#F9C80E" stroke="#222" stroke-width="5" stroke-linejoin="round"/>
+<rect x="202" y="285" width="6" height="20" rx="2" fill="#222"/><circle cx="205" cy="313" r="3.5" fill="#222"/>
+<!-- Rettung -->
+<rect x="259" y="273" width="52" height="48" rx="4" fill="#1e8c3a"/>
+<rect x="294" y="279" width="12" height="36" fill="none" stroke="#fff" stroke-width="2.5"/>
+<circle cx="278" cy="284" r="4" fill="#fff"/>
+<path d="M278,290 L275,302 M276,302 L268,313 M276,302 L284,311 M277,293 L268,298 M277,293 L287,296" stroke="#fff" stroke-width="3" stroke-linecap="round" fill="none"/>
+<!-- Kontrolleurin -->
+<circle cx="356" cy="278" r="11" fill="#ffe0b2" stroke="#102E69" stroke-width="2"/>
+<path d="M346,272 a11,11 0 0 1 20,0" fill="#6d4c41"/>
+<path d="M340,332 C340,302 346,292 356,292 C366,292 372,302 372,332 Z" fill="#2F7A22"/>
+<rect x="364" y="298" width="20" height="26" rx="2" fill="#fff" stroke="#555" stroke-width="2"/>
+<path d="M368,306 h12 M368,312 h12 M368,318 h8" stroke="#555" stroke-width="1.5"/>
+<g text-anchor="middle" font-size="13" fill="#102E69">
+<text x="45" y="350" font-weight="700">Verbot</text>
+<text x="125" y="350" font-weight="700">Gebot</text>
+<text x="205" y="350" font-weight="700">Warnung</text>
+<text x="285" y="350" font-weight="700">Rettung</text>
+<text x="356" y="350">Amt</text><text x="356" y="366">kontrolliert</text>
+</g>
+
+<text x="200" y="418" text-anchor="middle" font-size="14" font-weight="700" fill="#c62828">Unterschied: Warnzeichen im Betrieb sind gelb.</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222" role="img">
+<title>JAV-Wahl als zwei Zeitstrahlen für das Alter von 14 bis 30. Wählen (aktives Wahlrecht): wer unter 18 ist oder Azubi ist, egal wie alt. Gewählt werden (passives Wahlrecht): wer unter 25 ist oder Azubi ist, egal wie alt. Betriebsratsmitglieder sind nicht in die JAV wählbar. Amtszeit 2 Jahre.</title>
+<rect width="400" height="440" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="18" font-weight="700" fill="#102E69">JAV: wer wählt, wer wird gewählt?</text>
+
+<!-- aktiv -->
+<text x="20" y="58" font-size="15" font-weight="700">wählen <tspan font-weight="400" fill="#555">(aktiv)</tspan></text>
+<rect x="40" y="68" width="80" height="24" rx="4" fill="#2F7A22"/>
+<text x="80" y="85" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">unter 18</text>
+<rect x="40" y="98" width="320" height="22" rx="4" fill="#A9DB97"/>
+<text x="200" y="114" text-anchor="middle" font-size="13" font-weight="700" fill="#1f5a16">oder Azubi – egal wie alt</text>
+<path d="M44,109 l12,-5 l12,5 l-12,5 z" fill="#102E69"/><line x1="66" y1="109" x2="66" y2="116" stroke="#102E69" stroke-width="1.5"/>
+<line x1="40" y1="128" x2="360" y2="128" stroke="#555" stroke-width="1.5"/>
+<g stroke="#555" stroke-width="1.5"><line x1="40" y1="124" x2="40" y2="132"/><line x1="120" y1="124" x2="120" y2="132"/><line x1="260" y1="124" x2="260" y2="132"/><line x1="360" y1="124" x2="360" y2="132"/></g>
+<g font-size="13" text-anchor="middle" fill="#555"><text x="40" y="146">14</text><text x="120" y="146">18</text><text x="260" y="146">25</text><text x="360" y="146">30</text></g>
+
+<!-- passiv -->
+<text x="20" y="184" font-size="15" font-weight="700">gewählt werden <tspan font-weight="400" fill="#555">(passiv)</tspan></text>
+<rect x="40" y="194" width="220" height="24" rx="4" fill="#2F7A22"/>
+<text x="150" y="211" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">unter 25</text>
+<rect x="40" y="224" width="320" height="22" rx="4" fill="#A9DB97"/>
+<text x="200" y="240" text-anchor="middle" font-size="13" font-weight="700" fill="#1f5a16">oder Azubi – egal wie alt</text>
+<path d="M44,235 l12,-5 l12,5 l-12,5 z" fill="#102E69"/><line x1="66" y1="235" x2="66" y2="242" stroke="#102E69" stroke-width="1.5"/>
+<line x1="40" y1="254" x2="360" y2="254" stroke="#555" stroke-width="1.5"/>
+<g stroke="#555" stroke-width="1.5"><line x1="40" y1="250" x2="40" y2="258"/><line x1="120" y1="250" x2="120" y2="258"/><line x1="260" y1="250" x2="260" y2="258"/><line x1="360" y1="250" x2="360" y2="258"/></g>
+<g font-size="13" text-anchor="middle" fill="#555"><text x="40" y="272">14</text><text x="120" y="272">18</text><text x="260" y="272">25</text><text x="360" y="272">30</text></g>
+<text x="200" y="290" text-anchor="middle" font-size="13" fill="#555">Alter in Jahren</text>
+
+<!-- Betriebsratsmitglieder -->
+<rect x="10" y="306" width="380" height="52" rx="10" fill="#fdecea" stroke="#c62828" stroke-width="2"/>
+<circle cx="38" cy="332" r="13" fill="#c62828"/>
+<g stroke="#fff" stroke-width="3.5" stroke-linecap="round"><line x1="32" y1="326" x2="44" y2="338"/><line x1="44" y1="326" x2="32" y2="338"/></g>
+<text x="62" y="328" font-size="14" font-weight="700">Betriebsratsmitglieder:</text>
+<text x="62" y="347" font-size="14">nicht in die JAV wählbar</text>
+
+<!-- Amtszeit -->
+<rect x="10" y="370" width="380" height="56" rx="10" fill="#A9DB97" stroke="#2F7A22" stroke-width="2"/>
+<circle cx="40" cy="398" r="15" fill="#fff" stroke="#102E69" stroke-width="2.5"/>
+<line x1="40" y1="398" x2="40" y2="387" stroke="#102E69" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="40" y1="398" x2="48" y2="402" stroke="#102E69" stroke-width="2.5" stroke-linecap="round"/>
+<text x="68" y="404" font-size="17" font-weight="700" fill="#102E69">Amtszeit 2 Jahre</text>
+</svg>

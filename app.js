@@ -19,7 +19,11 @@ const AKTUELL = ["coa1"];
 // Sie kommen nicht mehr in „Heute lernen“, gemischte Runden oder Block-Quizze, bleiben aber unter „Archiv“ übbar.
 // Kern vor Extra: Kern = Buch, Roter Faden/Unterricht, Mitschrift dazu. Extra = Zusatzwissen (freiwillig) –
 // kommt nicht in „Wiederholen“, gemischte Runden, Tages-Quiz oder den Fortschritt, bleibt aber im Thema übbar.
-const aktiv = Q => !Q.archiv && !istExtra(Q);
+const aktiv = Q => !Q.archiv && !istExtra(Q) && !istVertiefung(Q);
+// Kern vs. Vertiefung (ab Umschulung): Hat ein Fach Fragen mit kern:true, sind alle anderen Fragen dieses Fachs „Vertiefung“ –
+// freiwillig, nicht im automatischen Wiederholen, aber gezielt wählbar (Quiz-Auswahl „Vertiefung“, Thema, nach dem Lesen).
+const KERN_FAECHER = new Set();
+const istVertiefung = Q => KERN_FAECHER.has(Q.fach) && !Q.kern && !Q.archiv && !istExtra(Q);
 function istExtra(Q) {
   if (Q._extra !== undefined) return Q._extra;
   const s = Q.s || "", m = Q.m && modulById(Q.fach, Q.m);
@@ -34,6 +38,7 @@ function registerFach(f) {
     Q.id = f.id + ":" + hash((Q.hd ?? Q.d) + "|" + (Q.key || Q.q));
     ALL.push(Q);
   });
+  if (f.fragen.some(Q => Q.kern)) KERN_FAECHER.add(f.id);
   FAECHER.push(f);
 }
 
@@ -438,7 +443,7 @@ function themenListe(f, ds) {
     const mod = modulZuThema(f, d);
     const lese = mod ? (gelesen(mod) ? "🃏 gelesen ✓ · " : '<span class="hl">🃏 noch lesen</span> · ') : "";
     return `<div class="row" data-d="${d}">${ikonHtml(ikon(f, d))}
-      <div class="name">${esc(f.themen[d])}${mod && mod.extra ? ' <span class="pill extra">💡 Extra</span>' : ""}${ts.weak ? ' <span class="pill">⚠ üben</span>' : ""}
+      <div class="name">${esc(f.themen[d])}${mod && mod.extra ? ' <span class="pill extra">Zusatz</span>' : ""}${ts.weak ? ' <span class="pill">⚠ üben</span>' : ""}
         <div class="meta">${lese}${ts.total} Fragen · ${ts.seen} gesehen · ${ts.mastered} sicher${ts.due ? ` · <span class="hl">${ts.due} fällig</span>` : ""}</div>
         <div class="bar"><div class="fill" style="width:${pct(ts.mastered, ts.total)}%"></div></div>
       </div><div class="chev">›</div></div>`;
@@ -544,12 +549,12 @@ function modulZeile(m) {
   const r = state.read[modulKey(m)] || {};
   const status = r.fertig ? "✓ gelesen" : r.karte ? `▶ weiter bei Karte ${r.karte + 1}` : m.extra ? "freiwillig" : '<span class="hl">● neu</span>';
   return `<div class="row lese${m.extra ? " extra-modul" : ""}" data-nr="${esc(m.nr)}">${ikonHtml(modulIkon(m))}
-    <div class="name"><b>${m.extra ? "" : m.reihenfolge + ". "}${esc(m.titel)}</b>${m.klausur === "neben" ? ' <span class="pill extra">💡 Nebenthema</span>' : m.extra ? ' <span class="pill extra">💡 Extra</span>' : m.klausur === "kern" ? ' <span class="pill kern">🎯 Klausur</span>' : ""}
+    <div class="name"><b>${m.extra ? "" : m.reihenfolge + ". "}${esc(m.titel)}</b>${m.klausur === "neben" ? ' <span class="pill extra">Nebenthema</span>' : m.extra ? ' <span class="pill extra">Zusatz</span>' : m.klausur === "kern" ? ' <span class="pill kern">🎯 Klausur</span>' : ""}
       <div class="meta">${status} · ${m.karten.length} Karten · ca. ${minuten(m)} Min.</div></div>
     <div class="chev">›</div></div>`;
 }
 // Extra-Themen eines Tages als eigener, klar abgesetzter Abschnitt
-const extraBlock = ms => ms.length ? `<div class="extra-kopf">💡 Extra und Nebenthemen – freiwillig
+const extraBlock = ms => ms.length ? `<div class="extra-kopf">Zusatz und Nebenthemen – freiwillig
   <div class="meta">Gut zum Verstehen, aber kein Kernstoff für die Klausur.</div></div>${ms.map(modulZeile).join("")}` : "";
 function lesenView(f) {
   setTitle(f.name + " · Lesen", "Lernkarten");
@@ -765,7 +770,7 @@ function klausurView(f) {
       ${gut.map(modulZeile).join("")}
     </details>
     <details class="card group" data-g="${f.id}-kneben" ${openGroups.has(f.id + "-kneben") ? "open" : ""}>
-      <summary><div class="name"><b>💡 Nebenthemen – für die Klausur weglassen</b><div class="meta">${neben.length} Themen · freiwillig</div></div><div class="chev">›</div></summary>
+      <summary><div class="name"><b>Nebenthemen – für die Klausur weglassen</b><div class="meta">${neben.length} Themen · freiwillig</div></div><div class="chev">›</div></summary>
       ${neben.map(modulZeile).join("")}
     </details>`;
   app.querySelectorAll("details.group").forEach(el => el.ontoggle = () => { el.open ? openGroups.add(el.dataset.g) : openGroups.delete(el.dataset.g); });
@@ -858,22 +863,23 @@ function kartenView(m) {
   const r = state.read[key] = state.read[key] || { karte: 0 };
   let i = Math.min(r.karte || 0, m.karten.length - 1);
   if (r.fertig && i >= m.karten.length - 1) i = 0; // schon fertig gelesen → von vorn
-  const fragen = modulFragen(m);
+  const alleFragen = modulFragen(m), fragen = alleFragen.filter(Q => !istVertiefung(Q)), vertiefung = alleFragen.filter(istVertiefung);
 
   const zeige = () => {
     r.karte = i; save();
     const letzte = i === m.karten.length - 1;
-    setTitle(m.klausur === "neben" ? "Lernkarten · 💡 Nebenthema" : m.extra ? "Lernkarten · 💡 Extra-Thema" : `Lernkarten · ${m.reihenfolge}. Thema`, m.titel);
+    setTitle(m.klausur === "neben" ? "Lernkarten · Nebenthema" : m.extra ? "Lernkarten · Zusatz-Thema" : `Lernkarten · ${m.reihenfolge}. Thema`, m.titel);
     document.body.classList.toggle("quellen", !!state.prefs.quellen);
     app.innerHTML = `
       <div class="progress"><div class="bar"><div class="fill" style="width:${pct(i + 1, m.karten.length)}%"></div></div>${i + 1}/${m.karten.length}</div>
-      ${m.klausur === "neben" ? `<div class="extra-hinweis">💡 <b>Nebenthema</b> – freiwillig, kein Kernstoff für die Klausur.</div>` : m.extra ? `<div class="extra-hinweis">💡 <b>Extra-Wissen</b> – freiwillig, nicht aus Buch oder Unterricht.</div>` : ""}
+      ${m.klausur === "neben" ? `<div class="extra-hinweis"><b>Nebenthema</b> – freiwillig, kein Kernstoff für die Klausur.</div>` : m.extra ? `<div class="extra-hinweis"><b>Zusatzwissen</b> – freiwillig, nicht aus Buch oder Unterricht.</div>` : ""}
       <div class="card lernkarte md" id="karte">${karteHtml(m.karten[i])}</div>
-      <p class="extra-legende muted klein" hidden>💡 Grau markiert = Extra-Wissen (Ergänzung zum Verstehen, kein Kernstoff).</p>
+      <p class="extra-legende muted klein" hidden>Grau markiert = Zusatzwissen (Ergänzung zum Verstehen, kein Kernstoff).</p>
       ${letzte ? `<div class="card">
         <h2>🎉 Geschafft!</h2>
         <p class="muted">Jetzt gleich abfragen – das festigt das Gelesene am stärksten.</p>
-        ${fragen.length ? `<button class="btn primary" id="mquiz">Quiz zu diesem Thema <small>${fragen.length} Fragen</small></button>` : ""}
+        ${fragen.length ? `<button class="btn primary" id="mquiz">Quiz zu diesem Thema <small>${fragen.length} ${vertiefung.length ? "Kernfragen" : "Fragen"}</small></button>` : ""}
+        ${vertiefung.length ? `<button class="btn ghost" id="mvert">Vertiefung – freiwillig <small>${vertiefung.length} weitere Fragen zu Details und Fällen</small></button>` : ""}
         <button class="btn ghost" id="anderes">📖 Anderes Thema wählen</button>
         <button class="btn ghost" id="zurueck">Zur Übersicht</button>
         ${state.prefs.quellen ? `<div class="quellenliste"><b>Quellen dieses Themas</b>${Object.entries(m.quellen || {}).map(([k, v]) => `<div>${esc(k)} = ${esc(v)}</div>`).join("")}</div>` : ""}
@@ -889,6 +895,7 @@ function kartenView(m) {
     on("vor", () => { if (i > 0) { i--; zeige(); } });
     on("weiter", () => { if (i < m.karten.length - 1) { i++; zeige(); } });
     on("mquiz", () => { history.pop(); startQuiz(m.titel, fragen.slice().sort((a, b) => (a.lv || 1) - (b.lv || 1))); });
+    on("mvert", () => { history.pop(); startQuiz(m.titel + " · Vertiefung", vertiefung.slice().sort((a, b) => (a.lv || 1) - (b.lv || 1))); });
     on("zurueck", () => { history.pop(); render(); });
     on("anderes", () => { history.pop(); go(lesenView, fachById(m.fach)); });
     document.getElementById("qz").onchange = e => { state.prefs.quellen = e.target.checked; save(); zeige(); };
@@ -974,7 +981,7 @@ function quizView() {
   app.innerHTML = `
     <div class="progress"><div class="bar"><div class="fill" style="width:${pct(done, S.total)}%"></div></div>${done}/${S.total}</div>
     <div class="card">
-      <span class="tag">${FAECHER.length > 1 ? esc(f.name) + " · " : ""}${esc(themaName(Q))}${repeat ? " · Nochmal" : ""}${istExtra(Q) ? " · 💡 Extra" : ""}</span>
+      <span class="tag">${FAECHER.length > 1 ? esc(f.name) + " · " : ""}${esc(themaName(Q))}${repeat ? " · Nochmal" : ""}${istExtra(Q) ? " · Zusatz" : istVertiefung(Q) ? " · Vertiefung" : ""}</span>
       ${Q.kontext ? `<div class="kontext">${show(Q, Q.kontext)}</div>` : ""}
       ${Q.img ? `<img class="qimg" src="${esc(Q.img)}" alt="Bild zur Frage">` : ""}
       <p class="q">${show(Q, Q.q)}</p>
@@ -1233,7 +1240,24 @@ function markdown(md) {
     if (line.startsWith(">")) {
       const q = [];
       while (i < lines.length && lines[i].startsWith(">")) { q.push(lines[i].replace(/^>\s?/, "")); i++; }
-      html += `<blockquote>${q.filter(x => x.trim()).map(inline).join("<br>")}</blockquote>`;
+      const zeilen = q.filter(x => x.trim());
+      // Kästen mit ⚠ sind Richtigstellungen (Buch/Mitschrift veraltet) – ruhig darstellen, nicht als Warnung
+      if (zeilen.length && /^\s*⚠/.test(zeilen[0])) {
+        // Anfangs-Etikett abtrennen: „⚠ **Etikett:**“ oder „⚠ Etikett:“ (nur bekannte Wörter)
+        let z0 = zeilen[0].replace(/^\s*⚠️?\s*/, ""), etikett = "";
+        const fett = z0.match(/^\*\*([^*]{1,45}?):?\*\*:?\s*/), schlicht = z0.match(/^(Achtung|Abweichung|Nicht verwechseln|Ungeklärt|Hinweis|Kleine Korrektur[^:]{0,30}):\s*/);
+        if (fett && /:/.test(fett[0])) { etikett = fett[1].replace(/:$/, ""); z0 = z0.slice(fett[0].length); }
+        else if (schlicht) { etikett = schlicht[1]; z0 = z0.slice(schlicht[0].length); }
+        zeilen[0] = z0.replace(/^\p{Ll}/u, c => c.toUpperCase());
+        const ganz = zeilen.join(" "), allgemein = !etikett || /^(Achtung|Abweichung|Hinweis|Kleine Korrektur|Im Buch)/i.test(etikett);
+        const titel = /Ungeklärt/.test(etikett) ? "Noch offen" : /Fehler im Unterricht/.test(etikett) ? "Korrektur zum Unterricht"
+          : /Nicht verwechseln/.test(etikett) ? "Nicht verwechseln" : !allgemein ? etikett
+          : /Mitschrift|Notizen/.test(ganz) ? "Korrektur zur Mitschrift" : /Im Unterricht|Tafel/.test(ganz) ? "Korrektur zum Unterricht"
+          : /Buch/.test(ganz) ? "Korrektur zum Buch" : "Gut zu wissen";
+        html += `<blockquote class="richtig"><span class="richtig-titel">${titel}</span>${zeilen.map(inline).join("<br>")}</blockquote>`;
+        continue;
+      }
+      html += `<blockquote>${zeilen.map(inline).join("<br>")}</blockquote>`;
       continue;
     }
     if (/^\s*([-*]|\d+\.)\s/.test(line)) {

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 640" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Wer passt auf? Drei Stellen. Oben links das Gewerbeaufsichtsamt, eine Stelle des Staates beziehungsweise Bundeslands. Pfeil zum Betrieb: kontrolliert und lässt Missstände beseitigen. Oben rechts die Berufsgenossenschaft, die gesetzliche Unfallversicherung. Pfeil zum Betrieb mit drei Punkten: schreibt Unfallverhütungsvorschriften; kontrolliert, berät, setzt Frist; zahlt bei Arbeits- und Wegeunfall. Unten im Betrieb eine Sicherheitsbeauftragte mit Warnweste, sie sagt: Achtung, da fehlt das Geländer! Sie unterstützt den Arbeitgeber, Pfeil zum Arbeitgeber, der verantwortlich ist. Unten: von außen Amt und BG, von innen Sicherheitsbeauftragte.</title>
+<defs>
+<marker id="an" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#102E69"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#2F7A22"/></marker>
+</defs>
+<rect width="400" height="640" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="18" font-weight="700" fill="#102E69">Wer passt auf? Drei Stellen</text>
+
+<!-- Amt -->
+<rect x="6" y="40" width="188" height="130" rx="12" fill="#eef3fb" stroke="#102E69" stroke-width="2"/>
+<path d="M70,72 L100,52 L130,72 Z" fill="#102E69"/>
+<path d="M95,58 h10 v8 a5,5 0 0 1 -10,0 Z" fill="#F9C80E"/>
+<g fill="#102E69"><rect x="76" y="76" width="6" height="22"/><rect x="90" y="76" width="6" height="22"/><rect x="104" y="76" width="6" height="22"/><rect x="118" y="76" width="6" height="22"/><rect x="70" y="98" width="60" height="6"/></g>
+<text x="100" y="128" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">Gewerbeaufsichtsamt</text>
+<text x="100" y="148" text-anchor="middle" font-size="14">Staat (Bundesland)</text>
+
+<!-- BG -->
+<rect x="206" y="40" width="188" height="130" rx="12" fill="#eef3fb" stroke="#102E69" stroke-width="2"/>
+<rect x="272" y="54" width="56" height="50" fill="#fff" stroke="#102E69" stroke-width="2.5"/>
+<rect x="282" y="48" width="36" height="16" rx="3" fill="#102E69"/>
+<text x="300" y="61" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">BG</text>
+<g fill="#A9DB97" stroke="#102E69" stroke-width="1.5"><rect x="280" y="72" width="12" height="10"/><rect x="308" y="72" width="12" height="10"/><rect x="294" y="88" width="12" height="16"/></g>
+<text x="300" y="128" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">Berufsgenossenschaft</text>
+<text x="300" y="146" text-anchor="middle" font-size="13">gesetzliche</text>
+<text x="300" y="162" text-anchor="middle" font-size="13">Unfallversicherung</text>
+
+<!-- Pfeile von außen -->
+<line x1="24" y1="176" x2="24" y2="346" stroke="#102E69" stroke-width="4" marker-end="url(#an)"/>
+<line x1="218" y1="176" x2="218" y2="346" stroke="#102E69" stroke-width="4" marker-end="url(#an)"/>
+<g font-size="14" fill="#102E69">
+<text x="38" y="226">kontrolliert ·</text>
+<text x="38" y="245">lässt Missstände</text>
+<text x="38" y="264">beseitigen</text>
+</g>
+<g font-size="13" fill="#102E69">
+<text x="232" y="196" font-weight="700">1</text><text x="248" y="196">schreibt Unfall-</text><text x="248" y="212">verhütungsvorschriften</text>
+<text x="232" y="250" font-weight="700">2</text><text x="248" y="250">kontrolliert · berät ·</text><text x="248" y="266">setzt Frist</text>
+<text x="232" y="304" font-weight="700">3</text><text x="248" y="304">zahlt bei Arbeits-</text><text x="248" y="320">und Wegeunfall</text>
+</g>
+
+<!-- Betrieb -->
+<path d="M6,372 L6,358 L70,358 L100,372 L100,358 L200,358 L230,372 L230,358 L330,358 L360,372 L360,358 L394,358 L394,580 L6,580 Z" fill="#f3f3f3" stroke="#555" stroke-width="2.5"/>
+<text x="384" y="396" text-anchor="end" font-size="16" font-weight="700" fill="#555">Betrieb</text>
+
+<!-- Sprechblase -->
+<path d="M18,384 h196 a8,8 0 0 1 8,8 v34 a8,8 0 0 1 -8,8 h-120 l-18,14 l2,-14 h-60 a8,8 0 0 1 -8,-8 v-34 a8,8 0 0 1 8,-8 Z" fill="#fff" stroke="#c62828" stroke-width="2"/>
+<text x="120" y="404" text-anchor="middle" font-size="14" font-weight="700" fill="#c62828">Achtung, da fehlt</text>
+<text x="120" y="423" text-anchor="middle" font-size="14" font-weight="700" fill="#c62828">das Geländer!</text>
+
+<!-- Sicherheitsbeauftragte -->
+<circle cx="70" cy="464" r="13" fill="#ffe0b2" stroke="#102E69" stroke-width="2"/>
+<path d="M60,458 a12,12 0 0 1 21,-2" fill="#6d4c41"/>
+<path d="M46,522 C46,492 56,480 70,480 C84,480 94,492 94,522 Z" fill="#F57C00"/>
+<path d="M50,500 h40 M48,510 h44" stroke="#FFEB3B" stroke-width="3"/>
+<text x="16" y="544" font-size="14" font-weight="700" fill="#2F7A22">Sicherheitsbeauftragte</text>
+<text x="16" y="564" font-size="14" fill="#2F7A22">unterstützt den Arbeitgeber</text>
+
+<!-- Arbeitgeber -->
+<circle cx="330" cy="452" r="15" fill="#ffe0b2" stroke="#102E69" stroke-width="2"/>
+<path d="M302,512 C302,482 314,470 330,470 C346,470 358,482 358,512 Z" fill="#102E69"/>
+<path d="M330,474 L326,494 L330,500 L334,494 Z" fill="#c62828"/>
+<text x="330" y="532" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">Arbeitgeber</text>
+<text x="330" y="550" text-anchor="middle" font-size="13" fill="#102E69">(verantwortlich)</text>
+
+<line x1="104" y1="492" x2="292" y2="492" stroke="#2F7A22" stroke-width="4" marker-end="url(#ag)"/>
+<text x="196" y="482" text-anchor="middle" font-size="13" fill="#2F7A22">weist hin</text>
+
+<!-- Fuß -->
+<text x="200" y="606" text-anchor="middle" font-size="14" fill="#102E69"><tspan font-weight="700">von außen:</tspan> Amt + BG</text>
+<text x="200" y="628" text-anchor="middle" font-size="14" fill="#2F7A22"><tspan font-weight="700">von innen:</tspan> Sicherheitsbeauftragte</text>
+</svg>

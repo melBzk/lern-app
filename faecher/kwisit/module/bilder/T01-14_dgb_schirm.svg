@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Der DGB als Schirm. Großer Regenschirm mit der Aufschrift DGB – Deutscher Gewerkschaftsbund, ein Dachverband. Darunter fünf Einzelgewerkschaften: IG Metall, ver.di, IG Bergbau, Chemie, Energie, Gewerkschaft Erziehung und Wissenschaft, Gewerkschaft der Polizei. Ganz unten viele Arbeitnehmer als freiwillige Mitglieder.</title>
+<rect width="400" height="560" fill="#fff"/>
+
+<!-- Schirm -->
+<line x1="200" y1="44" x2="200" y2="60" stroke="#102E69" stroke-width="4" stroke-linecap="round"/>
+<path d="M18,150 Q200,-30 382,150 A45.5,10 0 0 0 291,150 A45.5,10 0 0 0 200,150 A45.5,10 0 0 0 109,150 A45.5,10 0 0 0 18,150 Z" fill="#102E69"/>
+<text x="200" y="102" text-anchor="middle" font-size="26" font-weight="700" fill="#fff">DGB</text>
+<text x="200" y="126" text-anchor="middle" font-size="14" fill="#fff">Deutscher Gewerkschaftsbund</text>
+<path d="M200,148 V172 a6,6 0 0 1 -12,0" fill="none" stroke="#102E69" stroke-width="4" stroke-linecap="round"/>
+<text x="384" y="176" text-anchor="end" font-size="13" font-weight="700" fill="#102E69">= Dachverband</text>
+
+<!-- Einzelgewerkschaften -->
+<g fill="#EAF0FA" stroke="#102E69" stroke-width="1.5">
+<rect x="30" y="188" width="340" height="40" rx="8"/>
+<rect x="30" y="234" width="340" height="40" rx="8"/>
+<rect x="30" y="280" width="340" height="40" rx="8"/>
+<rect x="30" y="326" width="340" height="50" rx="8"/>
+<rect x="30" y="382" width="340" height="40" rx="8"/>
+</g>
+<!-- kleine Figuren mit Schärpe -->
+<g fill="#102E69">
+<circle cx="56" cy="200" r="6"/><path d="M45,224 v-8 a11,11 0 0 1 22,0 v8 Z"/>
+<circle cx="56" cy="246" r="6"/><path d="M45,270 v-8 a11,11 0 0 1 22,0 v8 Z"/>
+<circle cx="56" cy="292" r="6"/><path d="M45,316 v-8 a11,11 0 0 1 22,0 v8 Z"/>
+<circle cx="56" cy="343" r="6"/><path d="M45,367 v-8 a11,11 0 0 1 22,0 v8 Z"/>
+<circle cx="56" cy="394" r="6"/><path d="M45,418 v-8 a11,11 0 0 1 22,0 v8 Z"/>
+</g>
+<g stroke="#A9DB97" stroke-width="3.5">
+<line x1="48" y1="210" x2="64" y2="223"/><line x1="48" y1="256" x2="64" y2="269"/><line x1="48" y1="302" x2="64" y2="315"/><line x1="48" y1="353" x2="64" y2="366"/><line x1="48" y1="404" x2="64" y2="417"/>
+</g>
+<g font-size="15" font-weight="700" fill="#102E69">
+<text x="80" y="213">IG Metall</text>
+<text x="80" y="259">ver.di</text>
+<text x="80" y="305">IG Bergbau, Chemie, Energie</text>
+<text x="80" y="347">Gewerkschaft Erziehung</text>
+<text x="80" y="366">und Wissenschaft</text>
+<text x="80" y="407">Gewerkschaft der Polizei</text>
+</g>
+<text x="200" y="444" text-anchor="middle" font-size="13" fill="#555">Einzelgewerkschaften, meist nach Branchen</text>
+
+<!-- Mitglieder -->
+<g fill="#78909c">
+<circle cx="40" cy="466" r="7"/><path d="M29,494 v-10 a11,11 0 0 1 22,0 v10 Z"/>
+<circle cx="80" cy="466" r="7"/><path d="M69,494 v-10 a11,11 0 0 1 22,0 v10 Z"/>
+<circle cx="120" cy="466" r="7"/><path d="M109,494 v-10 a11,11 0 0 1 22,0 v10 Z"/>
+<circle cx="160" cy="466" r="7"/><path d="M149,494 v-10 a11,11 0 0 1 22,0 v10 Z"/>
+<circle cx="200" cy="466" r="7"/><path d="M189,494 v-10 a11,11 0 0 1 22,0 v10 Z"/>
+<circle cx="240" cy="466" r="7"/><path d="M229,494 v-10 a11,11 0 0 1 22,0 v10 Z"/>
+<circle cx="280" cy="466" r="7"/><path d="M269,494 v-10 a11,11 0 0 1 22,0 v10 Z"/>
+<circle cx="320" cy="466" r="7"/><path d="M309,494 v-10 a11,11 0 0 1 22,0 v10 Z"/>
+<circle cx="360" cy="466" r="7"/><path d="M349,494 v-10 a11,11 0 0 1 22,0 v10 Z"/>
+</g>
+<text x="200" y="520" text-anchor="middle" font-size="14" font-weight="700">Mitglieder: Arbeitnehmer</text>
+<text x="200" y="540" text-anchor="middle" font-size="13">(freiwillig)</text>
+</svg>

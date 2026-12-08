@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 470" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Urabstimmung – zweimal abstimmen. Links rote Wahlurne, 1. Urabstimmung: Streik? Kreisdiagramm zu drei Vierteln gefüllt: mindestens 75 Prozent Ja, dann Streik. Rechts grüne Wahlurne, 2. Urabstimmung: Ergebnis annehmen? Kreisdiagramm zu einem Viertel gefüllt: mindestens 25 Prozent Ja, dann neuer Tarifvertrag und der Streik endet. Merkzeile: drei Viertel zum Anfangen, ein Viertel zum Aufhören. Hinweis: Satzung der Gewerkschaft, kein Gesetz.</title>
+<rect width="400" height="470" fill="#fff"/>
+<rect x="8" y="8" width="186" height="352" rx="12" fill="#fdecea" stroke="#c62828" stroke-width="2"/>
+<rect x="206" y="8" width="186" height="352" rx="12" fill="#eef7ea" stroke="#2F7A22" stroke-width="2"/>
+<!-- Überschriften -->
+<text x="101" y="36" text-anchor="middle" font-size="16" font-weight="700" fill="#c62828">1. Urabstimmung:</text>
+<text x="101" y="56" text-anchor="middle" font-size="16" font-weight="700">Streik?</text>
+<text x="299" y="36" text-anchor="middle" font-size="16" font-weight="700" fill="#2F7A22">2. Urabstimmung:</text>
+<text x="299" y="56" text-anchor="middle" font-size="15" font-weight="700">Ergebnis annehmen?</text>
+<!-- Urnen -->
+<rect x="71" y="88" width="60" height="50" rx="4" fill="#c62828"/>
+<rect x="85" y="84" width="32" height="5" fill="#8a1c1c"/>
+<rect x="91" y="68" width="20" height="22" fill="#fff" stroke="#8a1c1c" stroke-width="1.5"/>
+<text x="101" y="122" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">JA?</text>
+<rect x="269" y="88" width="60" height="50" rx="4" fill="#2F7A22"/>
+<rect x="283" y="84" width="32" height="5" fill="#1f5516"/>
+<rect x="289" y="68" width="20" height="22" fill="#fff" stroke="#1f5516" stroke-width="1.5"/>
+<text x="299" y="122" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">JA?</text>
+<!-- Kreise -->
+<circle cx="101" cy="208" r="46" fill="#fff" stroke="#c62828" stroke-width="2"/>
+<path d="M101,208 L101,162 A46,46 0 1 1 55,208 Z" fill="#c62828"/>
+<circle cx="299" cy="208" r="46" fill="#fff" stroke="#2F7A22" stroke-width="2"/>
+<path d="M299,208 L299,162 A46,46 0 0 1 345,208 Z" fill="#2F7A22"/>
+<!-- Ergebnis -->
+<text x="101" y="286" text-anchor="middle" font-size="17" font-weight="700" fill="#c62828">mind. 75 % Ja</text>
+<text x="101" y="312" text-anchor="middle" font-size="15" font-weight="700">→ Streik</text>
+<text x="101" y="334" text-anchor="middle" font-size="13" fill="#555">Vorstand legt Beginn fest</text>
+<text x="299" y="286" text-anchor="middle" font-size="17" font-weight="700" fill="#2F7A22">mind. 25 % Ja</text>
+<text x="299" y="312" text-anchor="middle" font-size="15" font-weight="700">→ neuer Tarifvertrag,</text>
+<text x="299" y="334" text-anchor="middle" font-size="15" font-weight="700">Streik endet</text>
+<!-- Merkzeile -->
+<rect x="20" y="376" width="360" height="44" rx="22" fill="#102E69"/>
+<text x="200" y="404" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">¾ zum Anfangen – ¼ zum Aufhören</text>
+<text x="200" y="446" text-anchor="middle" font-size="14" fill="#555">Satzung der Gewerkschaft (z. B. IG Metall), kein Gesetz</text>
+</svg>

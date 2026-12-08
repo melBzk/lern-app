@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 540" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Vier Schutzbereiche am Arbeitsplatz. Ein großer Schirm mit der Aufschrift Schutz der Mitarbeiter steht über einer Person am Schreibtisch. Der Schirm hat vier Felder: 1 orange mit Helm: Arbeitsschutz, T01-6. 2 rot mit Herz und Uhr: Gesundheitsschutz, T01-7. 3 grün mit Kreislauf-Pfeil: Umweltschutz, T01-8. 4 blau mit Schild unter 18: Jugendarbeitsschutz, T01-9. Darüber ein Band: Ziel: vorbeugen, Gesundheit bewahren, menschengerecht arbeiten.</title>
+<rect width="400" height="540" fill="#fff"/>
+
+<!-- Ziel-Band -->
+<rect x="8" y="8" width="384" height="56" rx="10" fill="#eef6ea" stroke="#2F7A22" stroke-width="2"/>
+<text x="200" y="31" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">Ziel: vorbeugen · Gesundheit bewahren ·</text>
+<text x="200" y="53" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">menschengerecht arbeiten</text>
+
+<text x="200" y="94" text-anchor="middle" font-size="18" font-weight="700" fill="#102E69">Schutz der Mitarbeiter</text>
+
+<!-- Schirm: 4 Felder -->
+<path d="M200,110 A190,170 0 0 0 10,280 L105,280 A95,170 0 0 1 200,110 Z" fill="#C25E00"/>
+<path d="M200,110 A95,170 0 0 0 105,280 L200,280 Z" fill="#c62828"/>
+<path d="M200,110 L200,280 L295,280 A95,170 0 0 0 200,110 Z" fill="#2F7A22"/>
+<path d="M200,110 A95,170 0 0 1 295,280 L390,280 A190,170 0 0 0 200,110 Z" fill="#1565c0"/>
+<g fill="none" stroke="#102E69" stroke-width="2.5">
+<path d="M200,110 A190,170 0 0 0 10,280 L390,280 A190,170 0 0 0 200,110 Z"/>
+<path d="M200,110 A95,170 0 0 0 105,280"/><path d="M200,110 V280"/><path d="M200,110 A95,170 0 0 1 295,280"/>
+</g>
+<circle cx="200" cy="106" r="5" fill="#102E69"/>
+
+<!-- 1 Helm -->
+<path d="M54,200 a19,17 0 0 1 38,0 Z" fill="#fff"/>
+<rect x="48" y="199" width="50" height="5" rx="2" fill="#fff"/>
+<!-- 2 Herz mit Uhr -->
+<path d="M157,212 C132,196 136,174 157,184 C178,174 182,196 157,212 Z" fill="#fff"/>
+<circle cx="157" cy="194" r="8" fill="none" stroke="#c62828" stroke-width="2"/>
+<path d="M157,189 V194 H161" fill="none" stroke="#c62828" stroke-width="2"/>
+<!-- 3 Kreislauf -->
+<path d="M231,186 A14,14 0 1 1 236,207" fill="none" stroke="#fff" stroke-width="4"/>
+<path d="M224,180 L234,178 L234,191 Z" fill="#fff"/>
+<!-- 4 Schild unter 18 -->
+<rect x="295" y="182" width="58" height="22" rx="5" fill="#fff"/>
+<text x="324" y="198" text-anchor="middle" font-size="13" font-weight="700" fill="#1565c0">unter 18</text>
+
+<g font-size="13" font-weight="700" fill="#fff" text-anchor="middle">
+<text x="70" y="228">Arbeits-</text><text x="70" y="244">schutz</text>
+<text x="157" y="228">Gesund-</text><text x="157" y="244">heitsschutz</text>
+<text x="243" y="228">Umwelt-</text><text x="243" y="244">schutz</text>
+<text x="328" y="222">Jugend-</text><text x="328" y="237">arbeits-</text><text x="328" y="252">schutz</text>
+</g>
+<g font-size="13" fill="#fff" text-anchor="middle">
+<text x="70" y="270">T01-6</text><text x="157" y="270">T01-7</text><text x="243" y="270">T01-8</text><text x="328" y="270">T01-9</text>
+</g>
+
+<!-- Stange -->
+<rect x="197" y="280" width="6" height="226" fill="#555"/>
+<ellipse cx="200" cy="510" rx="40" ry="8" fill="#555"/>
+
+<!-- Person am Schreibtisch -->
+<circle cx="300" cy="372" r="17" fill="#A9DB97" stroke="#102E69" stroke-width="2"/>
+<path d="M270,432 C270,402 284,394 300,394 C316,394 330,402 330,432 Z" fill="#A9DB97" stroke="#102E69" stroke-width="2"/>
+<rect x="318" y="408" width="34" height="24" rx="3" fill="#102E69"/>
+<rect x="240" y="432" width="140" height="10" rx="2" fill="#8d6e63"/>
+<rect x="250" y="442" width="8" height="66" fill="#8d6e63"/><rect x="362" y="442" width="8" height="66" fill="#8d6e63"/>
+<text x="20" y="400" font-size="14" fill="#102E69">Beschäftigte</text>
+<text x="20" y="418" font-size="14" fill="#102E69">am Arbeitsplatz</text>
+<line x1="128" y1="412" x2="262" y2="412" stroke="#102E69" stroke-width="1.5" stroke-dasharray="4 3"/>
+</svg>

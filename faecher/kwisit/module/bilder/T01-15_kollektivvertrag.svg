@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Arbeitsvertrag und Tarifvertrag im Vergleich. Oben klein: Der Arbeitsvertrag gilt eins zu eins zwischen einer Person und ihrem Arbeitgeber. Unten groß: Der Tarifvertrag ist ein kollektiver Arbeitsvertrag zwischen Gewerkschaft und Arbeitgeberverband, mit zwei Unterschriften, Schriftform nach Paragraf 1 Tarifvertragsgesetz. Pfeile führen vom Vertrag zu allen Mitgliedern beider Seiten: Tarifbindung.</title>
+<defs>
+<marker id="pg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#2F7A22"/></marker>
+</defs>
+<rect width="400" height="560" fill="#fff"/>
+
+<!-- Oben: Arbeitsvertrag 1:1 -->
+<rect x="10" y="10" width="380" height="140" rx="10" fill="#f5f5f5" stroke="#bbb" stroke-width="1.5"/>
+<text x="200" y="34" text-anchor="middle" font-size="16" font-weight="700">Arbeitsvertrag: 1 : 1</text>
+<circle cx="110" cy="62" r="10" fill="#102E69"/>
+<path d="M94,118 v-30 a16,16 0 0 1 32,0 v30 Z" fill="#102E69"/>
+<circle cx="290" cy="62" r="10" fill="#2F7A22"/>
+<path d="M274,118 v-30 a16,16 0 0 1 32,0 v30 Z" fill="#2F7A22"/>
+<polygon points="290,78 286,84 290,104 294,84" fill="#F2B100"/>
+<rect x="184" y="68" width="32" height="42" rx="2" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<g stroke="#aaa" stroke-width="1.5"><line x1="190" y1="80" x2="210" y2="80"/><line x1="190" y1="88" x2="210" y2="88"/><line x1="190" y1="96" x2="204" y2="96"/></g>
+<g stroke="#555" stroke-width="2"><line x1="134" y1="92" x2="176" y2="92"/><line x1="224" y1="92" x2="266" y2="92"/></g>
+<text x="110" y="138" text-anchor="middle" font-size="13">eine Person</text>
+<text x="290" y="138" text-anchor="middle" font-size="13">ihr Arbeitgeber</text>
+
+<!-- Unten: Tarifvertrag -->
+<rect x="10" y="162" width="380" height="388" rx="10" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<text x="200" y="188" text-anchor="middle" font-size="17" font-weight="700">Tarifvertrag</text>
+<text x="200" y="208" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">= kollektiver Arbeitsvertrag</text>
+
+<rect x="18" y="226" width="120" height="40" rx="6" fill="#102E69"/>
+<text x="78" y="251" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Gewerkschaft</text>
+<rect x="262" y="226" width="120" height="40" rx="6" fill="#2F7A22"/>
+<text x="322" y="243" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Arbeitgeber-</text>
+<text x="322" y="259" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">verband</text>
+
+<!-- Vertragsblatt -->
+<rect x="148" y="222" width="104" height="112" rx="3" fill="#fff" stroke="#102E69" stroke-width="2.5"/>
+<g stroke="#aaa" stroke-width="2"><line x1="160" y1="244" x2="240" y2="244"/><line x1="160" y1="256" x2="240" y2="256"/><line x1="160" y1="268" x2="228" y2="268"/></g>
+<path d="M158,300 c5,-9 9,3 14,-3 s7,5 12,-2" fill="none" stroke="#102E69" stroke-width="2.2"/>
+<path d="M204,300 c5,-9 9,3 14,-3 s7,5 12,-2" fill="none" stroke="#2F7A22" stroke-width="2.2"/>
+<g transform="rotate(35 246 300)"><rect x="241" y="270" width="9" height="40" rx="2" fill="#102E69"/><polygon points="241,310 250,310 245.5,320" fill="#F2B100"/></g>
+<!-- Schriftform-Etikett -->
+<rect x="120" y="322" width="160" height="28" rx="14" fill="#fff8e1" stroke="#F2B100" stroke-width="2"/>
+<text x="200" y="341" text-anchor="middle" font-size="13" font-weight="700">Schriftform (§ 1 TVG)</text>
+
+<!-- Pfeile Tarifbindung -->
+<line x1="160" y1="354" x2="96" y2="402" stroke="#2F7A22" stroke-width="3" marker-end="url(#pg)"/>
+<line x1="240" y1="354" x2="304" y2="402" stroke="#2F7A22" stroke-width="3" marker-end="url(#pg)"/>
+<text x="200" y="392" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">Tarifbindung</text>
+
+<!-- Mitglieder Gewerkschaft -->
+<g fill="#102E69">
+<circle cx="34" cy="420" r="7"/><path d="M23,446 v-10 a11,11 0 0 1 22,0 v10 Z"/>
+<circle cx="66" cy="420" r="7"/><path d="M55,446 v-10 a11,11 0 0 1 22,0 v10 Z"/>
+<circle cx="98" cy="420" r="7"/><path d="M87,446 v-10 a11,11 0 0 1 22,0 v10 Z"/>
+<circle cx="130" cy="420" r="7"/><path d="M119,446 v-10 a11,11 0 0 1 22,0 v10 Z"/>
+<circle cx="50" cy="462" r="7"/><path d="M39,488 v-10 a11,11 0 0 1 22,0 v10 Z"/>
+<circle cx="82" cy="462" r="7"/><path d="M71,488 v-10 a11,11 0 0 1 22,0 v10 Z"/>
+<circle cx="114" cy="462" r="7"/><path d="M103,488 v-10 a11,11 0 0 1 22,0 v10 Z"/>
+</g>
+<text x="82" y="514" text-anchor="middle" font-size="13" font-weight="700">ihre Mitglieder</text>
+<text x="82" y="532" text-anchor="middle" font-size="13">(Arbeitnehmer)</text>
+
+<!-- Mitgliedsfirmen -->
+<g fill="#A9DB97" stroke="#2F7A22" stroke-width="1.5" stroke-linejoin="round">
+<polygon points="256,446 256,428 264,433 264,428 272,433 272,416 279,416 279,446"/>
+<polygon points="292,446 292,428 300,433 300,428 308,433 308,416 315,416 315,446"/>
+<polygon points="328,446 328,428 336,433 336,428 344,433 344,416 351,416 351,446"/>
+<polygon points="364,446 364,428 372,433 372,416 379,416 379,446"/>
+<polygon points="272,488 272,470 280,475 280,470 288,475 288,458 295,458 295,488"/>
+<polygon points="308,488 308,470 316,475 316,470 324,475 324,458 331,458 331,488"/>
+<polygon points="344,488 344,470 352,475 352,470 360,475 360,458 367,458 367,488"/>
+</g>
+<text x="318" y="514" text-anchor="middle" font-size="13" font-weight="700">ihre Mitglieder</text>
+<text x="318" y="532" text-anchor="middle" font-size="13">(Unternehmen)</text>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 530" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Gesundheitsmanagement und Ernährung. Oben eine selbst gezeichnete Ernährungspyramide mit 6 Stufen, von unten breit nach oben schmal: Getränke, ungesüßt, 1 bis 2 Liter; Gemüse und Obst, 5 Portionen, bunt; Getreide, Kartoffeln, Hülsenfrüchte; Milch, Fleisch, Fisch, Eier, Tofu; Öl, Fett, Nüsse, sparsam; an der Spitze Süßes, Salziges, Alkohol, wenig. Pfeil nach oben: je höher, desto weniger. Unten drei Angebote im Betrieb: Laufschuh Betriebssport, Sprechblase Ernährungsberatung, Herz mit Schild Sucht- und Burn-out-Vorbeugung.</title>
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#c62828"/></marker>
+</defs>
+<rect width="400" height="530" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="18" font-weight="700" fill="#102E69">Ernährungspyramide</text>
+
+<!-- Pfeil -->
+<line x1="18" y1="322" x2="18" y2="66" stroke="#c62828" stroke-width="4" marker-end="url(#ar)"/>
+<text transform="translate(34,200) rotate(-90)" text-anchor="middle" font-size="14" font-weight="700" fill="#c62828">je höher, desto weniger</text>
+
+<!-- Pyramide: Spitze (140,50), Basis 46..234 bei y=326 -->
+<g stroke="#fff" stroke-width="2">
+<path d="M46,326 L234,326 L218.3,280 L61.7,280 Z" fill="#4fa3e0"/>
+<path d="M61.7,280 L218.3,280 L202.7,234 L77.3,234 Z" fill="#6fb85c"/>
+<path d="M77.3,234 L202.7,234 L187,188 L93,188 Z" fill="#e3c27a"/>
+<path d="M93,188 L187,188 L171.3,142 L108.7,142 Z" fill="#f0a868"/>
+<path d="M108.7,142 L171.3,142 L155.7,96 L124.3,96 Z" fill="#f6d36b"/>
+<path d="M124.3,96 L155.7,96 L140,50 Z" fill="#e57373"/>
+</g>
+<g font-size="15" font-weight="700" fill="#fff" text-anchor="middle">
+<text x="140" y="308">1</text><text x="140" y="262">2</text><text x="140" y="216">3</text><text x="140" y="170">4</text><text x="140" y="124" fill="#222">5</text><text x="140" y="88">6</text>
+</g>
+<!-- Beschriftung -->
+<g stroke="#9e9e9e" stroke-width="1.5">
+<line x1="228" y1="303" x2="242" y2="303"/><line x1="212" y1="257" x2="242" y2="257"/><line x1="197" y1="211" x2="242" y2="211"/><line x1="181" y1="165" x2="242" y2="165"/><line x1="166" y1="119" x2="242" y2="119"/><line x1="150" y1="73" x2="242" y2="73"/>
+</g>
+<g font-size="13">
+<text x="246" y="68" font-weight="700" fill="#c62828">Süßes, Salziges,</text><text x="246" y="84">Alkohol: wenig</text>
+<text x="246" y="114" font-weight="700">Öl, Fett, Nüsse:</text><text x="246" y="130">sparsam</text>
+<text x="246" y="160" font-weight="700">Milch, Fleisch, Fisch,</text><text x="246" y="176">Eier, Tofu</text>
+<text x="246" y="206" font-weight="700">Getreide, Kartoffeln,</text><text x="246" y="222">Hülsenfrüchte</text>
+<text x="246" y="252" font-weight="700" fill="#2F7A22">Gemüse und Obst:</text><text x="246" y="268">5 Portionen, bunt</text>
+<text x="246" y="298" font-weight="700" fill="#1565c0">Getränke, ungesüßt:</text><text x="246" y="314">1–2 Liter</text>
+</g>
+
+<!-- Gesundheitsmanagement -->
+<rect x="6" y="348" width="388" height="176" rx="12" fill="#eef6ea" stroke="#2F7A22" stroke-width="2"/>
+<text x="200" y="374" text-anchor="middle" font-size="16" font-weight="700" fill="#2F7A22">Gesundheitsmanagement im Betrieb</text>
+<!-- Laufschuh -->
+<path d="M42,418 L48,394 L62,396 L66,408 C80,412 96,416 102,426 L102,434 H42 Z" fill="#1565c0"/>
+<path d="M40,434 H104" stroke="#102E69" stroke-width="4" stroke-linecap="round"/>
+<path d="M58,404 l8,-3 M60,410 l8,-3" stroke="#fff" stroke-width="2"/>
+<text x="72" y="470" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">Betriebssport</text>
+<!-- Sprechblase -->
+<path d="M170,392 h60 a8,8 0 0 1 8,8 v28 a8,8 0 0 1 -8,8 h-36 l-12,10 v-10 h-12 a8,8 0 0 1 -8,-8 v-28 a8,8 0 0 1 8,-8 Z" fill="#fff" stroke="#102E69" stroke-width="2.5"/>
+<circle cx="200" cy="416" r="11" fill="#6fb85c"/>
+<path d="M200,405 c0,-5 4,-7 7,-7" fill="none" stroke="#5d4037" stroke-width="2"/>
+<text x="200" y="470" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">Ernährungs-</text>
+<text x="200" y="488" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">beratung</text>
+<!-- Herz mit Schild -->
+<path d="M318,442 C284,420 290,390 318,404 C346,390 352,420 318,442 Z" fill="#e57373"/>
+<path d="M330,406 h22 v14 c0,10 -6,16 -11,18 c-5,-2 -11,-8 -11,-18 Z" fill="#102E69" stroke="#fff" stroke-width="2"/>
+<text x="328" y="470" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">Sucht- und</text>
+<text x="328" y="488" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">Burn-out-</text>
+<text x="328" y="506" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">Vorbeugung</text>
+</svg>

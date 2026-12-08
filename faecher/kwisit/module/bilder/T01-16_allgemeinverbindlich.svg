@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Allgemeinverbindlich in drei Schritten. Schritt 1: Gewerkschaft und Arbeitgeberverband halten gemeinsam ein Blatt „Antrag“ – gemeinsamer Antrag beider Tarifparteien. Schritt 2: Das Bundesministerium für Arbeit und Soziales (BMAS) entscheidet im Einvernehmen mit dem Tarifausschuss aus je drei Vertretern der Arbeitgeber und der Arbeitnehmer; es muss im öffentlichen Interesse liegen. Schritt 3: Stempel „allgemeinverbindlich“ – der Tarifvertrag gilt jetzt auch für Nicht-Mitglieder.</title>
+<defs>
+<marker id="va" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#757575"/></marker>
+</defs>
+<rect width="400" height="600" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">So wird ein Tarifvertrag allgemeinverbindlich</text>
+
+<!-- Schritt 1 -->
+<rect x="10" y="42" width="380" height="140" rx="10" fill="#f4f6fa" stroke="#102E69" stroke-width="2"/>
+<circle cx="34" cy="66" r="14" fill="#102E69"/><text x="34" y="71" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">1</text>
+<text x="56" y="71" font-size="15" font-weight="700">gemeinsamer Antrag</text>
+<g fill="#102E69"><circle cx="90" cy="100" r="11"/><path d="M72,148 V128 A18,15 0 0 1 108,128 V148 Z"/></g>
+<g fill="#2F7A22"><circle cx="310" cy="100" r="11"/><path d="M292,148 V128 A18,15 0 0 1 328,128 V148 Z"/></g>
+<!-- Arme zum Blatt -->
+<g stroke-width="6" stroke-linecap="round"><line x1="104" y1="126" x2="164" y2="118" stroke="#102E69"/><line x1="296" y1="126" x2="236" y2="118" stroke="#2F7A22"/></g>
+<rect x="160" y="88" width="80" height="58" rx="3" fill="#fff" stroke="#555" stroke-width="2"/>
+<text x="200" y="112" text-anchor="middle" font-size="14" font-weight="700">Antrag</text>
+<g stroke="#bbb" stroke-width="2"><line x1="172" y1="124" x2="228" y2="124"/><line x1="172" y1="134" x2="218" y2="134"/></g>
+<text x="90" y="170" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">Gewerkschaft</text>
+<text x="310" y="170" text-anchor="middle" font-size="14" font-weight="700" fill="#2F7A22">Arbeitgeberverband</text>
+
+<line x1="200" y1="184" x2="200" y2="206" stroke="#757575" stroke-width="4" marker-end="url(#va)"/>
+
+<!-- Schritt 2 -->
+<rect x="10" y="212" width="380" height="196" rx="10" fill="#f4f6fa" stroke="#102E69" stroke-width="2"/>
+<circle cx="34" cy="236" r="14" fill="#102E69"/><text x="34" y="241" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">2</text>
+<!-- Ministerium -->
+<polygon points="28,288 78,262 128,288" fill="#102E69"/>
+<g fill="#102E69"><rect x="36" y="294" width="8" height="40"/><rect x="58" y="294" width="8" height="40"/><rect x="90" y="294" width="8" height="40"/><rect x="112" y="294" width="8" height="40"/><rect x="28" y="334" width="100" height="8"/></g>
+<text x="78" y="364" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">BMAS</text>
+<text x="78" y="382" text-anchor="middle" font-size="13" fill="#555">Bundesministerium</text>
+<text x="78" y="398" text-anchor="middle" font-size="13" fill="#555">für Arbeit und Soziales</text>
+<!-- Tarifausschuss -->
+<text x="160" y="241" font-size="15" font-weight="700">+ Tarifausschuss</text>
+<rect x="190" y="276" width="140" height="10" rx="3" fill="#8d6e63"/>
+<g fill="#2F7A22"><circle cx="204" cy="262" r="7"/><circle cx="226" cy="262" r="7"/><circle cx="248" cy="262" r="7"/></g>
+<g fill="#102E69"><circle cx="272" cy="262" r="7"/><circle cx="294" cy="262" r="7"/><circle cx="316" cy="262" r="7"/></g>
+<text x="252" y="306" text-anchor="end" font-size="13" font-weight="700" fill="#2F7A22">3 Arbeitgeber</text>
+<text x="260" y="306" text-anchor="middle" font-size="13">+</text>
+<text x="268" y="306" font-size="13" font-weight="700" fill="#102E69">3 Arbeitnehmer</text>
+<!-- Einvernehmen -->
+<circle cx="172" cy="330" r="11" fill="#2F7A22"/>
+<path d="M166,330 l4,5 l8,-9" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="190" y="335" font-size="15" font-weight="700">Einvernehmen</text>
+<!-- öffentliches Interesse -->
+<circle cx="172" cy="368" r="11" fill="#2F7A22"/>
+<path d="M166,368 l4,5 l8,-9" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="190" y="373" font-size="15" font-weight="700">im öffentlichen Interesse</text>
+
+<line x1="200" y1="410" x2="200" y2="432" stroke="#757575" stroke-width="4" marker-end="url(#va)"/>
+
+<!-- Schritt 3 -->
+<rect x="10" y="438" width="380" height="150" rx="10" fill="#eef7ea" stroke="#2F7A22" stroke-width="2"/>
+<circle cx="34" cy="462" r="14" fill="#2F7A22"/><text x="34" y="467" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">3</text>
+<rect x="60" y="448" width="230" height="36" rx="6" fill="none" stroke="#c62828" stroke-width="3" transform="rotate(-3 175 466)"/>
+<text x="175" y="473" text-anchor="middle" font-size="17" font-weight="700" fill="#c62828" transform="rotate(-3 175 466)">allgemeinverbindlich</text>
+<!-- viele Figuren -->
+<g fill="#102E69"><circle cx="50" cy="508" r="8"/><path d="M38,544 V528 A12,10 0 0 1 62,528 V544 Z"/><circle cx="130" cy="508" r="8"/><path d="M118,544 V528 A12,10 0 0 1 142,528 V544 Z"/><circle cx="210" cy="508" r="8"/><path d="M198,544 V528 A12,10 0 0 1 222,528 V544 Z"/></g>
+<g fill="#A9DB97" stroke="#2F7A22" stroke-width="1.5"><circle cx="55" cy="532" r="4"/><circle cx="135" cy="532" r="4"/><circle cx="215" cy="532" r="4"/></g>
+<g fill="#757575"><circle cx="90" cy="508" r="8"/><path d="M78,544 V528 A12,10 0 0 1 102,528 V544 Z"/><circle cx="170" cy="508" r="8"/><path d="M158,544 V528 A12,10 0 0 1 182,528 V544 Z"/><circle cx="250" cy="508" r="8"/><path d="M238,544 V528 A12,10 0 0 1 262,528 V544 Z"/></g>
+<circle cx="340" cy="524" r="20" fill="#2F7A22"/>
+<path d="M330,524 l7,8 l13,-16" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="200" y="574" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">gilt jetzt auch für Nicht-Mitglieder</text>
+</svg>

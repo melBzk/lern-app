@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 550" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Gilt das Jugendarbeitsschutzgesetz für dich? Ein Wegweiser fragt: Wie alt bist du? Grauer Pfeil: unter 15 ist man Kind, Arbeit ist grundsätzlich verboten. Blauer Pfeil: 15 bis unter 18 ist man Jugendlicher, Arbeit mit Extra-Schutz. Eine blaue Klammer fasst beide Pfeile zusammen: Jugendarbeitsschutzgesetz JArbSchG, gilt für alle unter 18. Grüner Pfeil: ab 18 gilt das Arbeitszeitgesetz ArbZG aus T01-7. Darunter eine erwachsene Frau mit Laptop: Ich bin über 18, das JArbSchG gilt nicht für mich. Unten ein Banner: Die IHK-WiSo-Prüfung ist für alle IT-Berufe gleich, darum das JArbSchG trotzdem lernen.</title>
+<rect width="400" height="550" fill="#fff"/>
+
+<!-- Pfosten -->
+<rect x="24" y="40" width="10" height="420" rx="3" fill="#8d6e63"/>
+<!-- Frage -->
+<rect x="14" y="20" width="250" height="46" rx="10" fill="#102E69"/>
+<text x="139" y="50" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">Wie alt bist du?</text>
+
+<!-- Schilder -->
+<path d="M40,84 H322 L350,119 L322,154 H40 Z" fill="#6b6b6b"/>
+<text x="54" y="113" font-size="16" font-weight="700" fill="#fff">unter 15 = Kind</text>
+<text x="54" y="137" font-size="14" fill="#fff">→ Arbeit grundsätzlich verboten</text>
+
+<path d="M40,168 H322 L350,203 L322,238 H40 Z" fill="#1565c0"/>
+<text x="54" y="197" font-size="16" font-weight="700" fill="#fff">15 bis unter 18 = Jugendlicher</text>
+<text x="54" y="221" font-size="14" fill="#fff">→ arbeiten mit Extra-Schutz</text>
+
+<!-- Klammer JArbSchG über beide Schilder -->
+<path d="M358,86 H368 V236 H358" fill="none" stroke="#1565c0" stroke-width="4" stroke-linejoin="round"/>
+<text transform="translate(388,161) rotate(-90)" text-anchor="middle" font-size="14" font-weight="700" fill="#1565c0">JArbSchG · unter 18</text>
+
+<path d="M40,252 H362 L392,287 L362,322 H40 Z" fill="#2F7A22"/>
+<text x="54" y="281" font-size="16" font-weight="700" fill="#fff">ab 18 = Erwachsene</text>
+<text x="54" y="305" font-size="14" fill="#fff">→ Arbeitszeitgesetz (ArbZG, T01-7)</text>
+
+<!-- Umschülerin -->
+<circle cx="100" cy="352" r="15" fill="#ffe0b2" stroke="#102E69" stroke-width="2"/>
+<path d="M84,350 C82,332 118,332 116,350 C114,342 88,340 84,350 Z" fill="#6d4c41"/>
+<path d="M72,420 C72,388 84,372 100,372 C116,372 128,388 128,420 Z" fill="#A9DB97" stroke="#2F7A22" stroke-width="2"/>
+<rect x="84" y="398" width="46" height="28" rx="3" fill="#102E69"/>
+<rect x="78" y="426" width="58" height="5" rx="2" fill="#555"/>
+<path d="M156,352 h220 a8,8 0 0 1 8,8 v38 a8,8 0 0 1 -8,8 h-220 a8,8 0 0 1 -8,-8 v-10 l-14,-8 l14,-6 v-14 a8,8 0 0 1 8,-8 Z" fill="#eef6ea" stroke="#2F7A22" stroke-width="2"/>
+<text x="166" y="376" font-size="15" font-weight="700" fill="#2F7A22">Ich bin über 18:</text>
+<text x="166" y="397" font-size="15" font-weight="700" fill="#2F7A22">JArbSchG gilt nicht</text>
+
+<!-- Banner -->
+<rect x="6" y="470" width="388" height="70" rx="12" fill="#fff8e1" stroke="#c62828" stroke-width="2"/>
+<text x="200" y="498" text-anchor="middle" font-size="14" fill="#222">IHK-WiSo-Prüfung ist für alle IT-Berufe gleich</text>
+<text x="200" y="524" text-anchor="middle" font-size="16" font-weight="700" fill="#c62828">→ JArbSchG trotzdem lernen</text>
+</svg>

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 630" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Mutterschutz auf dem Zeitstrahl, von oben nach unten. Start: Sprechblase Ich bin schwanger, Pfeil zum Arbeitgeber: mitteilen, sobald sie es weiß. Schwangerschaft: verboten sind zum Beispiel schwere Lasten über 5 Kilo, Arbeit mit Rutsch- und Sturzgefahr, Lärm und Strahlen, Fließbandarbeit. Orange: 6 Wochen vor der Geburt Schutzfrist, Arbeit nur, wenn sie es ausdrücklich will. Stern: Geburt. Rot: 8 Wochen nach der Geburt Arbeit verboten, 12 Wochen bei Früh- oder Mehrlingsgeburt. Ein grüner Balken links reicht vom Beginn der Schwangerschaft bis 4 Monate nach der Geburt: Kündigungsschutz nach dem Mutterschutzgesetz. Danach gestrichelt: Elternzeit, Kündigungsschutz nach einem anderen Gesetz, dem BEEG.</title>
+<defs>
+<marker id="an" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#102E69"/></marker>
+</defs>
+<rect width="400" height="630" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="18" font-weight="700" fill="#102E69">Mutterschutz auf dem Zeitstrahl</text>
+
+<!-- Achse -->
+<line x1="80" y1="58" x2="80" y2="606" stroke="#102E69" stroke-width="4" marker-end="url(#an)"/>
+<!-- Kündigungsschutz-Balken -->
+<rect x="22" y="58" width="12" height="462" rx="4" fill="#2F7A22"/>
+<text transform="translate(56,290) rotate(-90)" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">Kündigungsschutz (MuSchG)</text>
+<rect x="22" y="526" width="12" height="80" rx="4" fill="none" stroke="#757575" stroke-width="2" stroke-dasharray="5 4"/>
+
+<!-- Start -->
+<circle cx="80" cy="62" r="7" fill="#102E69"/>
+<path d="M104,42 h150 a8,8 0 0 1 8,8 v22 a8,8 0 0 1 -8,8 h-130 l-14,10 l2,-10 h-8 a8,8 0 0 1 -8,-8 v-22 a8,8 0 0 1 8,-8 Z" fill="#eef3fb" stroke="#102E69" stroke-width="2"/>
+<text x="179" y="66" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">Ich bin schwanger!</text>
+<line x1="268" y1="62" x2="318" y2="62" stroke="#102E69" stroke-width="3" marker-end="url(#an)"/>
+<circle cx="348" cy="50" r="11" fill="#ffe0b2" stroke="#102E69" stroke-width="2"/>
+<path d="M330,90 C330,70 338,62 348,62 C358,62 366,70 366,90 Z" fill="#102E69"/>
+<text x="348" y="108" text-anchor="middle" font-size="13" fill="#102E69">Arbeitgeber</text>
+<text x="100" y="110" font-size="14" fill="#102E69">mitteilen, sobald sie es weiß</text>
+
+<!-- Schwangerschaft -->
+<text x="100" y="146" font-size="15" font-weight="700" fill="#102E69">Schwangerschaft – verboten z. B.:</text>
+<!-- Kiste -->
+<rect x="116" y="172" width="34" height="30" fill="#c8a27a" stroke="#5d4037" stroke-width="2"/>
+<text x="133" y="193" text-anchor="middle" font-size="13" font-weight="700" fill="#5d4037">kg</text>
+<!-- Rutschen -->
+<circle cx="200" cy="168" r="5" fill="#102E69"/>
+<path d="M198,174 L194,188 L208,196 M194,188 L184,196 M198,178 L210,172 M198,178 L188,182" stroke="#102E69" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M180,204 q10,-6 20,0 t20,0" fill="none" stroke="#1565c0" stroke-width="2.5"/>
+<!-- Lärm / Strahlen -->
+<path d="M258,180 h8 l10,-8 v28 l-10,-8 h-8 Z" fill="#102E69"/>
+<path d="M281,180 a8,8 0 0 1 0,12 M286,176 a14,14 0 0 1 0,20" fill="none" stroke="#102E69" stroke-width="2.5"/>
+<!-- Fließband -->
+<rect x="320" y="190" width="44" height="8" rx="4" fill="#555"/>
+<circle cx="326" cy="202" r="4" fill="#555"/><circle cx="342" cy="202" r="4" fill="#555"/><circle cx="358" cy="202" r="4" fill="#555"/>
+<rect x="324" y="176" width="12" height="12" fill="#102E69"/><rect x="346" y="176" width="12" height="12" fill="#102E69"/>
+<!-- Verbotskreise -->
+<g fill="none" stroke="#c62828" stroke-width="4">
+<circle cx="133" cy="186" r="27"/><line x1="114" y1="167" x2="152" y2="205"/>
+<circle cx="200" cy="186" r="27"/><line x1="181" y1="167" x2="219" y2="205"/>
+<circle cx="271" cy="186" r="27"/><line x1="252" y1="167" x2="290" y2="205"/>
+<circle cx="342" cy="186" r="27"/><line x1="323" y1="167" x2="361" y2="205"/>
+</g>
+<g text-anchor="middle" font-size="13" fill="#333">
+<text x="133" y="232">über 5 kg</text>
+<text x="200" y="232">Rutschen,</text><text x="200" y="248">Stürzen</text>
+<text x="271" y="232">Lärm,</text><text x="271" y="248">Strahlen</text>
+<text x="342" y="232">Fließband</text>
+</g>
+
+<!-- 6 Wochen vor -->
+<rect x="96" y="270" width="298" height="76" rx="10" fill="#F57C00"/>
+<text x="108" y="292" font-size="15" font-weight="700" fill="#fff">6 Wochen vor der Geburt</text>
+<text x="108" y="313" font-size="14" fill="#fff">Schutzfrist: Arbeit nur, wenn sie</text>
+<text x="108" y="332" font-size="14" fill="#fff">es ausdrücklich will</text>
+<line x1="80" y1="270" x2="96" y2="270" stroke="#F57C00" stroke-width="3"/>
+
+<!-- Geburt -->
+<path d="M80,352 l6,13 l14,1 l-11,9 l4,14 l-13,-8 l-13,8 l4,-14 l-11,-9 l14,-1 Z" fill="#F9C80E" stroke="#102E69" stroke-width="1.5"/>
+<text x="108" y="378" font-size="17" font-weight="700" fill="#102E69">Geburt</text>
+
+<!-- 8 Wochen nach -->
+<rect x="96" y="396" width="298" height="98" rx="10" fill="#c62828"/>
+<text x="108" y="418" font-size="15" font-weight="700" fill="#fff">8 Wochen nach der Geburt</text>
+<text x="108" y="440" font-size="15" font-weight="700" fill="#fff">Arbeit verboten</text>
+<text x="108" y="462" font-size="13" fill="#fff">12 Wochen bei Früh- oder</text>
+<text x="108" y="480" font-size="13" fill="#fff">Mehrlingsgeburt (z. B. Zwillinge)</text>
+
+<!-- 4 Monate -->
+<line x1="22" y1="520" x2="90" y2="520" stroke="#2F7A22" stroke-width="3"/>
+<text x="100" y="525" font-size="15" font-weight="700" fill="#2F7A22">4 Monate nach der Geburt:</text>
+<text x="100" y="544" font-size="14" fill="#2F7A22">Ende Kündigungsschutz (MuSchG)</text>
+
+<!-- Elternzeit -->
+<text x="100" y="574" font-size="14" fill="#555">danach in der Elternzeit:</text>
+<text x="100" y="592" font-size="14" fill="#555">Kündigungsschutz nach anderem</text>
+<text x="100" y="610" font-size="14" fill="#555">Gesetz (BEEG)</text>
+</svg>

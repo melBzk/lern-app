@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 540" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Vergleich Ausbildung und Umschulung in zwei Spalten. Links Ausbildung: Betrieb als Ausbildender, Fachkraft als Ausbilder, junge Figur als Auszubildende, Dokument Berufsausbildungsvertrag. Rechts Umschulung: Umschulender, zum Beispiel ein Bildungsträger, Dozent am Whiteboard, ähnlich wie ein Ausbilder, erwachsene Figur als Umschülerin, Dokument Umschulungsvertrag. Unten über beide Spalten ein gemeinsamer Balken: dieselbe IHK-Abschlussprüfung.</title>
+<defs>
+<marker id="an" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#102E69"/></marker>
+</defs>
+<rect width="400" height="540" fill="#fff"/>
+<!-- Kopf -->
+<rect x="10" y="12" width="184" height="38" rx="8" fill="#102E69"/>
+<text x="102" y="38" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">Ausbildung</text>
+<rect x="206" y="12" width="184" height="38" rx="8" fill="#2F7A22"/>
+<text x="298" y="38" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">Umschulung</text>
+<line x1="200" y1="58" x2="200" y2="432" stroke="#bbb" stroke-width="2" stroke-dasharray="6 6"/>
+
+<!-- Zeile 1: Vertragspartner -->
+<g fill="#102E69"><path d="M14,118 V86 L26,78 V86 L38,78 V86 L56,86 V118 Z"/><rect x="44" y="68" width="7" height="20"/></g>
+<text x="66" y="94" font-size="15" font-weight="700" fill="#102E69">Ausbildender</text>
+<text x="66" y="113" font-size="14" fill="#102E69">(Betrieb)</text>
+<path d="M210,86 L232,72 L254,86 Z" fill="#2F7A22"/><rect x="214" y="86" width="36" height="32" fill="#2F7A22"/><rect x="226" y="100" width="12" height="18" fill="#fff"/>
+<text x="262" y="94" font-size="15" font-weight="700" fill="#2F7A22">Umschulender</text>
+<text x="262" y="113" font-size="13" fill="#2F7A22">z. B. Bildungsträger</text>
+
+<!-- Zeile 2: leitet an -->
+<g fill="#2F7A22"><circle cx="35" cy="160" r="10"/><path d="M17,206 V192 A18,14 0 0 1 53,192 V206 Z"/></g>
+<text x="66" y="182" font-size="15" font-weight="700" fill="#2F7A22">Ausbilder</text>
+<text x="66" y="200" font-size="13" fill="#444">leitet an</text>
+<rect x="212" y="150" width="30" height="22" fill="#fff" stroke="#555" stroke-width="2"/>
+<g fill="#2F7A22"><circle cx="252" cy="164" r="9"/><path d="M236,206 V194 A16,13 0 0 1 268,194 V206 Z"/></g>
+<text x="276" y="172" font-size="15" font-weight="700" fill="#2F7A22">Dozent</text>
+<text x="276" y="190" font-size="13" fill="#444">ähnlich wie</text>
+<text x="276" y="206" font-size="13" fill="#444">Ausbilder</text>
+
+<!-- Zeile 3: lernt -->
+<g fill="#D9690B"><circle cx="35" cy="246" r="9"/><path d="M20,288 V276 A15,12 0 0 1 50,276 V288 Z"/></g>
+<rect x="48" y="268" width="7" height="16" rx="3" fill="#B35A00"/>
+<text x="66" y="266" font-size="15" font-weight="700" fill="#B35A00">Auszubildende</text>
+<text x="66" y="284" font-size="13" fill="#444">meist jung</text>
+<g fill="#D9690B"><circle cx="232" cy="242" r="11"/><path d="M212,292 V276 A20,15 0 0 1 252,276 V292 Z"/></g>
+<text x="262" y="266" font-size="15" font-weight="700" fill="#B35A00">Umschülerin</text>
+<text x="262" y="284" font-size="13" fill="#444">erwachsen,</text><text x="262" y="300" font-size="13" fill="#444">wechselt den Beruf</text>
+
+<!-- Zeile 4: Vertrag -->
+<path d="M18,318 H44 L54,328 V370 H18 Z" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<g stroke="#9aa7bd" stroke-width="2"><line x1="24" y1="338" x2="48" y2="338"/><line x1="24" y1="348" x2="48" y2="348"/><line x1="24" y1="358" x2="42" y2="358"/></g>
+<text x="66" y="332" font-size="14" font-weight="700" fill="#102E69">Berufs-</text><text x="66" y="349" font-size="14" font-weight="700" fill="#102E69">ausbildungs-</text>
+<text x="66" y="366" font-size="14" font-weight="700" fill="#102E69">vertrag</text>
+<path d="M214,318 H240 L250,328 V370 H214 Z" fill="#fff" stroke="#2F7A22" stroke-width="2"/>
+<g stroke="#9fc596" stroke-width="2"><line x1="220" y1="338" x2="244" y2="338"/><line x1="220" y1="348" x2="244" y2="348"/><line x1="220" y1="358" x2="238" y2="358"/></g>
+<text x="262" y="340" font-size="14" font-weight="700" fill="#2F7A22">Umschulungs-</text>
+<text x="262" y="358" font-size="14" font-weight="700" fill="#2F7A22">vertrag</text>
+
+<!-- Pfeile zur gemeinsamen Prüfung -->
+<line x1="102" y1="384" x2="102" y2="444" stroke="#102E69" stroke-width="4" marker-end="url(#an)"/>
+<line x1="298" y1="384" x2="298" y2="444" stroke="#102E69" stroke-width="4" marker-end="url(#an)"/>
+<rect x="10" y="456" width="380" height="64" rx="12" fill="#102E69"/>
+<text x="200" y="484" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">dieselbe IHK-Abschlussprüfung</text>
+<text x="200" y="506" text-anchor="middle" font-size="14" fill="#A9DB97">gleiche Prüfungsanforderungen</text>
+</svg>

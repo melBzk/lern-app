@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Der Tarif ist der Boden, nicht die Decke. Ein Zimmer im Querschnitt: Der Fußboden ist der Tarifvertrag mit seinen Mindestbedingungen, zum Beispiel Lohn und Urlaubstage. Nach oben gibt es keine Decke: Eine Figur steigt auf einer Leiter, der grüne Pfeil nach oben bedeutet übertariflich – unbeschränkt erlaubt. Unter dem Boden zeigt ein roter Pfeil mit Stoppschild nach unten: darunter verboten. In der Bodenplatte ist eine verschlossene Falltür: Öffnungsklausel – nur wenn der Tarifvertrag sie selbst vorsieht.</title>
+<defs>
+<marker id="bg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#2F7A22"/></marker>
+<marker id="br" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#c62828"/></marker>
+</defs>
+<rect width="400" height="500" fill="#fff"/>
+<!-- keine Decke -->
+<line x1="12" y1="30" x2="388" y2="30" stroke="#9e9e9e" stroke-width="2" stroke-dasharray="8 8"/>
+<text x="200" y="22" text-anchor="middle" font-size="13" fill="#757575">keine Decke – nach oben offen</text>
+<!-- Wände -->
+<g stroke="#9e9e9e" stroke-width="3"><line x1="12" y1="30" x2="12" y2="250"/><line x1="388" y1="30" x2="388" y2="250"/></g>
+<!-- grüner Pfeil -->
+<line x1="58" y1="240" x2="58" y2="58" stroke="#2F7A22" stroke-width="7" marker-end="url(#bg)"/>
+<text x="84" y="118" font-size="16" font-weight="700" fill="#2F7A22">übertariflich:</text>
+<text x="84" y="139" font-size="15" fill="#2F7A22">unbeschränkt</text>
+<text x="84" y="158" font-size="15" fill="#2F7A22">erlaubt</text>
+<!-- Leiter -->
+<g stroke="#8d6e63" stroke-width="4" stroke-linecap="round"><line x1="262" y1="250" x2="262" y2="70"/><line x1="312" y1="250" x2="312" y2="70"/></g>
+<g stroke="#8d6e63" stroke-width="3"><line x1="262" y1="230" x2="312" y2="230"/><line x1="262" y1="200" x2="312" y2="200"/><line x1="262" y1="170" x2="312" y2="170"/><line x1="262" y1="140" x2="312" y2="140"/><line x1="262" y1="110" x2="312" y2="110"/><line x1="262" y1="80" x2="312" y2="80"/></g>
+<!-- Figur auf Leiter -->
+<g fill="#102E69"><circle cx="287" cy="92" r="11"/><path d="M270,140 V120 A17,14 0 0 1 304,120 V140 Z"/></g>
+<g stroke="#102E69" stroke-width="5" stroke-linecap="round"><line x1="279" y1="140" x2="279" y2="168"/><line x1="295" y1="140" x2="295" y2="168"/></g>
+<!-- Bodenplatte -->
+<rect x="4" y="250" width="392" height="74" fill="#102E69"/>
+<text x="16" y="280" font-size="16" font-weight="700" fill="#fff">Tarifvertrag =</text>
+<text x="16" y="300" font-size="16" font-weight="700" fill="#fff">Mindestbedingungen</text>
+<text x="16" y="318" font-size="13" fill="#DCE6F5">z. B. Lohn, Urlaubstage</text>
+<!-- Falltür mit Schloss -->
+<rect x="300" y="258" width="80" height="58" rx="3" fill="#DCE6F5" stroke="#fff" stroke-width="2"/>
+<line x1="304" y1="287" x2="376" y2="287" stroke="#102E69" stroke-width="1.5" stroke-dasharray="4 3"/>
+<path d="M332,284 v-8 a8,8 0 0 1 16,0 v8" fill="none" stroke="#c62828" stroke-width="3"/>
+<rect x="328" y="284" width="24" height="18" rx="3" fill="#c62828"/>
+<circle cx="340" cy="292" r="2.5" fill="#fff"/>
+<!-- roter Pfeil nach unten -->
+<line x1="58" y1="330" x2="58" y2="440" stroke="#c62828" stroke-width="7" marker-end="url(#br)"/>
+<polygon points="95,352 107,352 115,360 115,372 107,380 95,380 87,372 87,360" fill="#c62828"/>
+<rect x="92" y="363" width="18" height="6" fill="#fff"/>
+<text x="84" y="406" font-size="16" font-weight="700" fill="#c62828">darunter:</text>
+<text x="84" y="426" font-size="16" font-weight="700" fill="#c62828">verboten</text>
+<!-- Erklärung Falltür -->
+<line x1="340" y1="324" x2="340" y2="346" stroke="#102E69" stroke-width="2"/>
+<rect x="196" y="346" width="196" height="96" rx="8" fill="#f4f6fa" stroke="#102E69" stroke-width="2"/>
+<text x="208" y="370" font-size="15" font-weight="700" fill="#102E69">Öffnungsklausel:</text>
+<text x="208" y="390" font-size="14">nur wenn der Tarif-</text>
+<text x="208" y="408" font-size="14">vertrag sie selbst</text>
+<text x="208" y="426" font-size="14">vorsieht</text>
+<text x="200" y="482" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">Der Tarif ist der Boden – nicht die Decke.</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222" role="img">
+<title>Was steht im Sozialplan? Ein Ordner mit vier Registern: Ausgleichszahlung bei Entlassung, Umzugsbeihilfe bei Versetzung an einen anderen Ort, Umschulungsmaßnahmen, Zuschuss bei vorzeitiger Rente älterer Mitarbeiter. Unten: Einigen sich Arbeitgeber und Betriebsrat nicht, entscheidet die Einigungsstelle.</title>
+<rect width="400" height="440" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="18" font-weight="700" fill="#102E69">Was steht im Sozialplan?</text>
+
+<!-- Ordner -->
+<path d="M10,52 h130 l14,14 h236 v264 h-380 z" fill="#2F7A22"/>
+<text x="24" y="72" font-size="16" font-weight="700" fill="#fff">Sozialplan</text>
+<g fill="#fff">
+<rect x="22" y="84" width="340" height="54" rx="6"/><rect x="22" y="144" width="340" height="54" rx="6"/>
+<rect x="22" y="204" width="340" height="54" rx="6"/><rect x="22" y="264" width="340" height="54" rx="6"/>
+</g>
+<g><rect x="362" y="92" width="18" height="38" rx="3" fill="#A9DB97"/><rect x="362" y="152" width="18" height="38" rx="3" fill="#F2B100"/>
+<rect x="362" y="212" width="18" height="38" rx="3" fill="#dbeefc"/><rect x="362" y="272" width="18" height="38" rx="3" fill="#fdecea"/></g>
+
+<!-- Geldscheine -->
+<rect x="34" y="100" width="34" height="20" rx="2" fill="#A9DB97" stroke="#2F7A22" stroke-width="1.5"/>
+<rect x="40" y="106" width="34" height="20" rx="2" fill="#A9DB97" stroke="#2F7A22" stroke-width="1.5"/>
+<circle cx="57" cy="116" r="5" fill="none" stroke="#2F7A22" stroke-width="1.5"/>
+<text x="90" y="106" font-size="15" font-weight="700">Ausgleichszahlung</text>
+<text x="90" y="126" font-size="14">bei Entlassung</text>
+<!-- Umzugskarton -->
+<rect x="36" y="160" width="36" height="26" fill="#d7ab7a" stroke="#8d6e63" stroke-width="1.5"/>
+<line x1="54" y1="160" x2="54" y2="168" stroke="#8d6e63" stroke-width="3"/>
+<path d="M36,160 l-6,-6 M72,160 l6,-6" stroke="#8d6e63" stroke-width="1.5"/>
+<text x="90" y="166" font-size="15" font-weight="700">Umzugsbeihilfe</text>
+<text x="90" y="186" font-size="14">bei Versetzung an einen anderen Ort</text>
+<!-- Doktorhut -->
+<path d="M30,226 l24,-10 l24,10 l-24,10 z" fill="#102E69"/>
+<path d="M40,230 v10 c8,6 20,6 28,0 v-10 l-14,6 z" fill="#102E69"/>
+<line x1="74" y1="228" x2="74" y2="240" stroke="#F2B100" stroke-width="2"/>
+<text x="90" y="236" font-size="15" font-weight="700">Umschulung</text>
+<!-- älterer Mensch mit Uhr -->
+<circle cx="44" cy="278" r="7" fill="#bcaaa4"/><circle cx="44" cy="272" r="4" fill="#e0e0e0"/>
+<rect x="36" y="287" width="16" height="22" rx="5" fill="#78909c"/>
+<line x1="54" y1="292" x2="58" y2="310" stroke="#5d4037" stroke-width="2.5"/>
+<circle cx="70" cy="286" r="9" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<line x1="70" y1="286" x2="70" y2="280" stroke="#102E69" stroke-width="2"/><line x1="70" y1="286" x2="74" y2="288" stroke="#102E69" stroke-width="2"/>
+<text x="90" y="286" font-size="15" font-weight="700">Zuschuss</text>
+<text x="90" y="306" font-size="14">bei vorzeitiger Rente Älterer</text>
+
+<!-- Einigungsstelle -->
+<rect x="10" y="346" width="380" height="80" rx="10" fill="#fff8e1" stroke="#F2B100" stroke-width="2"/>
+<text x="200" y="372" text-anchor="middle" font-size="14">Einigen sich Arbeitgeber und</text>
+<text x="200" y="391" text-anchor="middle" font-size="14">Betriebsrat nicht →</text>
+<text x="200" y="414" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">Einigungsstelle entscheidet</text>
+</svg>

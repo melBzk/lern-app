@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 570" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Zwei Seiten, ein Handschlag. Links die Gewerkschaften, sie vertreten die Arbeitnehmer und wollen mehr Lohn und bessere Bedingungen. Rechts die Arbeitgeberverbände, sie vertreten die Arbeitgeber und wollen die Kosten im Griff behalten. Beide Pfeile führen zu einem Handschlag in der Mitte: Tarifpartner gleich Sozialpartner. Ihr Ergebnis ist der Tarifvertrag. Ziel: sozialer Ausgleich.</title>
+<defs>
+<marker id="pf" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#102E69"/></marker>
+<marker id="pg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#2F7A22"/></marker>
+</defs>
+<rect width="400" height="570" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Zwei Seiten, ein Handschlag</text>
+
+<!-- Linke Seite: Gewerkschaften -->
+<rect x="10" y="40" width="185" height="180" rx="10" fill="#EAF0FA" stroke="#102E69" stroke-width="2"/>
+<rect x="20" y="50" width="165" height="30" rx="6" fill="#102E69"/>
+<text x="102" y="71" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Gewerkschaften</text>
+<!-- Figur 1: Helm (Arbeitskleidung) -->
+<circle cx="50" cy="106" r="11" fill="#102E69"/>
+<path d="M37,104 a13,13 0 0 1 26,0 Z" fill="#F2B100" stroke="#222" stroke-width="1"/>
+<path d="M32,168 v-26 a18,18 0 0 1 36,0 v26 Z" fill="#102E69"/>
+<!-- Figur 2: Laptop -->
+<circle cx="102" cy="106" r="11" fill="#102E69"/>
+<path d="M84,168 v-26 a18,18 0 0 1 36,0 v26 Z" fill="#102E69"/>
+<rect x="88" y="140" width="28" height="18" rx="2" fill="#cfd8dc" stroke="#222" stroke-width="1.2"/>
+<rect x="84" y="158" width="36" height="4" rx="1" fill="#90a4ae"/>
+<!-- Figur 3: Kittel -->
+<circle cx="154" cy="106" r="11" fill="#102E69"/>
+<path d="M136,168 v-26 a18,18 0 0 1 36,0 v26 Z" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<line x1="154" y1="126" x2="154" y2="168" stroke="#102E69" stroke-width="1.5"/>
+<text x="102" y="190" text-anchor="middle" font-size="13">vertreten die</text>
+<text x="102" y="208" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">Arbeitnehmer</text>
+
+<!-- Rechte Seite: Arbeitgeberverbände -->
+<rect x="205" y="40" width="185" height="180" rx="10" fill="#EEF7EA" stroke="#2F7A22" stroke-width="2"/>
+<rect x="213" y="50" width="169" height="30" rx="6" fill="#2F7A22"/>
+<text x="297" y="71" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Arbeitgeberverbände</text>
+<circle cx="232" cy="106" r="11" fill="#2F7A22"/>
+<path d="M214,168 v-26 a18,18 0 0 1 36,0 v26 Z" fill="#2F7A22"/>
+<circle cx="278" cy="106" r="11" fill="#2F7A22"/>
+<path d="M260,168 v-26 a18,18 0 0 1 36,0 v26 Z" fill="#2F7A22"/>
+<g fill="#5d4037"><rect x="242" y="150" width="20" height="15" rx="2"/><rect x="288" y="150" width="20" height="15" rx="2"/></g>
+<g fill="none" stroke="#5d4037" stroke-width="2"><path d="M248,150 v-4 h8 v4"/><path d="M294,150 v-4 h8 v4"/></g>
+<!-- Fabrik -->
+<polygon points="314,168 314,132 330,142 330,132 346,142 346,132 362,142 362,110 374,110 374,168" fill="#A9DB97" stroke="#2F7A22" stroke-width="2" stroke-linejoin="round"/>
+<g fill="#fff" stroke="#2F7A22" stroke-width="1"><rect x="320" y="150" width="9" height="9"/><rect x="336" y="150" width="9" height="9"/><rect x="352" y="150" width="9" height="9"/></g>
+<text x="297" y="190" text-anchor="middle" font-size="13">vertreten die</text>
+<text x="297" y="208" text-anchor="middle" font-size="14" font-weight="700" fill="#2F7A22">Arbeitgeber</text>
+
+<!-- Pfeile zur Mitte -->
+<line x1="110" y1="226" x2="156" y2="276" stroke="#102E69" stroke-width="3" marker-end="url(#pf)"/>
+<line x1="290" y1="226" x2="244" y2="276" stroke="#2F7A22" stroke-width="3" marker-end="url(#pg)"/>
+<g font-size="13" fill="#102E69">
+<text x="14" y="248">mehr Lohn,</text>
+<text x="14" y="264">bessere</text>
+<text x="14" y="280">Bedingungen</text>
+</g>
+<g font-size="13" fill="#2F7A22" text-anchor="end">
+<text x="386" y="256">Kosten</text>
+<text x="386" y="272">im Griff</text>
+</g>
+
+<!-- Handschlag im Kreis -->
+<circle cx="200" cy="300" r="48" fill="#F1F9EE" stroke="#2F7A22" stroke-width="3"/>
+<line x1="162" y1="314" x2="190" y2="302" stroke="#102E69" stroke-width="14" stroke-linecap="round"/>
+<line x1="238" y1="314" x2="210" y2="302" stroke="#2F7A22" stroke-width="14" stroke-linecap="round"/>
+<ellipse cx="200" cy="298" rx="17" ry="11" fill="#f1c9a5" stroke="#8d6e63" stroke-width="1.5"/>
+<g stroke="#8d6e63" stroke-width="1.2"><line x1="194" y1="290" x2="194" y2="306"/><line x1="200" y1="288" x2="200" y2="308"/><line x1="206" y1="290" x2="206" y2="306"/></g>
+<text x="200" y="370" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">Tarifpartner</text>
+<text x="200" y="389" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">= Sozialpartner</text>
+
+<!-- Tarifvertrag mit Stift -->
+<path d="M140,402 h62 l14,14 v78 h-76 Z" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<path d="M202,402 v14 h14" fill="none" stroke="#102E69" stroke-width="2"/>
+<g stroke="#9aa7bf" stroke-width="2"><line x1="150" y1="428" x2="204" y2="428"/><line x1="150" y1="442" x2="204" y2="442"/><line x1="150" y1="456" x2="196" y2="456"/></g>
+<path d="M150,480 c6,-10 10,4 16,-4 s8,6 14,-2" fill="none" stroke="#102E69" stroke-width="2"/>
+<g transform="rotate(40 222 470)"><rect x="216" y="430" width="10" height="46" rx="2" fill="#102E69"/><polygon points="216,476 226,476 221,488" fill="#F2B100"/></g>
+<text x="246" y="446" font-size="16" font-weight="700">Tarifvertrag</text>
+<text x="246" y="465" font-size="13">= ihr Ergebnis</text>
+
+<!-- Ziel -->
+<rect x="20" y="512" width="360" height="44" rx="10" fill="#2F7A22"/>
+<text x="200" y="540" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">Ziel: sozialer Ausgleich</text>
+</svg>

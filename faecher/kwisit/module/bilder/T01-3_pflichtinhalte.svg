@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 644" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Ein Vertragsblatt Berufsausbildungsvertrag mit den 12 Pflichtinhalten nach Paragraf 11 Absatz 1 Berufsbildungsgesetz, jede Zeile mit grünem Häkchen: 1 Namen und Anschriften. 2 Art, Gliederung und Ziel, also der Beruf. 3 Beginn und Dauer. 4 Ausbildungsstätte und Maßnahmen außerhalb. 5 tägliche Ausbildungszeit. 6 Probezeit. 7 Vergütung: Höhe, Zahlung, Zusammensetzung. 8 Überstunden: Vergütung oder Ausgleich. 9 Urlaub. 10 Kündigungsvoraussetzungen. 11 Hinweis auf Tarifverträge, Betriebs- oder Dienstvereinbarungen. 12 Form des Ausbildungsnachweises. Sterne markieren, was im Gesetz steht, aber nicht in der Liste des Buches: Die Zeilen 1 und 8 haben einen Stern am Rand, sie fehlen dort ganz. In Zeile 4 trägt nur das Wort Ausbildungsstätte einen Stern, in Zeile 7 nur das Wort Zusammensetzung: Nur diese Teile fehlen im Buch.</title>
+<rect width="400" height="644" fill="#fff"/>
+<path d="M10,10 H360 L390,40 V570 H10 Z" fill="#fff" stroke="#102E69" stroke-width="3"/>
+<path d="M360,10 V40 H390" fill="#DCE6F5" stroke="#102E69" stroke-width="2"/>
+<text x="200" y="44" text-anchor="middle" font-size="18" font-weight="700" fill="#102E69">Berufsausbildungsvertrag</text>
+<text x="200" y="68" text-anchor="middle" font-size="14" fill="#2F7A22" font-weight="700">muss mindestens enthalten (§ 11 BBiG):</text>
+<line x1="20" y1="84" x2="380" y2="84" stroke="#ccc" stroke-width="2"/>
+<polygon points="28.0,111.0 30.1,116.1 35.6,116.5 31.4,120.1 32.7,125.5 28.0,122.6 23.3,125.5 24.6,120.1 20.4,116.5 25.9,116.1" fill="#F2B705" stroke="#B35A00" stroke-width="1"/>
+<text x="52" y="124" text-anchor="end" font-size="15" font-weight="700" fill="#102E69">1</text>
+<g fill="#102E69"><circle cx="66" cy="114" r="4"/><path d="M59,127 V122 A7,6 0 0 1 73,122 V127 Z"/><circle cx="79" cy="114" r="4"/><path d="M72,127 V122 A7,6 0 0 1 86,122 V127 Z"/></g>
+<text x="94" y="124" font-size="14">Namen + Anschriften</text>
+<circle cx="366" cy="119" r="9" fill="#2F7A22"/><path d="M361,119 l3.5,3.5 l6,-7" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="16" y="136" width="368" height="34" fill="#f2f5fa"/>
+<text x="52" y="158" text-anchor="end" font-size="15" font-weight="700" fill="#102E69">2</text>
+<circle cx="72" cy="153" r="10" fill="#fff" stroke="#102E69" stroke-width="2"/><circle cx="72" cy="153" r="5.5" fill="none" stroke="#102E69" stroke-width="2"/><circle cx="72" cy="153" r="2" fill="#c62828"/>
+<text x="94" y="158" font-size="14">Art, Gliederung, Ziel – der Beruf</text>
+<circle cx="366" cy="153" r="9" fill="#2F7A22"/><path d="M361,153 l3.5,3.5 l6,-7" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="52" y="192" text-anchor="end" font-size="15" font-weight="700" fill="#102E69">3</text>
+<rect x="62" y="178" width="20" height="19" rx="2" fill="#fff" stroke="#102E69" stroke-width="2"/><rect x="62" y="178" width="20" height="6" fill="#102E69"/>
+<text x="94" y="192" font-size="14">Beginn + Dauer</text>
+<circle cx="366" cy="187" r="9" fill="#2F7A22"/><path d="M361,187 l3.5,3.5 l6,-7" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="16" y="204" width="368" height="46" fill="#f2f5fa"/>
+<text x="52" y="232" text-anchor="end" font-size="15" font-weight="700" fill="#102E69">4</text>
+<path d="M61,226 L72,217 L83,226 Z" fill="#102E69"/><rect x="64" y="226" width="16" height="11" fill="#102E69"/><rect x="70" y="230" width="5" height="7" fill="#fff"/>
+<text x="94" y="224" font-size="14">Ausbildungsstätte<tspan fill="#D99A00" font-weight="700"> ★</tspan> +</text>
+<text x="94" y="241" font-size="14">Maßnahmen außerhalb</text>
+<circle cx="366" cy="227" r="9" fill="#2F7A22"/><path d="M361,227 l3.5,3.5 l6,-7" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="52" y="272" text-anchor="end" font-size="15" font-weight="700" fill="#102E69">5</text>
+<circle cx="72" cy="267" r="10" fill="#fff" stroke="#102E69" stroke-width="2"/><path d="M72,267 V261 M72,267 L77,270" stroke="#102E69" stroke-width="2" stroke-linecap="round"/>
+<text x="94" y="272" font-size="14">tägliche Ausbildungszeit</text>
+<circle cx="366" cy="267" r="9" fill="#2F7A22"/><path d="M361,267 l3.5,3.5 l6,-7" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="16" y="284" width="368" height="34" fill="#f2f5fa"/>
+<text x="52" y="306" text-anchor="end" font-size="15" font-weight="700" fill="#102E69">6</text>
+<circle cx="70" cy="299" r="7" fill="#fff" stroke="#102E69" stroke-width="2.5"/><line x1="75" y1="304" x2="82" y2="311" stroke="#102E69" stroke-width="3" stroke-linecap="round"/>
+<text x="94" y="306" font-size="14">Probezeit</text>
+<circle cx="366" cy="301" r="9" fill="#2F7A22"/><path d="M361,301 l3.5,3.5 l6,-7" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="52" y="346" text-anchor="end" font-size="15" font-weight="700" fill="#102E69">7</text>
+<circle cx="72" cy="341" r="10" fill="#102E69"/><text x="72" y="346" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">€</text>
+<text x="94" y="338" font-size="14">Vergütung: Höhe, Zahlung,</text>
+<text x="94" y="355" font-size="14">Zusammensetzung<tspan fill="#D99A00" font-weight="700"> ★</tspan></text>
+<circle cx="366" cy="341" r="9" fill="#2F7A22"/><path d="M361,341 l3.5,3.5 l6,-7" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="16" y="364" width="368" height="46" fill="#f2f5fa"/>
+<polygon points="28.0,379.0 30.1,384.1 35.6,384.5 31.4,388.1 32.7,393.5 28.0,390.6 23.3,393.5 24.6,388.1 20.4,384.5 25.9,384.1" fill="#F2B705" stroke="#B35A00" stroke-width="1"/>
+<text x="52" y="392" text-anchor="end" font-size="15" font-weight="700" fill="#102E69">8</text>
+<circle cx="69" cy="387" r="9" fill="#102E69"/><text x="69" y="392" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">€</text><circle cx="80" cy="393" r="6" fill="#fff" stroke="#102E69" stroke-width="1.5"/><path d="M80,393 V389 M80,393 L83,394" stroke="#102E69" stroke-width="1.5"/>
+<text x="94" y="384" font-size="14">Überstunden: Vergütung</text>
+<text x="94" y="401" font-size="14">oder Ausgleich</text>
+<circle cx="366" cy="387" r="9" fill="#2F7A22"/><path d="M361,387 l3.5,3.5 l6,-7" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="52" y="432" text-anchor="end" font-size="15" font-weight="700" fill="#102E69">9</text>
+<circle cx="72" cy="427" r="6" fill="#F2B705"/><line x1="80.5" y1="427.0" x2="84.0" y2="427.0" stroke="#F2B705" stroke-width="2"/><line x1="78.0" y1="433.0" x2="80.5" y2="435.5" stroke="#F2B705" stroke-width="2"/><line x1="72.0" y1="435.5" x2="72.0" y2="439.0" stroke="#F2B705" stroke-width="2"/><line x1="66.0" y1="433.0" x2="63.5" y2="435.5" stroke="#F2B705" stroke-width="2"/><line x1="63.5" y1="427.0" x2="60.0" y2="427.0" stroke="#F2B705" stroke-width="2"/><line x1="66.0" y1="421.0" x2="63.5" y2="418.5" stroke="#F2B705" stroke-width="2"/><line x1="72.0" y1="418.5" x2="72.0" y2="415.0" stroke="#F2B705" stroke-width="2"/><line x1="78.0" y1="421.0" x2="80.5" y2="418.5" stroke="#F2B705" stroke-width="2"/>
+<text x="94" y="432" font-size="14">Urlaub</text>
+<circle cx="366" cy="427" r="9" fill="#2F7A22"/><path d="M361,427 l3.5,3.5 l6,-7" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="16" y="444" width="368" height="34" fill="#f2f5fa"/>
+<text x="52" y="466" text-anchor="end" font-size="15" font-weight="700" fill="#102E69">10</text>
+<rect x="65" y="451" width="14" height="21" fill="#fff" stroke="#102E69" stroke-width="2"/><path d="M65,451 L75,454 V475 L65,472 Z" fill="#102E69"/>
+<text x="94" y="466" font-size="14">Kündigungsvoraussetzungen</text>
+<circle cx="366" cy="461" r="9" fill="#2F7A22"/><path d="M361,461 l3.5,3.5 l6,-7" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="52" y="506" text-anchor="end" font-size="15" font-weight="700" fill="#102E69">11</text>
+<text x="72" y="508" text-anchor="middle" font-size="20" font-weight="700" fill="#102E69">§</text>
+<text x="94" y="498" font-size="14">Hinweis auf Tarifverträge,</text>
+<text x="94" y="515" font-size="14">Betriebs-/Dienstvereinbarungen</text>
+<circle cx="366" cy="501" r="9" fill="#2F7A22"/><path d="M361,501 l3.5,3.5 l6,-7" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="16" y="524" width="368" height="34" fill="#f2f5fa"/>
+<text x="52" y="546" text-anchor="end" font-size="15" font-weight="700" fill="#102E69">12</text>
+<rect x="64" y="531" width="17" height="21" rx="2" fill="#A9DB97" stroke="#2F7A22" stroke-width="2"/><line x1="68" y1="531" x2="68" y2="552" stroke="#2F7A22" stroke-width="2"/>
+<text x="94" y="546" font-size="14">Form des Ausbildungsnachweises</text>
+<circle cx="366" cy="541" r="9" fill="#2F7A22"/><path d="M361,541 l3.5,3.5 l6,-7" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="30.0,588.0 32.6,594.4 39.5,594.9 34.3,599.4 35.9,606.1 30.0,602.5 24.1,606.1 25.7,599.4 20.5,594.9 27.4,594.4" fill="#F2B705" stroke="#B35A00" stroke-width="1"/>
+<text x="48" y="603" font-size="14" fill="#333">am Rand = ganzer Punkt fehlt in der Buch-Liste</text>
+<text x="22" y="628" font-size="14" fill="#333"><tspan fill="#D99A00" font-weight="700">★</tspan> im Text = nur dieser Teil fehlt dort</text>
+</svg>
