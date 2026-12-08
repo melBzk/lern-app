@@ -105,14 +105,16 @@ const KAT=[
  {id:"neu",n:"✏️ Anlegen & Anzeigen",l:"Ordner und Dateien erstellen, hineinschauen und weiterschreiben."},
  {id:"weg",n:"📦 Kopieren & Löschen",l:"Kein Papierkorb im Terminal: Was mit rm gelöscht ist, ist weg."},
  {id:"rechte",n:"🔐 Rechte",l:"Rechte lesen mit ls -l, ändern mit chmod. Prüfungsrelevant."},
+ {id:"system",n:"🔌 System",l:"Rechner herunterfahren oder neu starten. In der VM betrifft das nur die VM, nicht deinen echten PC."},
  {id:"hilfe",n:"🛟 Hilfe & Tricks",l:"Wenn du nicht weiterweißt oder schneller sein willst."},
  {id:"fehler",n:"⚠️ Fehler",l:"Eine Fehlermeldung heißt nur: Der Befehl wurde nicht ausgeführt. Kaputt ist nichts."}];
 // c = Befehl ({…} = Platzhalter), s = steht für, t = was es tut, ex = Beispiel, w = Warnung, q = Suchwörter, key = Taste statt Befehl
 const C=[
  {k:"nav",i:"📍",c:"pwd",s:"<b>p</b>rint <b>w</b>orking <b>d</b>irectory",t:"Zeigt, in welchem Ordner du gerade bist. Du bleibst dabei, wo du bist.",ex:"pwd",q:"wo bin ich aktueller ordner pfad anzeigen"},
- {k:"nav",i:"👀",c:"ls",s:"<b>l</b>i<b>s</b>t",t:"Listet auf, was im aktuellen Ordner liegt. Ordner sind meist blau, Dateien weiß.",ex:"ls",q:"inhalt anzeigen was liegt im ordner auflisten dateien sehen"},
+ {k:"nav",i:"👀",c:"ls",s:"<b>l</b>i<b>s</b>t",t:"Listet auf, was im aktuellen Ordner liegt. Ordner sind blau, Dateien weiß.",ex:"ls",q:"inhalt anzeigen was liegt im ordner auflisten dateien sehen"},
  {k:"nav",i:"🔍",c:"ls -l",s:"<b>l</b>i<b>s</b>t, <b>l</b>ong",t:"Ausführliche Liste mit Rechten, Besitzer, Größe und Datum. Erstes Zeichen: d = Ordner, - = Datei.",ex:"ls -l",q:"details rechte sehen datei oder ordner größe datum"},
  {k:"nav",i:"🚪",c:"cd {Ordnername}",s:"<b>c</b>hange <b>d</b>irectory",t:"Wechselt in einen Ordner. Er muss dort liegen, wo du gerade bist. Großschreibung beachten.",ex:"cd Test",q:"ordner wechseln hineingehen öffnen"},
+ {k:"nav",i:"🛤️",c:"cd {Ordner}/{Unterordner}",s:"<b>c</b>hange <b>d</b>irectory mit Pfad",t:"Springt mit einem Befehl direkt in einen Unterordner. Die Ordner werden mit / getrennt. Relativer Pfad: geht von dort aus, wo du gerade bist. Absoluter Pfad: beginnt mit ~/ (ab Home) oder / (ab ganz oben) und funktioniert von überall.",ex:"cd ~/dienstplan/dokumente",q:"pfad unterordner direkt springen relativ absolut mehrere ordner"},
  {k:"nav",i:"⬆️",c:"cd ..",s:"<b>c</b>hange <b>d</b>irectory, eine Ebene hoch",t:"Geht einen Ordner nach oben.",ex:"cd ..",q:"zurück nach oben eine ebene ordner verlassen"},
  {k:"nav",i:"🏠",c:"cd",s:"<b>c</b>hange <b>d</b>irectory, nach Hause",t:"Ohne Ordnernamen bringt dich cd in deinen Home-Ordner (/home/dein-benutzername). Gleichbedeutend: cd ~",ex:"cd",q:"nach hause home ordner tilde startpunkt"},
  {k:"nav",i:"🔎",c:"find {Startordner} -name {Dateiname}",s:"find = finden",t:"Sucht ab dem Startordner in allen Unterordnern und zeigt, wo die Datei liegt. ~ steht für deinen Home-Ordner, * ist ein Joker.",ex:"find ~ -name notiz.txt",q:"datei suchen finden wo liegt verloren"},
@@ -134,6 +136,8 @@ const C=[
  {k:"rechte",i:"➖",c:"chmod {Gruppe}-{Recht} {Dateiname}",s:"<b>ch</b>ange <b>mod</b>e, Recht wegnehmen",t:"Nimmt einer Gruppe ein Recht weg.",ex:"chmod g-w notiz.txt",q:"recht wegnehmen entziehen schreibschutz"},
  {k:"rechte",i:"🎯",c:"chmod {Gruppe}={Rechte} {Dateiname}",s:"<b>ch</b>ange <b>mod</b>e, Rechte genau setzen",t:"Setzt die Rechte einer Gruppe genau so. Alles andere fällt für diese Gruppe weg.",ex:"chmod o=r notiz.txt",q:"rechte genau setzen"},
  {k:"rechte",i:"🚀",c:"./{Dateiname}",s:". = hier in diesem Ordner",t:"Führt ein Skript im aktuellen Ordner aus. Braucht das x-Recht.",ex:"./hello.sh",q:"skript starten ausführen programm"},
+ {k:"system",i:"⏻",c:"sudo shutdown now",s:"<b>sudo</b> = <b>s</b>uper<b>u</b>ser <b>do</b>, shutdown = herunterfahren, now = jetzt",t:"Fährt den Rechner sofort herunter. sudo, weil nur ein Admin das darf. Danach fragt Linux nach deinem Passwort, beim Tippen erscheinen keine Zeichen.",w:"Vorher alles speichern. Auf einem echten Server sind danach alle Nutzer getrennt.",ex:"sudo shutdown now",q:"ausschalten herunterfahren beenden rechner aus vm aus"},
+ {k:"system",i:"🔄",c:"sudo reboot",s:"<b>sudo</b> = <b>s</b>uper<b>u</b>ser <b>do</b>, reboot = neu starten",t:"Startet den Rechner neu.",ex:"sudo reboot",q:"neustart neu starten reboot"},
  {k:"hilfe",i:"🧹",c:"clear",s:"clear = aufräumen",t:"Leert den Bildschirm. Die alten Befehle bleiben im Verlauf.",ex:"clear",q:"bildschirm leeren aufräumen"},
  {k:"hilfe",i:"❔",c:"{Befehl} --help",s:"help = Hilfe",t:"Kurze Hilfe zu einem Befehl.",ex:"ls --help",q:"hilfe anleitung optionen"},
  {k:"hilfe",i:"📖",c:"man {Befehl}",s:"<b>man</b>ual = Handbuch",t:"Ausführliche Anleitung. Blättern mit Pfeiltasten, beenden mit q.",ex:"man chmod",q:"handbuch anleitung hilfe"},
