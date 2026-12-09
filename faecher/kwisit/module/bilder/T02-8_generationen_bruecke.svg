@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 580" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Generationenvertrag, von oben nach unten: 1. Die heutigen Beitragszahler zahlen Beiträge an die Rentenversicherung. Dort ist kein Sparkonto, das Geld fließt sofort weiter. 2. Die heutigen Rentnerinnen und Rentner bekommen daraus ihre Rente. 3. Später: Die Kinder von heute zahlen die Renten der heutigen Beitragszahler.</title>
+<rect width="400" height="580" fill="#fff"/>
+<text x="200" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Generationenvertrag</text>
+
+<!-- Berufstätige -->
+<g fill="#102E69">
+<circle cx="150" cy="62" r="10"/><path d="M134,106 V88 A16,14 0 0 1 166,88 V106 Z"/>
+<circle cx="200" cy="62" r="10"/><path d="M184,106 V88 A16,14 0 0 1 216,88 V106 Z"/>
+<circle cx="250" cy="62" r="10"/><path d="M234,106 V88 A16,14 0 0 1 266,88 V106 Z"/>
+</g>
+<text x="200" y="128" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">heutige Beitragszahler</text>
+<text x="200" y="146" text-anchor="middle" font-size="13">zahlen Beiträge</text>
+
+<!-- Pfeil 1 -->
+<line x1="200" y1="156" x2="200" y2="198" stroke="#D9690B" stroke-width="5"/>
+<path d="M189,196 L200,210 L211,196 Z" fill="#D9690B"/>
+<circle cx="172" cy="180" r="11" fill="#D9690B"/><text x="172" y="185" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">1</text>
+<g fill="#FBE3CF" stroke="#D9690B" stroke-width="1.5"><circle cx="228" cy="172" r="9"/><circle cx="240" cy="188" r="9"/></g>
+<g font-size="11" font-weight="700" fill="#D9690B" text-anchor="middle"><text x="228" y="176">€</text><text x="240" y="192">€</text></g>
+
+<!-- Rentenversicherung -->
+<rect x="28" y="214" width="344" height="52" rx="10" fill="#DCE6F5" stroke="#102E69" stroke-width="2"/>
+<text x="200" y="236" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">Rentenversicherung</text>
+<text x="200" y="256" text-anchor="middle" font-size="13">kein Sparkonto – das Geld fließt sofort weiter</text>
+
+<!-- Pfeil 2 -->
+<line x1="200" y1="270" x2="200" y2="304" stroke="#2F7A22" stroke-width="5"/>
+<path d="M189,302 L200,316 L211,302 Z" fill="#2F7A22"/>
+<circle cx="172" cy="290" r="11" fill="#2F7A22"/><text x="172" y="295" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">2</text>
+<text x="216" y="296" font-size="14" font-weight="700" fill="#2F7A22">Rente</text>
+
+<!-- Rentner -->
+<g fill="#2F7A22">
+<circle cx="150" cy="336" r="10"/><path d="M134,380 V362 A16,14 0 0 1 166,362 V380 Z"/>
+<circle cx="200" cy="336" r="10"/><path d="M184,380 V362 A16,14 0 0 1 216,362 V380 Z"/>
+<circle cx="250" cy="336" r="10"/><path d="M234,380 V362 A16,14 0 0 1 266,362 V380 Z"/>
+</g>
+<text x="200" y="404" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">heutige Rentnerinnen und Rentner</text>
+<text x="200" y="422" text-anchor="middle" font-size="13">bekommen Rente</text>
+
+<line x1="14" y1="440" x2="386" y2="440" stroke="#bbb" stroke-width="1.5" stroke-dasharray="6 5"/>
+
+<!-- Später -->
+<circle cx="24" cy="464" r="11" fill="#102E69"/><text x="24" y="469" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">3</text>
+<text x="42" y="469" font-size="15" font-weight="700" fill="#102E69">Später</text>
+<g fill="#D9690B">
+<circle cx="60" cy="496" r="8"/><path d="M48,530 V516 A12,11 0 0 1 72,516 V530 Z"/>
+<circle cx="92" cy="496" r="8"/><path d="M80,530 V516 A12,11 0 0 1 104,516 V530 Z"/>
+</g>
+<text x="76" y="552" text-anchor="middle" font-size="13" font-weight="700" fill="#D9690B">Kinder von heute</text>
+<line x1="114" y1="512" x2="270" y2="512" stroke="#D9690B" stroke-width="3" stroke-dasharray="8 6"/>
+<path d="M268,504 L282,512 L268,520 Z" fill="#D9690B"/>
+<text x="196" y="502" text-anchor="middle" font-size="13">zahlen später</text>
+<text x="196" y="534" text-anchor="middle" font-size="13">für deren Rente</text>
+<g fill="#8a8a8a">
+<circle cx="316" cy="490" r="10"/><path d="M300,534 V516 A16,14 0 0 1 332,516 V534 Z"/>
+</g>
+<text x="316" y="552" text-anchor="middle" font-size="13" fill="#444">heutige Beitragszahler,</text>
+<text x="316" y="570" text-anchor="middle" font-size="13" fill="#444">dann in Rente</text>
+</svg>

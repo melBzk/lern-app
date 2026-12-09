@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 470" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Wer darf was in der KG? Tabelle mit zwei Spalten: Lena, Vollhafterin, und Tom, Teilhafter. Geschäfte führen, also innen: Lena ja, Tom nein. Vertreten und unterschreiben, also außen: Lena ja, Tom nein. Informationsrecht mit Jahresabschluss, Einsicht und Auskunft: Lena braucht es nicht, sie führt selbst; Tom ja. Zustimmung bei außergewöhnlichen Geschäften, zum Beispiel Grundstück verkaufen: Lena ja, Tom ja, denn alle Gesellschafter müssen zustimmen. Unten der Hinweis: Also nicht ohne Mitspracherecht, Tom redet bei Außergewöhnlichem mit.</title>
+<defs>
+<g id="ja"><circle r="14" fill="#2F7A22"/><path d="M-7,0 L-2,6 L8,-6" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g id="nein"><circle r="14" fill="#D9690B"/><path d="M-6,-6 L6,6 M6,-6 L-6,6" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/></g>
+</defs>
+<rect width="400" height="470" fill="#fff"/>
+<text x="200" y="24" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Wer darf was in der KG?</text>
+
+<!-- Kopf -->
+<rect x="222" y="40" width="82" height="50" rx="6" fill="#102E69"/>
+<text x="263" y="61" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Lena</text>
+<text x="263" y="80" text-anchor="middle" font-size="13" fill="#fff">Vollhafterin</text>
+<rect x="310" y="40" width="82" height="50" rx="6" fill="#6B7280"/>
+<text x="351" y="61" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Tom</text>
+<text x="351" y="80" text-anchor="middle" font-size="13" fill="#fff">Teilhafter</text>
+
+<!-- Zeilen-Hintergrund -->
+<g fill="#EEF2F9"><rect x="8" y="98" width="384" height="62" rx="6"/><rect x="8" y="238" width="384" height="72" rx="6"/></g>
+
+<!-- 1 Geschäfte führen -->
+<g fill="none" stroke="#102E69" stroke-width="2.5"><circle cx="28" cy="129" r="11"/><line x1="17" y1="129" x2="39" y2="129"/><line x1="28" y1="129" x2="28" y2="140"/></g>
+<text x="48" y="125" font-size="14" font-weight="700" fill="#102E69">Geschäfte führen</text>
+<text x="48" y="143" font-size="13" fill="#374151">(innen)</text>
+<use href="#ja" x="263" y="129"/><use href="#nein" x="351" y="129"/>
+
+<!-- 2 vertreten -->
+<g transform="rotate(-45 28 199)"><rect x="15" y="195" width="22" height="8" rx="2" fill="#102E69"/><path d="M37,195 L44,199 L37,203 Z" fill="#102E69"/></g>
+<text x="48" y="195" font-size="14" font-weight="700" fill="#102E69">vertreten, unterschreiben</text>
+<text x="48" y="213" font-size="13" fill="#374151">(außen)</text>
+<use href="#ja" x="263" y="199"/><use href="#nein" x="351" y="199"/>
+
+<!-- 3 Informationsrecht -->
+<g fill="none" stroke="#102E69" stroke-width="3"><circle cx="25" cy="268" r="8"/><line x1="31" y1="274" x2="38" y2="281" stroke-linecap="round"/></g>
+<text x="48" y="260" font-size="14" font-weight="700" fill="#102E69">Informationsrecht</text>
+<text x="48" y="278" font-size="13" fill="#374151">Jahresabschluss,</text>
+<text x="48" y="294" font-size="13" fill="#374151">Einsicht, Auskunft</text>
+<line x1="254" y1="268" x2="272" y2="268" stroke="#9CA3AF" stroke-width="3.5" stroke-linecap="round"/>
+<text x="263" y="294" text-anchor="middle" font-size="13" fill="#6B7280">führt selbst</text>
+<use href="#ja" x="351" y="272"/>
+
+<!-- 4 Zustimmung -->
+<path d="M20,350 V336 L27,322 Q31,318 32,326 L30,334 H40 Q44,336 42,341 L39,352 Q38,355 34,355 H20 Z" fill="#102E69"/>
+<text x="48" y="334" font-size="14" font-weight="700" fill="#102E69">muss zustimmen bei</text>
+<text x="48" y="352" font-size="14" font-weight="700" fill="#102E69">Außergewöhnlichem</text>
+<text x="48" y="370" font-size="13" fill="#374151">z. B. Grundstück verkaufen</text>
+<use href="#ja" x="263" y="346"/><use href="#ja" x="351" y="346"/>
+
+<!-- Hinweis-Band -->
+<rect x="8" y="394" width="384" height="66" rx="8" fill="#FDF0E4" stroke="#D9690B" stroke-width="2.5"/>
+<text x="200" y="420" text-anchor="middle" font-size="14" font-weight="700" fill="#B35A00">Also nicht „ohne Mitspracherecht“:</text>
+<text x="200" y="443" text-anchor="middle" font-size="14" fill="#B35A00">Tom redet bei Außergewöhnlichem mit.</text>
+</svg>

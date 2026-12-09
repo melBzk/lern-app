@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 506" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Renten wegen Todes. Oben ein leerer, gestrichelter Platz mit Kerze: die verstorbene versicherte Person. Darunter der Kasten Deutsche Rentenversicherung. Von dort gehen drei Geld-Pfeile an Hinterbliebene: erstens an den Ehepartner, Witwen- oder Witwerrente; zweitens an eine geschiedene Person mit Kind an der Hand, Erziehungsrente, wenn der Ex-Ehepartner gestorben ist und sie ein Kind erzieht; drittens an das Kind, Waisenrente. Unten: Bedingung ist die Wartezeit von 5 Jahren. Bei Witwen- und Waisenrente muss die verstorbene Person sie erfüllt haben, bei der Erziehungsrente die erziehende Person selbst.</title>
+<rect width="400" height="506" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Renten wegen Todes</text>
+
+<!-- verstorbene Person: leerer Platz -->
+<g fill="#F2F2F2" stroke="#888" stroke-width="2" stroke-dasharray="4 3">
+<circle cx="200" cy="58" r="13"/>
+<path d="M180,112 V88 A20,15 0 0 1 220,88 V112 Z"/>
+</g>
+<!-- Kerze -->
+<rect x="240" y="90" width="11" height="22" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<line x1="245.5" y1="90" x2="245.5" y2="85" stroke="#555" stroke-width="1.5"/>
+<path d="M245.5,72 C251,79 250,84 245.5,84 C241,84 240,79 245.5,72 Z" fill="#D9690B"/>
+<text x="200" y="132" text-anchor="middle" font-size="13" fill="#555">verstorbene versicherte Person</text>
+
+<!-- Rentenversicherung -->
+<rect x="40" y="146" width="320" height="36" rx="8" fill="#102E69"/>
+<text x="200" y="169" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Deutsche Rentenversicherung</text>
+
+<!-- Geld-Pfeile -->
+<g stroke="#2F7A22" stroke-width="3" fill="none">
+<line x1="110" y1="182" x2="74" y2="226"/>
+<line x1="200" y1="182" x2="196" y2="226"/>
+<line x1="290" y1="182" x2="326" y2="248"/>
+</g>
+<g fill="#2F7A22">
+<path d="M66,222 L72,234 L80,224 Z"/>
+<path d="M189,222 L196,234 L203,222 Z"/>
+<path d="M319,246 L329,256 L332,242 Z"/>
+</g>
+<g font-size="13" font-weight="700" fill="#2F7A22"><text x="78" y="204">€</text><text x="205" y="210">€</text><text x="316" y="210">€</text></g>
+
+<!-- Person 1: Ehepartner -->
+<g fill="#2F7A22"><circle cx="70" cy="250" r="11"/><path d="M52,300 V276 A18,14 0 0 1 88,276 V300 Z"/></g>
+<!-- Person 2: geschiedene Person mit Kind -->
+<g fill="#2F7A22"><circle cx="188" cy="250" r="11"/><path d="M170,300 V276 A18,14 0 0 1 206,276 V300 Z"/>
+<circle cx="226" cy="270" r="8"/><path d="M214,300 V288 A12,10 0 0 1 238,288 V300 Z"/></g>
+<line x1="205" y1="284" x2="216" y2="290" stroke="#2F7A22" stroke-width="3" stroke-linecap="round"/>
+<!-- Person 3: Kind -->
+<g fill="#2F7A22"><circle cx="330" cy="270" r="8"/><path d="M318,300 V288 A12,10 0 0 1 342,288 V300 Z"/></g>
+
+<!-- Beschriftungen -->
+<g text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">
+<text x="70" y="326">Witwen-/</text><text x="70" y="344">Witwerrente</text>
+<text x="200" y="326">Erziehungs-</text><text x="200" y="344">rente</text>
+<text x="330" y="326">Waisen-</text><text x="330" y="344">rente</text>
+</g>
+<g text-anchor="middle" font-size="13" fill="#333">
+<text x="70" y="364">an Ehepartner</text>
+<text x="200" y="364">Ex-Ehepartner</text><text x="200" y="381">gestorben,</text><text x="200" y="398">erzieht ein Kind</text>
+<text x="330" y="364">an die Kinder</text>
+</g>
+
+<!-- Bedingung -->
+<rect x="14" y="412" width="372" height="82" rx="10" fill="#EEF2F8" stroke="#102E69" stroke-width="1.5"/>
+<text x="200" y="434" text-anchor="middle" font-size="14" fill="#222"><tspan font-weight="700">Bedingung: Wartezeit von 5 Jahren</tspan> – bei wem?</text>
+<text x="26" y="458" font-size="13" fill="#222"><tspan font-weight="700">Witwen-/Waisenrente:</tspan> die verstorbene Person</text>
+<text x="26" y="480" font-size="13" fill="#222"><tspan font-weight="700">Erziehungsrente:</tspan> die erziehende Person selbst</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 420" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Realer und monetärer Strom als zwei Fahrspuren, die in entgegengesetzte Richtungen laufen. Obere Spur, dunkelblau, durchgezogen, Pfeil nach rechts: REAL gleich Güter. Darauf fahren ein Paket für ein Sachgut, eine Sprechblase für eine Dienstleistung und eine Person mit Uhr für eine Arbeitsstunde, also eine Faktorleistung. Untere Spur, orange, gestrichelt, Pfeil nach links: MONETÄR gleich Geld. Darauf fahren ein Geldschein für das Gehalt und ein Kassenbon für den Einkauf. Merkhilfe: monetär klingt wie Moneten, also Geld.</title>
+<rect width="400" height="420" fill="#fff"/>
+
+<!-- Spur REAL -->
+<rect x="14" y="14" width="160" height="30" rx="6" fill="#102E69"/>
+<text x="94" y="35" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">REAL = Güter</text>
+<path d="M14,54 H354 V44 L392,104 L354,164 V154 H14 Z" fill="#EEF2F9" stroke="#102E69" stroke-width="3" stroke-linejoin="round"/>
+<!-- Paket -->
+<rect x="38" y="72" width="44" height="36" fill="#fff" stroke="#102E69" stroke-width="2.5"/>
+<line x1="60" y1="72" x2="60" y2="108" stroke="#102E69" stroke-width="2.5"/><line x1="38" y1="84" x2="82" y2="84" stroke="#102E69" stroke-width="2"/>
+<text x="60" y="138" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">Sachgut</text>
+<!-- Sprechblase -->
+<path d="M140,70 H196 A6,6 0 0 1 202,76 V100 A6,6 0 0 1 196,106 H160 L148,116 V106 H140 A6,6 0 0 1 134,100 V76 A6,6 0 0 1 140,70 Z" fill="#fff" stroke="#102E69" stroke-width="2.5" stroke-linejoin="round"/>
+<g fill="#102E69"><circle cx="154" cy="88" r="3"/><circle cx="168" cy="88" r="3"/><circle cx="182" cy="88" r="3"/></g>
+<text x="168" y="138" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">Dienstleistung</text>
+<!-- Person mit Uhr -->
+<circle cx="262" cy="78" r="9" fill="#102E69"/>
+<path d="M248,112 V96 A14,11 0 0 1 276,96 V112 Z" fill="#102E69"/>
+<circle cx="296" cy="92" r="14" fill="#fff" stroke="#102E69" stroke-width="2.5"/>
+<path d="M296,83 V92 H303" fill="none" stroke="#102E69" stroke-width="2.5" stroke-linecap="round"/>
+<text x="278" y="138" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">Arbeitsstunde</text>
+
+<!-- Spur MONETÄR -->
+<rect x="226" y="186" width="160" height="30" rx="6" fill="#D9690B"/>
+<text x="306" y="207" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">MONETÄR = Geld</text>
+<path d="M386,226 H46 V216 L8,276 L46,336 V326 H386 Z" fill="#FBE9D9" stroke="#D9690B" stroke-width="3" stroke-dasharray="10 6" stroke-linejoin="round"/>
+<!-- Geldschein -->
+<rect x="104" y="248" width="70" height="38" rx="4" fill="#fff" stroke="#D9690B" stroke-width="2.5"/>
+<circle cx="139" cy="267" r="11" fill="none" stroke="#D9690B" stroke-width="2"/>
+<text x="139" y="272" text-anchor="middle" font-size="14" font-weight="700" fill="#B35A00">€</text>
+<text x="139" y="310" text-anchor="middle" font-size="13" font-weight="700" fill="#B35A00">Gehalt</text>
+<!-- Kassenbon -->
+<path d="M262,242 H302 V290 L297,286 L292,290 L287,286 L282,290 L277,286 L272,290 L267,286 L262,290 Z" fill="#fff" stroke="#D9690B" stroke-width="2.5" stroke-linejoin="round"/>
+<g stroke="#D9690B" stroke-width="2"><line x1="268" y1="254" x2="296" y2="254"/><line x1="268" y1="263" x2="290" y2="263"/><line x1="268" y1="272" x2="296" y2="272"/></g>
+<text x="282" y="310" text-anchor="middle" font-size="13" font-weight="700" fill="#B35A00">Einkauf</text>
+
+<!-- Merkhilfe -->
+<rect x="14" y="352" width="372" height="54" rx="10" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2"/>
+<text x="200" y="374" text-anchor="middle" font-size="13" fill="#2F7A22">Merkhilfe</text>
+<text x="200" y="395" text-anchor="middle" font-size="16" font-weight="700" fill="#2F7A22">monetär → Moneten → Geld</text>
+</svg>

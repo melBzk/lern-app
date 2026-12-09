@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 548" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Entgeltersatzleistungen heißt: Geld statt Lohn. Drei Lagen. 1: Eine Person verlässt mit einem Karton das Bürogebäude, sie hat keine Arbeit mehr; Leistung: Arbeitslosengeld. 2: Eine Uhr und zwei Balken zeigen, dass jetzt weniger gearbeitet wird als sonst, weil der Betrieb vorübergehend zu wenig Arbeit hat, die Stelle bleibt; Leistung: Kurzarbeitergeld. 3: Ein Betrieb mit Schild insolvent und ein Lohnzettel mit Stempel offen, der Betrieb, also der Arbeitgeber, ist pleite und schuldet Lohn; Leistung: Insolvenzgeld für offenen Lohn der letzten 3 Monate.</title>
+<rect width="400" height="548" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Entgeltersatzleistungen</text>
+<text x="200" y="48" text-anchor="middle" font-size="16" font-weight="700" fill="#D9690B">= Geld statt Lohn</text>
+
+<!-- 1 Job weg -->
+<rect x="10" y="62" width="380" height="150" rx="12" fill="#F4F6FA" stroke="#C9D3E6" stroke-width="1.5"/>
+<line x1="18" y1="196" x2="150" y2="196" stroke="#9aa7bd" stroke-width="2"/>
+<rect x="22" y="100" width="58" height="96" fill="#DCE6F5" stroke="#102E69" stroke-width="2"/>
+<g fill="#102E69"><rect x="30" y="110" width="14" height="12"/><rect x="58" y="110" width="14" height="12"/><rect x="30" y="134" width="14" height="12"/><rect x="58" y="134" width="14" height="12"/><rect x="44" y="172" width="14" height="24"/></g>
+<g fill="#5B4A9E"><circle cx="118" cy="132" r="10"/><path d="M100,196 V162 A18,14 0 0 1 136,162 V196 Z"/></g>
+<rect x="100" y="160" width="36" height="22" fill="#C9A46A" stroke="#8a6a45" stroke-width="2"/>
+<text x="164" y="96" font-size="16" font-weight="700" fill="#102E69">1  Job weg</text>
+<text x="164" y="118">Ich habe keine</text>
+<text x="164" y="136">Arbeit mehr.</text>
+<rect x="160" y="156" width="224" height="40" rx="8" fill="#2F7A22"/>
+<text x="272" y="182" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">Arbeitslosengeld</text>
+
+<!-- 2 Zu wenig Arbeit -->
+<rect x="10" y="224" width="380" height="150" rx="12" fill="#F4F6FA" stroke="#C9D3E6" stroke-width="1.5"/>
+<circle cx="84" cy="268" r="24" fill="#fff" stroke="#102E69" stroke-width="2.5"/>
+<path d="M84,268 L84,244 A24,24 0 0 1 108,268 Z" fill="#FBE3CF"/>
+<path d="M84,252 V268 H96" fill="none" stroke="#102E69" stroke-width="2.5" stroke-linecap="round"/>
+<text x="22" y="320" font-size="13" fill="#444">sonst</text>
+<rect x="64" y="308" width="86" height="16" rx="3" fill="#102E69"/>
+<text x="22" y="348" font-size="13" fill="#444">jetzt</text>
+<rect x="64" y="336" width="38" height="16" rx="3" fill="#D9690B"/>
+<text x="164" y="256" font-size="16" font-weight="700" fill="#102E69">2  Zu wenig Arbeit</text>
+<text x="164" y="278">Betrieb hat vorübergehend</text>
+<text x="164" y="296">zu wenig Arbeit.</text>
+<text x="164" y="314">Die Stelle bleibt.</text>
+<rect x="160" y="324" width="224" height="40" rx="8" fill="#2F7A22"/>
+<text x="272" y="350" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">Kurzarbeitergeld</text>
+
+<!-- 3 Firma pleite -->
+<rect x="10" y="386" width="380" height="152" rx="12" fill="#F4F6FA" stroke="#C9D3E6" stroke-width="1.5"/>
+<line x1="18" y1="520" x2="150" y2="520" stroke="#9aa7bd" stroke-width="2"/>
+<rect x="24" y="432" width="56" height="88" fill="#DCE6F5" stroke="#102E69" stroke-width="2"/>
+<g fill="#102E69"><rect x="32" y="442" width="14" height="12"/><rect x="58" y="442" width="14" height="12"/><rect x="32" y="466" width="14" height="12"/><rect x="58" y="466" width="14" height="12"/><rect x="45" y="496" width="14" height="24"/></g>
+<rect x="16" y="404" width="72" height="22" rx="4" fill="#D9690B"/>
+<text x="52" y="420" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">insolvent</text>
+<path d="M98,438 H136 L146,448 V512 H98 Z" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<g stroke="#9aa7bd" stroke-width="2"><line x1="104" y1="454" x2="138" y2="454"/><line x1="104" y1="462" x2="138" y2="462"/></g>
+<text x="122" y="482" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">Lohn</text>
+<g transform="rotate(-12 122 500)"><rect x="100" y="489" width="44" height="20" rx="3" fill="none" stroke="#D9690B" stroke-width="2"/><text x="122" y="504" text-anchor="middle" font-size="13" font-weight="700" fill="#D9690B">offen</text></g>
+<text x="164" y="418" font-size="16" font-weight="700" fill="#102E69">3  Firma pleite</text>
+<text x="164" y="440">Betrieb (Arbeitgeber) ist</text>
+<text x="164" y="458">zahlungsunfähig, Lohn offen.</text>
+<rect x="160" y="472" width="224" height="54" rx="8" fill="#2F7A22"/>
+<text x="272" y="495" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">Insolvenzgeld</text>
+<text x="272" y="515" text-anchor="middle" font-size="13" fill="#fff">offener Lohn, letzte 3 Monate</text>
+</svg>

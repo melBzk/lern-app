@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 452" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Zwei Grenzen in der Krankenversicherung, nicht verwechseln. Links eine Tür: Versicherungspflichtgrenze, 2026 6 450 Euro im Monat, Frage: Muss ich in die GKV? Wer darüber verdient, darf wählen zwischen GKV und PKV. Rechts ein Glas mit Deckel: Beitragsbemessungsgrenze, der Deckel, Betrag in Modul T02-9, Frage: Bis wohin zählt der Lohn für den Beitrag? Für Lohn darüber wird kein Beitrag berechnet.</title>
+<rect width="400" height="452" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Zwei Grenzen – nicht verwechseln!</text>
+<text x="200" y="46" text-anchor="middle" font-size="13" fill="#444">Krankenversicherung</text>
+
+<!-- Links: Tür -->
+<rect x="10" y="60" width="184" height="380" rx="10" fill="#DCE6F5" stroke="#102E69" stroke-width="2"/>
+<rect x="76" y="74" width="52" height="84" fill="#fff" stroke="#102E69" stroke-width="3"/>
+<path d="M76,74 L106,82 V166 L76,158 Z" fill="#102E69"/>
+<circle cx="100" cy="122" r="3" fill="#fff"/>
+<line x1="60" y1="158" x2="144" y2="158" stroke="#102E69" stroke-width="3"/>
+<text x="102" y="190" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">Versicherungs-</text>
+<text x="102" y="208" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">pflichtgrenze</text>
+<text x="102" y="236" text-anchor="middle" font-size="22" font-weight="700" fill="#102E69">6 450 €</text>
+<text x="102" y="252" text-anchor="middle" font-size="11" fill="#444">im Monat (2026)</text>
+<rect x="20" y="256" width="164" height="76" rx="8" fill="#fff"/>
+<text x="102" y="278" text-anchor="middle" font-size="13" fill="#444">Frage:</text>
+<text x="102" y="298" text-anchor="middle" font-size="15" font-weight="700" fill="#B35A00">MUSS ich</text>
+<text x="102" y="318" text-anchor="middle" font-size="14" font-weight="700">in die GKV?</text>
+<text x="102" y="360" text-anchor="middle" font-size="13">Lohn darüber:</text>
+<text x="102" y="378" text-anchor="middle" font-size="13">Wahl zwischen</text>
+<text x="102" y="396" text-anchor="middle" font-size="13">GKV (freiwillig)</text>
+<text x="102" y="414" text-anchor="middle" font-size="13">und PKV</text>
+
+<!-- Rechts: Glas mit Deckel -->
+<rect x="206" y="60" width="184" height="380" rx="10" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2"/>
+<rect x="264" y="76" width="56" height="12" rx="3" fill="#2F7A22"/>
+<path d="M268,90 H316 V150 A8,8 0 0 1 308,158 H276 A8,8 0 0 1 268,150 Z" fill="#fff" stroke="#2F7A22" stroke-width="3"/>
+<rect x="271" y="102" width="42" height="53" rx="5" fill="#F3C94B"/>
+<text x="292" y="136" text-anchor="middle" font-size="15" font-weight="700" fill="#7A5E0A">€</text>
+<text x="298" y="190" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">Beitrags-</text>
+<text x="298" y="208" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">bemessungsgrenze</text>
+<text x="298" y="236" text-anchor="middle" font-size="20" font-weight="700" fill="#2F7A22">der Deckel</text>
+<text x="298" y="252" text-anchor="middle" font-size="11" fill="#444">Betrag: Modul T02-9</text>
+<rect x="216" y="256" width="164" height="76" rx="8" fill="#fff"/>
+<text x="298" y="278" text-anchor="middle" font-size="13" fill="#444">Frage:</text>
+<text x="298" y="298" text-anchor="middle" font-size="15" font-weight="700" fill="#B35A00">BIS WOHIN</text>
+<text x="298" y="318" text-anchor="middle" font-size="14" font-weight="700">zählt der Lohn?</text>
+<text x="298" y="360" text-anchor="middle" font-size="13">Lohn darüber:</text>
+<text x="298" y="378" text-anchor="middle" font-size="13">dafür wird</text>
+<text x="298" y="396" text-anchor="middle" font-size="13">kein Beitrag</text>
+<text x="298" y="414" text-anchor="middle" font-size="13">berechnet</text>
+</svg>

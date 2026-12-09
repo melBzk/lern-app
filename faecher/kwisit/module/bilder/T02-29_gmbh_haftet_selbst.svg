@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 386" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Die GmbH haftet selbst. Links ein Lieferant mit einer Forderung über 80 000 Euro. Sein Pfeil geht zum Tresor der Netzwerk Nord GmbH, einer juristischen Person: Sie haftet mit allem, was die GmbH besitzt. Im Tresor liegen die Geschäftsanteile von Ali und Bea, die können verloren gehen, das ist ihr Risiko. Unter dem Tresor eine Schutzwand. Ein zweiter Pfeil des Lieferanten prallt an der Schutzwand ab: kein Zugriff auf Ali und Bea. Unter der Wand Ali und Bea mit ihren Häusern, grün umrahmt: Privatvermögen geschützt.</title>
+<rect width="400" height="386" fill="#fff"/>
+<text x="200" y="24" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Die GmbH haftet selbst</text>
+
+<!-- Lieferant -->
+<g fill="#374151"><circle cx="30" cy="54" r="10"/><path d="M14,92 V76 A16,12 0 0 1 46,76 V92 Z"/></g>
+<rect x="56" y="46" width="30" height="42" rx="2" fill="#fff" stroke="#374151" stroke-width="2"/>
+<g stroke="#374151" stroke-width="2"><line x1="62" y1="58" x2="80" y2="58"/><line x1="62" y1="67" x2="80" y2="67"/><line x1="62" y1="76" x2="74" y2="76"/></g>
+<text x="14" y="114" font-size="14" font-weight="700" fill="#374151">Lieferant</text>
+<text x="14" y="132" font-size="13" fill="#374151">Forderung 80 000 €</text>
+
+<!-- Pfeil zur GmbH -->
+<line x1="94" y1="68" x2="164" y2="68" stroke="#102E69" stroke-width="3.5"/>
+<path d="M162,60 L176,68 L162,76 Z" fill="#102E69"/>
+
+<!-- Tresor -->
+<rect x="178" y="40" width="212" height="162" rx="8" fill="#EEF2F9" stroke="#102E69" stroke-width="3"/>
+<text x="190" y="64" font-size="15" font-weight="700" fill="#102E69">Netzwerk Nord GmbH</text>
+<text x="190" y="82" font-size="13" fill="#102E69">juristische Person</text>
+<text x="190" y="108" font-size="14" font-weight="700" fill="#102E69">haftet mit allem,</text>
+<text x="190" y="126" font-size="14" font-weight="700" fill="#102E69">was die GmbH besitzt</text>
+<line x1="190" y1="138" x2="378" y2="138" stroke="#102E69" stroke-width="1.5" stroke-dasharray="4 3"/>
+<!-- Anteile (Münzstapel) -->
+<g fill="#D9690B" stroke="#fff" stroke-width="1.5">
+<ellipse cx="204" cy="186" rx="11" ry="4"/><ellipse cx="204" cy="179" rx="11" ry="4"/><ellipse cx="204" cy="172" rx="11" ry="4"/><ellipse cx="204" cy="165" rx="11" ry="4"/>
+<ellipse cx="230" cy="186" rx="11" ry="4"/><ellipse cx="230" cy="179" rx="11" ry="4"/><ellipse cx="230" cy="172" rx="11" ry="4"/>
+</g>
+<text x="248" y="158" font-size="13" font-weight="700" fill="#B35A00">Geschäftsanteile:</text>
+<text x="248" y="174" font-size="13" fill="#B35A00">können verloren</text>
+<text x="248" y="190" font-size="13" fill="#B35A00">gehen (Risiko)</text>
+
+<!-- Abprall-Pfeil -->
+<line x1="40" y1="144" x2="40" y2="208" stroke="#D9690B" stroke-width="3.5"/>
+<path d="M44,206 Q58,190 68,176" fill="none" stroke="#D9690B" stroke-width="3"/>
+<path d="M61,176 L72,168 L72,182 Z" fill="#D9690B"/>
+<text x="80" y="176" font-size="13" font-weight="700" fill="#B35A00">kein Zugriff</text>
+<text x="80" y="193" font-size="13" font-weight="700" fill="#B35A00">auf Ali + Bea</text>
+
+<!-- Schutzwand -->
+<rect x="8" y="212" width="384" height="26" fill="#6B7280"/>
+<g stroke="#9CA3AF" stroke-width="1.5"><line x1="8" y1="225" x2="392" y2="225"/>
+<line x1="40" y1="212" x2="40" y2="225"/><line x1="110" y1="212" x2="110" y2="225"/><line x1="290" y1="212" x2="290" y2="225"/><line x1="360" y1="212" x2="360" y2="225"/>
+<line x1="75" y1="225" x2="75" y2="238"/><line x1="325" y1="225" x2="325" y2="238"/></g>
+<rect x="290" y="215" width="96" height="20" rx="3" fill="#6B7280"/>
+<text x="338" y="230" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Schutzwand</text>
+
+
+<!-- Gesellschafter -->
+<rect x="8" y="250" width="384" height="128" rx="10" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2.5"/>
+<g fill="#2F7A22">
+<circle cx="60" cy="282" r="11"/><path d="M42,322 V306 A18,13 0 0 1 78,306 V322 Z"/>
+<circle cx="230" cy="282" r="11"/><path d="M212,322 V306 A18,13 0 0 1 248,306 V322 Z"/>
+<polygon points="98,296 124,274 150,296"/><polygon points="268,296 294,274 320,296"/>
+</g>
+<g fill="#fff" stroke="#2F7A22" stroke-width="2.5"><rect x="104" y="296" width="40" height="24"/><rect x="274" y="296" width="40" height="24"/></g>
+<g fill="#2F7A22"><rect x="119" y="306" width="10" height="14"/><rect x="289" y="306" width="10" height="14"/></g>
+<g text-anchor="middle" font-size="14" font-weight="700" fill="#1F5A16"><text x="60" y="340">Ali</text><text x="230" y="340">Bea</text></g>
+<!-- Einlagen-Pfeile -->
+<g stroke="#D9690B" stroke-width="2.5" stroke-dasharray="5 4" fill="none"><path d="M78,272 L198,200"/><path d="M244,270 L232,200"/></g>
+<text x="200" y="366" text-anchor="middle" font-size="15" font-weight="700" fill="#1F5A16">Privatvermögen geschützt</text>
+</svg>

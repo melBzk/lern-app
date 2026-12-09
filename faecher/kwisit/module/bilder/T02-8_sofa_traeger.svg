@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 540" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Ein Sofa, immer weniger Träger. Auf einem Sofa sitzt eine Rentnerin, die Rente beträgt ausgedachte 1 200 Euro. Oben früher: vier Personen tragen das Sofa, jede trägt 300 Euro. Unten Zukunft: nur zwei Personen tragen dasselbe Sofa, jede trägt 600 Euro und schwitzt. Die Träger sind die Beitragszahler. Laut Buch finanzierten 1991 vier Beitragszahler einen Rentner, 2030 werden es zwei sein (Prognose, Buch Stand 2022).</title>
+<rect width="400" height="540" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Ein Sofa, immer weniger Träger</text>
+
+<defs>
+<g id="sofa">
+<rect x="80" y="92" width="240" height="30" rx="8" fill="#DCE6F5" stroke="#102E69" stroke-width="2"/>
+<g fill="#2F7A22"><circle cx="200" cy="80" r="10"/><path d="M186,118 V102 A14,12 0 0 1 214,102 V118 Z"/></g>
+<rect x="80" y="118" width="240" height="26" rx="4" fill="#DCE6F5" stroke="#102E69" stroke-width="2"/>
+<rect x="68" y="104" width="20" height="40" rx="6" fill="#B9CBE8" stroke="#102E69" stroke-width="2"/>
+<rect x="312" y="104" width="20" height="40" rx="6" fill="#B9CBE8" stroke="#102E69" stroke-width="2"/>
+<text x="200" y="137" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">Rente 1 200 €</text>
+</g>
+</defs>
+
+<!-- früher -->
+<text x="200" y="56" text-anchor="middle" font-size="15" font-weight="700" fill="#444">früher: 4 Beitragszahler tragen</text>
+<use href="#sofa"/>
+<g fill="#102E69" stroke="#102E69">
+<g stroke="none"><circle cx="110" cy="164" r="9"/><path d="M96,204 V190 A14,12 0 0 1 124,190 V204 Z"/>
+<circle cx="170" cy="164" r="9"/><path d="M156,204 V190 A14,12 0 0 1 184,190 V204 Z"/>
+<circle cx="230" cy="164" r="9"/><path d="M216,204 V190 A14,12 0 0 1 244,190 V204 Z"/>
+<circle cx="290" cy="164" r="9"/><path d="M276,204 V190 A14,12 0 0 1 304,190 V204 Z"/></g>
+<g stroke-width="4" stroke-linecap="round"><line x1="99" y1="184" x2="98" y2="148"/><line x1="121" y1="184" x2="122" y2="148"/><line x1="159" y1="184" x2="158" y2="148"/><line x1="181" y1="184" x2="182" y2="148"/><line x1="219" y1="184" x2="218" y2="148"/><line x1="241" y1="184" x2="242" y2="148"/><line x1="279" y1="184" x2="278" y2="148"/><line x1="301" y1="184" x2="302" y2="148"/></g>
+</g>
+<g font-size="14" font-weight="700" fill="#D9690B" text-anchor="middle"><text x="110" y="226">300 €</text><text x="170" y="226">300 €</text><text x="230" y="226">300 €</text><text x="290" y="226">300 €</text></g>
+
+<line x1="14" y1="246" x2="386" y2="246" stroke="#bbb" stroke-width="1.5" stroke-dasharray="6 5"/>
+
+<!-- Zukunft -->
+<text x="200" y="276" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">Zukunft: nur 2 Beitragszahler tragen</text>
+<use href="#sofa" y="222"/>
+<g fill="#102E69" stroke="#102E69">
+<g stroke="none"><circle cx="110" cy="386" r="9"/><path d="M96,426 V412 A14,12 0 0 1 124,412 V426 Z"/>
+<circle cx="290" cy="386" r="9"/><path d="M276,426 V412 A14,12 0 0 1 304,412 V426 Z"/></g>
+<g stroke-width="4" stroke-linecap="round"><line x1="99" y1="406" x2="98" y2="370"/><line x1="121" y1="406" x2="122" y2="370"/><line x1="279" y1="406" x2="278" y2="370"/><line x1="301" y1="406" x2="302" y2="370"/></g>
+</g>
+<g fill="#5AA9E6"><path d="M136,380 q5,8 0,12 q-5,-4 0,-12 Z"/><path d="M142,396 q5,8 0,12 q-5,-4 0,-12 Z"/><path d="M264,380 q5,8 0,12 q-5,-4 0,-12 Z"/><path d="M258,396 q5,8 0,12 q-5,-4 0,-12 Z"/></g>
+<g font-size="17" font-weight="700" fill="#D9690B" text-anchor="middle"><text x="110" y="450">600 €</text><text x="290" y="450">600 €</text></g>
+<text x="200" y="450" text-anchor="middle" font-size="13" fill="#444">doppelt so viel</text>
+
+<text x="200" y="488" text-anchor="middle" font-size="13" fill="#666">Buch: 1991 trugen 4 Beitragszahler einen Rentner,</text>
+<text x="200" y="506" text-anchor="middle" font-size="13" fill="#666">2030 werden es 2 sein (Prognose, Buch Stand 2022).</text>
+<text x="200" y="526" text-anchor="middle" font-size="13" fill="#666">1 200 € ist eine ausgedachte Zahl.</text>
+</svg>

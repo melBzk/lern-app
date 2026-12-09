@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Entstehungsrechnung: Wo ist das BIP entstanden? Drei Wirtschaftsbereiche übereinander wie ein Regal. Unten primärer Sektor: Land- und Forstwirtschaft, Fischerei. In der Mitte sekundärer Sektor: produzierendes Gewerbe. Oben tertiärer Sektor: Dienstleistungen. In jedem Bereich gilt: Produktionswert minus Vorleistungen. Eine Klammer fasst alle drei zusammen zur Bruttowertschöpfung. Dazu kommen Gütersteuern, zum Beispiel Mehrwertsteuer, abgezogen werden Gütersubventionen. Ergebnis ist das BIP.</title>
+<defs>
+<g id="pill"><rect x="0" y="0" width="236" height="24" rx="12" fill="#fff" stroke="#102E69" stroke-width="1.5"/>
+<text x="118" y="17" text-anchor="middle" font-size="13" fill="#102E69">Produktionswert − Vorleistungen</text></g>
+</defs>
+<rect width="400" height="500" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Entstehung: WO entstanden?</text>
+
+<!-- Tertiär (oben) -->
+<rect x="10" y="44" width="380" height="80" rx="8" fill="#EEF2F9" stroke="#102E69" stroke-width="1.5"/>
+<rect x="22" y="62" width="40" height="27" rx="3" fill="#fff" stroke="#102E69" stroke-width="3"/>
+<path d="M16,95 H68 L63,102 H21 Z" fill="#102E69"/>
+<text x="80" y="66" font-size="15" font-weight="700" fill="#102E69">Tertiärer Sektor</text>
+<text x="80" y="84" font-size="13">Dienstleistungen</text>
+<use href="#pill" x="80" y="92"/>
+
+<!-- Sekundär (Mitte) -->
+<rect x="10" y="130" width="380" height="80" rx="8" fill="#EEF2F9" stroke="#102E69" stroke-width="1.5"/>
+<path d="M18,190 V164 L30,156 V164 L42,156 V164 L54,156 V190 Z" fill="#102E69"/>
+<rect x="57" y="144" width="9" height="46" fill="#102E69"/>
+<g fill="#fff"><rect x="23" y="172" width="7" height="7"/><rect x="35" y="172" width="7" height="7"/><rect x="46" y="172" width="5" height="7"/></g>
+<text x="80" y="152" font-size="15" font-weight="700" fill="#102E69">Sekundärer Sektor</text>
+<text x="80" y="170" font-size="13">produzierendes Gewerbe</text>
+<use href="#pill" x="80" y="178"/>
+
+<!-- Primär (unten) -->
+<rect x="10" y="216" width="380" height="80" rx="8" fill="#EEF2F9" stroke="#102E69" stroke-width="1.5"/>
+<rect x="20" y="248" width="30" height="16" rx="2" fill="#102E69"/>
+<path d="M36,248 V232 H54 V264 H36" fill="#fff" stroke="#102E69" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="47" cy="270" r="12" fill="#fff" stroke="#102E69" stroke-width="4"/>
+<circle cx="22" cy="274" r="7" fill="#fff" stroke="#102E69" stroke-width="3.5"/>
+<text x="80" y="238" font-size="15" font-weight="700" fill="#102E69">Primärer Sektor</text>
+<text x="80" y="256" font-size="13">Land- und Forstwirtschaft, Fischerei</text>
+<use href="#pill" x="80" y="264"/>
+
+<!-- Klammer -->
+<path d="M20,302 Q20,314 40,314 H180 Q200,314 200,328 Q200,314 220,314 H360 Q380,314 380,302" fill="none" stroke="#102E69" stroke-width="2.5"/>
+<text x="210" y="340" font-size="13" fill="#444">alle Bereiche zusammen</text>
+
+<!-- Bruttowertschöpfung -->
+<rect x="40" y="348" width="320" height="38" rx="8" fill="#102E69"/>
+<text x="200" y="373" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">= Bruttowertschöpfung</text>
+
+<text x="60" y="410" font-size="15" font-weight="700" fill="#2F7A22">+ Gütersteuern <tspan font-size="13" font-weight="400" fill="#444">(z. B. Mehrwertsteuer)</tspan></text>
+<text x="60" y="432" font-size="15" font-weight="700" fill="#B35A00">− Gütersubventionen</text>
+
+<!-- BIP -->
+<rect x="40" y="444" width="320" height="42" rx="8" fill="#fff" stroke="#D9690B" stroke-width="3"/>
+<text x="200" y="471" text-anchor="middle" font-size="18" font-weight="700" fill="#B35A00">= BIP</text>
+</svg>

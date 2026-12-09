@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 380" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>In drei Stufen zum vollständigen Wirtschaftskreislauf, so wie im Buch. Treppe von links unten nach rechts oben. Stufe 1 einfach: Haushalte und Unternehmen. Stufe 2 erweitert: dazu neu die Banken. Darunter Zettel: ohne Ausland gleich geschlossene Wirtschaft. Stufe 3 vollständig: dazu neu Staat und Ausland, also fünf Sektoren. Darunter Zettel: mit Ausland gleich offene Wirtschaft.</title>
+<defs>
+<g id="alt"><rect x="0" y="0" width="108" height="26" rx="5" fill="#fff" stroke="#102E69" stroke-width="1.5"/></g>
+<g id="neu"><rect x="0" y="0" width="108" height="26" rx="5" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2.5"/></g>
+</defs>
+<rect width="400" height="380" fill="#fff"/>
+<text x="14" y="28" font-size="17" font-weight="700" fill="#102E69">So steht es im Buch</text>
+<text x="14" y="48" font-size="13" fill="#2F7A22"><tspan font-weight="700">grün</tspan> = kommt neu dazu</text>
+
+<!-- Stufenblöcke -->
+<g fill="#EEF2F9" stroke="#102E69" stroke-width="2">
+<rect x="14" y="190" width="122" height="110" rx="6"/>
+<rect x="139" y="145" width="122" height="155" rx="6"/>
+<rect x="264" y="100" width="122" height="200" rx="6"/>
+</g>
+<g font-size="15" font-weight="700" fill="#102E69" text-anchor="middle">
+<text x="75" y="214">1 einfach</text>
+<text x="200" y="169">2 erweitert</text>
+<text x="325" y="124">3 vollständig</text>
+</g>
+
+<!-- Stufe 1 -->
+<use href="#alt" x="21" y="264"/><use href="#alt" x="21" y="234"/>
+<!-- Stufe 2 -->
+<use href="#alt" x="146" y="264"/><use href="#alt" x="146" y="234"/><use href="#neu" x="146" y="204"/>
+<!-- Stufe 3 -->
+<use href="#alt" x="271" y="264"/><use href="#alt" x="271" y="234"/><use href="#alt" x="271" y="204"/><use href="#neu" x="271" y="174"/><use href="#neu" x="271" y="144"/>
+
+<g font-size="13" text-anchor="middle" fill="#102E69">
+<text x="75" y="282">Haushalte</text><text x="75" y="252">Unternehmen</text>
+<text x="200" y="282">Haushalte</text><text x="200" y="252">Unternehmen</text>
+<text x="325" y="282">Haushalte</text><text x="325" y="252">Unternehmen</text><text x="325" y="222">Banken</text>
+</g>
+<g font-size="13" font-weight="700" text-anchor="middle" fill="#2F7A22">
+<text x="200" y="222">+ Banken</text>
+<text x="325" y="192">+ Staat</text>
+<text x="325" y="162">+ Ausland</text>
+</g>
+
+<!-- Zettel -->
+<rect x="142" y="314" width="116" height="52" rx="6" fill="#F1F1F1" stroke="#888" stroke-width="1.5"/>
+<text x="200" y="335" text-anchor="middle" font-size="13" fill="#444">ohne Ausland</text>
+<text x="200" y="355" text-anchor="middle" font-size="13" font-weight="700" fill="#444">= geschlossen</text>
+<rect x="267" y="314" width="116" height="52" rx="6" fill="#F1F1F1" stroke="#888" stroke-width="1.5"/>
+<text x="325" y="335" text-anchor="middle" font-size="13" fill="#444">mit Ausland</text>
+<text x="325" y="355" text-anchor="middle" font-size="13" font-weight="700" fill="#444">= offen</text>
+</svg>

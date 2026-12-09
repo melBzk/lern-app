@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 450" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Wegweiser: Wer ist zuständig? Drei Schilder an einem Pfahl. Schild 1, blau: Agentur für Arbeit, zahlt Arbeitslosengeld, das Geld kommt aus Beiträgen, es ist eine Versicherung. Schild 2, orange: Jobcenter, zahlt Grundsicherungsgeld, das Geld kommt aus Steuern; meist arbeiten dort die Agentur für Arbeit und die Stadt oder der Landkreis zusammen, manchmal die Stadt oder der Landkreis allein. Schild 3, grau: Sozialamt der Stadt oder des Landkreises, zahlt Sozialhilfe für alle, die keine andere Sozialleistung bekommen.</title>
+<rect width="400" height="450" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="18" font-weight="700" fill="#102E69">Wer ist zuständig?</text>
+
+<!-- Pfahl -->
+<rect x="22" y="44" width="12" height="394" rx="3" fill="#8a6a45"/>
+<rect x="8" y="434" width="40" height="8" rx="3" fill="#8a6a45"/>
+
+<!-- Schild 1 -->
+<path d="M34,50 H362 L388,96 L362,142 H34 Z" fill="#EEF2F8" stroke="#102E69" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="48" y="76" font-size="17" font-weight="700" fill="#102E69">Agentur für Arbeit</text>
+<text x="48" y="100" font-size="15" fill="#102E69">→ <tspan font-weight="700">Arbeitslosengeld</tspan></text>
+<text x="48" y="124" font-size="13" fill="#444">Geld aus <tspan font-weight="700">Beiträgen</tspan> (Versicherung)</text>
+
+<!-- Schild 2 -->
+<path d="M34,162 H362 L388,230 L362,298 H34 Z" fill="#FDF0E6" stroke="#D9690B" stroke-width="3" stroke-linejoin="round"/>
+<text x="48" y="188" font-size="17" font-weight="700" fill="#B35A00">Jobcenter</text>
+<text x="48" y="212" font-size="15" fill="#B35A00">→ <tspan font-weight="700">Grundsicherungsgeld</tspan></text>
+<text x="48" y="236" font-size="13" fill="#444">Geld aus <tspan font-weight="700">Steuern</tspan></text>
+<text x="48" y="262" font-size="13" fill="#444">meist: Agentur für Arbeit + Stadt/Landkreis</text>
+<text x="48" y="282" font-size="13" fill="#444">manchmal: Stadt/Landkreis allein</text>
+
+<!-- Schild 3 -->
+<path d="M34,318 H362 L388,368 L362,418 H34 Z" fill="#f3f3f3" stroke="#757575" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="48" y="344" font-size="17" font-weight="700" fill="#555">Sozialamt</text>
+<text x="136" y="344" font-size="13" fill="#555">(Stadt oder Landkreis)</text>
+<text x="48" y="368" font-size="15" fill="#555">→ <tspan font-weight="700">Sozialhilfe</tspan></text>
+<text x="48" y="396" font-size="13" fill="#444">für alle ohne andere Sozialleistung</text>
+</svg>

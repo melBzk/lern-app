@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 370" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Wirtschaftswachstum, drei Fälle. Jede Kiste steht für Güter und Dienstleistungen. In jedem Feld stehen zwei Kistenstapel: Vorjahr mit 3 Kisten und dieses Jahr. Feld 1, positives Wachstum: dieses Jahr 4 Kisten, also mehr, grüner Pfeil nach oben. Feld 2, negatives Wachstum: dieses Jahr 2 Kisten, also weniger, roter Pfeil nach unten. Feld 3, Nullwachstum: dieses Jahr ebenfalls 3 Kisten, gleich viel, grauer Pfeil waagerecht.</title>
+<defs>
+<g id="kiste"><rect x="0" y="0" width="36" height="22" rx="2" fill="#FBE9D9" stroke="#B35A00" stroke-width="2"/><line x1="18" y1="0" x2="18" y2="22" stroke="#D9690B" stroke-width="3"/></g>
+</defs>
+<rect width="400" height="370" fill="#fff"/>
+<text x="14" y="26" font-size="17" font-weight="700" fill="#102E69">Wirtschaftswachstum: drei Fälle</text>
+<use href="#kiste" xlink:href="#kiste" x="14" y="36"/>
+<text x="58" y="53" font-size="14" fill="#7A3A00">= Güter und Dienstleistungen</text>
+<rect x="12" y="66" width="120" height="290" rx="10" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2"/>
+<text x="72" y="90" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">positives</text>
+<text x="72" y="108" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">Wachstum</text>
+<use href="#kiste" xlink:href="#kiste" x="29" y="228"/>
+<use href="#kiste" xlink:href="#kiste" x="29" y="204"/>
+<use href="#kiste" xlink:href="#kiste" x="29" y="180"/>
+<use href="#kiste" xlink:href="#kiste" x="79" y="228"/>
+<use href="#kiste" xlink:href="#kiste" x="79" y="204"/>
+<use href="#kiste" xlink:href="#kiste" x="79" y="180"/>
+<use href="#kiste" xlink:href="#kiste" x="79" y="156"/>
+<line x1="22" y1="252" x2="122" y2="252" stroke="#444" stroke-width="2"/>
+<text x="47" y="270" text-anchor="middle" font-size="13">Vorjahr</text>
+<text x="97" y="270" text-anchor="middle" font-size="13">dieses</text>
+<text x="97" y="285" text-anchor="middle" font-size="13">Jahr</text>
+<path d="M72,340 V302 M61,314 L72,301 L83,314" fill="none" stroke="#2F7A22" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="140" y="66" width="120" height="290" rx="10" fill="#F9DEDC" stroke="#B3261E" stroke-width="2"/>
+<text x="200" y="90" text-anchor="middle" font-size="15" font-weight="700" fill="#B3261E">negatives</text>
+<text x="200" y="108" text-anchor="middle" font-size="15" font-weight="700" fill="#B3261E">Wachstum</text>
+<use href="#kiste" xlink:href="#kiste" x="157" y="228"/>
+<use href="#kiste" xlink:href="#kiste" x="157" y="204"/>
+<use href="#kiste" xlink:href="#kiste" x="157" y="180"/>
+<use href="#kiste" xlink:href="#kiste" x="207" y="228"/>
+<use href="#kiste" xlink:href="#kiste" x="207" y="204"/>
+<line x1="150" y1="252" x2="250" y2="252" stroke="#444" stroke-width="2"/>
+<text x="175" y="270" text-anchor="middle" font-size="13">Vorjahr</text>
+<text x="225" y="270" text-anchor="middle" font-size="13">dieses</text>
+<text x="225" y="285" text-anchor="middle" font-size="13">Jahr</text>
+<path d="M200,300 V338 M189,326 L200,339 L211,326" fill="none" stroke="#B3261E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="268" y="66" width="120" height="290" rx="10" fill="#F0F0F0" stroke="#555" stroke-width="2"/>
+<text x="328" y="90" text-anchor="middle" font-size="15" font-weight="700" fill="#555">Null-</text>
+<text x="328" y="108" text-anchor="middle" font-size="15" font-weight="700" fill="#555">wachstum</text>
+<use href="#kiste" xlink:href="#kiste" x="285" y="228"/>
+<use href="#kiste" xlink:href="#kiste" x="285" y="204"/>
+<use href="#kiste" xlink:href="#kiste" x="285" y="180"/>
+<use href="#kiste" xlink:href="#kiste" x="335" y="228"/>
+<use href="#kiste" xlink:href="#kiste" x="335" y="204"/>
+<use href="#kiste" xlink:href="#kiste" x="335" y="180"/>
+<line x1="278" y1="252" x2="378" y2="252" stroke="#444" stroke-width="2"/>
+<text x="303" y="270" text-anchor="middle" font-size="13">Vorjahr</text>
+<text x="353" y="270" text-anchor="middle" font-size="13">dieses</text>
+<text x="353" y="285" text-anchor="middle" font-size="13">Jahr</text>
+<path d="M304,320 H350 M338,309 L351,320 L338,331" fill="none" stroke="#555" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

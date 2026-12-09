@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 380" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Zeitstrahl Krankheit in Wochen 1 bis 12. Woche 1 bis 6 grün: Der Betrieb (Arbeitgeber) zahlt das volle Gehalt weiter, das heißt Entgeltfortzahlung, das Krankengeld ruht. Ab Woche 7 blau: Die Krankenkasse zahlt Krankengeld, 70 Prozent vom Bruttolohn, höchstens 90 Prozent vom Nettolohn. Über dem Zeitstrahl liegt eine kranke Person im Bett.</title>
+<rect width="400" height="380" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Lange krank: Wer zahlt?</text>
+
+<!-- Person im Bett -->
+<rect x="140" y="84" width="120" height="9" rx="2" fill="#9AA7BD"/>
+<rect x="140" y="64" width="7" height="44" fill="#9AA7BD"/>
+<rect x="253" y="76" width="7" height="32" fill="#9AA7BD"/>
+<circle cx="162" cy="74" r="9" fill="#D9690B"/>
+<rect x="172" y="68" width="80" height="16" rx="6" fill="#DCE6F5" stroke="#102E69" stroke-width="1.5"/>
+<text x="200" y="56" text-anchor="middle" font-size="13" fill="#444">arbeitsunfähig krank</text>
+
+<text x="20" y="130" font-size="13" fill="#444">Woche</text>
+<line x1="20" y1="180" x2="388" y2="180" stroke="#555" stroke-width="2"/>
+<path d="M382,174 L392,180 L382,186 Z" fill="#555"/>
+<rect x="20" y="138" width="30" height="34" fill="#2F7A22" stroke="#fff" stroke-width="1.5"/><text x="35" y="160" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">1</text>
+<rect x="50" y="138" width="30" height="34" fill="#2F7A22" stroke="#fff" stroke-width="1.5"/><text x="65" y="160" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">2</text>
+<rect x="80" y="138" width="30" height="34" fill="#2F7A22" stroke="#fff" stroke-width="1.5"/><text x="95" y="160" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">3</text>
+<rect x="110" y="138" width="30" height="34" fill="#2F7A22" stroke="#fff" stroke-width="1.5"/><text x="125" y="160" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">4</text>
+<rect x="140" y="138" width="30" height="34" fill="#2F7A22" stroke="#fff" stroke-width="1.5"/><text x="155" y="160" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">5</text>
+<rect x="170" y="138" width="30" height="34" fill="#2F7A22" stroke="#fff" stroke-width="1.5"/><text x="185" y="160" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">6</text>
+<rect x="200" y="138" width="30" height="34" fill="#102E69" stroke="#fff" stroke-width="1.5"/><text x="215" y="160" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">7</text>
+<rect x="230" y="138" width="30" height="34" fill="#102E69" stroke="#fff" stroke-width="1.5"/><text x="245" y="160" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">8</text>
+<rect x="260" y="138" width="30" height="34" fill="#102E69" stroke="#fff" stroke-width="1.5"/><text x="275" y="160" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">9</text>
+<rect x="290" y="138" width="30" height="34" fill="#102E69" stroke="#fff" stroke-width="1.5"/><text x="305" y="160" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">10</text>
+<rect x="320" y="138" width="30" height="34" fill="#102E69" stroke="#fff" stroke-width="1.5"/><text x="335" y="160" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">11</text>
+<rect x="350" y="138" width="30" height="34" fill="#102E69" stroke="#fff" stroke-width="1.5"/><text x="365" y="160" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">12</text>
+<line x1="200" y1="124" x2="200" y2="190" stroke="#D9690B" stroke-width="3"/>
+
+<!-- Phase 1 -->
+<rect x="14" y="200" width="180" height="136" rx="8" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2"/>
+<text x="104" y="222" text-anchor="middle" font-size="14" font-weight="700" fill="#2F7A22">Woche 1–6</text>
+<text x="104" y="244" text-anchor="middle" font-size="13" font-weight="700">Betrieb (Arbeitgeber)</text>
+<text x="104" y="262" text-anchor="middle" font-size="13">zahlt volles Gehalt</text>
+<text x="104" y="280" text-anchor="middle" font-size="13">(Entgeltfortzahlung)</text>
+<text x="104" y="308" text-anchor="middle" font-size="13" fill="#444">Krankengeld ruht</text>
+<text x="104" y="325" text-anchor="middle" font-size="12" fill="#444">(= macht Pause)</text>
+
+<!-- Phase 2 -->
+<rect x="206" y="200" width="180" height="136" rx="8" fill="#DCE6F5" stroke="#102E69" stroke-width="2"/>
+<text x="296" y="222" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">ab Woche 7</text>
+<text x="296" y="244" text-anchor="middle" font-size="14" font-weight="700">Krankenkasse</text>
+<text x="296" y="262" text-anchor="middle" font-size="13">zahlt Krankengeld:</text>
+<text x="296" y="284" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">70 % vom Brutto</text>
+<text x="296" y="306" text-anchor="middle" font-size="13">höchstens</text>
+<text x="296" y="324" text-anchor="middle" font-size="13">90 % vom Netto</text>
+
+<text x="200" y="364" text-anchor="middle" font-size="13" fill="#444">Beides gleichzeitig gibt es nicht.</text>
+</svg>

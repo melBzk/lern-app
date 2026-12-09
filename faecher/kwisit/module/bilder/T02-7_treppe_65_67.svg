@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 478" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Regelaltersgrenze. Nach rechts das Geburtsjahr, nach oben das Alter. Links, für ältere Jahrgänge: früher 65 Jahre. In der Mitte steigt eine Treppe schrittweise an. Rechts die oberste, breite Stufe, hervorgehoben: ab Jahrgang 1964: 67 Jahre. Eine Figur auf der obersten Stufe sagt: Lena, Jahrgang 1990: 1990 plus 67 gleich 2057.</title>
+<rect width="400" height="478" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Regelaltersgrenze: von 65 auf 67</text>
+
+<!-- Achsen -->
+<line x1="22" y1="420" x2="22" y2="70" stroke="#555" stroke-width="2"/>
+<path d="M16,78 L22,64 L28,78 Z" fill="#555"/>
+<text x="34" y="74" font-size="13" fill="#444">Regelaltersgrenze</text>
+<g stroke="#555" stroke-width="2"><line x1="16" y1="400" x2="28" y2="400"/><line x1="16" y1="285" x2="28" y2="285"/><line x1="16" y1="170" x2="28" y2="170"/></g>
+<g font-size="13" fill="#444"><text x="32" y="405">65</text><text x="32" y="290">66</text><text x="32" y="175">67</text></g>
+<g stroke="#9aa7bd" stroke-width="1" stroke-dasharray="3 4"><line x1="52" y1="285" x2="266" y2="285"/><line x1="52" y1="170" x2="318" y2="170"/></g>
+<line x1="22" y1="420" x2="384" y2="420" stroke="#555" stroke-width="2"/>
+<path d="M378,414 L392,420 L378,426 Z" fill="#555"/>
+
+<!-- Treppe: früher 65, dann schrittweise, ab 1964 67 -->
+<path d="M60,420 V400 H170 V390.4 H178.8 V380.8 H187.6 V371.2 H196.4 V361.7 H205.2 V352.1 H214.0 V342.5 H222.8 V332.9 H231.6 V323.3 H240.4 V313.8 H249.2 V304.2 H258.0 V294.6 H266.8 V285.0 H275.6 V265.8 H284.4 V246.7 H293.2 V227.5 H302.0 V208.3 H310.8 V189.2 H319.6 V170.0 H384 V420 Z" fill="#DCE6F5" stroke="#102E69" stroke-width="1.5" stroke-linejoin="round"/>
+<!-- oberste Stufe hervorgehoben -->
+<rect x="319.6" y="170" width="64.4" height="12" fill="#D9690B"/>
+
+<!-- Beschriftungen -->
+<text x="115" y="388" text-anchor="middle" font-weight="700" fill="#102E69">früher: 65</text>
+<text x="214" y="318" text-anchor="end" font-weight="700" fill="#102E69">schrittweise</text>
+<path d="M200,326 L226,342" stroke="#102E69" stroke-width="1.5" fill="none"/>
+
+<text x="350" y="130" text-anchor="end" font-weight="700" fill="#B35A00">ab Jg. 1964</text>
+<text x="350" y="152" text-anchor="end" font-size="18" font-weight="700" fill="#B35A00">67 Jahre</text>
+
+<!-- Figur auf oberster Stufe -->
+<g fill="#D9690B"><circle cx="370" cy="134" r="8"/><path d="M358,170 V156 A12,10 0 0 1 382,156 V170 Z"/></g>
+
+<!-- Sprechblase -->
+<rect x="226" y="40" width="160" height="52" rx="10" fill="#fff" stroke="#D9690B" stroke-width="2"/>
+<path d="M352,91 L366,120 L366,91" fill="#fff" stroke="#D9690B" stroke-width="2" stroke-linejoin="round"/>
+<line x1="353" y1="92" x2="365" y2="92" stroke="#fff" stroke-width="3"/>
+<text x="306" y="60" text-anchor="middle" font-size="13" fill="#B35A00">Lena, Jg. 1990:</text>
+<text x="306" y="82" text-anchor="middle" font-size="16" font-weight="700" fill="#B35A00">1990 + 67 = 2057</text>
+
+<!-- x-Achse Beschriftung -->
+<text x="115" y="438" text-anchor="middle" font-size="13" fill="#444">ältere Jahrgänge</text>
+<text x="326" y="438" text-anchor="middle" font-size="13" font-weight="700" fill="#B35A00">1964</text>
+<text x="200" y="466" text-anchor="middle" font-size="14" fill="#444">Geburtsjahr (Jahrgang) →</text>
+</svg>

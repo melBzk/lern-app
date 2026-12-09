@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 484" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Die Brandt IT-Service KG mit zwei Rollen. Oben das Firmenschild. Links Lena Brandt, Komplementärin oder Vollhafterin: An der Kette der KG hängen ihre Einlage und ihr Privathaus, sie haftet unbeschränkt, also mit allem, auch privat. Sie führt die Geschäfte und vertritt die KG nach außen. Rechts Tom Weber, Kommanditist oder Teilhafter: An der Kette hängt nur sein Geldsack mit der Haftsumme 100 000 Euro, er haftet nur bis zur Haftsumme. Sein Privathaus steht außerhalb, geschützt, wenn die Einlage bezahlt ist. Er führt nicht und vertritt nicht.</title>
+<rect width="400" height="484" fill="#fff"/>
+<text x="200" y="24" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Die KG – zwei Rollen</text>
+
+<!-- Firmenschild -->
+<rect x="90" y="38" width="220" height="38" rx="6" fill="#102E69"/>
+<text x="200" y="63" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">Brandt IT-Service KG</text>
+
+<!-- Ketten -->
+<g fill="none" stroke="#102E69" stroke-width="4" stroke-dasharray="7 4" stroke-linecap="round">
+<path d="M130,76 L102,118"/>
+<path d="M270,76 L258,118"/>
+</g>
+
+<!-- LENA: Haftung -->
+<rect x="14" y="118" width="176" height="122" rx="8" fill="#FDF0E4" stroke="#D9690B" stroke-width="2.5"/>
+<!-- Kasse -->
+<rect x="30" y="136" width="42" height="28" rx="3" fill="#fff" stroke="#D9690B" stroke-width="2.5"/>
+<line x1="42" y1="142" x2="60" y2="142" stroke="#D9690B" stroke-width="2.5"/>
+<text x="51" y="160" text-anchor="middle" font-size="13" font-weight="700" fill="#B35A00">€</text>
+<!-- Haus Lena -->
+<polygon points="110,146 135,126 160,146" fill="#D9690B"/>
+<rect x="116" y="146" width="38" height="20" fill="#fff" stroke="#D9690B" stroke-width="2.5"/>
+<rect x="130" y="153" width="10" height="13" fill="#D9690B"/>
+<g font-size="13" fill="#B35A00" text-anchor="middle">
+<text x="51" y="182">Einlage</text>
+<text x="135" y="182">Privathaus</text>
+</g>
+<text x="102" y="208" text-anchor="middle" font-size="14" font-weight="700" fill="#B35A00">haftet unbeschränkt</text>
+<text x="102" y="227" text-anchor="middle" font-size="13" fill="#B35A00">mit allem – auch privat</text>
+
+<!-- TOM: Haftung -->
+<rect x="214" y="118" width="88" height="80" rx="8" fill="#FDF0E4" stroke="#D9690B" stroke-width="2.5"/>
+<!-- Geldsack -->
+<path d="M250,128 h16 l-4,8 h-8 z" fill="#D9690B"/>
+<ellipse cx="258" cy="152" rx="18" ry="15" fill="#D9690B"/>
+<text x="258" y="158" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">€</text>
+<text x="258" y="184" text-anchor="middle" font-size="13" font-weight="700" fill="#B35A00">100 000 €</text>
+<!-- Haus Tom, außerhalb der Kette -->
+<rect x="310" y="118" width="80" height="80" rx="8" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2.5"/>
+<polygon points="325,146 350,126 375,146" fill="#2F7A22"/>
+<rect x="331" y="146" width="38" height="20" fill="#fff" stroke="#2F7A22" stroke-width="2.5"/>
+<rect x="345" y="153" width="10" height="13" fill="#2F7A22"/>
+<text x="350" y="186" text-anchor="middle" font-size="13" fill="#1F5A16">Privathaus</text>
+<text x="300" y="218" text-anchor="middle" font-size="14" font-weight="700" fill="#B35A00">haftet nur bis zur Haftsumme</text>
+<text x="300" y="236" text-anchor="middle" font-size="13" fill="#1F5A16">Privathaus geschützt,</text>
+<text x="300" y="252" text-anchor="middle" font-size="13" fill="#1F5A16">wenn Einlage bezahlt</text>
+
+<g transform="translate(0,14)">
+<!-- Personen-Karten -->
+<rect x="8" y="262" width="188" height="198" rx="10" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+<rect x="204" y="262" width="188" height="198" rx="10" fill="#F3F4F6" stroke="#6B7280" stroke-width="2"/>
+
+<!-- Lena -->
+<g fill="#102E69"><circle cx="38" cy="290" r="11"/><path d="M20,330 V314 A18,13 0 0 1 56,314 V330 Z"/></g>
+<text x="66" y="290" font-size="15" font-weight="700" fill="#102E69">Lena Brandt</text>
+<text x="66" y="308" font-size="13" fill="#102E69">Komplementärin</text>
+<text x="66" y="324" font-size="13" fill="#102E69">(Vollhafterin)</text>
+<!-- Lenkrad -->
+<g fill="none" stroke="#102E69" stroke-width="3"><circle cx="34" cy="376" r="13"/><line x1="21" y1="376" x2="47" y2="376"/><line x1="34" y1="376" x2="34" y2="389"/></g>
+<circle cx="34" cy="376" r="4" fill="#102E69"/>
+<text x="56" y="373" font-size="13" font-weight="700" fill="#102E69">führt die</text>
+<text x="56" y="389" font-size="13" font-weight="700" fill="#102E69">Geschäfte</text>
+<!-- Stift -->
+<g transform="rotate(-45 34 426)"><rect x="18" y="421" width="28" height="10" rx="2" fill="#102E69"/><path d="M46,421 L54,426 L46,431 Z" fill="#102E69"/></g>
+<text x="56" y="423" font-size="13" font-weight="700" fill="#102E69">vertritt nach außen,</text>
+<text x="56" y="439" font-size="13" font-weight="700" fill="#102E69">unterschreibt</text>
+
+<!-- Tom -->
+<g fill="#6B7280"><circle cx="234" cy="290" r="11"/><path d="M216,330 V314 A18,13 0 0 1 252,314 V330 Z"/></g>
+<text x="262" y="290" font-size="15" font-weight="700" fill="#374151">Tom Weber</text>
+<text x="262" y="308" font-size="13" fill="#374151">Kommanditist</text>
+<text x="262" y="324" font-size="13" fill="#374151">(Teilhafter)</text>
+<!-- Lenkrad durchgestrichen -->
+<g fill="none" stroke="#9CA3AF" stroke-width="3"><circle cx="230" cy="376" r="13"/><line x1="217" y1="376" x2="243" y2="376"/><line x1="230" y1="376" x2="230" y2="389"/></g>
+<line x1="214" y1="392" x2="246" y2="360" stroke="#D9690B" stroke-width="3.5" stroke-linecap="round"/>
+<text x="252" y="373" font-size="13" font-weight="700" fill="#374151">führt nicht</text>
+<text x="252" y="389" font-size="13" fill="#374151">die Geschäfte</text>
+<!-- Stift durchgestrichen -->
+<g transform="rotate(-45 230 426)"><rect x="214" y="421" width="28" height="10" rx="2" fill="#9CA3AF"/><path d="M242,421 L250,426 L242,431 Z" fill="#9CA3AF"/></g>
+<line x1="214" y1="442" x2="246" y2="410" stroke="#D9690B" stroke-width="3.5" stroke-linecap="round"/>
+<text x="252" y="423" font-size="13" font-weight="700" fill="#374151">vertritt nicht,</text>
+<text x="252" y="439" font-size="13" fill="#374151">unterschreibt nicht</text>
+</g>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 330" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Wer macht im einfachen Wirtschaftskreislauf mit? Zwei Wirtschaftssubjekte. Links die privaten Haushalte, Symbol Wohnhaus: Sie sind Nachfrager und kaufen ein. Rechts die Unternehmen, Symbol Fabrik: Sie sind Anbieter, stellen her und verkaufen.</title>
+<rect width="400" height="330" fill="#fff"/>
+<text x="200" y="30" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">Wirtschaftssubjekte</text>
+<!-- Klammer -->
+<path d="M20,64 Q20,48 36,48 H184 Q200,48 200,38 Q200,48 216,48 H364 Q380,48 380,64" fill="none" stroke="#102E69" stroke-width="2.5" stroke-linecap="round"/>
+
+<!-- Haushalte -->
+<rect x="14" y="76" width="178" height="236" rx="10" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+<polygon points="66,138 103,108 140,138" fill="#102E69"/>
+<rect x="74" y="138" width="58" height="44" fill="#fff" stroke="#102E69" stroke-width="2.5"/>
+<rect x="84" y="148" width="14" height="12" fill="#102E69"/><rect x="96" y="160" width="14" height="22" fill="#102E69" transform="translate(12 0)"/>
+<text x="103" y="214" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">Private</text>
+<text x="103" y="234" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">Haushalte</text>
+<rect x="34" y="250" width="138" height="48" rx="8" fill="#E6F2E3" stroke="#2F7A22" stroke-width="1.5"/>
+<text x="103" y="270" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">Nachfrager</text>
+<text x="103" y="289" text-anchor="middle" font-size="13" fill="#222">kaufen ein</text>
+
+<!-- Unternehmen -->
+<rect x="208" y="76" width="178" height="236" rx="10" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+<path d="M256,182 V142 L276,130 V142 L296,130 V142 L316,130 V112 H330 V182 Z" fill="#102E69" stroke-linejoin="round"/>
+<g fill="#fff"><rect x="264" y="154" width="12" height="10"/><rect x="286" y="154" width="12" height="10"/><rect x="308" y="154" width="12" height="10"/></g>
+<text x="297" y="214" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">Unternehmen</text>
+<rect x="228" y="250" width="138" height="48" rx="8" fill="#E6F2E3" stroke="#2F7A22" stroke-width="1.5"/>
+<text x="297" y="270" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">Anbieter</text>
+<text x="297" y="289" text-anchor="middle" font-size="13" fill="#222">stellen her, verkaufen</text>
+</svg>

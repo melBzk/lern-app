@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 470" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Zwei gleiche Einkaufswagen mit genau denselben Waren: Brot, Milch, Nudeln und Äpfel. Unter dem linken Wagen der Kassenzettel Vorjahr: 50 Euro. Unter dem rechten Wagen der Kassenzettel Dieses Jahr: 55 Euro. Darunter: Geld plus 5 Euro, also mehr, mit Pfeil nach oben. Waren: gleich viel, mit Gleichheitszeichen. Unten: Mehr bezahlt ist nicht gleich mehr bekommen.</title>
+<defs>
+<g id="wagen">
+<path d="M18,44 H152 L140,100 H30 Z" fill="#DCE6F5"/>
+<ellipse cx="46" cy="42" rx="22" ry="13" fill="#D9690B"/>
+<path d="M36,34 l6,14 M46,32 l6,14 M56,34 l5,12" stroke="#FBE9D9" stroke-width="2"/>
+<path d="M74,14 L84,4 L94,14 Z" fill="#102E69"/>
+<rect x="74" y="14" width="20" height="40" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<rect x="74" y="28" width="20" height="10" fill="#102E69"/>
+<rect x="99" y="20" width="20" height="34" rx="2" fill="#FBE9D9" stroke="#B35A00" stroke-width="2"/>
+<path d="M103,30 H115 M103,36 H115 M103,42 H115" stroke="#B35A00" stroke-width="1.5"/>
+<g fill="#2F7A22"><circle cx="130" cy="44" r="8"/><circle cx="145" cy="44" r="8"/><circle cx="137" cy="31" r="8"/></g>
+<path d="M0,20 H14 L30,100 H140 L152,44 H18" fill="none" stroke="#102E69" stroke-width="4" stroke-linejoin="round"/>
+<path d="M24,72 H146" stroke="#102E69" stroke-width="2"/>
+<circle cx="44" cy="114" r="8" fill="#102E69"/><circle cx="126" cy="114" r="8" fill="#102E69"/>
+</g>
+</defs>
+<rect width="400" height="470" fill="#fff"/>
+<text x="14" y="28" font-size="17" font-weight="700" fill="#102E69">Gleicher Einkauf – anderer Preis</text>
+
+<use href="#wagen" xlink:href="#wagen" x="16" y="56"/>
+<use href="#wagen" xlink:href="#wagen" x="224" y="56"/>
+<text x="198" y="126" text-anchor="middle" font-size="30" font-weight="700" fill="#2F7A22">=</text>
+
+<!-- Kassenzettel -->
+<rect x="30" y="196" width="140" height="70" rx="4" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<text x="100" y="220" text-anchor="middle" fill="#102E69">Vorjahr</text>
+<text x="100" y="252" text-anchor="middle" font-size="24" font-weight="700" fill="#102E69">50 €</text>
+<rect x="238" y="196" width="140" height="70" rx="4" fill="#FBE9D9" stroke="#D9690B" stroke-width="2.5"/>
+<text x="308" y="220" text-anchor="middle" fill="#7A3A00">Dieses Jahr</text>
+<text x="308" y="252" text-anchor="middle" font-size="24" font-weight="700" fill="#B35A00">55 €</text>
+
+<!-- Vergleich -->
+<rect x="12" y="290" width="376" height="50" rx="10" fill="#FBE9D9" stroke="#D9690B" stroke-width="2"/>
+<path d="M44,330 V306 M34,314 L44,302 L54,314" fill="none" stroke="#D9690B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="74" y="321" font-size="16" fill="#7A3A00"><tspan font-weight="700">Geld:</tspan> +5 € (mehr)</text>
+
+<rect x="12" y="350" width="376" height="50" rx="10" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2"/>
+<text x="44" y="385" text-anchor="middle" font-size="30" font-weight="700" fill="#2F7A22">=</text>
+<text x="74" y="381" font-size="16" fill="#1F5316"><tspan font-weight="700">Waren:</tspan> gleich viel</text>
+
+<rect x="12" y="414" width="376" height="44" rx="10" fill="#102E69"/>
+<text x="200" y="442" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">Mehr bezahlt ≠ mehr bekommen</text>
+</svg>

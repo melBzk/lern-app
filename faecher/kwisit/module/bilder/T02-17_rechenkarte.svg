@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 470" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" fill="#222">
+<title>Rechenzettel Verwendungsrechnung mit Beispielzahlen in Milliarden Euro. C Konsum 1 900, plus I Investitionen 800, plus G Staat 700, ergibt Inland zusammen 3 400. Plus Klammer X minus M: 1 500 minus 1 300 gleich plus 200, der Außenbeitrag. Ergebnis: BIP 3 600 Milliarden Euro. Darunter mit rotem Kreuz der Fehlweg 1 500 plus 1 300: falsch, Importe werden abgezogen.</title>
+<rect width="400" height="470" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">BIP = C + I + G + (X − M)</text>
+<text x="200" y="46" text-anchor="middle" font-size="13" fill="#444">Beispielzahlen in Mrd. €</text>
+
+<!-- Kassenbon -->
+<path d="M30,58 H370 V338 l-10,10 l-10,-10 l-10,10 l-10,-10 l-10,10 l-10,-10 l-10,10 l-10,-10 l-10,10 l-10,-10 l-10,10 l-10,-10 l-10,10 l-10,-10 l-10,10 l-10,-10 l-10,10 l-10,-10 l-10,10 l-10,-10 l-10,10 l-10,-10 l-10,10 l-10,-10 l-10,10 l-10,-10 l-10,10 l-10,-10 l-10,10 l-10,-10 l-10,10 l-10,-10 l-10,10 l-10,-10 Z" fill="#F7F8FB" stroke="#102E69" stroke-width="1.5"/>
+
+<g font-weight="700" fill="#2F7A22"><text x="48" y="90">C</text><text x="48" y="122">+ I</text><text x="48" y="154">+ G</text></g>
+<g><text x="90" y="90">Konsum</text><text x="90" y="122">Investitionen</text><text x="90" y="154">Staat</text></g>
+<g text-anchor="end"><text x="352" y="90">1 900</text><text x="352" y="122">800</text><text x="352" y="154">700</text></g>
+<line x1="48" y1="168" x2="352" y2="168" stroke="#222" stroke-width="1.5"/>
+<text x="48" y="192" font-weight="700">=</text><text x="90" y="192">Inland zusammen</text>
+<text x="352" y="192" text-anchor="end" font-weight="700">3 400</text>
+
+<!-- Klammer -->
+<rect x="40" y="206" width="320" height="64" rx="8" fill="#FDF0E4" stroke="#D9690B" stroke-width="2.5"/>
+<text x="52" y="232" font-weight="700" fill="#B35A00">+ (X − M)</text>
+<text x="150" y="232" font-size="13" fill="#444">Außenbeitrag</text>
+<text x="52" y="258">1 500 − 1 300</text>
+<text x="350" y="258" text-anchor="end" font-size="17" font-weight="700" fill="#B35A00">+200</text>
+
+<line x1="48" y1="284" x2="352" y2="284" stroke="#222" stroke-width="2"/>
+<line x1="48" y1="288" x2="352" y2="288" stroke="#222" stroke-width="2"/>
+<text x="48" y="318" font-size="18" font-weight="700" fill="#102E69">= BIP</text>
+<text x="352" y="318" text-anchor="end" font-size="19" font-weight="700" fill="#102E69">3 600 Mrd. €</text>
+
+<!-- Fehlweg -->
+<rect x="30" y="370" width="340" height="88" rx="8" fill="#fff" stroke="#B3261E" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="120" y="404" text-anchor="middle" font-size="18" fill="#555">1 500 + 1 300</text>
+<g stroke="#B3261E" stroke-width="5" stroke-linecap="round"><line x1="212" y1="384" x2="236" y2="408"/><line x1="236" y1="384" x2="212" y2="408"/></g>
+<text x="250" y="402" font-size="17" font-weight="700" fill="#B3261E">Falsch!</text>
+<text x="200" y="440" text-anchor="middle" font-size="14" fill="#222">Importe werden <tspan font-weight="700" fill="#B35A00">abgezogen</tspan>, nicht addiert.</text>
+</svg>

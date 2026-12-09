@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Banken: vom Sparen zur Investition, als Kette von oben nach unten mit gestrichelten orangefarbenen Geldpfeilen. Oben Kasten Haushalte. Pfeil 1 Sparen zur Bank mit Sparschwein. Pfeil 2 Kredit für Investitionen von der Bank zu den Unternehmen. Unten Kasten Unternehmen mit neuer Maschine, Schritt 3: Investition, neue Anlage. Darunter: Investition I gleich Sparen S.</title>
+<defs>
+<marker id="mM" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#D9690B"/></marker>
+</defs>
+<rect width="400" height="500" fill="#fff"/>
+
+<!-- Haushalte -->
+<rect x="80" y="14" width="240" height="60" rx="10" fill="#EEF2F9" stroke="#102E69" stroke-width="2.5"/>
+<polygon points="102,42 120,28 138,42" fill="#102E69"/><rect x="106" y="42" width="28" height="20" fill="#102E69"/>
+<text x="220" y="50" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">Haushalte</text>
+
+<!-- Pfeil 1 Sparen -->
+<line x1="200" y1="76" x2="200" y2="150" stroke="#D9690B" stroke-width="3.5" stroke-dasharray="9 5" marker-end="url(#mM)"/>
+<circle cx="228" cy="112" r="12" fill="#D9690B"/><text x="228" y="117" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">1</text>
+<text x="248" y="118" font-size="16" font-weight="700" fill="#B35A00">Sparen</text>
+
+<!-- Bank -->
+<rect x="80" y="152" width="240" height="72" rx="10" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2.5"/>
+<!-- Sparschwein -->
+<ellipse cx="128" cy="190" rx="26" ry="18" fill="#2F7A22"/>
+<circle cx="152" cy="186" r="9" fill="#2F7A22"/>
+<rect x="110" y="202" width="7" height="12" fill="#2F7A22"/><rect x="136" y="202" width="7" height="12" fill="#2F7A22"/>
+<rect x="120" y="170" width="16" height="4" rx="2" fill="#fff"/>
+<circle cx="154" cy="183" r="2" fill="#fff"/>
+<text x="228" y="196" text-anchor="middle" font-size="16" font-weight="700" fill="#2F7A22">Bank</text>
+
+<!-- Pfeil 2 Kredit -->
+<line x1="200" y1="226" x2="200" y2="300" stroke="#D9690B" stroke-width="3.5" stroke-dasharray="9 5" marker-end="url(#mM)"/>
+<circle cx="228" cy="262" r="12" fill="#D9690B"/><text x="228" y="267" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">2</text>
+<text x="248" y="258" font-size="15" font-weight="700" fill="#B35A00">Kredit für</text>
+<text x="248" y="277" font-size="15" font-weight="700" fill="#B35A00">Investitionen</text>
+
+<!-- Unternehmen -->
+<rect x="80" y="302" width="240" height="96" rx="10" fill="#EEF2F9" stroke="#102E69" stroke-width="2.5"/>
+<text x="200" y="328" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">Unternehmen</text>
+<!-- Maschine -->
+<rect x="102" y="342" width="56" height="40" rx="4" fill="#fff" stroke="#102E69" stroke-width="2.5"/>
+<circle cx="120" cy="362" r="9" fill="none" stroke="#102E69" stroke-width="3" stroke-dasharray="4 2.5"/>
+<rect x="136" y="352" width="14" height="6" fill="#102E69"/><rect x="136" y="364" width="14" height="6" fill="#102E69"/>
+<circle cx="196" cy="352" r="12" fill="#102E69"/><text x="196" y="357" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">3</text>
+<text x="214" y="358" font-size="14" font-weight="700" fill="#102E69">Investition:</text>
+<text x="214" y="378" font-size="14" fill="#102E69">neue Anlage</text>
+
+<!-- I = S -->
+<rect x="14" y="420" width="372" height="64" rx="10" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2"/>
+<text x="200" y="450" text-anchor="middle" font-size="20" font-weight="700" fill="#2F7A22">I = S</text>
+<text x="200" y="472" text-anchor="middle" font-size="14" fill="#2F7A22">Investition = Sparen</text>
+</svg>

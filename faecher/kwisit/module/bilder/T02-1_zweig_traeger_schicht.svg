@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 316" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Zwei Begriffe unterscheiden. Zweig beantwortet WAS: die Art der Versicherung, zum Beispiel Rentenversicherung, es gibt 5 Zweige. Achtung, fast gleicher Name. Träger beantwortet WER: die Stelle, die den Zweig betreibt, zum Beispiel Deutsche Rentenversicherung, es gibt viele Träger.</title>
+<rect width="400" height="316" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Zweig oder Träger?</text>
+
+<!-- 1 Zweig -->
+<rect x="14" y="44" width="372" height="100" rx="10" fill="#DCE6F5" stroke="#102E69" stroke-width="2"/>
+<g fill="#fff" stroke="#102E69" stroke-width="2.5" stroke-linejoin="round">
+<path d="M34,72 H58 L46,90 Z"/><path d="M46,90 L58,108 H34 Z"/>
+</g>
+<g stroke="#102E69" stroke-width="3" stroke-linecap="round"><line x1="30" y1="71" x2="62" y2="71"/><line x1="30" y1="109" x2="62" y2="109"/></g>
+<text x="80" y="70" font-size="17" font-weight="700" fill="#102E69">Zweig = WAS?</text>
+<text x="80" y="92" font-size="13">Art der Versicherung</text>
+<text x="80" y="112" font-size="13">z. B. <tspan font-weight="700">Rentenversicherung</tspan></text>
+<text x="80" y="132" font-size="13" fill="#444">es gibt 5 Zweige</text>
+
+<!-- Warnschild -->
+<path d="M200,146 V158" stroke="#D9690B" stroke-width="2.5"/>
+<rect x="104" y="158" width="192" height="30" rx="15" fill="#D9690B"/>
+<text x="200" y="178" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">! fast gleicher Name !</text>
+<path d="M200,188 V200" stroke="#D9690B" stroke-width="2.5"/>
+
+<!-- 2 Träger -->
+<rect x="14" y="200" width="372" height="100" rx="10" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2"/>
+<polygon points="28,236 46,222 64,236" fill="#2F7A22"/>
+<rect x="31" y="236" width="30" height="34" fill="#fff" stroke="#2F7A22" stroke-width="2"/>
+<g stroke="#2F7A22" stroke-width="3"><line x1="38" y1="240" x2="38" y2="266"/><line x1="46" y1="240" x2="46" y2="266"/><line x1="54" y1="240" x2="54" y2="266"/></g>
+<text x="80" y="226" font-size="17" font-weight="700" fill="#2F7A22">Träger = WER?</text>
+<text x="80" y="248" font-size="13">Stelle, die den Zweig betreibt</text>
+<text x="80" y="268" font-size="13">z. B. <tspan font-weight="700" fill="#B35A00">Deutsche</tspan> <tspan font-weight="700">Rentenversicherung</tspan></text>
+<text x="80" y="288" font-size="13" fill="#444">es gibt viele Träger</text>
+</svg>

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 624" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Haus der gesetzlichen Sozialversicherung, Grundsatz Solidaritätsprinzip. Unter dem Dach fünf Zweige mit ihren Trägern: 1 Krankenversicherung, Träger Krankenkassen. 2 Pflegeversicherung, Träger Pflegekassen bei den Krankenkassen. 3 Rentenversicherung, Träger Deutsche Rentenversicherung. 4 Arbeitslosenversicherung, auch Arbeitsförderung, Träger Bundesagentur für Arbeit. 5 Unfallversicherung, Träger Berufsgenossenschaften und Unfallkassen. Bei den Zweigen 1 bis 4 zahlen der Betrieb (Arbeitgeber) und die Beschäftigten (Arbeitnehmer) je die Hälfte, die Unfallversicherung zahlt der Betrieb (Arbeitgeber) allein.</title>
+<defs>
+<g id="karte"><rect x="0" y="0" width="372" height="78" rx="8" fill="#EEF2F9" stroke="#102E69" stroke-width="1.5"/></g>
+<g id="halb"><rect x="0" y="0" width="64" height="54" rx="8" fill="#102E69"/>
+<text x="32" y="25" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">je ½</text>
+<text x="32" y="44" text-anchor="middle" font-size="13" fill="#fff">geteilt</text></g>
+</defs>
+<rect width="400" height="624" fill="#fff"/>
+
+<!-- Dach -->
+<polygon points="8,118 200,28 392,118" fill="#102E69" stroke-linejoin="round"/>
+<text x="200" y="84" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">Gesetzliche</text>
+<text x="200" y="106" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">Sozialversicherung</text>
+<rect x="14" y="118" width="372" height="24" fill="#3D5A96"/>
+<text x="200" y="135" text-anchor="middle" font-size="13" fill="#fff">Solidaritätsprinzip · 5 Zweige</text>
+
+<!-- 1 KV -->
+<use href="#karte" x="14" y="150"/>
+<g fill="none" stroke="#102E69" stroke-width="2.5" stroke-linecap="round">
+<path d="M28,174 V184 A9,9 0 0 0 46,184 V174"/><path d="M37,193 V197 A7,7 0 0 0 51,197 V192"/>
+</g><circle cx="51" cy="189" r="4" fill="#102E69"/>
+<text x="66" y="176" font-size="15" font-weight="700" fill="#102E69">1 Krankenversicherung</text>
+<text x="66" y="196" font-size="13">(KV)</text>
+<text x="66" y="216" font-size="13">Träger: Krankenkassen</text>
+<use href="#halb" x="314" y="162"/>
+
+<!-- 2 PV -->
+<use href="#karte" x="14" y="236"/>
+<g fill="none" stroke="#102E69" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="38" cy="282" r="8"/><path d="M33,262 V275 H49 L52,286"/><path d="M33,262 H28"/>
+</g>
+<text x="66" y="262" font-size="15" font-weight="700" fill="#102E69">2 Pflegeversicherung (PV)</text>
+<text x="66" y="282" font-size="13">Träger: Pflegekassen</text>
+<text x="66" y="300" font-size="13">(bei den Krankenkassen)</text>
+<use href="#halb" x="314" y="248"/>
+
+<!-- 3 RV -->
+<use href="#karte" x="14" y="322"/>
+<g fill="#fff" stroke="#102E69" stroke-width="2.5" stroke-linejoin="round">
+<path d="M30,346 H48 L39,359 Z"/><path d="M39,359 L48,372 H30 Z"/>
+</g>
+<g stroke="#102E69" stroke-width="3" stroke-linecap="round"><line x1="26" y1="345" x2="52" y2="345"/><line x1="26" y1="373" x2="52" y2="373"/></g>
+<text x="66" y="348" font-size="15" font-weight="700" fill="#102E69">3 Rentenversicherung (RV)</text>
+<text x="66" y="368" font-size="13">Träger: Deutsche</text>
+<text x="66" y="386" font-size="13">Rentenversicherung</text>
+<use href="#halb" x="314" y="334"/>
+
+<!-- 4 ALV -->
+<use href="#karte" x="14" y="408"/>
+<g fill="none" stroke="#102E69" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M28,434 V446 H48"/><line x1="38" y1="446" x2="38" y2="456"/><line x1="28" y1="458" x2="48" y2="458"/>
+</g>
+<text x="66" y="434" font-size="15" font-weight="700" fill="#102E69">4 Arbeitslosenversicherung</text>
+<text x="66" y="454" font-size="13">(= Arbeitsförderung, ALV)</text>
+<text x="66" y="472" font-size="13">Träger: Bundesagentur für Arbeit</text>
+<use href="#halb" x="314" y="420"/>
+
+<!-- 5 UV -->
+<rect x="14" y="494" width="372" height="78" rx="8" fill="#FDF0E4" stroke="#D9690B" stroke-width="2"/>
+<path d="M28,518 H40 V538 H50 A4,4 0 0 1 50,546 H28 Z" fill="#fff" stroke="#102E69" stroke-width="2.5" stroke-linejoin="round"/>
+<g stroke="#9AA7BD" stroke-width="2"><line x1="29" y1="525" x2="39" y2="525"/><line x1="29" y1="532" x2="39" y2="532"/></g>
+<text x="66" y="520" font-size="15" font-weight="700" fill="#102E69">5 Unfallversicherung (UV)</text>
+<text x="66" y="540" font-size="13">Träger: Berufsgenossenschaften</text>
+<text x="66" y="558" font-size="13">und Unfallkassen</text>
+<rect x="314" y="506" width="64" height="54" rx="8" fill="#D9690B"/>
+<text x="346" y="524" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">nur</text>
+<text x="346" y="540" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Betrieb</text>
+<text x="346" y="555" text-anchor="middle" font-size="12" fill="#fff">100 %</text>
+<text x="200" y="594" text-anchor="middle" font-size="12" fill="#444">je ½ geteilt: Betrieb (= Arbeitgeber) und</text>
+<text x="200" y="611" text-anchor="middle" font-size="12" fill="#444">Beschäftigte (= Arbeitnehmer) zahlen je die Hälfte</text>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 400" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Vergleich aus dem Alltag: Stempelkarte im Café. Oben eine Bonuskarte mit 5 von 5 Stempeln, ein Pfeil führt zu einer Tasse mit dem Schild: jetzt einlösbar. Darunter dieselbe Karte mit nur 2 von 5 Stempeln und dem Schild: noch nicht. Merksatz: Wartezeit gleich Mindestzahl an Stempeln. Bei der Rente gilt: 1 Stempel entspricht 1 Versicherungsjahr, für die normale Altersrente braucht man 5.</title>
+<defs>
+<g id="tasse">
+<path d="M-8,-5 H6 V3 A5,5 0 0 1 1,8 H-3 A5,5 0 0 1 -8,3 Z" fill="#102E69"/>
+<path d="M6,-2 A4,4 0 0 1 6,5" fill="none" stroke="#102E69" stroke-width="2"/>
+</g>
+</defs>
+<rect width="400" height="400" fill="#fff"/>
+<text x="200" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Wartezeit = Mindestzahl an Stempeln</text>
+
+<!-- Karte 1: voll -->
+<rect x="14" y="52" width="236" height="96" rx="10" fill="#F4F6FA" stroke="#102E69" stroke-width="2"/>
+<text x="28" y="74" font-size="13" font-weight="700" fill="#102E69">Bonuskarte Café</text>
+<text x="236" y="74" text-anchor="end" font-size="13" font-weight="700" fill="#2F7A22">5 von 5</text>
+<g fill="#fff" stroke="#102E69" stroke-width="2">
+<circle cx="44" cy="112" r="18"/><circle cx="88" cy="112" r="18"/><circle cx="132" cy="112" r="18"/><circle cx="176" cy="112" r="18"/><circle cx="220" cy="112" r="18"/>
+</g>
+<use xlink:href="#tasse" x="44" y="112"/><use xlink:href="#tasse" x="88" y="112"/><use xlink:href="#tasse" x="132" y="112"/><use xlink:href="#tasse" x="176" y="112"/><use xlink:href="#tasse" x="220" y="112"/>
+
+<!-- Pfeil zur Belohnung -->
+<line x1="256" y1="100" x2="290" y2="100" stroke="#2F7A22" stroke-width="3"/>
+<path d="M286,93 L298,100 L286,107 Z" fill="#2F7A22"/>
+<!-- große Tasse -->
+<path d="M310,76 H360 V104 A16,16 0 0 1 344,120 H326 A16,16 0 0 1 310,104 Z" fill="#2F7A22"/>
+<path d="M360,84 A11,11 0 0 1 360,106" fill="none" stroke="#2F7A22" stroke-width="4"/>
+<rect x="300" y="126" width="86" height="40" rx="6" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2"/>
+<text x="343" y="142" text-anchor="middle" font-size="13" font-weight="700" fill="#2F7A22">Jetzt</text>
+<text x="343" y="159" text-anchor="middle" font-size="13" font-weight="700" fill="#2F7A22">einlösbar</text>
+
+<!-- Karte 2: nur 2 -->
+<rect x="14" y="196" width="236" height="96" rx="10" fill="#F4F6FA" stroke="#102E69" stroke-width="2"/>
+<text x="28" y="218" font-size="13" font-weight="700" fill="#102E69">Bonuskarte Café</text>
+<text x="236" y="218" text-anchor="end" font-size="13" font-weight="700" fill="#B35A00">2 von 5</text>
+<g fill="#fff" stroke="#102E69" stroke-width="2">
+<circle cx="44" cy="256" r="18"/><circle cx="88" cy="256" r="18"/>
+</g>
+<g fill="#fff" stroke="#9aa7bd" stroke-width="2" stroke-dasharray="4 3">
+<circle cx="132" cy="256" r="18"/><circle cx="176" cy="256" r="18"/><circle cx="220" cy="256" r="18"/>
+</g>
+<use xlink:href="#tasse" x="44" y="256"/><use xlink:href="#tasse" x="88" y="256"/>
+
+<!-- Schild noch nicht -->
+<line x1="256" y1="244" x2="290" y2="244" stroke="#D9690B" stroke-width="3" stroke-dasharray="5 4"/>
+<rect x="300" y="226" width="86" height="40" rx="6" fill="#FBE9D9" stroke="#D9690B" stroke-width="2"/>
+<text x="343" y="251" text-anchor="middle" font-size="14" font-weight="700" fill="#B35A00">Noch nicht</text>
+
+<!-- Übertragung -->
+<rect x="14" y="316" width="372" height="68" rx="10" fill="#EEF2F8" stroke="#102E69" stroke-width="1.5"/>
+<text x="200" y="342" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">Rente: 1 Stempel = 1 Versicherungsjahr</text>
+<text x="200" y="366" text-anchor="middle" font-size="14" fill="#222">normale Altersrente: mindestens 5 Jahre</text>
+</svg>

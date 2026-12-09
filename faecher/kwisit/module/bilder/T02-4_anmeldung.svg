@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 452" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Wer meldet an? Der Arbeitgeber, also der Betrieb, meldet an, mit der ersten Lohnabrechnung, spätestens nach 6 Wochen. Die Anmeldung geht an die Krankenkasse. Sie ist die Einzugsstelle und sammelt die Beiträge ein für vier Zweige: Krankenversicherung, Pflegeversicherung, Rentenversicherung und Arbeitslosenversicherung. Unten: In der Arbeitslosenversicherung sind vor allem die Beschäftigten (Arbeitnehmer) und Azubis versichert, egal wie viel sie verdienen.</title>
+<rect width="400" height="452" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Wer meldet an?</text>
+
+<!-- Arbeitgeber -->
+<g fill="#102E69"><circle cx="40" cy="54" r="11"/><path d="M20,104 V80 A20,15 0 0 1 60,80 V104 Z"/></g>
+<path d="M70,52 H92 L100,60 V100 H70 Z" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<g stroke="#9aa7bd" stroke-width="2"><line x1="75" y1="68" x2="95" y2="68"/><line x1="75" y1="76" x2="95" y2="76"/><line x1="75" y1="84" x2="90" y2="84"/></g>
+<text x="114" y="70" font-size="16" font-weight="700" fill="#102E69">Arbeitgeber (= Betrieb)</text>
+<text x="114" y="90" font-size="13">schickt die Anmeldung</text>
+
+<!-- Pfeil mit Uhr -->
+<line x1="40" y1="110" x2="40" y2="150" stroke="#102E69" stroke-width="3"/>
+<path d="M32,146 L40,160 L48,146 Z" fill="#102E69"/>
+<circle cx="76" cy="134" r="12" fill="#FDF0E4" stroke="#D9690B" stroke-width="2"/>
+<path d="M76,126 V134 H82" fill="none" stroke="#D9690B" stroke-width="2" stroke-linecap="round"/>
+<text x="96" y="130" font-size="13">mit der ersten Lohnabrechnung,</text>
+<text x="96" y="148" font-size="13" font-weight="700" fill="#D9690B">spätestens nach 6 Wochen</text>
+
+<!-- Krankenkasse -->
+<rect x="10" y="164" width="380" height="62" rx="10" fill="#DCE6F5" stroke="#102E69" stroke-width="2"/>
+<path d="M22,214 V186 L44,174 L66,186 V214 Z" fill="#102E69"/>
+<g fill="#DCE6F5"><rect x="28" y="192" width="6" height="18"/><rect x="41" y="192" width="6" height="18"/><rect x="54" y="192" width="6" height="18"/></g>
+<text x="80" y="190" font-size="16" font-weight="700" fill="#102E69">Krankenkasse = Einzugsstelle</text>
+<text x="80" y="212" font-size="13">sammelt die Beiträge ein für:</text>
+
+<!-- vier Pfeile -->
+<g stroke="#102E69" stroke-width="2"><line x1="200" y1="228" x2="56" y2="262"/><line x1="200" y1="228" x2="150" y2="262"/><line x1="200" y1="228" x2="244" y2="262"/><line x1="200" y1="228" x2="338" y2="262"/></g>
+<g fill="#102E69"><path d="M52,256 L52,266 L62,264 Z"/><path d="M146,256 L150,266 L156,258 Z"/><path d="M238,258 L244,266 L248,256 Z"/><path d="M332,264 L342,266 L342,256 Z"/></g>
+
+<!-- vier Zweige -->
+<g fill="#F4F6FA" stroke="#102E69" stroke-width="1.5"><rect x="10" y="268" width="92" height="52" rx="8"/><rect x="104" y="268" width="92" height="52" rx="8"/><rect x="198" y="268" width="92" height="52" rx="8"/></g>
+<rect x="292" y="268" width="98" height="52" rx="8" fill="#FDF0E4" stroke="#D9690B" stroke-width="2.5"/>
+<g text-anchor="middle" font-size="13">
+<text x="56" y="290">Kranken-</text><text x="56" y="308">versicherung</text>
+<text x="150" y="290">Pflege-</text><text x="150" y="308">versicherung</text>
+<text x="244" y="290">Renten-</text><text x="244" y="308">versicherung</text>
+<text x="341" y="290" font-weight="700" fill="#D9690B">Arbeitslosen-</text><text x="341" y="308" font-weight="700" fill="#D9690B">versicherung</text>
+</g>
+
+<!-- Band unten -->
+<rect x="10" y="340" width="380" height="98" rx="10" fill="#FDF0E4" stroke="#D9690B" stroke-width="2"/>
+<text x="200" y="364" text-anchor="middle" font-size="13" fill="#444">In der Arbeitslosenversicherung versichert:</text>
+<text x="200" y="388" text-anchor="middle" font-size="15" font-weight="700" fill="#D9690B">vor allem Beschäftigte und Azubis</text>
+<text x="200" y="412" text-anchor="middle" font-size="15" font-weight="700" fill="#D9690B">– egal, wie viel sie verdienen</text>
+</svg>

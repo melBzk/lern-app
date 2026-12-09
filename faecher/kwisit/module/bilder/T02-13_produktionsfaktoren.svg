@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 364" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Die drei Produktionsfaktoren: Das geben die Haushalte, das bekommen sie dafür. Arbeit, Symbol Person mit Werkzeug, dafür Lohn. Boden, Symbol Grundstück mit Zaun, dafür Miete oder Pacht. Kapital, Symbol Gebäude und Maschine, dafür Zinsen oder Gewinn.</title>
+<defs>
+<marker id="mN" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker>
+</defs>
+<rect width="400" height="364" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">Das geben die Haushalte –</text>
+<text x="200" y="48" text-anchor="middle" font-size="16" font-weight="700" fill="#D9690B">das bekommen sie dafür</text>
+
+<!-- Spaltenkarten -->
+<g fill="#EEF2F9" stroke="#102E69" stroke-width="1.5">
+<rect x="10" y="64" width="122" height="160" rx="8"/>
+<rect x="139" y="64" width="122" height="160" rx="8"/>
+<rect x="268" y="64" width="122" height="160" rx="8"/>
+</g>
+
+<!-- Arbeit: Person mit Schraubenschlüssel -->
+<circle cx="64" cy="92" r="11" fill="#102E69"/>
+<path d="M46,146 V122 A18,14 0 0 1 82,122 V146 Z" fill="#102E69"/>
+<g stroke="#102E69" stroke-width="4" stroke-linecap="round"><line x1="88" y1="140" x2="104" y2="108"/></g>
+<circle cx="106" cy="104" r="7" fill="none" stroke="#102E69" stroke-width="3.5"/>
+<rect x="103" y="94" width="6" height="8" fill="#EEF2F9"/>
+<text x="71" y="180" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">Arbeit</text>
+<text x="71" y="200" text-anchor="middle" font-size="13">Arbeitsleistung</text>
+
+<!-- Boden: Grundstück mit Zaun -->
+<polygon points="152,146 248,146 236,126 164,126" fill="#2F7A22" opacity="0.85"/>
+<g stroke="#102E69" stroke-width="3" stroke-linecap="round">
+<line x1="166" y1="126" x2="166" y2="98"/><line x1="184" y1="126" x2="184" y2="98"/><line x1="202" y1="126" x2="202" y2="98"/><line x1="220" y1="126" x2="220" y2="98"/><line x1="238" y1="126" x2="238" y2="98"/>
+<line x1="160" y1="106" x2="244" y2="106"/><line x1="160" y1="118" x2="244" y2="118"/>
+</g>
+<text x="200" y="180" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">Boden</text>
+<text x="200" y="200" text-anchor="middle" font-size="13">Grundstück</text>
+
+<!-- Kapital: Gebäude + Maschine -->
+<rect x="284" y="90" width="38" height="56" fill="#102E69"/>
+<g fill="#fff"><rect x="291" y="98" width="9" height="9"/><rect x="306" y="98" width="9" height="9"/><rect x="291" y="114" width="9" height="9"/><rect x="306" y="114" width="9" height="9"/></g>
+<rect x="330" y="116" width="48" height="30" rx="3" fill="#fff" stroke="#102E69" stroke-width="2.5"/>
+<circle cx="354" cy="131" r="8" fill="none" stroke="#102E69" stroke-width="3" stroke-dasharray="4 2.5"/>
+<text x="329" y="180" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">Kapital</text>
+<text x="329" y="198" text-anchor="middle" font-size="13">Gebäude,</text><text x="329" y="214" text-anchor="middle" font-size="13">Maschinen</text>
+
+<!-- Pfeile nach unten -->
+<g stroke="#555" stroke-width="3" marker-end="url(#mN)">
+<line x1="71" y1="232" x2="71" y2="266"/><line x1="200" y1="232" x2="200" y2="266"/><line x1="329" y1="232" x2="329" y2="266"/>
+</g>
+<g font-size="13" fill="#555"><text x="80" y="254">dafür</text><text x="209" y="254">dafür</text><text x="338" y="254">dafür</text></g>
+
+<!-- Entgelte als Geldscheine -->
+<g fill="#FBE9D9" stroke="#D9690B" stroke-width="2">
+<rect x="14" y="274" width="114" height="62" rx="6"/><rect x="143" y="274" width="114" height="62" rx="6"/><rect x="272" y="274" width="114" height="62" rx="6"/>
+</g>
+<g font-size="13" font-weight="700" fill="#B35A00" text-anchor="middle"><text x="71" y="292">€</text><text x="200" y="292">€</text><text x="329" y="292">€</text></g>
+<g font-size="16" font-weight="700" fill="#B35A00" text-anchor="middle">
+<text x="71" y="318">Lohn</text>
+<text x="200" y="312">Miete /</text><text x="200" y="330">Pacht</text>
+<text x="329" y="312">Zinsen /</text><text x="329" y="330">Gewinn</text>
+</g>
+</svg>

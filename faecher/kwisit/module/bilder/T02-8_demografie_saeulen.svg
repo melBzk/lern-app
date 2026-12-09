@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 510" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Demografischer Wandel. Die Breite der Balken zeigt den Anteil an der Bevölkerung, nach dem Buch. Links früher, 1960: oben schmal die Älteren, in der Mitte am breitesten das Erwerbsalter, unten mittelbreit die Jüngeren. Rechts Zukunft, 2060 als Prognose: Das Erwerbsalter ist weiter am breitesten, aber schmaler als früher. Die Älteren sind viel breiter geworden. Die Jüngeren sind schmal. Also mehr Ältere, weniger Jüngere. Zwei Ursachen: wenige Geburten, also niedrige Geburtenziffer, und längeres Leben, also steigende Lebenserwartung. Zahlen nicht auswendig lernen.</title>
+<rect width="400" height="510" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Demografischer Wandel</text>
+
+<text x="105" y="60" text-anchor="middle" font-size="15" font-weight="700" fill="#444">früher</text>
+<text x="295" y="60" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">Zukunft</text>
+<line x1="150" y1="55" x2="236" y2="55" stroke="#D9690B" stroke-width="3"/>
+<path d="M234,48 L248,55 L234,62 Z" fill="#D9690B"/>
+
+<!-- früher (1960): Ältere 17,4 % · Erwerbsalter 54,2 % · Jüngere 28,4 % (Breite = Anteil x 3,3) -->
+<rect x="76.5" y="72" width="57" height="52" rx="6" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2"/>
+<text x="105" y="103" text-anchor="middle" font-size="13" font-weight="700" fill="#2F7A22">Ältere</text>
+<rect x="15.5" y="126" width="179" height="52" rx="6" fill="#DCE6F5" stroke="#102E69" stroke-width="2"/>
+<text x="105" y="157" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">Erwerbsalter</text>
+<rect x="58" y="180" width="94" height="52" rx="6" fill="#FBE3CF" stroke="#D9690B" stroke-width="2"/>
+<text x="105" y="211" text-anchor="middle" font-size="14" font-weight="700" fill="#D9690B">Jüngere</text>
+
+<!-- Zukunft (2060, Prognose): Ältere 38,2 % · Erwerbsalter 45,4 % · Jüngere 16,4 % -->
+<rect x="232" y="72" width="126" height="52" rx="6" fill="#E6F2E3" stroke="#2F7A22" stroke-width="3"/>
+<text x="295" y="103" text-anchor="middle" font-size="14" font-weight="700" fill="#2F7A22">mehr Ältere</text>
+<rect x="220" y="126" width="150" height="52" rx="6" fill="#DCE6F5" stroke="#102E69" stroke-width="2"/>
+<text x="295" y="157" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">Erwerbsalter</text>
+<rect x="268" y="180" width="54" height="52" rx="6" fill="#FBE3CF" stroke="#D9690B" stroke-width="3"/>
+<text x="295" y="211" text-anchor="middle" font-size="12" font-weight="700" fill="#D9690B">Jüngere</text>
+<text x="328" y="211" font-size="13" font-weight="700" fill="#D9690B">weniger</text>
+
+<text x="200" y="278" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">Warum?</text>
+
+<!-- Ursache 1 -->
+<rect x="14" y="290" width="180" height="128" rx="10" fill="#f4f6fa" stroke="#bbb"/>
+<g fill="none" stroke="#D9690B" stroke-width="3" stroke-linecap="round"><path d="M80,316 V340 H128 V316"/><line x1="80" y1="340" x2="80" y2="348"/><line x1="128" y1="340" x2="128" y2="348"/></g>
+<circle cx="94" cy="326" r="7" fill="#D9690B"/><rect x="102" y="321" width="22" height="12" rx="5" fill="#FBE3CF" stroke="#D9690B" stroke-width="1.5"/>
+<text x="104" y="372" text-anchor="middle" font-size="14" font-weight="700">wenige Geburten</text>
+<text x="104" y="392" text-anchor="middle" font-size="13" fill="#444">(niedrige Geburtenziffer)</text>
+
+<!-- Ursache 2 -->
+<rect x="206" y="290" width="180" height="128" rx="10" fill="#f4f6fa" stroke="#bbb"/>
+<rect x="276" y="310" width="40" height="38" rx="4" fill="#fff" stroke="#2F7A22" stroke-width="2.5"/>
+<rect x="276" y="310" width="40" height="10" fill="#2F7A22"/>
+<g stroke="#2F7A22" stroke-width="3" stroke-linecap="round"><line x1="286" y1="305" x2="286" y2="314"/><line x1="306" y1="305" x2="306" y2="314"/></g>
+<text x="296" y="342" text-anchor="middle" font-size="14" font-weight="700" fill="#2F7A22">+</text>
+<text x="296" y="372" text-anchor="middle" font-size="14" font-weight="700">längeres Leben</text>
+<text x="296" y="392" text-anchor="middle" font-size="13" fill="#444">(steigende</text>
+<text x="296" y="406" text-anchor="middle" font-size="13" fill="#444">Lebenserwartung)</text>
+
+<text x="200" y="450" text-anchor="middle" font-size="13" fill="#666">Balkenbreite = Anteil an der Bevölkerung,</text>
+<text x="200" y="468" text-anchor="middle" font-size="13" fill="#666">nach Buch: 1960 und Prognose 2060 (Buch Stand 2022).</text>
+<text x="200" y="486" text-anchor="middle" font-size="13" fill="#666">Zahlen nicht auswendig lernen.</text>
+</svg>

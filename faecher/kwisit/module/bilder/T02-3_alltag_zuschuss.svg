@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 472" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Vergleich aus dem Alltag: Ein Zuschuss, kein Rundum-Paket. Links das Kantinen-Essen: Den Preis teilt ein Balken in einen festen Zuschuss der Firma und den Rest, den man selbst zahlt. Rechts das Pflegeheim: Die Kosten teilt ein Balken in den Anteil der Pflegekasse, je nach Pflegegrad bis zu einem Höchstbetrag, und den Rest, den die pflegebedürftige Person selbst zahlt (Eigenanteil). Unten: Wo der Vergleich hinkt: Der Kantinen-Zuschuss ist für alle gleich, die Pflegekasse zahlt mehr, je höher der Pflegegrad ist.</title>
+<rect width="400" height="472" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Ein Zuschuss – kein Rundum-Paket</text>
+
+<!-- Kantine -->
+<circle cx="86" cy="76" r="24" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<circle cx="86" cy="76" r="14" fill="#E6F2E3" stroke="#2F7A22" stroke-width="1.5"/>
+<path d="M124,66 H160 V88 H124 L116,77 Z" fill="#102E69"/>
+<text x="140" y="82" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Preis</text>
+<text x="100" y="124" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">Kantinen-Essen</text>
+
+<!-- Pflegeheim -->
+<path d="M262,100 V70 L292,50 L322,70 V100 Z" fill="#DCE6F5" stroke="#102E69" stroke-width="2"/>
+<rect x="285" y="80" width="14" height="20" fill="#102E69"/>
+<path d="M336,66 H376 V88 H336 L328,77 Z" fill="#102E69"/>
+<text x="354" y="82" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Kosten</text>
+<text x="300" y="124" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">Pflegeheim</text>
+
+<!-- Balken links -->
+<rect x="25" y="138" width="150" height="60" fill="#FDF0E4" stroke="#D9690B" stroke-width="2"/>
+<text x="100" y="173" text-anchor="middle" font-size="13" font-weight="700" fill="#D9690B">Rest zahlt man selbst</text>
+<rect x="25" y="198" width="150" height="150" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2"/>
+<text x="100" y="266" text-anchor="middle" font-weight="700" fill="#2F7A22">fester Zuschuss</text>
+<text x="100" y="286" text-anchor="middle" font-weight="700" fill="#2F7A22">der Firma</text>
+
+<!-- Balken rechts -->
+<rect x="225" y="138" width="150" height="70" fill="#FDF0E4" stroke="#D9690B" stroke-width="2"/>
+<text x="300" y="168" text-anchor="middle" font-size="13" font-weight="700" fill="#D9690B">Rest zahlt die Person</text>
+<text x="300" y="186" text-anchor="middle" font-size="12" font-weight="700" fill="#D9690B">selbst (Eigenanteil)</text>
+<rect x="225" y="208" width="150" height="140" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2"/>
+<text x="300" y="248" text-anchor="middle" font-weight="700" fill="#2F7A22">Pflegekasse</text>
+<text x="300" y="272" text-anchor="middle" font-size="13">je nach Pflegegrad,</text>
+<text x="300" y="291" text-anchor="middle" font-size="13">im Heim bis zu einem</text>
+<text x="300" y="310" text-anchor="middle" font-size="13">Höchstbetrag</text>
+
+<!-- Hinkt -->
+<rect x="12" y="368" width="376" height="92" rx="10" fill="#F4F6FA" stroke="#C9D3E6" stroke-width="1.5"/>
+<text x="200" y="392" text-anchor="middle" font-weight="700" fill="#102E69">Wo der Vergleich hinkt:</text>
+<text x="200" y="413" text-anchor="middle" font-size="13">Der Kantinen-Zuschuss ist für alle gleich.</text>
+<text x="200" y="432" text-anchor="middle" font-size="13">Die Pflegekasse zahlt mehr,</text>
+<text x="200" y="451" text-anchor="middle" font-size="13">je höher der Pflegegrad ist.</text>
+</svg>

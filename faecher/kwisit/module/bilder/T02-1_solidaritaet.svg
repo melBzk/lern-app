@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 490" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Solidaritätsprinzip am Beispiel. Mia verdient 2 500 Euro brutto, Tom 5 000 Euro brutto. Beide zahlen denselben Prozentsatz, Toms Beitrag ist deshalb doppelt so hoch. Beide Beiträge fließen in den gemeinsamen Topf der Krankenversicherung. Mia wird krank und liegt im Krankenhaus: Sie bekommt die Behandlung, die das Gesetz vorsieht, genauso wie Tom sie bekäme.</title>
+<defs>
+<marker id="pf" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#102E69"/></marker>
+<marker id="pg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#2F7A22"/></marker>
+<g id="muenze"><ellipse cx="0" cy="0" rx="20" ry="6" fill="#F3C94B" stroke="#9A7A12" stroke-width="1.5"/></g>
+</defs>
+<rect width="400" height="490" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Solidarität: so wirkt sie</text>
+<text x="200" y="46" text-anchor="middle" font-size="13" fill="#444">Beide zahlen denselben Prozentsatz vom Lohn.</text>
+
+<!-- Mia -->
+<g fill="#D9690B"><circle cx="90" cy="76" r="12"/><path d="M70,122 V100 A20,15 0 0 1 110,100 V122 Z"/></g>
+<text x="90" y="142" text-anchor="middle" font-size="15" font-weight="700" fill="#B35A00">Mia</text>
+<!-- Tom -->
+<g fill="#102E69"><circle cx="310" cy="76" r="12"/><path d="M290,122 V100 A20,15 0 0 1 330,100 V122 Z"/></g>
+<text x="310" y="142" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">Tom</text>
+
+<!-- Lohnzettel -->
+<rect x="30" y="152" width="120" height="28" rx="4" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<text x="90" y="171" text-anchor="middle" font-size="14" font-weight="700">2 500 € brutto</text>
+<rect x="250" y="152" width="120" height="28" rx="4" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<text x="310" y="171" text-anchor="middle" font-size="14" font-weight="700">5 000 € brutto</text>
+
+<!-- Münzstapel -->
+<use href="#muenze" x="90" y="232"/><use href="#muenze" x="90" y="224"/>
+<use href="#muenze" x="310" y="232"/><use href="#muenze" x="310" y="224"/><use href="#muenze" x="310" y="216"/><use href="#muenze" x="310" y="208"/>
+<text x="90" y="258" text-anchor="middle" font-size="13">Beitrag</text>
+<text x="310" y="258" text-anchor="middle" font-size="13">doppelter Beitrag</text>
+<text x="200" y="222" text-anchor="middle" font-size="13" fill="#444">gleicher %-Satz</text>
+
+<!-- Pfeile in den Topf -->
+<line x1="100" y1="266" x2="150" y2="296" stroke="#102E69" stroke-width="2.5" marker-end="url(#pf)"/>
+<line x1="300" y1="266" x2="250" y2="296" stroke="#102E69" stroke-width="2.5" marker-end="url(#pf)"/>
+
+<!-- Topf -->
+<rect x="92" y="300" width="216" height="10" rx="4" fill="#2F7A22"/>
+<path d="M100,310 H300 L288,362 A10,10 0 0 1 278,370 H122 A10,10 0 0 1 112,362 Z" fill="#2F7A22"/>
+<text x="200" y="333" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Krankenversicherung</text>
+<text x="200" y="355" text-anchor="middle" font-size="13" fill="#fff">gemeinsamer Topf</text>
+
+<!-- Pfeil zu Mia -->
+<line x1="160" y1="372" x2="118" y2="404" stroke="#2F7A22" stroke-width="2.5" marker-end="url(#pg)"/>
+
+<!-- Mia im Krankenhausbett -->
+<rect x="24" y="436" width="140" height="10" rx="2" fill="#9AA7BD"/>
+<rect x="24" y="414" width="8" height="44" fill="#9AA7BD"/>
+<rect x="156" y="426" width="8" height="32" fill="#9AA7BD"/>
+<circle cx="48" cy="424" r="10" fill="#D9690B"/>
+<rect x="60" y="418" width="96" height="18" rx="6" fill="#DCE6F5" stroke="#102E69" stroke-width="1.5"/>
+<text x="94" y="476" text-anchor="middle" font-size="13" fill="#B35A00" font-weight="700">Mia ist krank</text>
+
+<!-- Schild -->
+<rect x="184" y="400" width="206" height="68" rx="8" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2"/>
+<text x="287" y="422" text-anchor="middle" font-size="13">Behandlung nach Gesetz –</text>
+<text x="287" y="441" text-anchor="middle" font-size="14" font-weight="700" fill="#2F7A22">genauso wie für Tom</text>
+<text x="287" y="459" text-anchor="middle" font-size="13">nicht nach Beitragshöhe</text>
+</svg>

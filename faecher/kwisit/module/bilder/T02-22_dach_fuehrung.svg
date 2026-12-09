@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 420" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Das Dach: die Unternehmensführung. Im Dach ein Steuerrad, darunter vier Schilder mit ihren Aufgaben: planen, organisieren, entscheiden, kontrollieren. Pfeile vom Dach nach unten zeigen: Sie leitet alle sechs Bereiche darunter, oben Investition und Finanzierung, Personalwesen, Rechnungswesen, unten Materialwirtschaft, Produktion, Absatz.</title>
+<rect width="400" height="420" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Das Dach: die Unternehmensführung</text>
+
+<!-- Dach -->
+<polygon points="14,240 200,40 386,240" fill="#102E69" stroke-linejoin="round"/>
+<!-- Steuerrad -->
+<circle cx="200" cy="116" r="24" fill="none" stroke="#D9690B" stroke-width="6"/>
+<circle cx="200" cy="116" r="6" fill="#D9690B"/>
+<g stroke="#D9690B" stroke-width="4" stroke-linecap="round">
+<line x1="200" y1="92" x2="200" y2="110"/><line x1="179" y1="128" x2="195" y2="119"/><line x1="221" y1="128" x2="205" y2="119"/>
+</g>
+<!-- Schilder -->
+<g fill="#fff">
+<rect x="94" y="156" width="104" height="28" rx="14"/>
+<rect x="202" y="156" width="104" height="28" rx="14"/>
+<rect x="94" y="194" width="104" height="28" rx="14"/>
+<rect x="202" y="194" width="104" height="28" rx="14"/>
+</g>
+<g font-size="14" font-weight="700" fill="#102E69" text-anchor="middle">
+<text x="146" y="175">planen</text>
+<text x="254" y="175">organisieren</text>
+<text x="146" y="213">entscheiden</text>
+<text x="254" y="213">kontrollieren</text>
+</g>
+
+<!-- leitet alles darunter -->
+<g stroke="#D9690B" stroke-width="2.5"><line x1="76" y1="244" x2="76" y2="262"/><line x1="200" y1="244" x2="200" y2="262"/><line x1="324" y1="244" x2="324" y2="262"/></g>
+<g fill="#D9690B"><path d="M69,258 L76,270 L83,258 Z"/><path d="M193,258 L200,270 L207,258 Z"/><path d="M317,258 L324,270 L331,258 Z"/></g>
+
+<!-- 6 Räume -->
+<g fill="#EEF2F9" stroke="#102E69" stroke-width="1.5">
+<rect x="14" y="274" width="124" height="56"/><rect x="138" y="274" width="124" height="56"/><rect x="262" y="274" width="124" height="56"/>
+</g>
+<g fill="#E6F2E3" stroke="#2F7A22" stroke-width="1.5">
+<rect x="14" y="330" width="124" height="56"/><rect x="138" y="330" width="124" height="56"/><rect x="262" y="330" width="124" height="56"/>
+</g>
+<g font-size="13" fill="#102E69" text-anchor="middle">
+<text x="76" y="298">Investition und</text><text x="76" y="315">Finanzierung</text>
+<text x="200" y="307">Personalwesen</text>
+<text x="324" y="307">Rechnungswesen</text>
+</g>
+<g font-size="13" fill="#1F5A16" text-anchor="middle">
+<text x="76" y="363">Materialwirtschaft</text>
+<text x="200" y="363">Produktion</text>
+<text x="324" y="363">Absatz</text>
+</g>
+<text x="200" y="408" text-anchor="middle" font-size="13" fill="#333">Die Führung steuert alle 6 Bereiche darunter.</text>
+</svg>

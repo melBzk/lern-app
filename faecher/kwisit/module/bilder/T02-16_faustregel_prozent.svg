@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 486" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Faustregel: real ungefähr gleich nominal minus Preisanstieg. Zwei Rechenbeispiele mit maßstäblichem Zahlenstrahl. Beispiel 1: nominal plus 4 Prozent minus Preise plus 5 Prozent ergibt real rund minus 1 Prozent. Auf dem Zahlenstrahl geht ein blauer Pfeil von 0 nach 4, ein roter Pfeil von 4 zurück auf minus 1. Beispiel 2: nominal plus 6 Prozent minus Preise plus 6 Prozent ergibt real etwa 0 Prozent, der rote Pfeil führt genau zurück auf 0. Unten: Steigen die Preise stärker als das nominale BIP, ist die Wirtschaft real geschrumpft.</title>
+<defs>
+<marker id="pn" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="2.6" markerHeight="2.6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#102E69"/></marker>
+<marker id="pr" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="2.6" markerHeight="2.6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#B3261E"/></marker>
+</defs>
+<rect width="400" height="486" fill="#fff"/>
+<text x="14" y="30" font-size="16" font-weight="700" fill="#102E69">Faustregel: real ≈ nominal − Preisanstieg</text>
+<rect x="12" y="48" width="110" height="52" rx="8" fill="#DCE6F5" stroke="#102E69" stroke-width="2"/>
+<text x="67" y="68" text-anchor="middle" font-size="13" fill="#102E69">nominal</text>
+<text x="67" y="90" text-anchor="middle" font-size="19" font-weight="700" fill="#102E69">+4 %</text>
+<text x="136" y="82" text-anchor="middle" font-size="24" font-weight="700" fill="#444">−</text>
+<rect x="150" y="48" width="110" height="52" rx="8" fill="#F9DEDC" stroke="#B3261E" stroke-width="2"/>
+<text x="205" y="68" text-anchor="middle" font-size="13" fill="#B3261E">Preise</text>
+<text x="205" y="90" text-anchor="middle" font-size="19" font-weight="700" fill="#B3261E">+5 %</text>
+<text x="274" y="82" text-anchor="middle" font-size="24" font-weight="700" fill="#444">=</text>
+<rect x="288" y="48" width="100" height="52" rx="8" fill="#FBE9D9" stroke="#D9690B" stroke-width="2.5"/>
+<text x="338" y="68" text-anchor="middle" font-size="13" fill="#7A3A00">real</text>
+<text x="338" y="90" text-anchor="middle" font-size="19" font-weight="700" fill="#B35A00">≈ −1 %</text>
+<line x1="80" y1="178" x2="370" y2="178" stroke="#444" stroke-width="2"/>
+<line x1="90" y1="173" x2="90" y2="183" stroke="#444" stroke-width="1.5"/>
+<text x="90" y="200" text-anchor="middle" font-size="13">−2</text>
+<line x1="120" y1="173" x2="120" y2="183" stroke="#444" stroke-width="1.5"/>
+<text x="120" y="200" text-anchor="middle" font-size="13">−1</text>
+<line x1="150" y1="173" x2="150" y2="183" stroke="#444" stroke-width="3"/>
+<text x="150" y="200" text-anchor="middle" font-size="13" font-weight="700">0</text>
+<line x1="180" y1="173" x2="180" y2="183" stroke="#444" stroke-width="1.5"/>
+<text x="180" y="200" text-anchor="middle" font-size="13">1</text>
+<line x1="210" y1="173" x2="210" y2="183" stroke="#444" stroke-width="1.5"/>
+<text x="210" y="200" text-anchor="middle" font-size="13">2</text>
+<line x1="240" y1="173" x2="240" y2="183" stroke="#444" stroke-width="1.5"/>
+<text x="240" y="200" text-anchor="middle" font-size="13">3</text>
+<line x1="270" y1="173" x2="270" y2="183" stroke="#444" stroke-width="1.5"/>
+<text x="270" y="200" text-anchor="middle" font-size="13">4</text>
+<line x1="300" y1="173" x2="300" y2="183" stroke="#444" stroke-width="1.5"/>
+<text x="300" y="200" text-anchor="middle" font-size="13">5</text>
+<line x1="330" y1="173" x2="330" y2="183" stroke="#444" stroke-width="1.5"/>
+<text x="330" y="200" text-anchor="middle" font-size="13">6</text>
+<line x1="360" y1="173" x2="360" y2="183" stroke="#444" stroke-width="1.5"/>
+<text x="360" y="200" text-anchor="middle" font-size="13">7</text>
+<text x="374" y="200" font-size="13">%</text>
+<line x1="150" y1="134" x2="268" y2="134" stroke="#102E69" stroke-width="6" marker-end="url(#pn)"/>
+<line x1="270" y1="154" x2="122" y2="154" stroke="#B3261E" stroke-width="6" marker-end="url(#pr)"/>
+<line x1="270" y1="128" x2="270" y2="160" stroke="#999" stroke-width="1.5" stroke-dasharray="3 3"/>
+<line x1="120" y1="154" x2="120" y2="178" stroke="#D9690B" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="120" cy="178" r="7" fill="#D9690B" stroke="#fff" stroke-width="2"/><!-- Beispiel 2 --><rect x="12" y="232" width="110" height="52" rx="8" fill="#DCE6F5" stroke="#102E69" stroke-width="2"/>
+<text x="67" y="252" text-anchor="middle" font-size="13" fill="#102E69">nominal</text>
+<text x="67" y="274" text-anchor="middle" font-size="19" font-weight="700" fill="#102E69">+6 %</text>
+<text x="136" y="266" text-anchor="middle" font-size="24" font-weight="700" fill="#444">−</text>
+<rect x="150" y="232" width="110" height="52" rx="8" fill="#F9DEDC" stroke="#B3261E" stroke-width="2"/>
+<text x="205" y="252" text-anchor="middle" font-size="13" fill="#B3261E">Preise</text>
+<text x="205" y="274" text-anchor="middle" font-size="19" font-weight="700" fill="#B3261E">+6 %</text>
+<text x="274" y="266" text-anchor="middle" font-size="24" font-weight="700" fill="#444">=</text>
+<rect x="288" y="232" width="100" height="52" rx="8" fill="#FBE9D9" stroke="#D9690B" stroke-width="2.5"/>
+<text x="338" y="252" text-anchor="middle" font-size="13" fill="#7A3A00">real</text>
+<text x="338" y="274" text-anchor="middle" font-size="19" font-weight="700" fill="#B35A00">≈ 0 %</text>
+<line x1="80" y1="362" x2="370" y2="362" stroke="#444" stroke-width="2"/>
+<line x1="90" y1="357" x2="90" y2="367" stroke="#444" stroke-width="1.5"/>
+<text x="90" y="384" text-anchor="middle" font-size="13">−2</text>
+<line x1="120" y1="357" x2="120" y2="367" stroke="#444" stroke-width="1.5"/>
+<text x="120" y="384" text-anchor="middle" font-size="13">−1</text>
+<line x1="150" y1="357" x2="150" y2="367" stroke="#444" stroke-width="3"/>
+<text x="150" y="384" text-anchor="middle" font-size="13" font-weight="700">0</text>
+<line x1="180" y1="357" x2="180" y2="367" stroke="#444" stroke-width="1.5"/>
+<text x="180" y="384" text-anchor="middle" font-size="13">1</text>
+<line x1="210" y1="357" x2="210" y2="367" stroke="#444" stroke-width="1.5"/>
+<text x="210" y="384" text-anchor="middle" font-size="13">2</text>
+<line x1="240" y1="357" x2="240" y2="367" stroke="#444" stroke-width="1.5"/>
+<text x="240" y="384" text-anchor="middle" font-size="13">3</text>
+<line x1="270" y1="357" x2="270" y2="367" stroke="#444" stroke-width="1.5"/>
+<text x="270" y="384" text-anchor="middle" font-size="13">4</text>
+<line x1="300" y1="357" x2="300" y2="367" stroke="#444" stroke-width="1.5"/>
+<text x="300" y="384" text-anchor="middle" font-size="13">5</text>
+<line x1="330" y1="357" x2="330" y2="367" stroke="#444" stroke-width="1.5"/>
+<text x="330" y="384" text-anchor="middle" font-size="13">6</text>
+<line x1="360" y1="357" x2="360" y2="367" stroke="#444" stroke-width="1.5"/>
+<text x="360" y="384" text-anchor="middle" font-size="13">7</text>
+<text x="374" y="384" font-size="13">%</text>
+<line x1="150" y1="318" x2="328" y2="318" stroke="#102E69" stroke-width="6" marker-end="url(#pn)"/>
+<line x1="330" y1="338" x2="152" y2="338" stroke="#B3261E" stroke-width="6" marker-end="url(#pr)"/>
+<line x1="330" y1="312" x2="330" y2="344" stroke="#999" stroke-width="1.5" stroke-dasharray="3 3"/>
+<line x1="150" y1="338" x2="150" y2="362" stroke="#D9690B" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="150" cy="362" r="7" fill="#D9690B" stroke="#fff" stroke-width="2"/>
+<rect x="12" y="418" width="376" height="56" rx="10" fill="#FBE9D9" stroke="#D9690B" stroke-width="2"/>
+<text x="200" y="441" text-anchor="middle" font-size="14" font-weight="700" fill="#7A3A00">Preise steigen stärker als nominal</text>
+<text x="200" y="462" text-anchor="middle" font-size="14" font-weight="700" fill="#B35A00">→ Wirtschaft real geschrumpft</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 470" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Vor- und Nachteile des Einzelunternehmens. Oben die Gründerin Lena mit Laptop. Grüner Kasten Vorteile mit Haken: entscheidet allein, schnelle Entscheidungen, passt sich schnell an, klare Führung, ganzer Gewinn gehört ihr, das motiviert. Roter Kasten Nachteile mit Warndreiecken: trägt das Risiko allein, alles hängt an einer Person, an Können und Gesundheit, wenig Eigenkapital und schwer Kredit, großes Haftungsrisiko.</title>
+<rect width="400" height="470" fill="#fff"/>
+<text x="200" y="24" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Einzelunternehmen: Plus und Minus</text>
+
+<!-- Lena mit Laptop -->
+<g fill="#D9690B"><circle cx="170" cy="50" r="10"/><path d="M154,96 V74 A16,12 0 0 1 186,74 V96 Z"/></g>
+<rect x="190" y="70" width="34" height="22" rx="2" fill="#fff" stroke="#102E69" stroke-width="2.5"/>
+<path d="M184,94 H230 L226,99 H188 Z" fill="#102E69"/>
+<text x="240" y="80" font-size="14" font-weight="700" fill="#B35A00">Lena – allein</text>
+
+<defs>
+<g id="ok"><circle r="10" fill="#2F7A22"/><path d="M-5,0 L-1,4 L5,-4" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g id="warn"><path d="M0,-10 L11,9 H-11 Z" fill="#B3261E" stroke-linejoin="round"/><path d="M0,-4 V3" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/><circle cy="6.5" r="1.4" fill="#fff"/></g>
+</defs>
+
+<!-- Vorteile -->
+<rect x="12" y="110" width="376" height="170" rx="10" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2.5"/>
+<text x="28" y="134" font-size="16" font-weight="700" fill="#1F5A16">Vorteile</text>
+<use href="#ok" x="38" y="155"/><text x="58" y="160">entscheidet allein</text>
+<use href="#ok" x="38" y="182"/><text x="58" y="187">schnelle Entscheidungen</text>
+<use href="#ok" x="38" y="209"/><text x="58" y="214">passt sich schnell an</text>
+<use href="#ok" x="38" y="236"/><text x="58" y="241">klare Führung</text>
+<use href="#ok" x="38" y="263"/><text x="58" y="268">ganzer Gewinn gehört ihr – motiviert</text>
+
+<!-- Nachteile -->
+<rect x="12" y="292" width="376" height="168" rx="10" fill="#FBEAEA" stroke="#B3261E" stroke-width="2.5"/>
+<text x="28" y="316" font-size="16" font-weight="700" fill="#B3261E">Nachteile</text>
+<use href="#warn" x="38" y="337"/><text x="58" y="342">trägt das Risiko allein</text>
+<use href="#warn" x="38" y="364"/><text x="58" y="369">alles hängt an einer Person</text>
+<text x="58" y="386" fill="#374151">(Können, Gesundheit)</text>
+<use href="#warn" x="38" y="410"/><text x="58" y="415">wenig Eigenkapital, schwer Kredit</text>
+<use href="#warn" x="38" y="437"/><text x="58" y="442" font-weight="700" fill="#B3261E">großes Haftungsrisiko</text>
+</svg>

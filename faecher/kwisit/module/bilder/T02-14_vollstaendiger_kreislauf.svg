@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Vollständiger Wirtschaftskreislauf, nur Geldströme, alle als gestrichelte orangefarbene Pfeile. Fünf Sektoren: oben Staat, in der Mitte links Unternehmen und rechts Private Haushalte, unten links Ausland und unten rechts Banken. Unternehmen zahlen Steuern an den Staat. Haushalte zahlen Steuern an den Staat. Der Staat zahlt an Unternehmen Erlöse für Staatsaufträge und Subventionen. Der Staat zahlt an Haushalte Löhne, Gehälter und Sozialleistungen. Unternehmen zahlen Haushalten Einkommen. Haushalte zahlen Unternehmen Konsumausgaben. Haushalte bringen Sparen zu den Banken. Banken geben Unternehmen Kredite für Investitionen. Banken geben Haushalten Konsumkredite, dünner Pfeil. Unternehmen zahlen Importausgaben ans Ausland. Das Ausland zahlt Unternehmen Exporterlöse.</title>
+<defs>
+<marker id="mM" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#D9690B"/></marker>
+<marker id="mT" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#D9690B"/></marker>
+</defs>
+<rect width="400" height="600" fill="#fff"/>
+<text x="200" y="22" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">Vollständiger Wirtschaftskreislauf</text>
+<line x1="130" y1="38" x2="162" y2="38" stroke="#D9690B" stroke-width="3.5" stroke-dasharray="9 5"/>
+<text x="168" y="43" font-size="13" fill="#B35A00">nur Geldströme</text>
+
+<g fill="none" stroke="#D9690B" stroke-width="3.5" stroke-dasharray="9 5" stroke-linejoin="round" marker-end="url(#mM)">
+<!-- U -> Staat Steuern -->
+<path d="M24,280 V84 H118"/>
+<!-- HH -> Staat Steuern -->
+<path d="M376,280 V84 H282"/>
+<!-- Staat -> U -->
+<path d="M116,108 V278"/>
+<!-- Staat -> HH -->
+<path d="M284,108 V278"/>
+<!-- U -> HH Einkommen -->
+<path d="M130,302 H270"/>
+<!-- HH -> U Konsumausgaben -->
+<path d="M270,334 H130"/>
+<!-- Banken -> U Kredite -->
+<path d="M200,518 V366 H130"/>
+<!-- HH -> Banken Sparen -->
+<path d="M320,382 V538 H272"/>
+<!-- U -> Ausland Import -->
+<path d="M88,382 V518"/>
+<!-- Ausland -> U Export -->
+<path d="M108,518 V382"/>
+</g>
+<!-- Banken -> HH Konsumkredite (dünn) -->
+<path d="M270,556 H366 V382" fill="none" stroke="#D9690B" stroke-width="2" stroke-dasharray="6 4" stroke-linejoin="round" marker-end="url(#mT)"/>
+
+<!-- Kästen -->
+<rect x="120" y="58" width="160" height="50" rx="10" fill="#102E69"/>
+<text x="200" y="89" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">Staat</text>
+<rect x="14" y="280" width="114" height="100" rx="10" fill="#EEF2F9" stroke="#102E69" stroke-width="2.5"/>
+<text x="71" y="335" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">Unternehmen</text>
+<rect x="272" y="280" width="114" height="100" rx="10" fill="#EEF2F9" stroke="#102E69" stroke-width="2.5"/>
+<text x="329" y="326" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">Private</text>
+<text x="329" y="345" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">Haushalte</text>
+<rect x="14" y="520" width="114" height="48" rx="10" fill="#EEF2F9" stroke="#102E69" stroke-width="2.5"/>
+<text x="71" y="549" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">Ausland</text>
+<rect x="150" y="520" width="120" height="48" rx="10" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2.5"/>
+<text x="210" y="549" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">Banken</text>
+
+<!-- Beschriftungen -->
+<g font-size="13" fill="#B35A00">
+<text x="70" y="76" text-anchor="middle" font-weight="700" font-size="14">Steuern</text>
+<text x="330" y="76" text-anchor="middle" font-weight="700" font-size="14">Steuern</text>
+
+<g text-anchor="end">
+<text x="108" y="140" font-weight="700">Erlöse</text>
+<text x="108" y="157">(Staats-</text>
+<text x="108" y="174">aufträge),</text>
+<text x="108" y="191" font-weight="700">Subven-</text>
+<text x="108" y="208" font-weight="700">tionen</text>
+</g>
+<text x="292" y="140" font-weight="700">Löhne,</text>
+<text x="292" y="157" font-weight="700">Gehälter,</text>
+<text x="292" y="174" font-weight="700">Sozial-</text>
+<text x="292" y="191" font-weight="700">leistungen</text>
+
+<text x="200" y="295" text-anchor="middle" font-weight="700" font-size="14">Einkommen</text>
+<text x="200" y="327" text-anchor="middle" font-weight="700">Konsumausgaben</text>
+
+<text x="208" y="430" font-weight="700">Kredite für</text>
+<text x="208" y="447" font-weight="700">Investitionen</text>
+<text x="312" y="494" text-anchor="end" font-weight="700" font-size="14">Sparen</text>
+<text x="318" y="586" text-anchor="middle">Konsumkredite</text>
+
+<g text-anchor="end" font-weight="700"><text x="80" y="436">Import-</text><text x="80" y="453">ausgaben</text></g>
+<text x="116" y="476" font-weight="700">Export-</text>
+<text x="116" y="493" font-weight="700">erlöse</text>
+</g>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 462" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Vereinfachter Lohnzettel, Stand 2026. Jana, 30 Jahre, 1 Kind, Brutto 3 000 Euro. Krankenversicherung 8,75 Prozent, also 7,3 plus 1,45 Prozent, gleich 262,50 Euro. Pflegeversicherung 1,8 Prozent gleich 54 Euro. Rentenversicherung 9,3 Prozent gleich 279 Euro. Arbeitslosenversicherung 1,3 Prozent gleich 39 Euro. Sozialversicherung Arbeitnehmerin zusammen 634,50 Euro, das sind 21,15 Prozent. Darunter: Der Arbeitgeber, also der Betrieb, zahlt zusätzlich 634,50 Euro plus Unfallversicherung. Kasten unten: Wäre Jana kinderlos und ab 23, wäre die Pflegeversicherung 2,4 Prozent gleich 72 Euro, zusammen 652,50 Euro.</title>
+<rect width="400" height="462" fill="#fff"/>
+<text x="14" y="28" font-size="17" font-weight="700" fill="#102E69">Lohnzettel – vereinfacht</text>
+<rect x="296" y="10" width="90" height="26" rx="5" fill="#fff" stroke="#D9690B" stroke-width="2"/>
+<text x="341" y="28" text-anchor="middle" font-size="13" font-weight="700" fill="#B35A00">Stand 2026</text>
+
+<!-- Zettel Arbeitnehmerin -->
+<rect x="14" y="46" width="372" height="262" rx="6" fill="#FFF8F2" stroke="#D9690B" stroke-width="2"/>
+<text x="30" y="72" font-size="15" font-weight="700" fill="#B35A00">Jana, 30 Jahre, 1 Kind</text>
+<text x="30" y="96" font-weight="700">Brutto</text>
+<text x="370" y="96" text-anchor="end" font-size="15" font-weight="700">3 000,00 €</text>
+<line x1="30" y1="108" x2="370" y2="108" stroke="#D9690B" stroke-width="1.5"/>
+
+<g font-weight="700" fill="#102E69"><text x="30" y="132">KV</text><text x="30" y="176">PV</text><text x="30" y="204">RV</text><text x="30" y="232">ALV</text></g>
+<g><text x="120" y="132">8,75 %</text><text x="120" y="176">1,8 %</text><text x="120" y="204">9,3 %</text><text x="120" y="232">1,3 %</text></g>
+<text x="120" y="150" font-size="13" fill="#555">(7,3 % + 1,45 %)</text>
+<g text-anchor="end"><text x="370" y="132">262,50 €</text><text x="370" y="176">54,00 €</text><text x="370" y="204">279,00 €</text><text x="370" y="232">39,00 €</text></g>
+
+<line x1="30" y1="248" x2="370" y2="248" stroke="#222" stroke-width="2"/>
+<text x="30" y="272" font-size="15" font-weight="700" fill="#B35A00">Sozialversicherung Jana</text>
+<text x="370" y="272" text-anchor="end" font-size="17" font-weight="700" fill="#B35A00">634,50 €</text>
+<text x="370" y="294" text-anchor="end" font-size="13" fill="#555">= 21,15 % vom Brutto</text>
+
+<!-- Arbeitgeber -->
+<rect x="14" y="322" width="372" height="58" rx="6" fill="#DCE6F5" stroke="#102E69" stroke-width="2"/>
+<text x="200" y="345" text-anchor="middle" font-size="14" fill="#102E69">Arbeitgeber (= Betrieb) zahlt <tspan font-weight="700">zusätzlich</tspan></text>
+<text x="200" y="367" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">634,50 € + Unfallversicherung</text>
+
+<!-- kinderlos -->
+<rect x="14" y="394" width="372" height="56" rx="6" fill="#fff" stroke="#D9690B" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="200" y="417" text-anchor="middle" font-size="14" fill="#222">Wäre Jana kinderlos (ab 23):</text>
+<text x="200" y="438" text-anchor="middle" font-size="14" font-weight="700" fill="#B35A00">PV 2,4 % = 72,00 € → 652,50 €</text>
+</svg>

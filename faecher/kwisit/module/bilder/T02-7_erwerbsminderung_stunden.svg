@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 330" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Stunden-Skala von 0 bis 8 Stunden Arbeit pro Tag. Unter 3 Stunden: volle Erwerbsminderung, volle Rente. 3 bis unter 6 Stunden: teilweise Erwerbsminderung, teilweise Rente. Ab 6 Stunden: keine Erwerbsminderungsrente. Hinweise: Es zählt jede Arbeit auf dem allgemeinen Arbeitsmarkt. Die Rente ist meist befristet und läuft längstens bis zur Regelaltersgrenze.</title>
+<rect width="400" height="330" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Erwerbsminderung: Stunden am Tag</text>
+<text x="200" y="47" text-anchor="middle" font-size="13" fill="#444">Wie lange kann man wegen Krankheit noch arbeiten?</text>
+
+<!-- Stundenzahlen -->
+<g font-size="13" fill="#555" text-anchor="middle">
+<text x="20" y="76">0</text><text x="65" y="76">1</text><text x="110" y="76">2</text><text x="200" y="76">4</text><text x="245" y="76">5</text><text x="335" y="76">7</text><text x="380" y="76">8 h</text>
+</g>
+<g font-size="16" font-weight="700" fill="#102E69" text-anchor="middle"><text x="155" y="76">3 h</text><text x="290" y="76">6 h</text></g>
+
+<!-- Skala -->
+<rect x="20" y="84" width="135" height="40" fill="#B3261E"/>
+<rect x="155" y="84" width="135" height="40" fill="#D9690B"/>
+<rect x="290" y="84" width="90" height="40" fill="#2F7A22"/>
+<g font-size="13" font-weight="700" fill="#fff" text-anchor="middle">
+<text x="87" y="109">unter 3 h</text><text x="222" y="109">3 bis unter 6 h</text><text x="335" y="109">ab 6 h</text>
+</g>
+<g stroke="#102E69" stroke-width="5"><line x1="155" y1="80" x2="155" y2="130"/><line x1="290" y1="80" x2="290" y2="130"/></g>
+
+<!-- Bedeutung -->
+<text x="87" y="152" text-anchor="middle" font-size="15" font-weight="700" fill="#B3261E">VOLLE</text>
+<text x="87" y="170" text-anchor="middle" font-size="13" fill="#222">Erwerbsminderung</text>
+<text x="87" y="192" text-anchor="middle" font-size="13" font-weight="700" fill="#B3261E">→ volle Rente</text>
+
+<text x="222" y="152" text-anchor="middle" font-size="15" font-weight="700" fill="#B35A00">TEILWEISE</text>
+<text x="222" y="170" text-anchor="middle" font-size="13" fill="#222">Erwerbsminderung</text>
+<text x="222" y="192" text-anchor="middle" font-size="13" font-weight="700" fill="#B35A00">→ teilweise Rente</text>
+
+<text x="335" y="152" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">keine</text>
+<text x="335" y="170" text-anchor="middle" font-size="13" fill="#222">Erwerbs-</text>
+<text x="335" y="186" text-anchor="middle" font-size="13" fill="#222">minderungs-</text>
+<text x="335" y="202" text-anchor="middle" font-size="13" fill="#222">rente</text>
+
+<!-- Hinweise -->
+<rect x="14" y="226" width="372" height="90" rx="10" fill="#EEF2F8" stroke="#102E69" stroke-width="1.5"/>
+<text x="200" y="250" text-anchor="middle" font-size="14" fill="#222">Es zählt <tspan font-weight="700">jede Arbeit</tspan> auf dem</text>
+<text x="200" y="268" text-anchor="middle" font-size="14" fill="#222">allgemeinen Arbeitsmarkt.</text>
+<text x="200" y="292" text-anchor="middle" font-size="14" fill="#222">Rente meist <tspan font-weight="700">befristet</tspan> · längstens bis</text>
+<text x="200" y="310" text-anchor="middle" font-size="14" fill="#222">zur <tspan font-weight="700">Regelaltersgrenze</tspan></text>
+</svg>

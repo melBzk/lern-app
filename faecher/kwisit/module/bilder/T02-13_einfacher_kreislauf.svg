@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Der einfache Wirtschaftskreislauf. Links der Kasten Unternehmen, rechts der Kasten Private Haushalte. Vier Ströme. Oben außen, Güterstrom, durchgezogener dunkelblauer Pfeil, Nummer 1: Haushalte an Unternehmen: Arbeit, Boden, Kapital, also die Produktionsfaktoren. Oben innen, Geldstrom, gestrichelter orangefarbener Pfeil, Nummer 2: Unternehmen an Haushalte: Einkommen, zum Beispiel Lohn, Miete, Zinsen. Unten außen, Güterstrom, Nummer 3: Unternehmen an Haushalte: Konsumgüter und Dienstleistungen. Unten innen, Geldstrom, Nummer 4: Haushalte an Unternehmen: Konsumausgaben. Legende: durchgezogen dunkelblau gleich Güterstrom gleich realer Strom, gestrichelt orange gleich Geldstrom gleich monetärer Strom.</title>
+<defs>
+<marker id="mG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#102E69"/></marker>
+<marker id="mM" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#D9690B"/></marker>
+</defs>
+<rect width="400" height="560" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Der einfache Wirtschaftskreislauf</text>
+
+<!-- 1 Güter oben außen: HH -> U -->
+<path d="M332,244 V66 H68 V242" fill="none" stroke="#102E69" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#mG)"/>
+<circle cx="200" cy="66" r="12" fill="#102E69"/><text x="200" y="71" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">1</text>
+<text x="200" y="96" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">Arbeit, Boden, Kapital</text>
+<text x="200" y="115" text-anchor="middle" font-size="13" fill="#102E69">(Produktionsfaktoren)</text>
+
+<!-- 2 Geld oben innen: U -> HH -->
+<path d="M102,244 V152 H298 V242" fill="none" stroke="#D9690B" stroke-width="3.5" stroke-dasharray="9 5" stroke-linejoin="round" marker-end="url(#mM)"/>
+<circle cx="200" cy="152" r="12" fill="#D9690B"/><text x="200" y="157" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">2</text>
+<text x="200" y="185" text-anchor="middle" font-size="15" font-weight="700" fill="#B35A00">Einkommen</text>
+<text x="200" y="204" text-anchor="middle" font-size="13" fill="#B35A00">(Lohn, Miete, Zinsen …)</text>
+
+<!-- Kästen -->
+<rect x="14" y="244" width="140" height="72" rx="10" fill="#EEF2F9" stroke="#102E69" stroke-width="2.5"/>
+<text x="84" y="286" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">Unternehmen</text>
+<rect x="246" y="244" width="140" height="72" rx="10" fill="#EEF2F9" stroke="#102E69" stroke-width="2.5"/>
+<text x="316" y="276" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">Private</text>
+<text x="316" y="296" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">Haushalte</text>
+
+<!-- 4 Geld unten innen: HH -> U -->
+<path d="M298,316 V398 H102 V318" fill="none" stroke="#D9690B" stroke-width="3.5" stroke-dasharray="9 5" stroke-linejoin="round" marker-end="url(#mM)"/>
+<text x="200" y="378" text-anchor="middle" font-size="15" font-weight="700" fill="#B35A00">Konsumausgaben</text>
+<circle cx="200" cy="398" r="12" fill="#D9690B"/><text x="200" y="403" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">4</text>
+
+<!-- 3 Güter unten außen: U -> HH -->
+<path d="M68,316 V478 H332 V318" fill="none" stroke="#102E69" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#mG)"/>
+<text x="200" y="438" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">Konsumgüter und</text>
+<text x="200" y="457" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">Dienstleistungen</text>
+<circle cx="200" cy="478" r="12" fill="#102E69"/><text x="200" y="483" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">3</text>
+
+<!-- Legende -->
+<line x1="14" y1="514" x2="60" y2="514" stroke="#102E69" stroke-width="3.5" marker-end="url(#mG)"/>
+<text x="68" y="519" font-size="14" fill="#102E69"><tspan font-weight="700">Güterstrom</tspan> = realer Strom</text>
+<line x1="14" y1="542" x2="60" y2="542" stroke="#D9690B" stroke-width="3.5" stroke-dasharray="9 5" marker-end="url(#mM)"/>
+<text x="68" y="547" font-size="14" fill="#B35A00"><tspan font-weight="700">Geldstrom</tspan> = monetärer Strom</text>
+</svg>

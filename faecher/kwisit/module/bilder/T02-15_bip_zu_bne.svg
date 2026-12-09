@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Vom BIP zum BNE. Links eine blaue Säule BIP, oben darauf ein kleiner oranger Block: plus Saldo der Primäreinkommen. Rechts daneben eine gleich hohe orange Säule BNE. Darunter wird der Saldo erklärt: Ein grüner Pfeil zeigt ins Inland hinein, das ist Einkommen, das Inländer aus dem Ausland bekommen, es zählt plus. Ein roter Pfeil zeigt aus dem Inland hinaus, das ist Einkommen, das Ausländer aus dem Inland bekommen, es zählt minus. Unten die Formel: BNE gleich BIP plus Saldo der Primäreinkommen.</title>
+<defs>
+<marker id="pg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#2F7A22"/></marker>
+<marker id="pr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#B3261E"/></marker>
+</defs>
+<rect width="400" height="560" fill="#fff"/>
+<text x="14" y="28" font-size="17" font-weight="700" fill="#102E69">Vom BIP zum BNE</text>
+
+<!-- Säule BIP + Saldo -->
+<rect x="60" y="118" width="100" height="42" fill="#D9690B"/>
+<text x="110" y="144" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">+ Saldo</text>
+<rect x="60" y="160" width="100" height="200" fill="#102E69"/>
+<text x="110" y="268" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">BIP</text>
+
+<!-- Säule BNE -->
+<rect x="240" y="118" width="100" height="242" fill="#FBE9D9" stroke="#D9690B" stroke-width="3"/>
+<text x="290" y="246" text-anchor="middle" font-size="22" font-weight="700" fill="#B35A00">BNE</text>
+
+<text x="200" y="250" text-anchor="middle" font-size="34" font-weight="700" fill="#444">=</text>
+<line x1="160" y1="118" x2="240" y2="118" stroke="#999" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="30" y1="360" x2="370" y2="360" stroke="#444" stroke-width="2"/>
+
+<!-- Beschriftung Saldo-Block -->
+<text x="110" y="74" text-anchor="middle" font-size="13" font-weight="700" fill="#B35A00">Saldo der</text>
+<text x="110" y="90" text-anchor="middle" font-size="13" font-weight="700" fill="#B35A00">Primäreinkommen</text>
+<line x1="110" y1="96" x2="110" y2="114" stroke="#D9690B" stroke-width="2"/>
+
+<!-- Erklärung Saldo -->
+<rect x="12" y="378" width="376" height="114" rx="10" fill="#FBE9D9" stroke="#D9690B" stroke-width="2"/>
+<text x="24" y="400" font-weight="700" fill="#7A3A00">Saldo = herein − hinaus</text>
+
+<!-- herein -->
+<line x1="22" y1="427" x2="76" y2="427" stroke="#2F7A22" stroke-width="3.5" marker-end="url(#pg)"/>
+<text x="88" y="424" font-size="13"><tspan font-weight="700" fill="#2F7A22">herein (+):</tspan> Inländer bekommen</text>
+<text x="88" y="440" font-size="13">Einkommen aus dem Ausland</text>
+
+<!-- hinaus -->
+<line x1="76" y1="465" x2="22" y2="465" stroke="#B3261E" stroke-width="3.5" marker-end="url(#pr)"/>
+<text x="88" y="462" font-size="13"><tspan font-weight="700" fill="#B3261E">hinaus (−):</tspan> Ausländer bekommen</text>
+<text x="88" y="478" font-size="13">Einkommen aus dem Inland</text>
+
+<!-- Formel -->
+<rect x="12" y="504" width="376" height="44" rx="10" fill="#102E69"/>
+<text x="200" y="532" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">BNE = BIP + Saldo der Primäreinkommen</text>
+</svg>

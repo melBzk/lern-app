@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 424" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Wippe: Preise rauf, Kaufkraft runter. Die linke Seite mit einem Preisschild geht nach oben, Schild Preisniveau steigt. Die rechte Seite mit einem Euro-Stück und einem kleinen Einkaufskorb geht nach unten, Schild Kaufkraft sinkt. Unten: Preise plus 100 Prozent, dann Kaufkraft nur noch 50 Prozent. Beispiel: VPI 120 auf 124,2, Preise plus 3,5 Prozent, Kaufkraft minus 3,38 Prozent.</title>
+<rect width="400" height="424" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Preise rauf – Kaufkraft runter</text>
+
+<!-- Schilder -->
+<rect x="14" y="52" width="160" height="44" rx="8" fill="#102E69"/>
+<text x="94" y="80" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">Preisniveau ↑</text>
+<rect x="226" y="120" width="160" height="44" rx="8" fill="#D9690B"/>
+<text x="306" y="148" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">Kaufkraft ↓</text>
+
+<!-- Wippe -->
+<path d="M200,214 L168,290 H232 Z" fill="#102E69"/>
+<line x1="150" y1="292" x2="250" y2="292" stroke="#102E69" stroke-width="4" stroke-linecap="round"/>
+<line x1="30" y1="172" x2="370" y2="257" stroke="#102E69" stroke-width="7" stroke-linecap="round"/>
+<circle cx="200" cy="214" r="6" fill="#fff" stroke="#102E69" stroke-width="3"/>
+
+<!-- Preisschild links (Balken bei x 80: y 184,5) -->
+<g transform="translate(0,3) rotate(14 80 170)">
+<path d="M58,180 V146 H90 L102,163 L90,180 Z" fill="#fff" stroke="#102E69" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="90" cy="163" r="3.5" fill="#102E69"/>
+<text x="72" y="170" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">€</text>
+</g>
+
+<!-- Korb und Euro rechts (Balken bei x 270: y 232; x 330: y 247) -->
+<g transform="rotate(14 300 230)">
+<path d="M258,228 H292 L287,246 H263 Z" fill="#102E69" transform="translate(0,-14)"/>
+<path d="M264,214 A11,10 0 0 1 286,214" fill="none" stroke="#102E69" stroke-width="2.5"/>
+<circle cx="328" cy="211" r="22" fill="#D9690B" stroke="#B35A00" stroke-width="3"/>
+<text x="328" y="219" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">€</text>
+</g>
+
+<!-- Ergebnis -->
+<rect x="10" y="318" width="380" height="94" rx="10" fill="#FDF0E4" stroke="#D9690B" stroke-width="2.5"/>
+<text x="200" y="346" text-anchor="middle" font-size="16" font-weight="700">Preise +100 % → Kaufkraft nur noch 50 %</text>
+<text x="200" y="374" text-anchor="middle" font-size="13" fill="#444">Beispiel VPI 120 → 124,2:</text>
+<text x="200" y="395" text-anchor="middle" font-size="14">Preise <tspan font-weight="700">+3,5 %</tspan> · Kaufkraft <tspan font-weight="700" fill="#B35A00">−3,38 %</tspan></text>
+</svg>

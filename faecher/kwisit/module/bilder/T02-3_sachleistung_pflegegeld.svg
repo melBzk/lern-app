@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 444" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Pflege zu Hause: zwei Möglichkeiten. Links: Die Pflegekasse bezahlt einen Pflegedienst, der Pflegedienst pflegt die Mutter. Das ist die Pflegesachleistung: Die Kasse bezahlt den Pflegedienst. Rechts: Die Pflegekasse zahlt Geld an die Mutter, die Tochter pflegt sie. Das ist das Pflegegeld: Geld an die pflegebedürftige Person. Unten: Gemischt geht auch, Pflegedienst teilweise plus anteiliges Pflegegeld.</title>
+<rect width="400" height="444" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Zu Hause: Dienst oder Angehörige?</text>
+
+<!-- Pflegekasse -->
+<rect x="20" y="44" width="164" height="36" rx="8" fill="#102E69"/>
+<text x="102" y="67" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Pflegekasse</text>
+<rect x="216" y="44" width="164" height="36" rx="8" fill="#102E69"/>
+<text x="298" y="67" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Pflegekasse</text>
+
+<!-- links: Kasse bezahlt Dienst -->
+<line x1="60" y1="82" x2="60" y2="132" stroke="#102E69" stroke-width="3"/>
+<path d="M52,128 L60,142 L68,128 Z" fill="#102E69"/>
+<path d="M74,96 H92 L98,102 V124 H74 Z" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<g stroke="#9aa7bd" stroke-width="1.5"><line x1="78" y1="108" x2="94" y2="108"/><line x1="78" y1="114" x2="94" y2="114"/><line x1="78" y1="120" x2="90" y2="120"/></g>
+<text x="106" y="116" font-size="13" fill="#102E69">bezahlt</text>
+<!-- Pflegedienst -->
+<g fill="#102E69"><circle cx="60" cy="156" r="11"/><path d="M40,218 V188 A20,16 0 0 1 80,188 V218 Z"/></g>
+<path d="M57,188 h6 v6 h6 v6 h-6 v6 h-6 v-6 h-6 v-6 h6 Z" fill="#fff"/>
+<!-- Mutter links -->
+<g fill="#5B4A9E"><circle cx="142" cy="156" r="11"/><path d="M122,218 V188 A20,16 0 0 1 162,188 V218 Z"/></g>
+<line x1="84" y1="196" x2="110" y2="196" stroke="#444" stroke-width="2"/>
+<path d="M107,190 L118,196 L107,202 Z" fill="#444"/>
+<text x="100" y="182" text-anchor="middle" font-size="13" fill="#444">pflegt</text>
+<text x="60" y="240" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">Pflegedienst</text>
+<text x="142" y="240" text-anchor="middle" font-size="13" font-weight="700" fill="#5B4A9E">Mutter</text>
+
+<!-- rechts: Kasse zahlt Geld an Mutter -->
+<line x1="340" y1="82" x2="340" y2="132" stroke="#2F7A22" stroke-width="3"/>
+<path d="M332,128 L340,142 L348,128 Z" fill="#2F7A22"/>
+<rect x="282" y="100" width="46" height="24" rx="3" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2"/>
+<text x="305" y="117" text-anchor="middle" font-size="14" font-weight="700" fill="#2F7A22">€</text>
+<text x="252" y="117" text-anchor="middle" font-size="13" fill="#2F7A22">Geld</text>
+<!-- Tochter -->
+<g fill="#2F7A22"><circle cx="258" cy="160" r="10"/><path d="M240,218 V190 A18,14 0 0 1 276,190 V218 Z"/></g>
+<!-- Mutter rechts -->
+<g fill="#5B4A9E"><circle cx="340" cy="156" r="11"/><path d="M320,218 V188 A20,16 0 0 1 360,188 V218 Z"/></g>
+<line x1="280" y1="196" x2="306" y2="196" stroke="#444" stroke-width="2"/>
+<path d="M303,190 L314,196 L303,202 Z" fill="#444"/>
+<text x="296" y="182" text-anchor="middle" font-size="13" fill="#444">pflegt</text>
+<text x="258" y="240" text-anchor="middle" font-size="13" font-weight="700" fill="#2F7A22">Tochter</text>
+<text x="340" y="240" text-anchor="middle" font-size="13" font-weight="700" fill="#5B4A9E">Mutter</text>
+
+<!-- Ergebnisse -->
+<rect x="12" y="258" width="182" height="84" rx="10" fill="#DCE6F5" stroke="#102E69" stroke-width="2"/>
+<text x="103" y="283" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">Pflegesachleistung</text>
+<text x="103" y="306" text-anchor="middle" font-size="13">Die Kasse bezahlt</text>
+<text x="103" y="325" text-anchor="middle" font-size="13">den Pflegedienst.</text>
+<rect x="206" y="258" width="182" height="84" rx="10" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2"/>
+<text x="297" y="283" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">Pflegegeld</text>
+<text x="297" y="306" text-anchor="middle" font-size="13">Geld an die pflege-</text>
+<text x="297" y="325" text-anchor="middle" font-size="13">bedürftige Person</text>
+
+<!-- Gemischt -->
+<rect x="12" y="358" width="376" height="72" rx="10" fill="#FDF0E4" stroke="#D9690B" stroke-width="2"/>
+<text x="200" y="384" text-anchor="middle" font-weight="700" fill="#D9690B">Gemischt geht auch:</text>
+<text x="200" y="408" text-anchor="middle" font-size="14">Pflegedienst teilweise + anteiliges Pflegegeld</text>
+</svg>

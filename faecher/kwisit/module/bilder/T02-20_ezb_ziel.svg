@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 420" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Ziel der Europäischen Zentralbank EZB, mittelfristig: Zielscheibe mit 2 Prozent Inflationsrate in der Mitte. Links ein Pfeil weg von der Mitte: zu niedrig. Rechts ein gleich großer Pfeil: zu hoch. Symmetrisch, beides ist gleich unerwünscht. Unten: gemessen am HVPI, dem Verbraucherpreisindex, der für alle Euro-Länder gleich berechnet wird.</title>
+<rect width="400" height="420" fill="#fff"/>
+
+<!-- Kopf -->
+<circle cx="74" cy="34" r="20" fill="#102E69"/>
+<text x="74" y="42" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">€</text>
+<text x="104" y="32" font-size="17" font-weight="700" fill="#102E69">EZB – Ziel mittelfristig</text>
+<text x="104" y="52" font-size="13" fill="#444">Inflationsrate im Euro-Raum</text>
+
+<!-- Zielscheibe -->
+<circle cx="200" cy="180" r="100" fill="#EEF2F9" stroke="#102E69" stroke-width="3"/>
+<circle cx="200" cy="180" r="72" fill="#fff" stroke="#102E69" stroke-width="3"/>
+<circle cx="200" cy="180" r="46" fill="#2F7A22"/>
+<text x="200" y="192" text-anchor="middle" font-size="32" font-weight="700" fill="#fff">2 %</text>
+
+<!-- Pfeile symmetrisch -->
+<line x1="94" y1="180" x2="30" y2="180" stroke="#D9690B" stroke-width="5"/>
+<path d="M34,170 L16,180 L34,190 Z" fill="#D9690B"/>
+<line x1="306" y1="180" x2="370" y2="180" stroke="#D9690B" stroke-width="5"/>
+<path d="M366,170 L384,180 L366,190 Z" fill="#D9690B"/>
+<text x="52" y="210" text-anchor="middle" font-size="15" font-weight="700" fill="#B35A00">zu</text>
+<text x="52" y="228" text-anchor="middle" font-size="15" font-weight="700" fill="#B35A00">niedrig</text>
+<text x="348" y="210" text-anchor="middle" font-size="15" font-weight="700" fill="#B35A00">zu</text>
+<text x="348" y="228" text-anchor="middle" font-size="15" font-weight="700" fill="#B35A00">hoch</text>
+
+<!-- Symmetrisch -->
+<rect x="20" y="300" width="360" height="50" rx="10" fill="#FDF0E4" stroke="#D9690B" stroke-width="2"/>
+<text x="200" y="322" text-anchor="middle" font-size="15" font-weight="700" fill="#B35A00">Symmetrisch:</text>
+<text x="200" y="341" text-anchor="middle" font-size="14">zu niedrig ist genauso unerwünscht wie zu hoch</text>
+
+<text x="200" y="380" text-anchor="middle" font-size="13" fill="#444">gemessen am HVPI</text>
+<text x="200" y="398" text-anchor="middle" font-size="13" fill="#444">(VPI, gleich berechnet für alle Euro-Länder)</text>
+</svg>

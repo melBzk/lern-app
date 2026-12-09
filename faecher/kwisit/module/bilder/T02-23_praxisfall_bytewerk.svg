@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 412" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Praxisfall: Das Umfeld der ByteWerk GmbH. In der Mitte ein kleines Gebäude ByteWerk GmbH, darum sechs nummerierte Meldungen. 1 Bank: Wir wollen unsere Zinsen. 2 Techniker: Wir wollen mehr Gehalt. 3 Nachbarfirma: Wir bauen auch PCs, billiger. 4 Zeitung: Chip-Rohstoffe werden knapp. 5 Gesetz: Neue Datenschutzregeln. 6 Eigentümerin: Ich will mehr Gewinn. Darunter drei leere Körbe zum Zuordnen: intern, extern, Umwelt.</title>
+<defs>
+<g id="korb">
+<path d="M0,0 H112 L100,56 H12 Z" fill="#FBE9D9" stroke="#D9690B" stroke-width="2"/>
+<path d="M4,18 H108 M8,36 H104" stroke="#D9690B" stroke-width="1.5" stroke-dasharray="5 4"/>
+</g>
+</defs>
+<rect width="400" height="412" fill="#fff"/>
+<text x="200" y="24" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Wer oder was gehört wohin?</text>
+
+<!-- Gebäude -->
+<rect x="172" y="70" width="56" height="60" fill="#102E69"/>
+<g fill="#fff"><rect x="180" y="78" width="10" height="10"/><rect x="210" y="78" width="10" height="10"/><rect x="180" y="96" width="10" height="10"/><rect x="210" y="96" width="10" height="10"/><rect x="194" y="112" width="12" height="18"/></g>
+<text x="200" y="150" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">ByteWerk</text>
+<text x="200" y="166" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">GmbH</text>
+<rect x="4" y="40" width="160" height="70" rx="10" fill="#fff" stroke="#102E69" stroke-width="1.5"/>
+<path d="M164,70 L176,77 L164,84" fill="#fff" stroke="#102E69" stroke-width="1.5"/>
+<circle cx="20" cy="58" r="10" fill="#102E69"/><text x="20" y="63" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">1</text>
+<text x="36" y="63" font-size="13" font-weight="700" fill="#102E69">Bank</text>
+<text x="16" y="84" font-size="13">„Wir wollen unsere</text>
+<text x="16" y="100" font-size="13">Zinsen.“</text>
+<rect x="4" y="118" width="160" height="70" rx="10" fill="#fff" stroke="#102E69" stroke-width="1.5"/>
+<path d="M164,122 L176,118 L164,134" fill="#fff" stroke="#102E69" stroke-width="1.5"/>
+<circle cx="20" cy="136" r="10" fill="#102E69"/><text x="20" y="141" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">2</text>
+<text x="36" y="141" font-size="13" font-weight="700" fill="#102E69">Techniker</text>
+<text x="16" y="162" font-size="13">„Wir wollen mehr</text>
+<text x="16" y="178" font-size="13">Gehalt.“</text>
+<rect x="4" y="196" width="160" height="70" rx="10" fill="#fff" stroke="#102E69" stroke-width="1.5"/>
+<path d="M164,206 L176,200 L164,220" fill="#fff" stroke="#102E69" stroke-width="1.5"/>
+<circle cx="20" cy="214" r="10" fill="#102E69"/><text x="20" y="219" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">3</text>
+<text x="36" y="219" font-size="13" font-weight="700" fill="#102E69">Nachbarfirma</text>
+<text x="16" y="240" font-size="13">„Wir bauen auch PCs</text>
+<text x="16" y="256" font-size="13">– billiger!“</text>
+<rect x="236" y="40" width="160" height="70" rx="2" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.5"/>
+<circle cx="252" cy="58" r="10" fill="#102E69"/><text x="252" y="63" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">4</text>
+<text x="268" y="63" font-size="13" font-weight="700" fill="#102E69">Zeitung</text>
+<text x="248" y="84" font-size="13" font-weight="700">Chip-Rohstoffe</text>
+<text x="248" y="100" font-size="13" font-weight="700">werden knapp</text>
+<rect x="236" y="118" width="160" height="70" rx="2" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.5"/>
+<circle cx="252" cy="136" r="10" fill="#102E69"/><text x="252" y="141" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">5</text>
+<text x="268" y="141" font-size="13" font-weight="700" fill="#102E69">Gesetz</text>
+<text x="248" y="162" font-size="13" font-weight="700">Neue Datenschutz-</text>
+<text x="248" y="178" font-size="13" font-weight="700">regeln</text>
+<rect x="236" y="196" width="160" height="70" rx="10" fill="#fff" stroke="#102E69" stroke-width="1.5"/>
+<path d="M236,206 L224,200 L236,220" fill="#fff" stroke="#102E69" stroke-width="1.5"/>
+<circle cx="252" cy="214" r="10" fill="#102E69"/><text x="252" y="219" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">6</text>
+<text x="268" y="219" font-size="13" font-weight="700" fill="#102E69">Eigentümerin</text>
+<text x="248" y="240" font-size="13">„Ich will mehr</text>
+<text x="248" y="256" font-size="13">Gewinn.“</text>
+
+<!-- Pfeil nach unten -->
+<g fill="#D9690B"><rect x="194" y="276" width="12" height="16"/><path d="M186,290 L200,306 L214,290 Z"/></g>
+<text x="222" y="298" font-size="13" font-weight="700" fill="#B35A00">Ordne zu!</text>
+
+<!-- Körbe -->
+<g font-size="15" font-weight="700" text-anchor="middle">
+<text x="68" y="334" fill="#102E69">intern</text>
+<text x="200" y="334" fill="#1F5A16">extern</text>
+<text x="332" y="334" fill="#4B5563">Umwelt</text>
+</g>
+<use href="#korb" x="12" y="346"/><use href="#korb" x="144" y="346"/><use href="#korb" x="276" y="346"/>
+</svg>

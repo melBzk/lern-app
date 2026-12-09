@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Zeitleiste: Ein Name im Wandel. Oben ein Balken: gleiche Hilfe, Grundsicherung für Arbeitsuchende, Gesetz SGB II. Von oben nach unten drei Namen für dasselbe Geld. Station 1, grau: Arbeitslosengeld II, kurz ALG II, alter Name, so steht es im Buch, Stand 2022. Station 2, grau: Bürgergeld, 2023 bis Juni 2026. Station 3, orange mit Stern: Grundsicherungsgeld, seit 1. Juli 2026, gilt für die Klausur. Darunter: Auch umbenannt wurde die Eingliederungsvereinbarung aus dem Buch, heute heißt sie Kooperationsplan. Unten: Liest du ALG II oder Bürgergeld, ist dieselbe Hilfe gemeint.</title>
+<defs>
+<marker id="an" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#757575"/></marker>
+</defs>
+<rect width="400" height="500" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="18" font-weight="700" fill="#102E69">Ein Name im Wandel</text>
+
+<!-- Balken gleiche Aufgabe -->
+<rect x="12" y="42" width="376" height="54" rx="10" fill="#102E69"/>
+<text x="200" y="64" text-anchor="middle" font-size="13" fill="#fff">immer dieselbe Hilfe:</text>
+<text x="200" y="85" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Grundsicherung für Arbeitsuchende (SGB II)</text>
+
+<!-- Zeitlinie -->
+<line x1="40" y1="112" x2="40" y2="276" stroke="#757575" stroke-width="3" marker-end="url(#an)"/>
+
+<!-- Station 1 -->
+<circle cx="40" cy="138" r="13" fill="#9e9e9e"/>
+<text x="40" y="143" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">1</text>
+<rect x="66" y="110" width="322" height="58" rx="8" fill="#f3f3f3" stroke="#9e9e9e" stroke-width="2"/>
+<text x="78" y="133" font-size="15" font-weight="700" fill="#555">Arbeitslosengeld II (ALG II)</text>
+<text x="78" y="154" font-size="13" fill="#555">alter Name – so steht es im Buch (Stand 2022)</text>
+
+<!-- Station 2 -->
+<circle cx="40" cy="210" r="13" fill="#9e9e9e"/>
+<text x="40" y="215" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">2</text>
+<rect x="66" y="182" width="322" height="58" rx="8" fill="#f3f3f3" stroke="#9e9e9e" stroke-width="2"/>
+<text x="78" y="205" font-size="15" font-weight="700" fill="#555">Bürgergeld</text>
+<text x="78" y="226" font-size="13" fill="#555">2023 bis Juni 2026</text>
+
+<!-- Station 3 -->
+<path d="M40,286 l5.9,12 l13.2,1.9 l-9.6,9.3 l2.3,13.2 l-11.8,-6.2 l-11.8,6.2 l2.3,-13.2 l-9.6,-9.3 l13.2,-1.9 Z" fill="#D9690B"/>
+<rect x="66" y="270" width="322" height="76" rx="8" fill="#FDF0E6" stroke="#D9690B" stroke-width="3"/>
+<text x="78" y="296" font-size="17" font-weight="700" fill="#B35A00">Grundsicherungsgeld</text>
+<text x="78" y="317" font-size="14" font-weight="700" fill="#222">seit 01.07.2026</text>
+<text x="78" y="336" font-size="13" fill="#B35A00">heutiger Name – gilt für die Klausur</text>
+
+<!-- Kooperationsplan -->
+<rect x="12" y="366" width="376" height="62" rx="8" fill="#fff" stroke="#102E69" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="24" y="390" font-size="14" fill="#555">Auch umbenannt: Eingliederungsvereinbarung (Buch)</text>
+<text x="24" y="414" font-size="14" fill="#102E69">→ heute <tspan font-weight="700">Kooperationsplan</tspan></text>
+
+<!-- Merksatz -->
+<rect x="12" y="442" width="376" height="46" rx="10" fill="#EEF2F8" stroke="#102E69" stroke-width="1.5"/>
+<text x="200" y="470" text-anchor="middle" font-size="14" fill="#222">„ALG II“ oder „Bürgergeld“ = <tspan font-weight="700">dieselbe Hilfe</tspan></text>
+</svg>

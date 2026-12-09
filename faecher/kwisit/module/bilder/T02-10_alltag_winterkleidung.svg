@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Vergleich: Anziehen im Winter, Schicht für Schicht. 1 Unterhemd, grün: hat fast jeder an, wie die Grundversorgung. 2 Pullover, orange: kommt nur in bestimmten Lagen dazu, wie die Zusatzversorgung. 3 Winterjacke, blau: kaufst du dir selbst, wie die private Absicherung. Unten eine Frau im Schnee mit allen drei Schichten: Erst alle drei zusammen halten richtig warm.</title>
+<rect width="400" height="520" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Anziehen im Winter – Schicht für Schicht</text>
+
+<!-- Unterhemd -->
+<path d="M44,62 H54 Q68,80 82,62 H92 V82 Q96,96 96,104 V140 H40 V104 Q40,96 44,82 Z" fill="#2F7A22"/>
+<!-- Pullover -->
+<path d="M180,60 Q200,72 220,60 L248,72 L258,128 L242,130 L232,92 V140 H168 V92 L158,130 L142,128 L152,72 Z" fill="#D9690B"/>
+<path d="M184,62 Q200,74 216,62" fill="none" stroke="#fff" stroke-width="2"/>
+<!-- Jacke -->
+<path d="M312,58 Q332,70 352,58 L380,70 L392,132 L374,134 L364,92 V144 H300 V92 L290,134 L272,132 L284,70 Z" fill="#102E69"/>
+<line x1="332" y1="66" x2="332" y2="144" stroke="#fff" stroke-width="2"/>
+<path d="M314,52 Q332,40 350,52 L352,60 Q332,72 312,60 Z" fill="#2B4C8C"/>
+
+<g font-size="22" font-weight="700" fill="#888" text-anchor="middle"><text x="125" y="108">+</text><text x="267" y="108">+</text></g>
+
+<g text-anchor="middle">
+<text x="68" y="166" font-size="15" font-weight="700" fill="#2F7A22">1 Unterhemd</text>
+<text x="68" y="186" font-size="13">hat fast</text>
+<text x="68" y="204" font-size="13">jeder an</text>
+<text x="68" y="228" font-size="13" font-weight="700" fill="#2F7A22">Grund-</text>
+<text x="68" y="246" font-size="13" font-weight="700" fill="#2F7A22">versorgung</text>
+
+<text x="200" y="166" font-size="15" font-weight="700" fill="#B5560A">2 Pullover</text>
+<text x="200" y="186" font-size="13">nur in bestimmten</text>
+<text x="200" y="204" font-size="13">Lagen, nicht für jeden</text>
+<text x="200" y="228" font-size="13" font-weight="700" fill="#B5560A">Zusatz-</text>
+<text x="200" y="246" font-size="13" font-weight="700" fill="#B5560A">versorgung</text>
+
+<text x="332" y="166" font-size="15" font-weight="700" fill="#102E69">3 Winterjacke</text>
+<text x="332" y="186" font-size="13">kaufst du dir</text>
+<text x="332" y="204" font-size="13">selbst</text>
+<text x="332" y="228" font-size="13" font-weight="700" fill="#102E69">private</text>
+<text x="332" y="246" font-size="13" font-weight="700" fill="#102E69">Absicherung</text>
+</g>
+
+<line x1="200" y1="256" x2="200" y2="264" stroke="#444" stroke-width="3"/>
+<path d="M193,262 L200,272 L207,262 Z" fill="#444"/>
+
+<!-- Frau im Schnee -->
+<g fill="#9CC3E6" font-size="18" text-anchor="middle"><text x="70" y="320">✻</text><text x="110" y="380">✻</text><text x="60" y="430">✻</text><text x="320" y="316">✻</text><text x="290" y="390">✻</text><text x="345" y="440">✻</text></g>
+<rect x="40" y="462" width="320" height="8" rx="4" fill="#DCE6F5"/>
+<rect x="182" y="420" width="14" height="42" fill="#555"/><rect x="204" y="420" width="14" height="42" fill="#555"/>
+<path d="M152,428 V360 Q152,334 200,332 Q248,334 248,360 V428 Z" fill="#102E69"/>
+<path d="M184,334 H216 L200,392 Z" fill="#D9690B"/>
+<path d="M192,334 H208 L200,354 Z" fill="#2F7A22"/>
+<g stroke="#102E69" stroke-width="16" stroke-linecap="round"><line x1="158" y1="352" x2="144" y2="414"/><line x1="242" y1="352" x2="256" y2="414"/></g>
+<circle cx="200" cy="310" r="19" fill="#F0C8A4"/>
+<path d="M180,306 A20,20 0 0 1 220,306 Z" fill="#888"/><circle cx="200" cy="285" r="5" fill="#888"/><circle cx="193" cy="311" r="2" fill="#5B3A29"/><circle cx="207" cy="311" r="2" fill="#5B3A29"/>
+<path d="M193,318 Q200,324 207,318" fill="none" stroke="#5B3A29" stroke-width="2" stroke-linecap="round"/>
+
+<text x="200" y="498" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">Erst alle drei zusammen halten richtig warm</text>
+</svg>

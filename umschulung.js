@@ -386,7 +386,7 @@ function nachschlagenView() {
     </div>
     <div class="card">
       <h2>📚 Wissen</h2>
-      <div class="row" id="wissen"><div class="ikon">📚</div><div class="name"><b>Wissensbasis Vorkurs</b><div class="meta">COA1, WISO, Englisch, Kaufm. Rechnen zum Nachlesen</div></div><div class="chev">›</div></div>
+      <div class="row" id="wissen"><div class="ikon">📚</div><div class="name"><b>Lernübersichten</b><div class="meta">Umschulung: ${esc(FAECHER.filter(f => f.wissensbasis && f.bereich === UMSCHULUNG).map(f => f.name).join(", ") || "–")} · Vorkurs: COA1, WISO, Englisch, Kaufm. Rechnen</div></div><div class="chev">›</div></div>
       <p class="muted klein" style="margin-top:12px">Weitere Übersichten (Befehle, Ports, Formeln, Fachbegriffe) kommen dazu, sobald sie im Unterricht dran waren.</p>
     </div>`;
   on("linux", () => { location.href = "praxis/linux.html"; });

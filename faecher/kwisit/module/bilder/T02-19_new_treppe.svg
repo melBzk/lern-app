@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 432" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Rechentreppe vom BIP zum NEW, von oben nach unten. Start: BIP. Schritt 1, minus soziale Kosten, zum Beispiel verschmutzte Luft. Schritt 2, minus Verwaltung und Verteidigung, das sind Ausgaben des Staates. Schritt 3, plus private Dienste ohne Marktpreis, zum Beispiel Hausarbeit. Schritt 4, plus immaterielle Werte, zum Beispiel zusätzliche Freizeit. Ergebnis: NEW, Netto-ökonomisches Wohlergehen.</title>
+<rect width="400" height="432" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Vom BIP zum NEW</text>
+
+<!-- Verbindungslinie -->
+<line x1="40" y1="88" x2="40" y2="360" stroke="#9CA3AF" stroke-width="3"/>
+
+<!-- Start -->
+<rect x="14" y="42" width="372" height="46" rx="8" fill="#E5E7EB" stroke="#6B7280" stroke-width="2"/>
+<text x="200" y="72" text-anchor="middle" font-size="19" font-weight="700" fill="#374151">BIP</text>
+
+<!-- 1 soziale Kosten -->
+<rect x="14" y="100" width="372" height="54" rx="8" fill="#FBEAEA" stroke="#B3261E" stroke-width="2"/>
+<circle cx="40" cy="127" r="14" fill="#B3261E"/><text x="40" y="134" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">−</text>
+<g fill="#9CA3AF"><circle cx="85" cy="112" r="4"/><circle cx="91" cy="107" r="5"/></g>
+<rect x="78" y="116" width="8" height="14" fill="#555"/><rect x="66" y="128" width="32" height="16" fill="#555"/>
+<text x="112" y="123" font-size="15" font-weight="700" fill="#B3261E">soziale Kosten</text>
+<text x="112" y="142" font-size="13">z. B. verschmutzte Luft</text>
+
+<!-- 2 Verwaltung und Verteidigung -->
+<rect x="14" y="164" width="372" height="54" rx="8" fill="#FBEAEA" stroke="#B3261E" stroke-width="2"/>
+<circle cx="40" cy="191" r="14" fill="#B3261E"/><text x="40" y="198" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">−</text>
+<rect x="66" y="176" width="14" height="30" rx="2" fill="#102E69"/><rect x="69" y="182" width="8" height="4" fill="#fff"/>
+<path d="M83,200 A9,9 0 0 1 101,200 Z" fill="#4B5563"/><rect x="81" y="199" width="22" height="3" fill="#4B5563"/>
+<text x="112" y="187" font-size="15" font-weight="700" fill="#B3261E">Verwaltung und Verteidigung</text>
+<text x="112" y="206" font-size="13">Ausgaben des Staates</text>
+
+<!-- 3 private Dienste -->
+<rect x="14" y="228" width="372" height="54" rx="8" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2"/>
+<circle cx="40" cy="255" r="14" fill="#2F7A22"/><text x="40" y="262" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">+</text>
+<path d="M74,248 Q77,243 74,238 M82,248 Q85,243 82,238 M90,248 Q93,243 90,238" fill="none" stroke="#9CA3AF" stroke-width="2"/>
+<rect x="64" y="251" width="36" height="4" rx="2" fill="#102E69"/><rect x="67" y="255" width="30" height="16" rx="3" fill="#102E69"/>
+<text x="112" y="251" font-size="15" font-weight="700" fill="#2F7A22">private Dienste ohne Marktpreis</text>
+<text x="112" y="270" font-size="13">z. B. Hausarbeit</text>
+
+<!-- 4 immaterielle Werte -->
+<rect x="14" y="292" width="372" height="54" rx="8" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2"/>
+<circle cx="40" cy="319" r="14" fill="#2F7A22"/><text x="40" y="326" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">+</text>
+<path d="M68,304 L88,326 H100" fill="none" stroke="#D9690B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M72,336 L84,320 M96,336 L88,326" fill="none" stroke="#8B5A2B" stroke-width="3" stroke-linecap="round"/>
+<text x="112" y="315" font-size="15" font-weight="700" fill="#2F7A22">immaterielle Werte</text>
+<text x="112" y="334" font-size="13">z. B. zusätzliche Freizeit</text>
+
+<!-- Ergebnis -->
+<rect x="14" y="360" width="372" height="60" rx="8" fill="#102E69"/>
+<circle cx="40" cy="390" r="14" fill="#fff"/><text x="40" y="397" text-anchor="middle" font-size="20" font-weight="700" fill="#102E69">=</text>
+<text x="66" y="386" font-size="20" font-weight="700" fill="#fff">NEW</text>
+<text x="66" y="408" font-size="14" fill="#fff">Netto-ökonomisches Wohlergehen</text>
+</svg>

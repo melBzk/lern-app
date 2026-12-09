@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 392" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Das Haus des Unternehmens, Überschrift Unternehmen / Betrieb. Im Dach: Unternehmensführung. Obere Etage mit drei Räumen: Investition und Finanzierung, Personalwesen, Rechnungswesen. Untere Etage mit drei Räumen, ein dicker Pfeil läuft von links nach rechts hindurch: Materialwirtschaft, Produktion, Absatz. Links außerhalb ein Lieferwagen, Lieferanten (Input), Pfeil in die Materialwirtschaft. Rechts außerhalb eine Kundin, Abnehmer (Output), Pfeil aus dem Absatz zu ihr. Fundament: Unternehmensumfeld, mit Doppelpfeilen nach oben und unten zu Materialwirtschaft, Produktion und Absatz.</title>
+<rect width="400" height="392" fill="#fff"/>
+<text x="200" y="24" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Unternehmen / Betrieb</text>
+
+<!-- Dach -->
+<polygon points="60,122 200,38 340,122" fill="#102E69" stroke-linejoin="round"/>
+<text x="200" y="106" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Unternehmensführung</text>
+
+<!-- obere Etage -->
+<g fill="#EEF2F9" stroke="#102E69" stroke-width="2">
+<rect x="74" y="122" width="84" height="76"/>
+<rect x="158" y="122" width="84" height="76"/>
+<rect x="242" y="122" width="84" height="76"/>
+</g>
+<g font-size="13" font-weight="600" fill="#102E69" text-anchor="middle">
+<text x="116" y="148">Investition</text><text x="116" y="164">und</text><text x="116" y="180">Finanzierung</text>
+<text x="200" y="156">Personal-</text><text x="200" y="172">wesen</text>
+<text x="284" y="156">Rechnungs-</text><text x="284" y="172">wesen</text>
+</g>
+
+<!-- untere Etage -->
+<g fill="#E6F2E3" stroke="#2F7A22" stroke-width="2">
+<rect x="74" y="198" width="84" height="92"/>
+<rect x="158" y="198" width="84" height="92"/>
+<rect x="242" y="198" width="84" height="92"/>
+</g>
+<g font-size="13" font-weight="700" fill="#1F5A16" text-anchor="middle">
+<text x="116" y="220">Material-</text><text x="116" y="236">wirtschaft</text>
+<text x="200" y="228">Produktion</text>
+<text x="284" y="228">Absatz</text>
+</g>
+
+<!-- Hauptpfeil -->
+<rect x="20" y="256" width="338" height="16" fill="#D9690B"/>
+<path d="M354,248 L374,264 L354,280 Z" fill="#D9690B"/>
+
+<!-- Lieferant -->
+<path d="M8,248 V224 H40 V248 Z" fill="#102E69"/>
+<path d="M40,248 V230 H52 L60,239 V248 Z" fill="#102E69"/>
+<g fill="#333"><circle cx="18" cy="250" r="5"/><circle cx="50" cy="250" r="5"/></g>
+<text x="37" y="294" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">Lieferanten</text>
+<text x="37" y="310" text-anchor="middle" font-size="13" fill="#102E69">(Input)</text>
+
+<!-- Abnehmer -->
+<g fill="#D9690B"><circle cx="372" cy="214" r="9"/><path d="M358,246 V232 A14,10 0 0 1 386,232 V246 Z"/></g>
+<text x="363" y="294" text-anchor="middle" font-size="13" font-weight="700" fill="#B35A00">Abnehmer</text>
+<text x="363" y="310" text-anchor="middle" font-size="13" fill="#B35A00">(Output)</text>
+
+<!-- Doppelpfeile -->
+<g stroke="#6B7280" stroke-width="3"><line x1="116" y1="300" x2="116" y2="326"/><line x1="200" y1="300" x2="200" y2="326"/><line x1="284" y1="300" x2="284" y2="326"/></g>
+<g fill="#6B7280">
+<path d="M109,302 L116,291 L123,302 Z"/><path d="M109,324 L116,335 L123,324 Z"/>
+<path d="M193,302 L200,291 L207,302 Z"/><path d="M193,324 L200,335 L207,324 Z"/>
+<path d="M277,302 L284,291 L291,302 Z"/><path d="M277,324 L284,335 L291,324 Z"/>
+</g>
+
+<!-- Fundament -->
+<rect x="74" y="338" width="252" height="44" rx="4" fill="#6B7280"/>
+<text x="200" y="366" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Unternehmensumfeld</text>
+</svg>

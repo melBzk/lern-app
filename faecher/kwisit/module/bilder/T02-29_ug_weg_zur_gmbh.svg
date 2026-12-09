@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 452" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Von der UG zur GmbH, eine Treppe von links unten nach rechts oben. Stufe 1: UG (haftungsbeschränkt), Stammkapital zum Beispiel 1 000 Euro. Stufe 2: Die Rücklage wächst, jedes Jahr ein Viertel dazu, die Spardosen werden größer. Stufe 3: Stammkapital erhöhen auf mindestens 25 000 Euro, zum Beispiel aus der Rücklage. Stufe 4: jetzt gelten GmbH-Regeln, keine Sparpflicht mehr, der Name UG darf bleiben. Unten ein Einbahnstraßen-Schild mit Pfeil nur nach oben: GmbH zu UG geht nicht.</title>
+<rect width="400" height="452" fill="#fff"/>
+<text x="200" y="24" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Von der UG zur GmbH</text>
+
+<!-- Stufen -->
+<rect x="148" y="40" width="244" height="66" rx="8" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2.5"/>
+<rect x="104" y="126" width="244" height="66" rx="8" fill="#FDF0E4" stroke="#D9690B" stroke-width="2.5"/>
+<rect x="56" y="212" width="244" height="66" rx="8" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+<rect x="8" y="298" width="244" height="66" rx="8" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+
+<!-- Pfeile nach oben -->
+<g stroke="#102E69" stroke-width="3"><line x1="80" y1="298" x2="80" y2="288"/><line x1="128" y1="212" x2="128" y2="202"/><line x1="172" y1="126" x2="172" y2="116"/></g>
+<g fill="#102E69"><path d="M73,290 L80,279 L87,290 Z"/><path d="M121,204 L128,193 L135,204 Z"/><path d="M165,118 L172,107 L179,118 Z"/></g>
+
+<!-- Nummern -->
+<g><circle cx="30" cy="331" r="13" fill="#102E69"/><circle cx="78" cy="245" r="13" fill="#102E69"/><circle cx="126" cy="159" r="13" fill="#D9690B"/><circle cx="170" cy="73" r="13" fill="#2F7A22"/></g>
+<g text-anchor="middle" font-size="15" font-weight="700" fill="#fff"><text x="30" y="336">1</text><text x="78" y="250">2</text><text x="126" y="164">3</text><text x="170" y="78">4</text></g>
+
+<!-- 1 -->
+<text x="50" y="326" font-size="14" font-weight="700" fill="#102E69">UG (haftungsbeschränkt)</text>
+<text x="50" y="346" font-size="13" fill="#222">Stammkapital z. B. 1 000 €</text>
+
+<!-- 2 -->
+<text x="98" y="240" font-size="14" font-weight="700" fill="#102E69">Rücklage wächst</text>
+<text x="98" y="260" font-size="13" fill="#222">jedes Jahr ¼ dazu</text>
+<g fill="#2F7A22" stroke="#fff" stroke-width="1.5"><ellipse cx="222" cy="262" rx="10" ry="4"/><ellipse cx="248" cy="262" rx="10" ry="4"/><ellipse cx="248" cy="255" rx="10" ry="4"/><ellipse cx="274" cy="262" rx="10" ry="4"/><ellipse cx="274" cy="255" rx="10" ry="4"/><ellipse cx="274" cy="248" rx="10" ry="4"/><ellipse cx="274" cy="241" rx="10" ry="4"/></g>
+<path d="M214,236 Q240,226 262,232" fill="none" stroke="#2F7A22" stroke-width="2"/><path d="M258,226 L268,233 L257,238 Z" fill="#2F7A22"/>
+
+<!-- 3 -->
+<text x="146" y="148" font-size="14" font-weight="700" fill="#B35A00">Stammkapital erhöhen</text>
+<text x="146" y="167" font-size="14" font-weight="700" fill="#B35A00">auf mind. 25 000 €</text>
+<text x="146" y="185" font-size="13" fill="#222">z. B. aus der Rücklage</text>
+
+<!-- 4 -->
+<text x="190" y="62" font-size="14" font-weight="700" fill="#1F5A16">jetzt GmbH-Regeln</text>
+<text x="190" y="80" font-size="13" fill="#1F5A16">keine Sparpflicht mehr</text>
+<text x="190" y="98" font-size="13" fill="#1F5A16">Name „UG …“ darf bleiben</text>
+
+<!-- Einbahnstraße -->
+<rect x="8" y="384" width="384" height="60" rx="8" fill="#F3F4F6"/>
+<rect x="22" y="390" width="34" height="48" rx="3" fill="#102E69" stroke="#fff" stroke-width="2"/>
+<path d="M39,396 L48,408 H43 V432 H35 V408 H30 Z" fill="#fff"/>
+<text x="70" y="410" font-size="14" font-weight="700" fill="#102E69">Der Weg geht nur nach oben.</text>
+<text x="70" y="430" font-size="14" fill="#222">GmbH → UG geht <tspan font-weight="700" fill="#B35A00">nicht</tspan>.</text>
+</svg>

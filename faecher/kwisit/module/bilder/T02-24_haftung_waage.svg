@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Wer haftet und womit? Oben: unbeschränkte Haftung, zum Beispiel Einzelunternehmen und OHG. Ein Gläubiger mit Rechnung schickt rote Pfeile zur Firmenkasse und zum Privathaus mit Auto. Etikett: Gläubiger darf auch ans Privatvermögen. Unten: GmbH und AG, die Gesellschafter haften nicht persönlich. Der rote Pfeil des Gläubigers endet am Tresor GmbH-Vermögen, die GmbH haftet mit allem, was ihr gehört. Das Privathaus dahinter ist grün und geschützt. Die Gesellschafter riskieren nur ihre Einlage.</title>
+<rect width="400" height="500" fill="#fff"/>
+<text x="200" y="24" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Wer haftet – und womit?</text>
+
+<!-- ===== Panel A: unbeschränkt ===== -->
+<rect x="12" y="38" width="376" height="200" rx="10" fill="#FBEAEA" stroke="#B3261E" stroke-width="2"/>
+<text x="26" y="62" font-size="15" font-weight="700" fill="#B3261E">unbeschränkt</text>
+<text x="128" y="62" font-size="14" fill="#222">z. B. Einzelunternehmen, OHG</text>
+
+<!-- Gläubiger A -->
+<g fill="#102E69"><circle cx="42" cy="104" r="10"/><path d="M26,150 V128 A16,12 0 0 1 58,128 V150 Z"/></g>
+<rect x="58" y="112" width="24" height="30" rx="2" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<text x="70" y="133" text-anchor="middle" font-size="14" font-weight="700" fill="#B3261E">€</text>
+<text x="50" y="170" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">Gläubiger</text>
+
+<!-- Firmenkasse -->
+<rect x="146" y="112" width="58" height="40" rx="4" fill="#102E69"/>
+<rect x="160" y="120" width="30" height="5" rx="2" fill="#fff"/>
+<text x="175" y="145" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">€</text>
+<text x="175" y="170" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">Firmenkasse</text>
+
+<!-- Privathaus + Auto -->
+<polygon points="262,152 262,120 290,98 318,120 318,152" fill="#fff" stroke="#B3261E" stroke-width="2.5" stroke-linejoin="round"/>
+<rect x="283" y="130" width="14" height="22" fill="#B3261E"/>
+<path d="M326,152 V140 L334,132 H358 L366,140 H374 V152 Z" fill="#B3261E"/>
+<g fill="#333"><circle cx="336" cy="153" r="4"/><circle cx="364" cy="153" r="4"/></g>
+<text x="318" y="174" text-anchor="middle" font-size="13" font-weight="700" fill="#B3261E">Privatvermögen</text>
+
+<!-- Pfeile -->
+<g stroke="#B3261E" stroke-width="3" fill="none"><path d="M86,132 H136"/><path d="M84,114 Q170,62 252,108"/></g>
+<g fill="#B3261E"><path d="M134,125 L146,132 L134,139 Z"/><path d="M246,100 L258,112 L242,113 Z"/></g>
+
+<rect x="56" y="190" width="288" height="32" rx="16" fill="#B3261E"/>
+<text x="200" y="211" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Gläubiger darf auch ans Privatvermögen</text>
+
+<!-- ===== Panel B: GmbH ===== -->
+<rect x="12" y="252" width="376" height="236" rx="10" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2"/>
+<text x="26" y="276" font-size="15" font-weight="700" fill="#102E69">GmbH, AG</text>
+<text x="108" y="276" font-size="14" fill="#222">Gesellschafter haften nicht persönlich</text>
+
+<!-- Gläubiger B -->
+<g fill="#102E69"><circle cx="42" cy="314" r="10"/><path d="M26,360 V338 A16,12 0 0 1 58,338 V360 Z"/></g>
+<rect x="58" y="322" width="24" height="30" rx="2" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<text x="70" y="343" text-anchor="middle" font-size="14" font-weight="700" fill="#B3261E">€</text>
+<text x="50" y="380" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">Gläubiger</text>
+
+<!-- Pfeil endet am Tresor -->
+<path d="M86,340 H128" stroke="#B3261E" stroke-width="3"/>
+<path d="M126,333 L138,340 L126,347 Z" fill="#B3261E"/>
+
+<!-- Tresor -->
+<rect x="140" y="300" width="66" height="66" rx="6" fill="#102E69"/>
+<circle cx="173" cy="333" r="14" fill="none" stroke="#fff" stroke-width="3"/>
+<path d="M173,319 V325 M173,341 V347 M159,333 H165 M181,333 H187" stroke="#fff" stroke-width="2.5"/>
+<text x="173" y="386" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">GmbH-Vermögen</text>
+<text x="173" y="402" text-anchor="middle" font-size="13" fill="#222">haftet mit allem</text>
+
+<!-- Schutzlinie -->
+<path d="M222,296 V372" stroke="#2F7A22" stroke-width="4" stroke-dasharray="6 4"/>
+
+<!-- Privathaus geschützt -->
+<polygon points="262,366 262,330 292,306 322,330 322,366" fill="#fff" stroke="#2F7A22" stroke-width="2.5" stroke-linejoin="round"/>
+<rect x="285" y="342" width="14" height="24" fill="#2F7A22"/>
+<circle cx="340" cy="312" r="13" fill="#2F7A22"/>
+<path d="M333,312 L338,318 L347,306" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="300" y="386" text-anchor="middle" font-size="13" font-weight="700" fill="#1F5A16">Privatvermögen</text>
+<text x="300" y="402" text-anchor="middle" font-size="13" font-weight="700" fill="#1F5A16">geschützt</text>
+
+<!-- Gesellschafter + Geldsack -->
+<rect x="26" y="420" width="348" height="54" rx="8" fill="#fff" stroke="#2F7A22" stroke-width="1.5"/>
+<g fill="#102E69"><circle cx="50" cy="436" r="7"/><path d="M39,464 V450 A11,8 0 0 1 61,450 V464 Z"/></g>
+<path d="M78,440 L84,432 H94 L100,440 Q110,452 102,464 H76 Q68,452 78,440 Z" fill="#D9690B"/>
+<text x="89" y="458" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">€</text>
+<text x="116" y="444" font-size="14" font-weight="700" fill="#102E69">Gesellschafter:</text>
+<text x="116" y="463" font-size="14" fill="#222">Risiko nur die Einlage</text>
+</svg>

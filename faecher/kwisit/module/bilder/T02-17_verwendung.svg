@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Verwendungsrechnung: Wofür wurde das BIP verwendet? Vier grüne Pfeile fließen in den Kasten BIP: C gleich Konsum der privaten Haushalte, I gleich Investitionen, zum Beispiel Server und Maschinen, G gleich Konsumausgaben des Staates, X gleich Exporte, ins Ausland verkauft. Ein orangefarbener Pfeil geht aus dem Kasten heraus: minus M gleich Importe, im Ausland hergestellt, werden abgezogen. Unten die Formel: BIP gleich C plus I plus G plus Klammer X minus M.</title>
+<defs>
+<g id="zeile"><rect x="0" y="0" width="222" height="58" rx="8" fill="#EAF4E7" stroke="#2F7A22" stroke-width="1.5"/>
+<path d="M222,29 H250" stroke="#2F7A22" stroke-width="5"/><path d="M246,20 L262,29 L246,38 Z" fill="#2F7A22"/></g>
+</defs>
+<rect width="400" height="480" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Verwendung: WOFÜR verwendet?</text>
+
+<!-- BIP -->
+<rect x="264" y="46" width="126" height="262" rx="10" fill="#102E69"/>
+<text x="327" y="186" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">BIP</text>
+
+<!-- C -->
+<use href="#zeile" x="10" y="46"/>
+<circle cx="38" cy="75" r="16" fill="#2F7A22"/><text x="38" y="81" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">C</text>
+<text x="62" y="70" font-size="15" font-weight="700" fill="#2F7A22">Konsum</text>
+<text x="62" y="89" font-size="13">der privaten Haushalte</text>
+<!-- I -->
+<use href="#zeile" x="10" y="114"/>
+<circle cx="38" cy="143" r="16" fill="#2F7A22"/><text x="38" y="149" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">I</text>
+<text x="62" y="138" font-size="15" font-weight="700" fill="#2F7A22">Investitionen</text>
+<text x="62" y="157" font-size="13">z. B. Server, Maschinen</text>
+<!-- G -->
+<use href="#zeile" x="10" y="182"/>
+<circle cx="38" cy="211" r="16" fill="#2F7A22"/><text x="38" y="217" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">G</text>
+<text x="62" y="206" font-size="15" font-weight="700" fill="#2F7A22">Staat</text>
+<text x="62" y="225" font-size="13">Konsumausgaben</text>
+<!-- X -->
+<use href="#zeile" x="10" y="250"/>
+<circle cx="38" cy="279" r="16" fill="#2F7A22"/><text x="38" y="285" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">X</text>
+<text x="62" y="274" font-size="15" font-weight="700" fill="#2F7A22">Exporte</text>
+<text x="62" y="293" font-size="13">ins Ausland verkauft</text>
+
+<!-- Import: heraus -->
+<path d="M327,308 V340" stroke="#D9690B" stroke-width="6"/>
+<path d="M315,336 L327,356 L339,336 Z" fill="#D9690B"/>
+<rect x="10" y="360" width="380" height="58" rx="8" fill="#FDF0E4" stroke="#D9690B" stroke-width="2.5"/>
+<text x="26" y="402" font-size="40" font-weight="700" fill="#D9690B">−</text>
+<circle cx="72" cy="389" r="16" fill="#D9690B"/><text x="72" y="395" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">M</text>
+<text x="96" y="384" font-size="15" font-weight="700" fill="#B35A00">Importe werden abgezogen</text>
+<text x="96" y="403" font-size="13">im Ausland hergestellt</text>
+
+<!-- Formel -->
+<rect x="10" y="428" width="380" height="44" rx="8" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<text x="200" y="457" text-anchor="middle" font-size="20" font-weight="700" fill="#102E69">BIP = C + I + G + <tspan fill="#D9690B">(X − M)</tspan></text>
+</svg>

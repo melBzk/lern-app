@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 420" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Nominal und real im Vergleich, Deutschland 2021, Beispielzahlen aus dem Buch, nur Beispiel, nicht lernen. Zwei maßstäbliche Säulen: Die blaue Säule nominal ist plus 6,0 Prozent hoch, mit Preiseffekt. Die kleinere grüne Säule real ist plus 2,9 Prozent hoch, sie zeigt die tatsächliche Mehrleistung. Über der grünen Säule ist der Höhenunterschied rot gestrichelt markiert: Preisanstieg herausgerechnet.</title>
+<rect width="400" height="420" fill="#fff"/>
+<text x="14" y="28" font-size="15" font-weight="700" fill="#102E69">Deutschland 2021 – Beispielzahlen aus dem Buch</text>
+<rect x="14" y="40" width="186" height="24" rx="12" fill="#F0F0F0" stroke="#999" stroke-width="1"/>
+<text x="107" y="57" text-anchor="middle" font-size="13" fill="#555">nur Beispiel, nicht lernen</text>
+
+<!-- Maßstab: 40 px je 1 % ; Grundlinie y=340 -->
+<rect x="40" y="100" width="90" height="240" fill="#102E69"/>
+<text x="85" y="132" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">+6,0 %</text>
+
+<rect x="170" y="224" width="90" height="116" fill="#2F7A22"/>
+<text x="215" y="256" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">+2,9 %</text>
+
+<rect x="170" y="100" width="90" height="124" fill="#F9DEDC" stroke="#B3261E" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="130" y1="100" x2="170" y2="100" stroke="#999" stroke-width="1.5" stroke-dasharray="4 3"/>
+
+<!-- Klammer + Beschriftung -->
+<path d="M268,102 H276 V222 H268 M276,162 H284" fill="none" stroke="#B3261E" stroke-width="2.5"/>
+<text x="290" y="158" font-size="14" font-weight="700" fill="#B3261E">Preisanstieg</text>
+<text x="290" y="176" font-size="14" font-weight="700" fill="#B3261E">heraus-</text>
+<text x="290" y="194" font-size="14" font-weight="700" fill="#B3261E">gerechnet</text>
+
+<line x1="20" y1="340" x2="290" y2="340" stroke="#444" stroke-width="2"/>
+
+<text x="85" y="364" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">nominal</text>
+<text x="85" y="383" text-anchor="middle" font-size="13" fill="#102E69">mit Preiseffekt</text>
+<text x="215" y="364" text-anchor="middle" font-size="16" font-weight="700" fill="#2F7A22">real</text>
+<text x="215" y="383" text-anchor="middle" font-size="13" fill="#2F7A22">tatsächliche</text>
+<text x="215" y="400" text-anchor="middle" font-size="13" fill="#2F7A22">Mehrleistung</text>
+</svg>

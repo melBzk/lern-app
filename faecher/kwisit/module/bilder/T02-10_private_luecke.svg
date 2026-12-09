@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 450" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Private Absicherung schließt die Lücke. Zwei Säulen bis zur gestrichelten Linie gewohnter Lebensstandard. Links ohne eigene Vorsorge: Grundversorgung und Zusatzversorgung reichen nicht bis zur Linie, oben bleibt eine Lücke mit Fragezeichen. Rechts mit eigener Vorsorge: Die Lücke ist mit zwei Bausteinen gefüllt, Berufsunfähigkeitsversicherung und private Altersvorsorge.</title>
+<rect width="400" height="450" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Private Absicherung schließt die Lücke</text>
+<text x="200" y="50" text-anchor="middle" font-size="13" fill="#444">Die Leistungen der Gemeinschaft reichen oft nicht.</text>
+
+<line x1="16" y1="100" x2="384" y2="100" stroke="#102E69" stroke-width="2.5" stroke-dasharray="8 5"/>
+<text x="200" y="90" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">gewohnter Lebensstandard</text>
+
+<!-- links: ohne -->
+<rect x="35" y="104" width="150" height="114" rx="6" fill="#fff" stroke="#999" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="110" y="168" text-anchor="middle" font-size="36" font-weight="700" fill="#D9690B">?</text>
+<text x="110" y="196" text-anchor="middle" font-size="14" font-weight="700" fill="#D9690B">Lücke</text>
+<rect x="35" y="220" width="150" height="50" rx="6" fill="#FBE3CF" stroke="#D9690B" stroke-width="2"/>
+<text x="110" y="250" text-anchor="middle" font-size="13" font-weight="700" fill="#B5560A">2 Zusatzversorgung</text>
+<rect x="35" y="272" width="150" height="118" rx="6" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2"/>
+<text x="110" y="336" text-anchor="middle" font-size="13" font-weight="700" fill="#2F7A22">1 Grundversorgung</text>
+
+<!-- rechts: mit -->
+<rect x="215" y="102" width="150" height="56" rx="6" fill="#102E69"/>
+<text x="290" y="126" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Berufsunfähig-</text>
+<text x="290" y="144" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">keitsversicherung</text>
+<rect x="215" y="162" width="150" height="56" rx="6" fill="#102E69"/>
+<text x="290" y="186" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">private</text>
+<text x="290" y="204" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Altersvorsorge</text>
+<rect x="215" y="220" width="150" height="50" rx="6" fill="#FBE3CF" stroke="#D9690B" stroke-width="2"/>
+<text x="290" y="250" text-anchor="middle" font-size="13" font-weight="700" fill="#B5560A">2 Zusatzversorgung</text>
+<rect x="215" y="272" width="150" height="118" rx="6" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2"/>
+<text x="290" y="336" text-anchor="middle" font-size="13" font-weight="700" fill="#2F7A22">1 Grundversorgung</text>
+
+<line x1="16" y1="392" x2="384" y2="392" stroke="#444" stroke-width="2"/>
+<text x="110" y="416" text-anchor="middle" font-size="14" font-weight="700" fill="#444">ohne</text>
+<text x="110" y="434" text-anchor="middle" font-size="13" fill="#444">eigene Vorsorge</text>
+<text x="290" y="416" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">mit</text>
+<text x="290" y="434" text-anchor="middle" font-size="13" fill="#102E69">eigener Vorsorge (3)</text>
+</svg>

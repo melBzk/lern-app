@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 470" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Praxisfall: Welcher Bereich ruft an? Eine Person im IT-Support mit Headset hat vier Tickets: 1 Lohnabrechnung druckt nicht. 2 Bestellsystem für Lieferanten hängt. 3 Webshop zeigt keine Preise. 4 Programm für den Jahresabschluss startet nicht. Darunter das Haus des Unternehmens mit sieben Bereichen und je einem leeren Kreis zum Zuordnen: Unternehmensführung, Investition und Finanzierung, Personalwesen, Rechnungswesen, Materialwirtschaft, Produktion, Absatz.</title>
+<defs>
+<g id="leer"><circle cx="0" cy="0" r="11" fill="#fff" stroke="#D9690B" stroke-width="2" stroke-dasharray="4 3"/></g>
+</defs>
+<rect width="400" height="470" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Welcher Bereich ruft an?</text>
+
+<!-- Support -->
+<circle cx="40" cy="58" r="11" fill="#102E69"/>
+<path d="M22,96 V82 A18,13 0 0 1 58,82 V96 Z" fill="#102E69"/>
+<path d="M26,60 A14,14 0 0 1 54,60" fill="none" stroke="#D9690B" stroke-width="3"/>
+<rect x="22" y="56" width="6" height="10" rx="2" fill="#D9690B"/>
+<path d="M28,66 Q30,74 38,72" fill="none" stroke="#D9690B" stroke-width="2"/>
+<text x="72" y="68" font-size="15" font-weight="700" fill="#102E69">IT-Support ByteWerk GmbH:</text>
+<text x="72" y="88" font-size="14">4 Tickets kommen herein</text>
+
+<!-- Tickets -->
+<g fill="#fff" stroke="#102E69" stroke-width="1.5">
+<rect x="14" y="108" width="182" height="56" rx="6"/><rect x="204" y="108" width="182" height="56" rx="6"/>
+<rect x="14" y="172" width="182" height="56" rx="6"/><rect x="204" y="172" width="182" height="56" rx="6"/>
+</g>
+<g fill="#102E69"><circle cx="32" cy="136" r="11"/><circle cx="222" cy="136" r="11"/><circle cx="32" cy="200" r="11"/><circle cx="222" cy="200" r="11"/></g>
+<g font-size="13" font-weight="700" fill="#fff" text-anchor="middle"><text x="32" y="141">1</text><text x="222" y="141">2</text><text x="32" y="205">3</text><text x="222" y="205">4</text></g>
+<g font-size="13" fill="#222">
+<text x="50" y="132">Lohnabrechnung</text><text x="50" y="150">druckt nicht</text>
+<text x="240" y="132">Bestellsystem für</text><text x="240" y="150">Lieferanten hängt</text>
+<text x="50" y="196">Webshop zeigt</text><text x="50" y="214">keine Preise</text>
+<text x="240" y="196">Programm für Jahres-</text><text x="240" y="214">abschluss startet nicht</text>
+</g>
+
+<!-- Pfeil -->
+<g fill="#D9690B"><rect x="194" y="234" width="12" height="10"/><path d="M186,242 L200,256 L214,242 Z"/></g>
+<text x="222" y="250" font-size="13" font-weight="700" fill="#B35A00">Welcher Raum?</text>
+
+<!-- Haus -->
+<polygon points="14,316 200,252 386,316" fill="#102E69"/>
+<text x="180" y="307" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Unternehmensführung</text>
+<use href="#leer" x="292" y="302"/>
+<g fill="#EEF2F9" stroke="#102E69" stroke-width="1.5">
+<rect x="14" y="316" width="124" height="70"/><rect x="138" y="316" width="124" height="70"/><rect x="262" y="316" width="124" height="70"/>
+</g>
+<g fill="#E6F2E3" stroke="#2F7A22" stroke-width="1.5">
+<rect x="14" y="386" width="124" height="70"/><rect x="138" y="386" width="124" height="70"/><rect x="262" y="386" width="124" height="70"/>
+</g>
+<g font-size="13" fill="#102E69" text-anchor="middle">
+<text x="76" y="334">Investition und</text><text x="76" y="350">Finanzierung</text>
+<text x="200" y="342">Personalwesen</text>
+<text x="324" y="342">Rechnungswesen</text>
+</g>
+<g font-size="13" fill="#1F5A16" text-anchor="middle">
+<text x="76" y="412">Materialwirtschaft</text>
+<text x="200" y="412">Produktion</text>
+<text x="324" y="412">Absatz</text>
+</g>
+<use href="#leer" x="76" y="370"/><use href="#leer" x="200" y="366"/><use href="#leer" x="324" y="366"/>
+<use href="#leer" x="76" y="434"/><use href="#leer" x="200" y="434"/><use href="#leer" x="324" y="434"/>
+</svg>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 470" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Zwei Arten von Wirtschaftswachstum. Oben: quantitativ heißt MEHR. Eine Fabrik mit Förderband, auf dem viele gleiche Kisten liegen, daneben BIP mit Pfeil nach oben, zum Beispiel mehr Autos, mehr Brote. Unten: qualitativ heißt BESSER, mit drei Symbolen: eine Fabrik mit grünem Blatt und Stecker für sparsame und umweltschonende Produktion, ein Liegestuhl mit Uhr für mehr Freizeit und ein Doktorhut für bessere Ausbildung.</title>
+<defs>
+<g id="kiste"><rect width="26" height="20" rx="2" fill="#FBE9D9" stroke="#B35A00" stroke-width="2"/><line x1="13" y1="0" x2="13" y2="20" stroke="#D9690B" stroke-width="2.5"/></g>
+</defs>
+<rect width="400" height="470" fill="#fff"/>
+<text x="14" y="28" font-size="17" font-weight="700" fill="#102E69">Zwei Arten von Wirtschaftswachstum</text>
+
+<!-- ===== quantitativ ===== -->
+<rect x="12" y="42" width="376" height="180" rx="10" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<text x="26" y="68" font-size="17" font-weight="700" fill="#102E69">quantitativ = MEHR</text>
+
+<path d="M24,178 V128 L44,116 V128 L64,116 V128 L84,116 V128 H94 V98 H108 V178 Z" fill="#102E69"/>
+<rect x="34" y="150" width="12" height="12" fill="#fff"/><rect x="58" y="150" width="12" height="12" fill="#fff"/>
+<!-- Förderband -->
+<rect x="108" y="170" width="208" height="10" rx="5" fill="#666"/>
+<g fill="#fff" stroke="#666" stroke-width="2"><circle cx="118" cy="186" r="5"/><circle cx="162" cy="186" r="5"/><circle cx="206" cy="186" r="5"/><circle cx="250" cy="186" r="5"/><circle cx="294" cy="186" r="5"/></g>
+<use href="#kiste" xlink:href="#kiste" x="116" y="150"/>
+<use href="#kiste" xlink:href="#kiste" x="148" y="150"/>
+<use href="#kiste" xlink:href="#kiste" x="180" y="150"/>
+<use href="#kiste" xlink:href="#kiste" x="212" y="150"/>
+<use href="#kiste" xlink:href="#kiste" x="244" y="150"/>
+<use href="#kiste" xlink:href="#kiste" x="276" y="150"/>
+<use href="#kiste" xlink:href="#kiste" x="180" y="130"/>
+<use href="#kiste" xlink:href="#kiste" x="212" y="130"/>
+<use href="#kiste" xlink:href="#kiste" x="244" y="130"/>
+<use href="#kiste" xlink:href="#kiste" x="276" y="130"/>
+<use href="#kiste" xlink:href="#kiste" x="244" y="110"/>
+<use href="#kiste" xlink:href="#kiste" x="276" y="110"/>
+
+<text x="352" y="150" text-anchor="middle" font-size="20" font-weight="700" fill="#102E69">BIP</text>
+<path d="M352,182 V160 M343,169 L352,159 L361,169" fill="none" stroke="#D9690B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="26" y="210" font-size="13" fill="#444">z. B. mehr Autos, mehr Brote</text>
+
+<!-- ===== qualitativ ===== -->
+<rect x="12" y="236" width="376" height="222" rx="10" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2"/>
+<text x="26" y="262" font-size="17" font-weight="700" fill="#2F7A22">qualitativ = BESSER</text>
+
+<!-- 1: sparsam und umweltschonend -->
+<path d="M36,358 V322 L50,313 V322 L64,313 V322 L78,313 V322 H84 V300 H94 V358 Z" fill="#2F7A22"/>
+<path d="M98,312 C98,290 118,284 126,284 C126,300 118,314 98,312 Z" fill="#fff" stroke="#2F7A22" stroke-width="2.5"/>
+<path d="M100,310 L118,292" stroke="#2F7A22" stroke-width="2"/>
+<rect x="100" y="334" width="16" height="14" rx="2" fill="#2F7A22"/>
+<path d="M104,334 V326 M112,334 V326 M108,348 V360" stroke="#2F7A22" stroke-width="2.5"/>
+<text x="74" y="392" text-anchor="middle" font-size="13" font-weight="700" fill="#1F5316">sparsam und</text>
+<text x="74" y="409" text-anchor="middle" font-size="13" font-weight="700" fill="#1F5316">umweltschonend</text>
+
+<!-- 2: mehr Freizeit -->
+<path d="M164,338 H208 L224,308" fill="none" stroke="#2F7A22" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M170,338 V356 M204,338 V356" stroke="#2F7A22" stroke-width="4" stroke-linecap="round"/>
+<circle cx="186" cy="302" r="15" fill="#fff" stroke="#2F7A22" stroke-width="2.5"/>
+<path d="M186,292 V302 H194" fill="none" stroke="#2F7A22" stroke-width="2.5" stroke-linecap="round"/>
+<text x="200" y="392" text-anchor="middle" font-size="13" font-weight="700" fill="#1F5316">mehr</text>
+<text x="200" y="409" text-anchor="middle" font-size="13" font-weight="700" fill="#1F5316">Freizeit</text>
+
+<!-- 3: bessere Ausbildung -->
+<path d="M326,300 L366,316 L326,332 L286,316 Z" fill="#2F7A22"/>
+<path d="M304,324 V344 C314,354 338,354 348,344 V324 L326,333 Z" fill="#2F7A22"/>
+<path d="M366,316 V340" stroke="#2F7A22" stroke-width="2.5"/>
+<circle cx="366" cy="343" r="4" fill="#2F7A22"/>
+<text x="326" y="392" text-anchor="middle" font-size="13" font-weight="700" fill="#1F5316">bessere</text>
+<text x="326" y="409" text-anchor="middle" font-size="13" font-weight="700" fill="#1F5316">Ausbildung</text>
+</svg>

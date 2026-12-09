@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Rentendynamisierung: Renten folgen der Lohnentwicklung. Liniendiagramm mit Jahren nach rechts und Euro nach oben. Die Linie Löhne steigt in Stufen. Die Linie Renten darunter steigt jeweils mit, gestrichelte Pfeile zeigen die Anpassung. Dynamisch heißt beweglich.</title>
+<rect width="400" height="400" fill="#fff"/>
+<rect x="14" y="10" width="372" height="50" rx="10" fill="#102E69"/>
+<text x="200" y="31" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">Rentendynamisierung:</text>
+<text x="200" y="50" text-anchor="middle" font-size="14" fill="#fff">Renten folgen der Lohnentwicklung</text>
+<rect x="210" y="72" width="170" height="26" rx="13" fill="#FBE3CF" stroke="#D9690B" stroke-width="1.5"/>
+<text x="295" y="90" text-anchor="middle" font-size="13" font-weight="700" fill="#D9690B">dynamisch = beweglich</text>
+
+<!-- Achsen -->
+<g stroke="#444" stroke-width="2"><line x1="50" y1="350" x2="380" y2="350"/><line x1="50" y1="350" x2="50" y2="104"/></g>
+<path d="M44,108 L50,96 L56,108 Z" fill="#444"/><path d="M376,344 L388,350 L376,356 Z" fill="#444"/>
+<text x="58" y="112" font-size="13" fill="#444">Euro</text>
+<text x="380" y="374" text-anchor="end" font-size="13" fill="#444">Jahre</text>
+
+<!-- Löhne -->
+<path d="M50,250 H120 V215 H190 V180 H260 V145 H330 V118 H372" fill="none" stroke="#102E69" stroke-width="4"/>
+<text x="58" y="240" font-size="15" font-weight="700" fill="#102E69">Löhne</text>
+<!-- Renten -->
+<path d="M50,322 H140 V297 H210 V272 H280 V247 H350 V222 H372" fill="none" stroke="#2F7A22" stroke-width="4"/>
+<text x="58" y="340" font-size="15" font-weight="700" fill="#2F7A22">Renten</text>
+
+<!-- Anpassung -->
+<g stroke="#D9690B" stroke-width="2.5" stroke-dasharray="5 4">
+<line x1="122" y1="222" x2="136" y2="284"/>
+<line x1="192" y1="187" x2="206" y2="259"/>
+<line x1="262" y1="152" x2="276" y2="234"/>
+<line x1="332" y1="125" x2="346" y2="209"/>
+</g>
+<g fill="#D9690B">
+<path d="M130,282 L138,296 L142,280 Z"/>
+<path d="M200,257 L208,271 L212,255 Z"/>
+<path d="M270,232 L278,246 L282,230 Z"/>
+<path d="M340,207 L348,221 L352,205 Z"/>
+</g>
+<text x="118" y="282" text-anchor="end" font-size="13" font-weight="700" fill="#D9690B">Anpassung</text>
+</svg>

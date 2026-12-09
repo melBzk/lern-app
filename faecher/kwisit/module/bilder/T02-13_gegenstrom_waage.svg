@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Waage im Gleichgewicht. Linke Schale, dunkelblau: Paket und arbeitende Person, Beschriftung Güterstrom. Rechte Schale, orange: Geldstapel, Beschriftung Geldstrom. Darunter: Im einfachen Kreislauf sind beide gleich groß. Grauer Zusatz: Mit dem Staat gibt es Geld ohne Gegenstrom, zum Beispiel Kindergeld und Subventionen, siehe T02-14.</title>
+<rect width="400" height="400" fill="#fff"/>
+
+<!-- Ständer -->
+<polygon points="200,56 186,240 214,240" fill="#555"/>
+<rect x="150" y="240" width="100" height="12" rx="4" fill="#555"/>
+<circle cx="200" cy="58" r="8" fill="#555"/>
+<!-- Balken waagerecht -->
+<rect x="70" y="54" width="260" height="8" rx="4" fill="#555"/>
+<!-- Seile -->
+<g stroke="#555" stroke-width="2"><line x1="90" y1="62" x2="44" y2="150"/><line x1="90" y1="62" x2="136" y2="150"/><line x1="310" y1="62" x2="264" y2="150"/><line x1="310" y1="62" x2="356" y2="150"/></g>
+<!-- Schalen -->
+<path d="M34,150 H146 A56,26 0 0 1 34,150 Z" fill="#DCE6F5" stroke="#102E69" stroke-width="2.5"/>
+<path d="M254,150 H366 A56,26 0 0 1 254,150 Z" fill="#FBE9D9" stroke="#D9690B" stroke-width="2.5"/>
+<!-- Inhalt links: Paket + Person -->
+<rect x="52" y="118" width="38" height="32" fill="#fff" stroke="#102E69" stroke-width="2.5"/>
+<line x1="71" y1="118" x2="71" y2="150" stroke="#102E69" stroke-width="2"/>
+<circle cx="114" cy="112" r="8" fill="#102E69"/>
+<path d="M101,150 V132 A13,10 0 0 1 127,132 V150 Z" fill="#102E69"/>
+<!-- Inhalt rechts: Münzstapel -->
+<g fill="#FBE9D9" stroke="#D9690B" stroke-width="2.5">
+<rect x="276" y="138" width="44" height="12" rx="5"/><rect x="276" y="126" width="44" height="12" rx="5"/><rect x="276" y="114" width="44" height="12" rx="5"/>
+<rect x="324" y="138" width="30" height="12" rx="5"/><rect x="324" y="126" width="30" height="12" rx="5"/>
+</g>
+<!-- Beschriftung -->
+<text x="90" y="204" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">Güterstrom</text>
+<text x="310" y="204" text-anchor="middle" font-size="16" font-weight="700" fill="#B35A00">Geldstrom</text>
+<text x="200" y="40" text-anchor="middle" font-size="22" font-weight="700" fill="#2F7A22">=</text>
+
+<!-- Aussage -->
+<rect x="14" y="270" width="372" height="44" rx="10" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2"/>
+<text x="200" y="298" text-anchor="middle" font-size="16" font-weight="700" fill="#2F7A22">Einfacher Kreislauf: gleich groß</text>
+<!-- Zusatz -->
+<rect x="14" y="328" width="372" height="60" rx="8" fill="#F1F1F1" stroke="#888" stroke-width="1.5"/>
+<text x="26" y="352" font-size="13" fill="#444"><tspan font-weight="700">Aber mit Staat (T02-14):</tspan> Kindergeld,</text>
+<text x="26" y="372" font-size="13" fill="#444">Subventionen → <tspan font-weight="700">kein Gegenstrom</tspan></text>
+</svg>

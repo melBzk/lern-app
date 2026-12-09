@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 350" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Zeitstrahl Lebensalter 62 bis 69 für Jahrgang 1964 und jünger, drei Altersrenten übereinander. Erstens Regelaltersrente, Wartezeit 5 Jahre: ab 67 ohne Abschlag. Zweitens Altersrente für langjährig Versicherte, Wartezeit 35 Jahre: von 63 bis 67 früher möglich, aber mit Abschlag, ab 67 ohne Abschlag. Drittens Altersrente für besonders langjährig Versicherte, Wartezeit 45 Jahre: ab 65 ohne Abschlag. Markierungen bei 63, 65 und 67.</title>
+<rect width="400" height="350" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Altersrenten: ab wann?</text>
+<text x="200" y="46" text-anchor="middle" font-size="13" fill="#555">Jahrgang 1964 und jünger</text>
+
+<!-- Hilfslinien 63 / 65 / 67 -->
+<g stroke="#102E69" stroke-width="1.5" stroke-dasharray="4 4">
+<line x1="80" y1="62" x2="80" y2="286"/><line x1="180" y1="62" x2="180" y2="286"/><line x1="280" y1="62" x2="280" y2="286"/>
+</g>
+
+<!-- Bahn 1 -->
+<rect x="10" y="64" width="380" height="22" fill="#fff"/>
+<text x="14" y="80" font-weight="700" fill="#102E69">1 · Regelaltersrente · Wartezeit 5 J.</text>
+<line x1="30" y1="106" x2="280" y2="106" stroke="#c3cad6" stroke-width="3"/>
+<path d="M280,90 H382 L392,106 L382,122 H280 Z" fill="#2F7A22"/>
+<text x="332" y="111" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">ohne Abschlag</text>
+
+<!-- Bahn 2 -->
+<rect x="10" y="136" width="380" height="22" fill="#fff"/>
+<text x="14" y="152" font-weight="700" fill="#102E69">2 · langjährig Versicherte · Wartezeit 35 J.</text>
+<line x1="30" y1="178" x2="80" y2="178" stroke="#c3cad6" stroke-width="3"/>
+<rect x="80" y="162" width="200" height="32" fill="#FBE9D9" stroke="#D9690B" stroke-width="2" stroke-dasharray="6 4"/>
+<!-- Schere -->
+<g stroke="#D9690B" stroke-width="2" fill="none"><circle cx="92" cy="172" r="4"/><circle cx="92" cy="184" r="4"/><line x1="95" y1="174" x2="106" y2="183"/><line x1="95" y1="182" x2="106" y2="173"/></g>
+<text x="112" y="176" font-size="13" fill="#7A3A00">früher möglich,</text>
+<text x="112" y="190" font-size="13" font-weight="700" fill="#7A3A00">MIT Abschlag</text>
+<path d="M280,162 H382 L392,178 L382,194 H280 Z" fill="#2F7A22"/>
+<text x="332" y="183" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">ohne Abschlag</text>
+
+<!-- Bahn 3 -->
+<rect x="10" y="208" width="380" height="22" fill="#fff"/>
+<text x="14" y="224" font-weight="700" fill="#102E69">3 · besonders langjährig Versicherte · Wartezeit 45 J.</text>
+<line x1="30" y1="250" x2="180" y2="250" stroke="#c3cad6" stroke-width="3"/>
+<path d="M180,234 H382 L392,250 L382,266 H180 Z" fill="#2F7A22"/>
+<text x="286" y="255" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">ohne Abschlag</text>
+
+<!-- Achse -->
+<line x1="30" y1="290" x2="384" y2="290" stroke="#555" stroke-width="2"/>
+<path d="M380,284 L392,290 L380,296 Z" fill="#555"/>
+<g stroke="#555" stroke-width="2">
+<line x1="30" y1="286" x2="30" y2="294"/><line x1="130" y1="286" x2="130" y2="294"/><line x1="230" y1="286" x2="230" y2="294"/><line x1="330" y1="286" x2="330" y2="294"/>
+</g>
+<g font-size="13" fill="#555" text-anchor="middle"><text x="30" y="310">62</text><text x="130" y="310">64</text><text x="230" y="310">66</text><text x="330" y="310">68</text></g>
+<g font-size="17" font-weight="700" fill="#102E69" text-anchor="middle"><text x="80" y="312">63</text><text x="180" y="312">65</text><text x="280" y="312">67</text></g>
+<text x="200" y="338" text-anchor="middle" font-size="13" fill="#444">Lebensalter in Jahren →</text>
+</svg>

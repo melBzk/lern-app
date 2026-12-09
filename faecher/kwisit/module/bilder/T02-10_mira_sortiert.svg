@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Mira sortiert ihre Absicherung. Mira mit Baby legt Karten in drei Kisten. Krankenkasse zahlt den Arzt kommt in Kiste 1 Grundversorgung. Elterngeld und Kindergeld kommen in Kiste 2 Zusatzversorgung. Berufsunfähigkeitsversicherung kommt in Kiste 3 private Absicherung.</title>
+<rect width="400" height="400" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Mira sortiert ihre Absicherung</text>
+
+<!-- Mira mit Baby -->
+<g fill="#5B4A9E"><circle cx="200" cy="58" r="11"/><path d="M182,108 V88 A18,15 0 0 1 218,88 V108 Z"/></g>
+<ellipse cx="216" cy="96" rx="13" ry="8" fill="#FBE3CF" stroke="#D9690B" stroke-width="1.5"/>
+<circle cx="226" cy="91" r="6" fill="#F0C8A4"/>
+<text x="200" y="128" text-anchor="middle" font-size="14" font-weight="700" fill="#5B4A9E">Mira</text>
+
+<!-- Karten -->
+<g fill="#fff" stroke="#999" stroke-width="1.5">
+<rect x="8" y="144" width="120" height="50" rx="6"/>
+<rect x="140" y="144" width="120" height="30" rx="6"/>
+<rect x="140" y="180" width="120" height="30" rx="6"/>
+<rect x="272" y="144" width="120" height="50" rx="6"/>
+</g>
+<g text-anchor="middle" font-size="13">
+<text x="68" y="165">Krankenkasse</text><text x="68" y="183">zahlt den Arzt</text>
+<text x="200" y="164">Elterngeld</text>
+<text x="200" y="200">Kindergeld</text>
+<text x="332" y="165">Berufsunfähig-</text><text x="332" y="183">keitsversicherung</text>
+</g>
+
+<!-- Pfeile -->
+<g stroke-width="4"><line x1="68" y1="200" x2="68" y2="248" stroke="#2F7A22"/><line x1="200" y1="216" x2="200" y2="248" stroke="#D9690B"/><line x1="332" y1="200" x2="332" y2="248" stroke="#102E69"/></g>
+<path d="M59,246 L68,260 L77,246 Z" fill="#2F7A22"/>
+<path d="M191,246 L200,260 L209,246 Z" fill="#D9690B"/>
+<path d="M323,246 L332,260 L341,246 Z" fill="#102E69"/>
+
+<!-- Kisten -->
+<path d="M10,268 H126 L120,386 H16 Z" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2.5"/>
+<path d="M142,268 H258 L252,386 H148 Z" fill="#FBE3CF" stroke="#D9690B" stroke-width="2.5"/>
+<path d="M274,268 H390 L384,386 H280 Z" fill="#DCE6F5" stroke="#102E69" stroke-width="2.5"/>
+<g text-anchor="middle" font-weight="700">
+<text x="68" y="314" font-size="28" fill="#2F7A22">1</text>
+<text x="68" y="340" font-size="13" fill="#2F7A22">Grund-</text><text x="68" y="358" font-size="13" fill="#2F7A22">versorgung</text>
+<text x="200" y="314" font-size="28" fill="#B5560A">2</text>
+<text x="200" y="340" font-size="13" fill="#B5560A">Zusatz-</text><text x="200" y="358" font-size="13" fill="#B5560A">versorgung</text>
+<text x="332" y="314" font-size="28" fill="#102E69">3</text>
+<text x="332" y="340" font-size="13" fill="#102E69">private</text><text x="332" y="358" font-size="13" fill="#102E69">Absicherung</text>
+</g>
+</svg>

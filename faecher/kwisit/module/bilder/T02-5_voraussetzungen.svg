@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 470" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Checkliste auf einem Klemmbrett: Wer bekommt Grundsicherungsgeld? Alle vier Bedingungen müssen stimmen, jede hat einen grünen Haken. 1, Kalender: Alter ab 15 bis zur Regelaltersgrenze, je nach Jahrgang 65 bis 67. 2, Schraubenschlüssel: erwerbsfähig, kann grundsätzlich arbeiten. 3, leere Geldbörse: hilfebedürftig, eigenes Geld reicht nicht, das wird geprüft. 4, Haus: lebt gewöhnlich in Deutschland. Darunter ein durchgestrichenes Kästchen: vorher Beiträge gezahlt? Das wird nicht gefragt.</title>
+<rect width="400" height="470" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="18" font-weight="700" fill="#102E69">Wer bekommt Grundsicherungsgeld?</text>
+
+<!-- Klemmbrett -->
+<rect x="14" y="48" width="372" height="318" rx="12" fill="#C8A878"/>
+<rect x="26" y="64" width="348" height="292" rx="4" fill="#fff" stroke="#8a6a45" stroke-width="1.5"/>
+<rect x="150" y="40" width="100" height="26" rx="6" fill="#757575"/>
+<text x="200" y="92" text-anchor="middle" font-size="16" font-weight="700" fill="#2F7A22">Alle vier müssen stimmen</text>
+
+<!-- Haken-Kästchen -->
+<g fill="#E6F2E3" stroke="#2F7A22" stroke-width="2.5">
+<rect x="38" y="110" width="28" height="28" rx="4"/>
+<rect x="38" y="172" width="28" height="28" rx="4"/>
+<rect x="38" y="234" width="28" height="28" rx="4"/>
+<rect x="38" y="296" width="28" height="28" rx="4"/>
+</g>
+<g fill="none" stroke="#2F7A22" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M44,124 l6,7 l11,-14"/><path d="M44,186 l6,7 l11,-14"/><path d="M44,248 l6,7 l11,-14"/><path d="M44,310 l6,7 l11,-14"/>
+</g>
+
+<!-- 1 Kalender -->
+<rect x="80" y="112" width="28" height="26" rx="3" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<rect x="80" y="112" width="28" height="8" fill="#102E69"/>
+<g stroke="#102E69" stroke-width="2.5" stroke-linecap="round"><line x1="87" y1="108" x2="87" y2="115"/><line x1="101" y1="108" x2="101" y2="115"/></g>
+<text x="120" y="121" font-size="15" font-weight="700" fill="#102E69">ab 15 bis zur Regelaltersgrenze</text>
+<text x="120" y="140" font-size="13" fill="#444">(je nach Jahrgang 65 bis 67)</text>
+
+<!-- 2 Schraubenschlüssel -->
+<g stroke="#102E69" stroke-width="5" stroke-linecap="round" fill="none">
+<line x1="85" y1="197" x2="99" y2="183"/>
+</g>
+<circle cx="102" cy="180" r="7" fill="none" stroke="#102E69" stroke-width="3.5"/>
+<path d="M102,180 l7,-7" stroke="#fff" stroke-width="5"/>
+<text x="120" y="183" font-size="15" font-weight="700" fill="#102E69">erwerbsfähig</text>
+<text x="120" y="202" font-size="13" fill="#444">kann grundsätzlich arbeiten</text>
+
+<!-- 3 leere Geldbörse -->
+<rect x="80" y="238" width="30" height="22" rx="4" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<path d="M80,246 H110" stroke="#102E69" stroke-width="2"/>
+<circle cx="104" cy="252" r="2.5" fill="#102E69"/>
+<text x="120" y="245" font-size="15" font-weight="700" fill="#102E69">hilfebedürftig</text>
+<text x="120" y="264" font-size="13" fill="#444">eigenes Geld reicht nicht (wird geprüft)</text>
+
+<!-- 4 Haus -->
+<path d="M78,312 L94,298 L110,312 Z" fill="#102E69"/>
+<rect x="82" y="312" width="24" height="14" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<rect x="91" y="317" width="6" height="9" fill="#102E69"/>
+<text x="120" y="307" font-size="15" font-weight="700" fill="#102E69">lebt gewöhnlich</text>
+<text x="120" y="326" font-size="15" font-weight="700" fill="#102E69">in Deutschland</text>
+
+<!-- nicht gefragt -->
+<rect x="14" y="386" width="372" height="72" rx="10" fill="#FDF0E6" stroke="#D9690B" stroke-width="2.5"/>
+<rect x="30" y="406" width="28" height="28" rx="4" fill="#fff" stroke="#9e9e9e" stroke-width="2.5"/>
+<path d="M33,409 l22,22 M55,409 l-22,22" stroke="#D9690B" stroke-width="3.5" stroke-linecap="round"/>
+<text x="72" y="414" font-size="14" fill="#555">Vorher Beiträge gezahlt?</text>
+<text x="72" y="438" font-size="16" font-weight="700" fill="#B35A00">wird NICHT gefragt</text>
+</svg>

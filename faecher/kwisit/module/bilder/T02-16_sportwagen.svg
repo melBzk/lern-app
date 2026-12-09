@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 530" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Das Sportwagen-Beispiel. Jahr 01: 20 Sportwagen zu je 1 Million Euro, Summe 20 Millionen Euro. Jahr 02: 15 Sportwagen zu je 2 Millionen Euro, Summe 30 Millionen Euro. Darunter maßstäbliche Balken. Nominal, also mit den Preisen des jeweiligen Jahres: von 20 auf 30 Millionen Euro, plus 10, Pfeil nach oben. Real, also mit dem festen Preis von Jahr 01 (Vorjahr und Basisjahr): von 20 auf 15 Millionen Euro, minus 5, Pfeil nach unten. Unten: Weniger Autos, aber höheres nominales BIP, nur wegen der Preise.</title>
+<defs>
+<g id="auto">
+<path d="M1,9 Q2,6 8,6 L12,1 H21 L25,6 Q29,6 30,10 V14 H1 Z" fill="#102E69"/>
+<circle cx="8" cy="15" r="3.5" fill="#102E69" stroke="#fff" stroke-width="1.5"/>
+<circle cx="23" cy="15" r="3.5" fill="#102E69" stroke="#fff" stroke-width="1.5"/>
+</g>
+</defs>
+<rect width="400" height="530" fill="#fff"/>
+<text x="14" y="28" font-size="17" font-weight="700" fill="#102E69">Das Sportwagen-Beispiel</text>
+<line x1="200" y1="44" x2="200" y2="254" stroke="#BBB" stroke-width="1.5"/>
+
+<!-- Jahr 01 -->
+<text x="100" y="62" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">Jahr 01</text>
+<rect x="30" y="72" width="140" height="26" rx="13" fill="#DCE6F5" stroke="#102E69" stroke-width="1.5"/>
+<text x="100" y="90" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">1 Mio. € je Stück</text>
+<use href="#auto" xlink:href="#auto" x="16" y="110"/>
+<use href="#auto" xlink:href="#auto" x="52" y="110"/>
+<use href="#auto" xlink:href="#auto" x="88" y="110"/>
+<use href="#auto" xlink:href="#auto" x="124" y="110"/>
+<use href="#auto" xlink:href="#auto" x="160" y="110"/>
+<use href="#auto" xlink:href="#auto" x="16" y="134"/>
+<use href="#auto" xlink:href="#auto" x="52" y="134"/>
+<use href="#auto" xlink:href="#auto" x="88" y="134"/>
+<use href="#auto" xlink:href="#auto" x="124" y="134"/>
+<use href="#auto" xlink:href="#auto" x="160" y="134"/>
+<use href="#auto" xlink:href="#auto" x="16" y="158"/>
+<use href="#auto" xlink:href="#auto" x="52" y="158"/>
+<use href="#auto" xlink:href="#auto" x="88" y="158"/>
+<use href="#auto" xlink:href="#auto" x="124" y="158"/>
+<use href="#auto" xlink:href="#auto" x="160" y="158"/>
+<use href="#auto" xlink:href="#auto" x="16" y="182"/>
+<use href="#auto" xlink:href="#auto" x="52" y="182"/>
+<use href="#auto" xlink:href="#auto" x="88" y="182"/>
+<use href="#auto" xlink:href="#auto" x="124" y="182"/>
+<use href="#auto" xlink:href="#auto" x="160" y="182"/>
+<text x="100" y="224" text-anchor="middle">20 Autos × 1 Mio. €</text>
+<text x="100" y="246" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">= 20 Mio. €</text>
+
+<!-- Jahr 02 -->
+<text x="300" y="62" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">Jahr 02</text>
+<rect x="230" y="72" width="140" height="26" rx="13" fill="#FBE9D9" stroke="#D9690B" stroke-width="2"/>
+<text x="300" y="90" text-anchor="middle" font-size="13" font-weight="700" fill="#B35A00">2 Mio. € je Stück</text>
+<use href="#auto" xlink:href="#auto" x="212" y="110"/>
+<use href="#auto" xlink:href="#auto" x="248" y="110"/>
+<use href="#auto" xlink:href="#auto" x="284" y="110"/>
+<use href="#auto" xlink:href="#auto" x="320" y="110"/>
+<use href="#auto" xlink:href="#auto" x="356" y="110"/>
+<use href="#auto" xlink:href="#auto" x="212" y="134"/>
+<use href="#auto" xlink:href="#auto" x="248" y="134"/>
+<use href="#auto" xlink:href="#auto" x="284" y="134"/>
+<use href="#auto" xlink:href="#auto" x="320" y="134"/>
+<use href="#auto" xlink:href="#auto" x="356" y="134"/>
+<use href="#auto" xlink:href="#auto" x="212" y="158"/>
+<use href="#auto" xlink:href="#auto" x="248" y="158"/>
+<use href="#auto" xlink:href="#auto" x="284" y="158"/>
+<use href="#auto" xlink:href="#auto" x="320" y="158"/>
+<use href="#auto" xlink:href="#auto" x="356" y="158"/>
+<text x="300" y="224" text-anchor="middle">15 Autos × 2 Mio. €</text>
+<text x="300" y="246" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">= 30 Mio. €</text>
+
+<line x1="12" y1="264" x2="388" y2="264" stroke="#BBB" stroke-width="1.5"/>
+
+<!-- nominal (Maßstab: 6 px je 1 Mio. €) -->
+<text x="14" y="290" font-size="15" font-weight="700" fill="#102E69">nominal – Preise des jeweiligen Jahres</text>
+<text x="14" y="315" font-size="13">Jahr 01</text>
+<rect x="72" y="300" width="120" height="20" fill="#102E69"/>
+<text x="200" y="315" font-size="14">20 Mio. €</text>
+<text x="14" y="343" font-size="13">Jahr 02</text>
+<rect x="72" y="328" width="180" height="20" fill="#102E69"/>
+<text x="260" y="343" font-size="14" font-weight="700" fill="#102E69">30 Mio. € (+10)</text>
+<path d="M376,346 V328 M369,335 L376,327 L383,335" fill="none" stroke="#102E69" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+<!-- real -->
+<text x="14" y="384" font-size="15" font-weight="700" fill="#2F7A22">real – fester Preis von Jahr 01 (1 Mio. €)</text>
+<text x="14" y="409" font-size="13">Jahr 01</text>
+<rect x="72" y="394" width="120" height="20" fill="#2F7A22"/>
+<text x="200" y="409" font-size="14">20 Mio. €</text>
+<text x="14" y="437" font-size="13">Jahr 02</text>
+<rect x="72" y="422" width="90" height="20" fill="#2F7A22"/>
+<text x="170" y="437" font-size="14" font-weight="700" fill="#2F7A22">15 Mio. € (−5)</text>
+<path d="M376,404 V422 M369,415 L376,423 L383,415" fill="none" stroke="#2F7A22" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+<!-- Fazit -->
+<rect x="12" y="460" width="376" height="58" rx="10" fill="#FBE9D9" stroke="#D9690B" stroke-width="2"/>
+<text x="200" y="484" text-anchor="middle" font-size="14" font-weight="700" fill="#7A3A00">Weniger Autos, aber höheres nominales BIP –</text>
+<text x="200" y="505" text-anchor="middle" font-size="14" font-weight="700" fill="#B35A00">nur wegen der Preise</text>
+</svg>

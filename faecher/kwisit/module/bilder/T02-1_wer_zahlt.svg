@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Wer zahlt den Beitrag? Fünf Münzstapel: Bei Kranken-, Pflege-, Renten- und Arbeitslosenversicherung zahlen die Beschäftigten (Arbeitnehmer) und der Betrieb (Arbeitgeber) je die Hälfte. Die Unfallversicherung zahlt der Betrieb (Arbeitgeber) allein, zu 100 Prozent. Zusammen rund 40 Prozent vom Bruttolohn.</title>
+<rect width="400" height="440" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Wer zahlt den Beitrag?</text>
+<rect x="20" y="40" width="14" height="14" fill="#102E69"/>
+<text x="40" y="52" font-size="13" fill="#222">Arbeitnehmer = die Beschäftigten</text>
+<rect x="20" y="62" width="14" height="14" fill="#2F7A22"/>
+<text x="40" y="74" font-size="13" fill="#222">Arbeitgeber = der Betrieb (zahlt den Lohn)</text>
+<rect x="16.0" y="124" width="56" height="90" fill="#102E69"/>
+<rect x="16.0" y="214" width="56" height="90" fill="#2F7A22"/>
+<ellipse cx="44" cy="124" rx="28.0" ry="7" fill="#3D5A96"/>
+<text x="44" y="164" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">Arbeit-</text>
+<text x="44" y="178" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">nehmer</text>
+<text x="44" y="198" text-anchor="middle" font-size="14" fill="#fff">½</text>
+<text x="44" y="250" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">Arbeit-</text>
+<text x="44" y="264" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">geber</text>
+<text x="44" y="284" text-anchor="middle" font-size="14" fill="#fff">½</text>
+<text x="44" y="346" text-anchor="middle" font-size="14" fill="#444">50 / 50</text>
+<ellipse cx="44" cy="304" rx="28.0" ry="7" fill="#2F7A22"/>
+<text x="44" y="328" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">KV</text>
+<rect x="94.0" y="124" width="56" height="90" fill="#102E69"/>
+<rect x="94.0" y="214" width="56" height="90" fill="#2F7A22"/>
+<ellipse cx="122" cy="124" rx="28.0" ry="7" fill="#3D5A96"/>
+<text x="122" y="164" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">Arbeit-</text>
+<text x="122" y="178" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">nehmer</text>
+<text x="122" y="198" text-anchor="middle" font-size="14" fill="#fff">½</text>
+<text x="122" y="250" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">Arbeit-</text>
+<text x="122" y="264" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">geber</text>
+<text x="122" y="284" text-anchor="middle" font-size="14" fill="#fff">½</text>
+<text x="122" y="346" text-anchor="middle" font-size="14" fill="#444">50 / 50</text>
+<ellipse cx="122" cy="304" rx="28.0" ry="7" fill="#2F7A22"/>
+<text x="122" y="328" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">PV</text>
+<rect x="172.0" y="124" width="56" height="90" fill="#102E69"/>
+<rect x="172.0" y="214" width="56" height="90" fill="#2F7A22"/>
+<ellipse cx="200" cy="124" rx="28.0" ry="7" fill="#3D5A96"/>
+<text x="200" y="164" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">Arbeit-</text>
+<text x="200" y="178" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">nehmer</text>
+<text x="200" y="198" text-anchor="middle" font-size="14" fill="#fff">½</text>
+<text x="200" y="250" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">Arbeit-</text>
+<text x="200" y="264" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">geber</text>
+<text x="200" y="284" text-anchor="middle" font-size="14" fill="#fff">½</text>
+<text x="200" y="346" text-anchor="middle" font-size="14" fill="#444">50 / 50</text>
+<ellipse cx="200" cy="304" rx="28.0" ry="7" fill="#2F7A22"/>
+<text x="200" y="328" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">RV</text>
+<rect x="250.0" y="124" width="56" height="90" fill="#102E69"/>
+<rect x="250.0" y="214" width="56" height="90" fill="#2F7A22"/>
+<ellipse cx="278" cy="124" rx="28.0" ry="7" fill="#3D5A96"/>
+<text x="278" y="164" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">Arbeit-</text>
+<text x="278" y="178" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">nehmer</text>
+<text x="278" y="198" text-anchor="middle" font-size="14" fill="#fff">½</text>
+<text x="278" y="250" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">Arbeit-</text>
+<text x="278" y="264" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">geber</text>
+<text x="278" y="284" text-anchor="middle" font-size="14" fill="#fff">½</text>
+<text x="278" y="346" text-anchor="middle" font-size="14" fill="#444">50 / 50</text>
+<ellipse cx="278" cy="304" rx="28.0" ry="7" fill="#2F7A22"/>
+<text x="278" y="328" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">ALV</text>
+<rect x="328.0" y="124" width="56" height="180" fill="#2F7A22"/>
+<ellipse cx="356" cy="124" rx="28.0" ry="7" fill="#4E9A3E"/>
+<text x="356" y="206" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">Arbeit-</text>
+<text x="356" y="220" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">geber</text>
+<text x="356" y="244" text-anchor="middle" font-size="13" fill="#fff">allein</text>
+<text x="356" y="346" text-anchor="middle" font-size="14" font-weight="700" fill="#B35A00">100 %</text>
+<ellipse cx="356" cy="304" rx="28.0" ry="7" fill="#2F7A22"/>
+<text x="356" y="328" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">UV</text>
+<text x="200" y="102" text-anchor="middle" font-size="11" fill="#444">KV Kranken · PV Pflege · RV Rente · ALV Arbeitslos · UV Unfall</text>
+<rect x="10" y="366" width="380" height="64" rx="8" fill="#FDF0E4"/>
+<text x="200" y="386" text-anchor="middle" font-size="13" fill="#222">Unfallversicherung: zahlt nur der Betrieb.</text>
+<text x="200" y="404" text-anchor="middle" font-size="13" fill="#222">Alle Zweige zusammen: rund 40 % vom Bruttolohn.</text>
+<text x="200" y="421" text-anchor="middle" font-size="12" fill="#444">Genaue Sätze: Modul T02-9</text>
+</svg>

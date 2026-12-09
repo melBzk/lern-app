@@ -96,7 +96,7 @@ function shuffle(a) {
 }
 function esc(s) { return String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
 function parseGermanNumber(str) {
-  str = (str || "").replace(/\s|€|%|Mrd\.?|Mio\.?/gi, "");
+  str = (str || "").replace(/\s|€|%|Mrd\.?|Mio\.?/gi, "").replace(/[−–—]/g, "-");  // typografisches Minus (iPhone) als „-“
   if (str === "") return NaN;
   if (str.indexOf(",") !== -1) return parseFloat(str.replace(/\./g, "").replace(",", "."));
   if (/^-?\d{1,3}(\.\d{3})+$/.test(str)) return parseFloat(str.replace(/\./g, ""));
@@ -116,7 +116,7 @@ function norm(s) { return s.toLowerCase().replace(/[„“"'().,!?]/g, "").repla
 // Freitext großzügig vergleichen: Bindestriche/Leerzeichen egal ("ASCII-Tabelle" = "ascii tabelle"),
 // Klammerzusatz darf fehlen oder allein stehen ("1 Byte (8 Bit)", "Kibibyte (KiB)")
 function textKey(s) {
-  return s.toLowerCase().trim().replace(/^(der|die|das|den|dem|des|ein|eine|einen|the|a|an)\s+/, "")
+  return s.toLowerCase().trim().replace(/\s*[&+]\s*/g, " und ").replace(/^(der|die|das|den|dem|des|ein|eine|einen|the|a|an)\s+/, "")
     .replace(/[„“”"'’‘‚«».,!?()]/g, "").replace(/[-–_\/\s]+/g, "");  // ’‘ usw.: iPhone setzt typografische Zeichen
 }
 function textMatch(input, accept) {
@@ -352,7 +352,7 @@ function wissenView() {
       <input id="suche" class="suche" type="search" placeholder="🔍 Begriff suchen, z. B. USB, Inflation, Dreisatz" autocomplete="off">
       <div id="treffer"></div>
     </div>
-    ${bereiche().map(([b, fs]) => `<div class="card">
+    ${bereiche().sort(([a], [b]) => (b === "Umschulung") - (a === "Umschulung")).map(([b, fs]) => `<div class="card">
       <h2>${esc(b)}</h2>
       ${fs.filter(f => f.wissensbasis).map(f => `<div class="row" data-f="${f.id}">
         <div class="badge">${esc(f.name.slice(0, 4))}</div>
@@ -400,7 +400,10 @@ async function kapitelView(f) {
   const list = chapterList(md);
   const allg = new Set(f.allgemein || []);
   const row = c => `<div class="row" data-k="${c.key}"><div class="name">${esc(c.title)}</div><div class="chev">›</div></div>`;
+  // Kopf der Lernübersicht (Text vor dem ersten Abschnitt: Klausur, Buch, Tage) oben anzeigen
+  const intro = md.replace(/\r\n/g, "\n").split(/\n## /)[0].replace(/^# .*\n/, "").trim();
   app.innerHTML = `
+    ${intro ? `<div class="card md lernuebersicht">${markdown(intro)}</div>` : ""}
     ${list.some(c => allg.has(c.key)) ? `<div class="card"><h2>Klausurtipps & Fallen</h2>${list.filter(c => allg.has(c.key)).map(row).join("")}</div>` : ""}
     <div class="card"><h2>Inhalt</h2>${list.filter(c => !allg.has(c.key)).map(row).join("")}</div>
     <button class="btn ghost" id="alles">Alles am Stück lesen</button>`;

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 470" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Interessenskonflikte als Wippe. Teil 1, innerhalb einer Gruppe: Eine Kundin sagt, ich will beides. Auf der Wippe liegen links hohe Qualität und rechts niedriger Preis. Das Unternehmen ist der Drehpunkt und muss ausbalancieren. Lösung: Kompromiss oder klare Richtung, zum Beispiel gute Qualität zu mittlerem Preis. Teil 2, zwischen Gruppen: Eine kleinere Wippe, links Mitarbeiter mit mehr Lohn, rechts Eigentümer mit mehr Gewinn.</title>
+<rect width="400" height="470" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Interessenskonflikte</text>
+
+<!-- Teil 1 -->
+<circle cx="24" cy="52" r="11" fill="#102E69"/><text x="24" y="57" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">1</text>
+<text x="42" y="57" font-size="15" font-weight="700" fill="#102E69">innerhalb einer Gruppe: Kunden</text>
+
+<!-- Kundin -->
+<circle cx="200" cy="84" r="9" fill="#D9690B"/>
+<path d="M186,116 V102 A14,10 0 0 1 214,102 V116 Z" fill="#D9690B"/>
+<path d="M226,74 H372 A6,6 0 0 1 378,80 V98 A6,6 0 0 1 372,104 H236 L222,112 L228,104 H226 A6,6 0 0 1 220,98 V80 A6,6 0 0 1 226,74 Z" fill="#fff" stroke="#D9690B" stroke-width="2"/>
+<text x="299" y="94" text-anchor="middle" font-size="14" font-weight="700" fill="#7A3A00">Ich will beides!</text>
+
+<!-- Gewichte und Brett -->
+<rect x="26" y="120" width="146" height="30" rx="5" fill="#2F7A22"/>
+<text x="99" y="140" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">hohe Qualität</text>
+<rect x="228" y="120" width="146" height="30" rx="5" fill="#2F7A22"/>
+<text x="301" y="140" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">niedriger Preis</text>
+<rect x="16" y="150" width="368" height="7" rx="3" fill="#4B5563"/>
+<polygon points="200,157 174,198 226,198" fill="#102E69"/>
+<text x="200" y="217" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">Unternehmen</text>
+
+<!-- Lösung -->
+<rect x="14" y="230" width="372" height="56" rx="10" fill="#FBE9D9" stroke="#D9690B" stroke-width="2"/>
+<text x="200" y="253" text-anchor="middle" font-size="15" font-weight="700" fill="#7A3A00">Kompromiss oder klare Richtung</text>
+<text x="200" y="274" text-anchor="middle" font-size="13">z. B. gute Qualität zu mittlerem Preis</text>
+
+<line x1="14" y1="306" x2="386" y2="306" stroke="#D1D5DB"/>
+
+<!-- Teil 2 -->
+<circle cx="24" cy="332" r="11" fill="#102E69"/><text x="24" y="337" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">2</text>
+<text x="42" y="337" font-size="15" font-weight="700" fill="#102E69">zwischen Gruppen</text>
+
+<rect x="40" y="352" width="120" height="26" rx="13" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<text x="100" y="370" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">mehr Lohn!</text>
+<rect x="240" y="352" width="120" height="26" rx="13" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<text x="300" y="370" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">mehr Gewinn!</text>
+<circle cx="100" cy="392" r="8" fill="#102E69"/>
+<path d="M88,418 V406 A12,9 0 0 1 112,406 V418 Z" fill="#102E69"/>
+<circle cx="300" cy="392" r="8" fill="#102E69"/>
+<path d="M288,418 V406 A12,9 0 0 1 312,406 V418 Z" fill="#102E69"/>
+<rect x="60" y="418" width="280" height="6" rx="3" fill="#4B5563"/>
+<polygon points="200,424 186,450 214,450" fill="#6B7280"/>
+<text x="100" y="442" text-anchor="middle" font-size="13" font-weight="700">Mitarbeiter</text>
+<text x="300" y="442" text-anchor="middle" font-size="13" font-weight="700">Eigentümer</text>
+</svg>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 490" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Zwei an einem Seil: gesamtschuldnerisch haften in der OHG. Lena und Aylin hängen gemeinsam an einem Seil über einer Schlucht. Schild: Schulden der OHG 9 000 Euro. Links am Rand steht ein Lieferant als Gläubiger mit einer Rechnung über 9 000 Euro und zeigt auf Aylin. Sprechblase: Ich darf mir aussuchen, wen ich frage, und von ihr alles verlangen. Unter jeder Frau hängt ihr Privathaus am Seil. Unten drei Erklärungen: unbeschränkt heißt auch Privatvermögen. Unmittelbar heißt direkt, nicht erst die OHG. Gesamtschuldnerisch heißt jede für alles.</title>
+<rect width="400" height="490" fill="#fff"/>
+<text x="200" y="24" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Zwei an einem Seil</text>
+
+<!-- Sprechblase -->
+<rect x="14" y="36" width="270" height="50" rx="12" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<path d="M40,85 L36,100 L56,85" fill="#fff" stroke="#102E69" stroke-width="2" stroke-linejoin="round"/>
+<path d="M41,84 H55" stroke="#fff" stroke-width="3"/>
+<text x="26" y="56" font-size="13" fill="#102E69">„Ich darf mir aussuchen, wen ich frage –</text>
+<text x="26" y="74" font-size="13" fill="#102E69">und von ihr <tspan font-weight="700" fill="#B3261E">alles</tspan> verlangen.“</text>
+
+<!-- Schild Schulden -->
+<rect x="296" y="40" width="92" height="54" rx="6" fill="#B3261E"/>
+<text x="342" y="60" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Schulden</text>
+<text x="342" y="74" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">der OHG</text>
+<text x="342" y="89" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">9 000 €</text>
+<path d="M342,94 V176" stroke="#6B7280" stroke-width="3"/>
+
+<!-- Schlucht -->
+<rect x="70" y="176" width="260" height="168" fill="#F3F4F6"/>
+<path d="M0,176 H70 L62,220 L74,270 L60,344 H0 Z" fill="#9AA7BD"/>
+<path d="M400,176 H330 L338,230 L326,280 L340,344 H400 Z" fill="#9AA7BD"/>
+
+<!-- Gläubiger -->
+<g fill="#102E69"><circle cx="30" cy="118" r="10"/><path d="M14,170 V142 A16,12 0 0 1 46,142 V170 Z"/></g>
+<rect x="46" y="128" width="62" height="30" rx="2" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<text x="77" y="148" text-anchor="middle" font-size="13" font-weight="700" fill="#B3261E">9 000 €</text>
+<text x="34" y="196" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">Gläubiger</text>
+
+<!-- Zeigepfeil auf Aylin -->
+<path d="M110,132 Q190,112 244,170" stroke="#B3261E" stroke-width="3" stroke-dasharray="7 4" fill="none"/>
+<path d="M236,170 L250,178 L248,162 Z" fill="#B3261E"/>
+
+<!-- Seil -->
+<path d="M70,184 Q200,206 330,184" stroke="#7A5226" stroke-width="4" fill="none"/>
+
+<!-- Lena -->
+<g stroke="#D9690B" stroke-width="4" stroke-linecap="round"><path d="M140,212 L134,194"/><path d="M160,212 L166,196"/></g>
+<g fill="#D9690B"><circle cx="150" cy="210" r="9"/><path d="M136,250 V228 A14,10 0 0 1 164,228 V250 Z"/></g>
+<!-- Aylin -->
+<g stroke="#102E69" stroke-width="4" stroke-linecap="round"><path d="M240,212 L234,196"/><path d="M260,212 L266,194"/></g>
+<g fill="#102E69"><circle cx="250" cy="210" r="9"/><path d="M236,250 V228 A14,10 0 0 1 264,228 V250 Z"/></g>
+
+<!-- Häuser am Seil -->
+<path d="M150,250 V280 M250,250 V280" stroke="#7A5226" stroke-width="3"/>
+<polygon points="128,318 128,296 150,280 172,296 172,318" fill="#fff" stroke="#B3261E" stroke-width="2.5" stroke-linejoin="round"/>
+<rect x="144" y="302" width="12" height="16" fill="#B3261E"/>
+<polygon points="228,318 228,296 250,280 272,296 272,318" fill="#fff" stroke="#B3261E" stroke-width="2.5" stroke-linejoin="round"/>
+<rect x="244" y="302" width="12" height="16" fill="#B3261E"/>
+<text x="150" y="336" text-anchor="middle" font-size="13" font-weight="700" fill="#B35A00">Lenas Haus</text>
+<text x="250" y="336" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">Aylins Haus</text>
+<text x="120" y="230" text-anchor="end" font-size="13" font-weight="700" fill="#B35A00">Lena</text>
+<text x="280" y="230" font-size="13" font-weight="700" fill="#102E69">Aylin</text>
+
+<!-- Drei Wörter -->
+<rect x="12" y="356" width="376" height="122" rx="10" fill="#FBEAEA" stroke="#B3261E" stroke-width="2"/>
+<text x="26" y="384" font-size="14"><tspan font-weight="700" fill="#B3261E">unbeschränkt</tspan> = auch Privatvermögen</text>
+<text x="26" y="420" font-size="14"><tspan font-weight="700" fill="#B3261E">unmittelbar</tspan> = direkt, nicht erst die OHG</text>
+<text x="26" y="456" font-size="14"><tspan font-weight="700" fill="#B3261E">gesamtschuldnerisch</tspan> = jede für alles</text>
+</svg>

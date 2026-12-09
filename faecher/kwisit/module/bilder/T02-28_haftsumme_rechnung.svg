@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Rechnung zur Haftsumme. Oben ein Balken: Toms Haftsumme 100 000 Euro. Der linke, grüne Teil ist schon eingezahlt, 60 000 Euro, dafür keine persönliche Haftung mehr. Der rechte, orange Teil ist noch offen, 40 000 Euro, dafür haftet Tom persönlich. Rechnung: 100 000 minus 60 000 gleich 40 000 Euro offen. Unten ein Lieferant mit einer Forderung an die KG über 150 000 Euro. Ein Pfeil zu Tom: höchstens 40 000 Euro. Ein Pfeil zu Lena: die ganzen 150 000 Euro möglich, sie haftet unbeschränkt und für die ganze Schuld. Ganz unten: Toms übriges Privatvermögen bleibt geschützt.</title>
+<rect width="400" height="440" fill="#fff"/>
+<text x="200" y="24" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Wie viel muss Tom noch zahlen?</text>
+
+<!-- Balken Haftsumme -->
+<text x="20" y="54" font-size="15" font-weight="700" fill="#102E69">Toms Haftsumme: 100 000 €</text>
+<rect x="20" y="64" width="216" height="52" fill="#2F7A22"/>
+<rect x="236" y="64" width="144" height="52" fill="#D9690B"/>
+<rect x="20" y="64" width="360" height="52" fill="none" stroke="#102E69" stroke-width="2"/>
+<g text-anchor="middle" fill="#fff" font-weight="700">
+<text x="128" y="85" font-size="14">eingezahlt</text>
+<text x="128" y="106" font-size="16">60 000 €</text>
+<text x="308" y="85" font-size="14">noch offen</text>
+<text x="308" y="106" font-size="16">40 000 €</text>
+</g>
+<g text-anchor="middle" font-size="13">
+<text x="128" y="136" fill="#1F5A16">dafür keine persönliche</text>
+<text x="128" y="152" fill="#1F5A16">Haftung mehr</text>
+<text x="308" y="136" fill="#B35A00" font-weight="700">dafür haftet Tom</text>
+<text x="308" y="152" fill="#B35A00" font-weight="700">persönlich</text>
+</g>
+<rect x="40" y="166" width="320" height="30" rx="6" fill="#EEF2F9"/>
+<text x="200" y="186" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">100 000 € − 60 000 € = 40 000 € offen</text>
+
+<line x1="20" y1="214" x2="380" y2="214" stroke="#D1D5DB" stroke-width="1.5"/>
+
+<!-- Lieferant -->
+<g fill="#102E69"><circle cx="44" cy="246" r="11"/><path d="M26,288 V272 A18,13 0 0 1 62,272 V288 Z"/></g>
+<rect x="70" y="236" width="34" height="44" rx="2" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<g stroke="#102E69" stroke-width="2"><line x1="76" y1="248" x2="98" y2="248"/><line x1="76" y1="257" x2="98" y2="257"/><line x1="76" y1="266" x2="92" y2="266"/></g>
+<text x="64" y="308" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">Lieferant</text>
+<text x="64" y="326" text-anchor="middle" font-size="13" fill="#102E69">Forderung an</text>
+<text x="64" y="342" text-anchor="middle" font-size="13" fill="#102E69">die KG:</text>
+<text x="64" y="360" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">150 000 €</text>
+
+<!-- Pfeile -->
+<g stroke="#D9690B" stroke-width="3.5" fill="none"><path d="M118,262 L210,250"/><path d="M118,282 L210,320"/></g>
+<g fill="#D9690B"><path d="M206,242 L222,249 L208,258 Z"/><path d="M204,313 L220,325 L203,329 Z"/></g>
+
+<!-- Tom -->
+<rect x="224" y="222" width="164" height="58" rx="8" fill="#FDF0E4" stroke="#D9690B" stroke-width="2"/>
+<text x="306" y="246" text-anchor="middle" font-size="14" font-weight="700" fill="#374151">von Tom:</text>
+<text x="306" y="268" text-anchor="middle" font-size="15" font-weight="700" fill="#B35A00">höchstens 40 000 €</text>
+<!-- Lena -->
+<rect x="224" y="290" width="164" height="76" rx="8" fill="#FDF0E4" stroke="#D9690B" stroke-width="2"/>
+<text x="306" y="311" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">von Lena:</text>
+<text x="306" y="332" text-anchor="middle" font-size="14" font-weight="700" fill="#B35A00">alle 150 000 €</text>
+<text x="306" y="354" text-anchor="middle" font-size="13" fill="#B35A00">haftet unbeschränkt</text>
+
+<!-- geschützt -->
+<rect x="20" y="378" width="360" height="52" rx="8" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2"/>
+<polygon points="34,404 54,388 74,404" fill="#2F7A22"/>
+<rect x="39" y="404" width="30" height="18" fill="#fff" stroke="#2F7A22" stroke-width="2.5"/>
+<text x="88" y="400" font-size="14" font-weight="700" fill="#1F5A16">Toms übriges Privatvermögen:</text>
+<text x="88" y="419" font-size="14" font-weight="700" fill="#1F5A16">geschützt</text>
+</svg>

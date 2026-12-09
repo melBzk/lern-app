@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 450" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Vom Volkseinkommen zum BNE und BIP, Beispielzahlen in Milliarden Euro, Balken maßstäblich. Schritt 1: Volkseinkommen gleich Arbeitnehmerentgelt 1 900 plus Unternehmens- und Vermögenseinkommen 800 gleich 2 700. Schritt 2: plus Produktions- und Importabgaben an den Staat minus Subventionen, plus 300. Schritt 3: plus Abschreibungen, plus 700, ergibt das BNE 3 700. Schritt 4: minus Saldo der Primäreinkommen 100 ergibt das BIP 3 600. Hinweis: Gleiches BIP wie bei der Verwendungsrechnung.</title>
+<rect width="400" height="450" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Vom Volkseinkommen zum BIP</text>
+<text x="200" y="46" text-anchor="middle" font-size="13" fill="#444">Beispielzahlen in Mrd. € · Balken maßstäblich</text>
+
+<!-- Maßstab: 0,09 px je Mrd. €, Start x=30 -->
+<!-- 1 Volkseinkommen 2 700 -->
+<text x="30" y="78" font-weight="700" fill="#102E69">1  Volkseinkommen <tspan font-weight="400" fill="#222">= 1 900 + 800</tspan></text>
+<rect x="30" y="88" width="243" height="34" fill="#102E69"/>
+<text x="40" y="111" font-size="15" font-weight="700" fill="#fff">2 700</text>
+
+<!-- 2 + 300 -->
+<text x="30" y="152" font-weight="700" fill="#102E69">2  <tspan fill="#2F7A22">+ Produktions- und Importabgaben</tspan></text>
+<text x="48" y="170" font-weight="700" fill="#2F7A22">an den Staat − Subventionen</text>
+<text x="390" y="152" text-anchor="end" font-size="15" font-weight="700" fill="#2F7A22">+300</text>
+<rect x="30" y="180" width="243" height="34" fill="#8FA0C2"/>
+<rect x="273" y="180" width="27" height="34" fill="#2F7A22"/>
+
+<!-- 3 + 700 = BNE -->
+<text x="30" y="244" font-weight="700" fill="#102E69">3  <tspan fill="#2F7A22">+ Abschreibungen</tspan></text>
+<text x="390" y="244" text-anchor="end" font-size="15" font-weight="700" fill="#2F7A22">+700</text>
+<rect x="30" y="254" width="270" height="34" fill="#8FA0C2"/>
+<rect x="300" y="254" width="63" height="34" fill="#2F7A22"/>
+<text x="40" y="277" font-size="15" font-weight="700" fill="#102E69">= BNE 3 700</text>
+
+<!-- 4 − 100 = BIP -->
+<text x="30" y="318" font-weight="700" fill="#102E69">4  <tspan fill="#B35A00">− Saldo der Primäreinkommen</tspan></text>
+<text x="390" y="318" text-anchor="end" font-size="15" font-weight="700" fill="#B35A00">−100</text>
+<rect x="30" y="328" width="324" height="34" fill="#102E69"/>
+<rect x="355" y="329" width="8" height="32" fill="#fff" stroke="#D9690B" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="40" y="351" font-size="15" font-weight="700" fill="#fff">= BIP 3 600</text>
+
+<!-- Hinweis -->
+<rect x="20" y="384" width="360" height="52" rx="10" fill="#EAF4E7" stroke="#2F7A22" stroke-width="2.5"/>
+<text x="200" y="406" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">Gleiches BIP wie bei der Verwendung!</text>
+<text x="200" y="426" text-anchor="middle" font-size="13" fill="#222">dort: 3 400 + 200 = 3 600</text>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Stadtplan von oben zum Fall Kino. Wohnung unten links, Betrieb oben rechts, Kino oben links. Grüne Linie mit Pfeilen in beide Richtungen zwischen Wohnung und Betrieb: der direkte Weg hin und zurück ist versichert. Rote Linie vom Betrieb zum Kino: nach Feierabend ins Kino, das ist privat. Rote gestrichelte Linie vom Kino zur Wohnung mit Schneeflocke und Sturz bei Glatteis: Der Heimweg vom Kino ist nicht versichert. Unten das Ergebnis: kein Wegeunfall, die Behandlung zahlt die Krankenkasse.</title>
+<defs>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2F7A22"/></marker>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#C62828"/></marker>
+</defs>
+<rect width="400" height="500" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="18" font-weight="700" fill="#102E69">Wegeunfall? Der Heimweg vom Kino</text>
+
+<!-- Stadtplan-Hintergrund -->
+<rect x="8" y="40" width="384" height="340" rx="10" fill="#F4F4F0"/>
+<g fill="#E6E6DF"><rect x="300" y="190" width="76" height="50" rx="4"/><rect x="110" y="300" width="56" height="60" rx="4"/><rect x="230" y="300" width="70" height="56" rx="4"/></g>
+
+<!-- grüner direkter Weg -->
+<line x1="112" y1="318" x2="306" y2="124" stroke="#2F7A22" stroke-width="6" stroke-linecap="round" marker-start="url(#ag)" marker-end="url(#ag)"/>
+<!-- roter Weg Betrieb -> Kino -->
+<line x1="300" y1="92" x2="102" y2="92" stroke="#C62828" stroke-width="5" marker-end="url(#ar)"/>
+<!-- rot gestrichelt Kino -> Wohnung -->
+<line x1="60" y1="130" x2="60" y2="282" stroke="#C62828" stroke-width="5" stroke-dasharray="10 7" marker-end="url(#ar)"/>
+
+<!-- Kino -->
+<rect x="28" y="64" width="64" height="52" rx="3" fill="#fff" stroke="#5B4A9E" stroke-width="2.5"/>
+<rect x="28" y="64" width="64" height="18" fill="#5B4A9E"/>
+<text x="60" y="78" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">KINO</text>
+<rect x="52" y="94" width="16" height="22" fill="#5B4A9E"/>
+
+<!-- Betrieb -->
+<path d="M310,118 V70 L330,80 V70 L350,80 V70 L376,80 V118 Z" fill="#EEF2F8" stroke="#102E69" stroke-width="2.5"/>
+<rect x="336" y="98" width="14" height="20" fill="#102E69"/>
+<text x="343" y="136" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">Betrieb</text>
+
+<!-- Wohnung -->
+<path d="M24,320 L60,292 L96,320 Z" fill="#C62828"/>
+<rect x="32" y="320" width="56" height="40" fill="#fff" stroke="#555" stroke-width="2.5"/>
+<rect x="53" y="336" width="14" height="24" fill="#8d6e63"/>
+<text x="60" y="376" text-anchor="middle" font-size="14" font-weight="700">Wohnung</text>
+
+<!-- Label: privat -->
+<text x="200" y="70" text-anchor="middle" font-size="14" font-weight="700" fill="#C62828">nach Feierabend ins Kino</text>
+<text x="200" y="112" text-anchor="middle" font-size="13" fill="#C62828">= privat</text>
+
+<!-- Sturz + Schneeflocke -->
+<g stroke="#5B8FD9" stroke-width="2" stroke-linecap="round"><path d="M30,168 v20 M21,173 l18,10 M21,183 l18,-10"/></g>
+<g transform="rotate(-70 66 210)" fill="#5B4A9E"><circle cx="66" cy="192" r="7"/><rect x="58" y="201" width="16" height="22" rx="5"/></g>
+<text x="84" y="152" font-size="15" font-weight="700" fill="#C62828">Heimweg vom Kino</text>
+<text x="84" y="172" font-size="14" fill="#C62828">Sturz bei Glatteis</text>
+<circle cx="95" cy="232" r="11" fill="#C62828"/>
+<path d="M90,227 l10,10 M100,227 l-10,10" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+<text x="112" y="237" font-size="14" font-weight="700" fill="#C62828">nicht versichert</text>
+
+<!-- Label: versichert -->
+<circle cx="216" cy="268" r="11" fill="#2F7A22"/>
+<path d="M210,268 l4,5 l8,-9" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="234" y="264" font-size="14" font-weight="700" fill="#2F7A22">direkter Weg</text>
+<text x="234" y="282" font-size="14" font-weight="700" fill="#2F7A22">hin und zurück</text>
+<text x="234" y="300" font-size="14" fill="#2F7A22">= versichert</text>
+
+<!-- Ergebnis -->
+<rect x="8" y="396" width="384" height="94" rx="10" fill="#EEF2F8" stroke="#102E69" stroke-width="2"/>
+<text x="200" y="420" text-anchor="middle" font-size="14" fill="#102E69">Der Heimweg beginnt am Kino,</text>
+<text x="200" y="439" text-anchor="middle" font-size="14" fill="#102E69">nicht an der Arbeit.</text>
+<text x="200" y="463" text-anchor="middle" font-size="16" font-weight="700" fill="#C62828">kein Wegeunfall</text>
+<text x="200" y="481" text-anchor="middle" font-size="13" fill="#444">→ die Behandlung zahlt die Krankenkasse</text>
+</svg>

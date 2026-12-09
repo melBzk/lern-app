@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 476" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Wer zahlt wie viel, Stand 2026. Links die Arbeitnehmerin, also die Beschäftigte, mit ihrem Brutto, rechts der Arbeitgeber, also der Betrieb. Jeder Zweig ist ein Balken, links der Anteil der Arbeitnehmerin, rechts der Anteil des Arbeitgebers, beide gleich groß. Krankenversicherung: je 7,3 Prozent plus halber Zusatzbeitrag. Pflegeversicherung: je 1,8 Prozent, Kinderlose ab 23 zahlen allein 0,6 Prozent dazu. Rentenversicherung: je 9,3 Prozent. Arbeitslosenversicherung: je 1,3 Prozent. Unfallversicherung: zahlt der Arbeitgeber allein, 100 Prozent. Unten: Kranken-, Pflege-, Renten- und Arbeitslosenversicherung zusammen rund 40 Prozent, je etwa die Hälfte.</title>
+<rect width="400" height="476" fill="#fff"/>
+<text x="14" y="28" font-size="17" font-weight="700" fill="#102E69">Wer zahlt wie viel?</text>
+<rect x="296" y="10" width="90" height="26" rx="5" fill="#fff" stroke="#D9690B" stroke-width="2"/>
+<text x="341" y="28" text-anchor="middle" font-size="13" font-weight="700" fill="#B35A00">Stand 2026</text>
+
+<!-- Arbeitnehmerin -->
+<g fill="#D9690B"><circle cx="122" cy="62" r="11"/><path d="M104,110 V88 A18,14 0 0 1 140,88 V110 Z"/></g>
+<rect x="152" y="64" width="56" height="46" fill="#fff" stroke="#D9690B" stroke-width="2"/>
+<g stroke="#D9690B" stroke-width="1.5"><line x1="158" y1="94" x2="202" y2="94"/><line x1="158" y1="102" x2="194" y2="102"/></g>
+<text x="180" y="83" text-anchor="middle" font-size="13" font-weight="700" fill="#B35A00">Brutto</text>
+<text x="149" y="124" text-anchor="middle" font-weight="700" fill="#B35A00">Arbeitnehmerin</text>
+<text x="149" y="137" text-anchor="middle" font-size="12" fill="#7A3A00">= Beschäftigte</text>
+
+<!-- Arbeitgeber -->
+<rect x="282" y="56" width="58" height="54" fill="#DCE6F5" stroke="#102E69" stroke-width="2"/>
+<g fill="#102E69"><rect x="290" y="64" width="12" height="10"/><rect x="320" y="64" width="12" height="10"/><rect x="290" y="80" width="12" height="10"/><rect x="320" y="80" width="12" height="10"/><rect x="305" y="92" width="12" height="18"/></g>
+<text x="311" y="124" text-anchor="middle" font-weight="700" fill="#102E69">Arbeitgeber</text>
+<text x="311" y="137" text-anchor="middle" font-size="12" fill="#102E69">= Betrieb</text>
+
+<!-- Zweig-Kürzel -->
+<g font-size="15" font-weight="700" fill="#102E69">
+<text x="14" y="169">KV</text><text x="14" y="219">PV</text><text x="14" y="269">RV</text><text x="14" y="319">ALV</text><text x="14" y="369">UV</text>
+</g>
+
+<!-- Hälften AN -->
+<g fill="#FBE9D9" stroke="#D9690B" stroke-width="2">
+<rect x="70" y="142" width="158" height="44" rx="4"/>
+<rect x="70" y="192" width="158" height="44" rx="4"/>
+<rect x="70" y="242" width="158" height="44" rx="4"/>
+<rect x="70" y="292" width="158" height="44" rx="4"/>
+</g>
+<!-- Hälften AG -->
+<g fill="#DCE6F5" stroke="#102E69" stroke-width="2">
+<rect x="232" y="142" width="158" height="44" rx="4"/>
+<rect x="232" y="192" width="158" height="44" rx="4"/>
+<rect x="232" y="242" width="158" height="44" rx="4"/>
+<rect x="232" y="292" width="158" height="44" rx="4"/>
+</g>
+<rect x="70" y="342" width="320" height="44" rx="4" fill="#102E69"/>
+
+<!-- Werte AN -->
+<g text-anchor="middle" fill="#7A3A00">
+<text x="149" y="161" font-size="15" font-weight="700">7,3 %</text>
+<text x="149" y="178" font-size="13">+ ½ Zusatzbeitrag</text>
+<text x="149" y="211" font-size="15" font-weight="700">1,8 %</text>
+<text x="149" y="228" font-size="13" font-weight="700" fill="#B35A00">+ 0,6 % kinderlos ab 23</text>
+<text x="149" y="270" font-size="15" font-weight="700">9,3 %</text>
+<text x="149" y="320" font-size="15" font-weight="700">1,3 %</text>
+</g>
+<!-- Werte AG -->
+<g text-anchor="middle" fill="#102E69">
+<text x="311" y="161" font-size="15" font-weight="700">7,3 %</text>
+<text x="311" y="178" font-size="13">+ ½ Zusatzbeitrag</text>
+<text x="311" y="220" font-size="15" font-weight="700">1,8 %</text>
+<text x="311" y="270" font-size="15" font-weight="700">9,3 %</text>
+<text x="311" y="320" font-size="15" font-weight="700">1,3 %</text>
+</g>
+<text x="230" y="369" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">100 % Arbeitgeber (Betrieb)</text>
+
+<!-- Band -->
+<rect x="14" y="404" width="372" height="58" rx="10" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2"/>
+<text x="200" y="428" text-anchor="middle" font-size="14" fill="#222">KV + PV + RV + ALV zusammen</text>
+<text x="200" y="449" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">rund 40 % – je etwa die Hälfte</text>
+</svg>

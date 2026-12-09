@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 470" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Vergleich Bürohaus und Wohnhaus. Links ein Bürohaus mit dem Schild BIP: zählt, was hier gearbeitet wird. Menschen kommen von außen zur Arbeit hinein, eine Person mit kleiner Schweizer Fahne kommt aus dem Ausland. Entscheidend ist der Arbeitsort. Rechts ein Wohnhaus mit dem Schild BNE: zählt, was die Bewohner verdienen. Pfeile gehen aus dem Haus hinaus zu Arbeitsorten, einer im Inland und einer über eine gestrichelte Grenze im Ausland. Entscheidend ist der Wohnort. Unter beiden Häusern ein Euro-Zeichen mit Strichliste. Unten: BIP fragt wo, BNE fragt wer.</title>
+<defs>
+<marker id="pf" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#102E69"/></marker>
+<marker id="po" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#D9690B"/></marker>
+</defs>
+<rect width="400" height="470" fill="#fff"/>
+<line x1="200" y1="14" x2="200" y2="400" stroke="#BBB" stroke-width="1.5"/>
+
+<!-- ===== Links: Bürohaus = BIP ===== -->
+<rect x="12" y="14" width="178" height="74" rx="8" fill="#DCE6F5" stroke="#102E69" stroke-width="2"/>
+<text x="101" y="40" text-anchor="middle" font-size="20" font-weight="700" fill="#102E69">BIP</text>
+<text x="101" y="60" text-anchor="middle" font-size="13" fill="#102E69">zählt, was <tspan font-weight="700">HIER</tspan></text>
+<text x="101" y="77" text-anchor="middle" font-size="13" fill="#102E69">gearbeitet wird</text>
+
+<!-- Bürohaus -->
+<rect x="92" y="110" width="84" height="196" fill="#DCE6F5" stroke="#102E69" stroke-width="2.5"/>
+<g fill="#102E69">
+<rect x="102" y="122" width="14" height="14"/><rect x="127" y="122" width="14" height="14"/><rect x="152" y="122" width="14" height="14"/>
+<rect x="102" y="148" width="14" height="14"/><rect x="127" y="148" width="14" height="14"/><rect x="152" y="148" width="14" height="14"/>
+<rect x="102" y="174" width="14" height="14"/><rect x="127" y="174" width="14" height="14"/><rect x="152" y="174" width="14" height="14"/>
+<rect x="102" y="200" width="14" height="14"/><rect x="127" y="200" width="14" height="14"/><rect x="152" y="200" width="14" height="14"/>
+<rect x="102" y="226" width="14" height="14"/><rect x="127" y="226" width="14" height="14"/><rect x="152" y="226" width="14" height="14"/>
+<rect x="120" y="268" width="28" height="38"/>
+</g>
+
+<!-- Menschen kommen hinein -->
+<g fill="#102E69"><circle cx="30" cy="168" r="8"/><path d="M17,206 V188 A13,10 0 0 1 43,188 V206 Z"/></g>
+<rect x="40" y="150" width="14" height="14" fill="#D52B1E"/>
+<path d="M47,153 V161 M43,157 H51" stroke="#fff" stroke-width="2.6"/>
+<line x1="48" y1="194" x2="86" y2="194" stroke="#102E69" stroke-width="3" marker-end="url(#pf)"/>
+<g fill="#102E69"><circle cx="30" cy="268" r="8"/><path d="M17,306 V288 A13,10 0 0 1 43,288 V306 Z"/></g>
+<line x1="48" y1="296" x2="112" y2="296" stroke="#102E69" stroke-width="3" marker-end="url(#pf)"/>
+<text x="30" y="222" text-anchor="middle" font-size="13" fill="#102E69">aus dem</text>
+<text x="30" y="236" text-anchor="middle" font-size="13" fill="#102E69">Ausland</text>
+
+<text x="101" y="346" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">Arbeitsort zählt</text>
+
+<!-- ===== Rechts: Wohnhaus = BNE ===== -->
+<rect x="210" y="14" width="178" height="74" rx="8" fill="#FBE9D9" stroke="#D9690B" stroke-width="2"/>
+<text x="299" y="40" text-anchor="middle" font-size="20" font-weight="700" fill="#B35A00">BNE</text>
+<text x="299" y="60" text-anchor="middle" font-size="13" fill="#7A3A00">zählt, was die <tspan font-weight="700">BEWOHNER</tspan></text>
+<text x="299" y="77" text-anchor="middle" font-size="13" fill="#7A3A00">verdienen</text>
+
+<!-- Grenze -->
+<line x1="338" y1="118" x2="338" y2="300" stroke="#666" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="338" y="112" text-anchor="middle" font-size="13" fill="#555">Grenze</text>
+
+<!-- Wohnhaus -->
+<path d="M214,170 L266,124 L318,170 Z" fill="#D9690B"/>
+<rect x="224" y="170" width="84" height="80" fill="#FBE9D9" stroke="#D9690B" stroke-width="2.5"/>
+<g fill="#D9690B"><rect x="234" y="182" width="16" height="16"/><rect x="282" y="182" width="16" height="16"/><rect x="256" y="216" width="20" height="34"/></g>
+
+<!-- Arbeitsort Inland -->
+<line x1="266" y1="254" x2="266" y2="270" stroke="#D9690B" stroke-width="3" marker-end="url(#po)"/>
+<path d="M240,304 V284 L250,278 V284 L260,278 V284 L270,278 V284 L278,284 V272 H286 V304 Z" fill="#7A3A00"/>
+<text x="263" y="320" text-anchor="middle" font-size="13" fill="#7A3A00">Inland</text>
+
+<!-- Arbeitsort Ausland -->
+<line x1="310" y1="200" x2="350" y2="200" stroke="#D9690B" stroke-width="3" marker-end="url(#po)"/>
+<path d="M354,230 V210 L362,204 V210 L370,204 V210 L376,210 V198 H384 V230 Z" fill="#7A3A00"/>
+<text x="369" y="248" text-anchor="middle" font-size="13" fill="#7A3A00">Ausland</text>
+
+<text x="299" y="346" text-anchor="middle" font-size="15" font-weight="700" fill="#B35A00">Wohnort zählt</text>
+<text x="101" y="362" text-anchor="middle" font-size="13" fill="#102E69">(egal, wo man wohnt)</text>
+<text x="299" y="362" text-anchor="middle" font-size="13" fill="#7A3A00">(egal, wo man arbeitet)</text>
+
+<!-- Euro mit Strichliste -->
+<g font-size="20" font-weight="700">
+<text x="60" y="392" fill="#102E69">€</text>
+<text x="258" y="392" fill="#B35A00">€</text>
+</g>
+<g stroke="#102E69" stroke-width="2.5"><path d="M84,374 V394 M92,374 V394 M100,374 V394 M108,374 V394 M80,390 L114,378"/></g>
+<g stroke="#D9690B" stroke-width="2.5"><path d="M282,374 V394 M290,374 V394 M298,374 V394 M306,374 V394 M278,390 L312,378"/></g>
+
+<!-- Merksatz -->
+<rect x="12" y="412" width="376" height="46" rx="10" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2"/>
+<text x="200" y="441" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">BIP fragt: WO? – BNE fragt: WER?</text>
+</svg>

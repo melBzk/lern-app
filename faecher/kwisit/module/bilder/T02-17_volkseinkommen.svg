@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 572" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Verteilungsrechnung: Wie wird das Volkseinkommen verteilt? Kuchendiagramm mit Beispielzahlen. Großes blaues Stück 70,4 Prozent: Arbeitnehmerentgelt, also Löhne und Gehälter, ergibt die Lohnquote. Kleineres orangefarbenes Stück 29,6 Prozent: Unternehmens- und Vermögenseinkommen, zum Beispiel Gewinne, Zinsen, Mieten, ergibt die Gewinnquote. Formel: Lohnquote gleich Arbeitnehmerentgelt mal 100 geteilt durch Volkseinkommen. Beispiel: 1 900 mal 100 geteilt durch 2 700 gleich 70,4 Prozent.</title>
+<rect width="400" height="572" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Volkseinkommen = 100 %</text>
+<text x="200" y="46" text-anchor="middle" font-size="13" fill="#444">Verteilung: WIE verteilt? (Beispielzahlen)</text>
+
+<!-- Kuchen: 70,4 % / 29,6 % -->
+<path d="M200,165 L200,60 A105,105 0 1 1 99.36,194.93 Z" fill="#102E69" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+<path d="M200,165 L99.36,194.93 A105,105 0 0 1 200,60 Z" fill="#D9690B" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+<text x="246" y="196" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">70,4 %</text>
+<text x="246" y="216" text-anchor="middle" font-size="14" fill="#fff">Löhne</text>
+<text x="150" y="128" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">29,6 %</text>
+<text x="150" y="146" text-anchor="middle" font-size="13" fill="#fff">Gewinne</text>
+
+<!-- Arbeitnehmerentgelt -->
+<rect x="10" y="286" width="380" height="72" rx="8" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+<rect x="10" y="286" width="12" height="72" rx="4" fill="#102E69"/>
+<text x="34" y="309" font-size="15" font-weight="700" fill="#102E69">Arbeitnehmerentgelt</text>
+<text x="34" y="328" font-size="13">Löhne und Gehälter</text>
+<text x="34" y="348" font-size="14" font-weight="700" fill="#102E69">→ Lohnquote</text>
+<text x="380" y="348" text-anchor="end" font-size="14" font-weight="700" fill="#102E69">1 900</text>
+
+<!-- Unternehmens- und Vermögenseinkommen -->
+<rect x="10" y="366" width="380" height="72" rx="8" fill="#FDF0E4" stroke="#D9690B" stroke-width="2"/>
+<rect x="10" y="366" width="12" height="72" rx="4" fill="#D9690B"/>
+<text x="34" y="389" font-size="14" font-weight="700" fill="#B35A00">Unternehmens- und Vermögenseinkommen</text>
+<text x="34" y="408" font-size="13">z. B. Gewinne, Zinsen, Mieten</text>
+<text x="34" y="428" font-size="14" font-weight="700" fill="#B35A00">→ Gewinnquote</text>
+<text x="380" y="428" text-anchor="end" font-size="14" font-weight="700" fill="#B35A00">800</text>
+
+<!-- Formel -->
+<rect x="10" y="452" width="380" height="110" rx="8" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<text x="24" y="497" font-size="16" font-weight="700" fill="#102E69">Lohnquote =</text>
+<text x="264" y="484" text-anchor="middle" font-size="15">Arbeitnehmerentgelt × 100</text>
+<line x1="150" y1="492" x2="378" y2="492" stroke="#222" stroke-width="1.5"/>
+<text x="264" y="511" text-anchor="middle" font-size="15">Volkseinkommen</text>
+<text x="200" y="546" text-anchor="middle" font-size="14">Beispiel: 1 900 × 100 / 2 700 = <tspan font-weight="700" fill="#102E69">70,4 %</tspan></text>
+</svg>

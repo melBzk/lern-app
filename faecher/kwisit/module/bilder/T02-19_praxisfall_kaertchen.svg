@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 452" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Praxisfall: Zählt das zum BIP? Sechs nummerierte Kärtchen, unter jedem ein leeres Feld BIP ja oder nein. 1 Gartenbaubetrieb mäht gegen Bezahlung Rasen vor einem Altenheim. 2 Zwei Kinder backen einen Kuchen. 3 Ärztin untersucht einen Kranken beim Hausbesuch. 4 Nachbar hilft beim Setzen eines Zauns. 5 Städtischer Straßendienst reinigt die Gehwege. 6 Ehrenamtliche Verkehrswacht gibt kostenlos Verkehrsunterricht.</title>
+<defs>
+<g id="karte">
+<rect width="182" height="126" rx="8" fill="#fff" stroke="#102E69" stroke-width="1.5"/>
+<rect x="8" y="96" width="166" height="24" rx="5" fill="#FBE9D9"/>
+<text x="16" y="113" font-size="13" font-weight="700" fill="#7A3A00">BIP:</text>
+<rect x="56" y="101" width="14" height="14" rx="2" fill="#fff" stroke="#D9690B" stroke-width="2"/>
+<text x="75" y="113" font-size="13" fill="#7A3A00">ja</text>
+<rect x="102" y="101" width="14" height="14" rx="2" fill="#fff" stroke="#D9690B" stroke-width="2"/>
+<text x="121" y="113" font-size="13" fill="#7A3A00">nein</text>
+</g>
+</defs>
+<rect width="400" height="452" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Zählt das zum BIP?</text>
+
+<use href="#karte" x="10" y="42"/><use href="#karte" x="208" y="42"/>
+<use href="#karte" x="10" y="178"/><use href="#karte" x="208" y="178"/>
+<use href="#karte" x="10" y="314"/><use href="#karte" x="208" y="314"/>
+
+<g fill="#102E69"><circle cx="30" cy="62" r="12"/><circle cx="228" cy="62" r="12"/><circle cx="30" cy="198" r="12"/><circle cx="228" cy="198" r="12"/><circle cx="30" cy="334" r="12"/><circle cx="228" cy="334" r="12"/></g>
+<g font-size="14" font-weight="700" fill="#fff" text-anchor="middle"><text x="30" y="67">1</text><text x="228" y="67">2</text><text x="30" y="203">3</text><text x="228" y="203">4</text><text x="30" y="339">5</text><text x="228" y="339">6</text></g>
+
+<!-- Symbole -->
+<!-- 1 Rasenmäher -->
+<g transform="translate(130,48)">
+<rect x="6" y="10" width="26" height="12" rx="3" fill="#2F7A22"/>
+<line x1="28" y1="10" x2="42" y2="-2" stroke="#444" stroke-width="2.5"/>
+<g fill="#333"><circle cx="10" cy="24" r="4"/><circle cx="28" cy="24" r="4"/></g>
+</g>
+<!-- 2 Kuchen -->
+<g transform="translate(330,48)">
+<rect x="0" y="10" width="32" height="18" rx="3" fill="#D9690B"/>
+<rect x="0" y="10" width="32" height="5" fill="#F3C9A1"/>
+<line x1="16" y1="2" x2="16" y2="10" stroke="#B3261E" stroke-width="3"/>
+</g>
+<!-- 3 Arzttasche -->
+<g transform="translate(132,182)">
+<rect x="0" y="8" width="34" height="24" rx="4" fill="#102E69"/>
+<path d="M11,8 V3 H23 V8" fill="none" stroke="#102E69" stroke-width="3"/>
+<rect x="14" y="13" width="6" height="15" fill="#fff"/><rect x="9" y="18" width="16" height="5" fill="#fff"/>
+</g>
+<!-- 4 Zaun -->
+<g transform="translate(330,182)" fill="#8B5A2B">
+<path d="M2,32 V8 L6,3 L10,8 V32 Z M14,32 V8 L18,3 L22,8 V32 Z M26,32 V8 L30,3 L34,8 V32 Z"/>
+<rect x="0" y="13" width="36" height="4"/><rect x="0" y="23" width="36" height="4"/>
+</g>
+<!-- 5 Kehrmaschine -->
+<g transform="translate(128,318)">
+<path d="M4,24 V10 H22 L30,16 V24 Z" fill="#D9690B"/>
+<rect x="8" y="12" width="9" height="7" fill="#fff"/>
+<g fill="#333"><circle cx="10" cy="26" r="4"/><circle cx="26" cy="26" r="4"/></g>
+<path d="M30,22 L40,30 M33,20 L42,26" stroke="#6B7280" stroke-width="2"/>
+</g>
+<!-- 6 Ampel -->
+<g transform="translate(340,316)">
+<rect x="0" y="0" width="16" height="34" rx="4" fill="#333"/>
+<circle cx="8" cy="7" r="4" fill="#B3261E"/><circle cx="8" cy="17" r="4" fill="#D9690B"/><circle cx="8" cy="27" r="4" fill="#2F7A22"/>
+</g>
+
+<!-- Texte -->
+<g font-size="13">
+<text x="22" y="98">Gartenbaubetrieb mäht</text>
+<text x="22" y="114">gegen Bezahlung Rasen</text>
+<text x="22" y="130">vor einem Altenheim</text>
+<text x="220" y="98">Zwei Kinder backen</text>
+<text x="220" y="114">einen Kuchen</text>
+<text x="22" y="234">Ärztin untersucht einen</text>
+<text x="22" y="250">Kranken beim</text>
+<text x="22" y="266">Hausbesuch</text>
+<text x="220" y="234">Nachbar hilft beim</text>
+<text x="220" y="250">Setzen eines Zauns</text>
+<text x="22" y="370">Städtischer Straßen-</text>
+<text x="22" y="386">dienst reinigt</text>
+<text x="22" y="402">die Gehwege</text>
+<text x="220" y="370">Ehrenamtliche Verkehrs-</text>
+<text x="220" y="386">wacht gibt kostenlos</text>
+<text x="220" y="402">Verkehrsunterricht</text>
+</g>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 470" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Autonom heißt nicht ohne Gesetze. Oben ein durchgestrichener Plan: Der Staat schreibt keinen Produktionsplan vor. In der Mitte ein Lieferwagen mit der Aufschrift Unternehmen, das Lenkrad ist hervorgehoben, Sprechblase: Was wir herstellen und verkaufen, entscheiden wir selbst. Am Straßenrand stehen vier Schilder: Arbeitsschutzgesetz, HGB Buchführung, Steuern, Umweltschutz. Unten: autonom heißt selbst planen, Gesetze gelten trotzdem.</title>
+<rect width="400" height="470" fill="#fff"/>
+<text x="200" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Autonom heißt nicht „ohne Gesetze“</text>
+
+<!-- Kein Plan vom Staat -->
+<rect x="14" y="44" width="372" height="64" rx="10" fill="#F4F5F7" stroke="#9AA7BD" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="30" y="52" width="38" height="48" rx="3" fill="#fff" stroke="#555" stroke-width="2"/>
+<g stroke="#9AA7BD" stroke-width="2"><line x1="37" y1="64" x2="61" y2="64"/><line x1="37" y1="74" x2="61" y2="74"/><line x1="37" y1="84" x2="55" y2="84"/></g>
+<g stroke="#D9690B" stroke-width="4" stroke-linecap="round"><line x1="24" y1="50" x2="74" y2="102"/><line x1="74" y1="50" x2="24" y2="102"/></g>
+<text x="88" y="72" font-size="14" font-weight="700" fill="#333">Der Staat schreibt</text>
+<text x="88" y="92" font-size="14" fill="#333">keinen Produktionsplan vor.</text>
+
+<!-- Sprechblase -->
+<rect x="40" y="122" width="320" height="52" rx="12" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<path d="M186,173 L196,190 L206,173" fill="#fff" stroke="#102E69" stroke-width="2" stroke-linejoin="round"/>
+<line x1="187" y1="173" x2="205" y2="173" stroke="#fff" stroke-width="3"/>
+<text x="200" y="144" text-anchor="middle" font-size="14" fill="#102E69">„Was wir herstellen und verkaufen,</text>
+<text x="200" y="163" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">entscheiden wir selbst.“</text>
+
+<!-- Lieferwagen -->
+<path d="M110,262 V204 H232 V262 Z" fill="#102E69"/>
+<path d="M232,262 V218 H266 L290,240 V262 Z" fill="#102E69"/>
+<path d="M240,224 H262 L280,240 H240 Z" fill="#DCE6F5"/>
+<circle cx="256" cy="236" r="9" fill="none" stroke="#D9690B" stroke-width="3.5"/>
+<line x1="256" y1="236" x2="256" y2="245" stroke="#D9690B" stroke-width="3"/>
+<text x="171" y="238" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Unternehmen</text>
+<g fill="#333"><circle cx="140" cy="264" r="11"/><circle cx="262" cy="264" r="11"/></g>
+<g fill="#ccc"><circle cx="140" cy="264" r="4"/><circle cx="262" cy="264" r="4"/></g>
+<text x="300" y="232" font-size="13" font-weight="700" fill="#B35A00">lenkt</text>
+<text x="300" y="248" font-size="13" font-weight="700" fill="#B35A00">selbst</text>
+
+<!-- Straße -->
+<rect x="0" y="276" width="400" height="30" fill="#6B7280"/>
+<line x1="0" y1="291" x2="400" y2="291" stroke="#fff" stroke-width="2.5" stroke-dasharray="16 12"/>
+
+<!-- Schilder -->
+<text x="200" y="330" text-anchor="middle" font-size="14" font-weight="700" fill="#1F5A16">Am Straßenrand gelten Gesetze:</text>
+<g fill="#555"><rect x="57" y="386" width="4" height="16"/><rect x="151" y="386" width="4" height="16"/><rect x="245" y="386" width="4" height="16"/><rect x="339" y="386" width="4" height="16"/></g>
+<g fill="#fff" stroke="#2F7A22" stroke-width="2.5">
+<rect x="14" y="340" width="90" height="46" rx="6"/>
+<rect x="108" y="340" width="90" height="46" rx="6"/>
+<rect x="202" y="340" width="90" height="46" rx="6"/>
+<rect x="296" y="340" width="90" height="46" rx="6"/>
+</g>
+<g font-size="13" font-weight="700" fill="#1F5A16" text-anchor="middle">
+<text x="59" y="359">Arbeits-</text><text x="59" y="376">schutzgesetz</text>
+<text x="153" y="359">HGB:</text><text x="153" y="376">Buchführung</text>
+<text x="247" y="368">Steuern</text>
+<text x="341" y="359">Umwelt-</text><text x="341" y="376">schutz</text>
+</g>
+
+<!-- Fazit -->
+<rect x="14" y="412" width="372" height="48" rx="10" fill="#102E69"/>
+<text x="200" y="433" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">autonom = selbst planen</text>
+<text x="200" y="452" text-anchor="middle" font-size="14" font-weight="700" fill="#FFC58F">Gesetze gelten trotzdem</text>
+</svg>

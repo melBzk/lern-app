@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Gewinnverteilung, wenn der Vertrag schweigt, als Treppe von oben nach unten. Stufe 1: Beteiligung vereinbart, zum Beispiel 60 zu 40 Prozent? Ja, dann danach verteilen. Nein, weiter zu Stufe 2: Werte der Einlagen vereinbart? Ja, dann im Verhältnis der Einlagen. Nein, weiter zu Stufe 3: gleiche Teile nach Köpfen. Rechenzettel: Gewinn 40 000 Euro, Einlagen Lena 60 000 Euro und Aylin 20 000 Euro. Stufe 1 nein, Stufe 2 ja. 60 000 zu 20 000 ist 3 zu 1, also 4 Teile. Ein Teil ist 40 000 Euro geteilt durch 4 gleich 10 000 Euro. Lena bekommt 30 000 Euro, Aylin 10 000 Euro. Durchgestrichener Sticker: 4 Prozent Zinsen vorab, altes Recht bis Ende 2023.</title>
+<rect width="400" height="520" fill="#fff"/>
+<text x="200" y="24" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Gewinn verteilen: die Treppe</text>
+
+<!-- Stufe 1 -->
+<rect x="12" y="38" width="282" height="66" rx="8" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+<circle cx="34" cy="60" r="13" fill="#102E69"/><text x="34" y="65" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">1</text>
+<text x="56" y="62" font-size="14" font-weight="700" fill="#102E69">Beteiligung vereinbart?</text>
+<text x="56" y="80" font-size="13" fill="#374151">(z. B. 60 % / 40 %)</text>
+<text x="56" y="97" font-size="13" font-weight="700" fill="#1F5A16">ja → danach verteilen</text>
+
+<!-- nein 1→2 -->
+<path d="M34,104 V136 H50" stroke="#6B7280" stroke-width="2.5" fill="none"/>
+<path d="M48,130 L58,136 L48,142 Z" fill="#6B7280"/>
+
+<!-- Stufe 2 -->
+<rect x="60" y="114" width="282" height="66" rx="8" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+<circle cx="82" cy="136" r="13" fill="#102E69"/><text x="82" y="141" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">2</text>
+<text x="104" y="138" font-size="14" font-weight="700" fill="#102E69">Werte der Einlagen</text>
+<text x="104" y="156" font-size="14" font-weight="700" fill="#102E69">vereinbart?</text>
+<text x="104" y="173" font-size="13" font-weight="700" fill="#1F5A16">ja → im Verhältnis der Einlagen</text>
+
+<!-- nein 2→3 -->
+<path d="M82,180 V212 H98" stroke="#6B7280" stroke-width="2.5" fill="none"/>
+<path d="M96,206 L106,212 L96,218 Z" fill="#6B7280"/>
+
+<!-- Stufe 3 -->
+<rect x="108" y="190" width="280" height="50" rx="8" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+<circle cx="130" cy="215" r="13" fill="#102E69"/><text x="130" y="220" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">3</text>
+<text x="152" y="211" font-size="14" font-weight="700" fill="#102E69">gleiche Teile</text>
+<text x="152" y="229" font-size="13" fill="#374151">(„nach Köpfen“)</text>
+
+<!-- nein-Beschriftung -->
+<text x="16" y="128" font-size="13" font-weight="700" fill="#4B5563" transform="rotate(-90 16 128)" text-anchor="middle">nein</text>
+<text x="64" y="204" font-size="13" font-weight="700" fill="#4B5563" transform="rotate(-90 64 204)" text-anchor="middle">nein</text>
+<text x="300" y="68" font-size="13" fill="#4B5563">Für Verlust</text>
+<text x="300" y="84" font-size="13" fill="#4B5563">gilt dasselbe.</text>
+
+<!-- Rechenzettel -->
+<rect x="12" y="256" width="376" height="190" rx="6" fill="#FFFDF5" stroke="#D9690B" stroke-width="2"/>
+<text x="26" y="280" font-size="15" font-weight="700" fill="#B35A00">Beispiel</text>
+<g font-size="14" fill="#222">
+<text x="26" y="304">Gewinn <tspan font-weight="700">40 000 €</tspan></text>
+<text x="26" y="326">Einlagen: Lena 60 000 €, Aylin 20 000 €</text>
+<text x="26" y="348">Stufe 1: nein → Stufe 2: ja</text>
+<text x="26" y="370">60 000 : 20 000 = <tspan font-weight="700">3 : 1</tspan> → 4 Teile</text>
+<text x="26" y="392">1 Teil = 40 000 € : 4 = 10 000 €</text>
+</g>
+<rect x="22" y="402" width="356" height="32" rx="6" fill="#D9690B"/>
+<text x="200" y="423" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Lena 30 000 € · Aylin 10 000 €</text>
+
+<!-- Sticker altes Recht -->
+<g transform="rotate(-3 200 482)">
+<rect x="70" y="458" width="260" height="48" rx="6" fill="#F3F4F6" stroke="#9AA7BD" stroke-width="2"/>
+<text x="200" y="478" text-anchor="middle" font-size="14" font-weight="700" fill="#6B7280">4 % Zinsen vorab</text>
+<text x="200" y="496" text-anchor="middle" font-size="13" fill="#6B7280">altes Recht bis Ende 2023</text>
+<path d="M80,466 L320,498" stroke="#B3261E" stroke-width="3" stroke-linecap="round" opacity="0.85"/>
+</g>
+</svg>

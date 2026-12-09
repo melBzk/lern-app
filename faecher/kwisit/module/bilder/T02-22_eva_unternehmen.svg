@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 490" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Das EVA-Prinzip beim Computer und im Unternehmen, von oben nach unten. Die Zuordnung im Unternehmen ist eine Deutung; die Folie zeigt nur Input und Output. Links klein der Computer, bekannt aus COA1: Tastatur Eingabe, Prozessor Verarbeitung, Monitor Ausgabe. Rechts das Unternehmen: Von den Lieferanten kommt der Input in die Materialwirtschaft, sie ist die Eingabe. Dann die Produktion, sie ist die Verarbeitung. Dann der Absatz, er ist die Ausgabe. Der Output geht an die Abnehmer. Gestrichelte Linien mit E, V und A verbinden die passenden Teile.</title>
+<rect width="400" height="490" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">EVA – beim Computer und im Unternehmen</text>
+<text x="80" y="56" text-anchor="middle" font-size="14" font-weight="700" fill="#6B7280">Computer</text>
+<text x="80" y="73" text-anchor="middle" font-size="13" fill="#6B7280">(kennst du aus COA1)</text>
+<text x="282" y="56" text-anchor="middle" font-size="14" font-weight="700" fill="#1F5A16">Unternehmen</text>
+
+<!-- Lieferanten -->
+<path d="M196,96 V76 H222 V96 Z" fill="#102E69"/><path d="M222,96 V82 H232 L238,89 V96 Z" fill="#102E69"/>
+<g fill="#333"><circle cx="204" cy="98" r="4"/><circle cx="230" cy="98" r="4"/></g>
+<text x="248" y="86" font-size="14" font-weight="700" fill="#102E69">Lieferanten</text>
+<text x="248" y="100" font-size="13" fill="#102E69">(Input)</text>
+<g fill="#D9690B"><rect x="279" y="104" width="6" height="8"/><path d="M272,110 L282,122 L292,110 Z"/></g>
+
+<!-- Verbindungslinien + Buchstaben -->
+<g stroke="#6B7280" stroke-width="1.5" stroke-dasharray="4 3"><line x1="146" y1="157" x2="178" y2="157"/><line x1="146" y1="253" x2="178" y2="253"/><line x1="146" y1="349" x2="178" y2="349"/></g>
+<g fill="#D9690B"><circle cx="162" cy="157" r="14"/><circle cx="162" cy="253" r="14"/><circle cx="162" cy="349" r="14"/></g>
+<g font-size="16" font-weight="700" fill="#fff" text-anchor="middle"><text x="162" y="163">E</text><text x="162" y="259">V</text><text x="162" y="355">A</text></g>
+
+<!-- Computer-Spalte -->
+<g fill="#F1F2F4" stroke="#9AA7BD" stroke-width="1.5">
+<rect x="14" y="124" width="132" height="66" rx="8"/><rect x="14" y="220" width="132" height="66" rx="8"/><rect x="14" y="316" width="132" height="66" rx="8"/>
+</g>
+<g fill="#9AA7BD"><rect x="63" y="194" width="4" height="10"/><path d="M58,202 L65,212 L72,202 Z"/><rect x="63" y="290" width="4" height="10"/><path d="M58,298 L65,308 L72,298 Z"/></g>
+<!-- Tastatur -->
+<rect x="24" y="136" width="44" height="22" rx="3" fill="#fff" stroke="#6B7280" stroke-width="2"/>
+<g fill="#6B7280"><rect x="28" y="140" width="6" height="5"/><rect x="37" y="140" width="6" height="5"/><rect x="46" y="140" width="6" height="5"/><rect x="55" y="140" width="6" height="5"/><rect x="32" y="149" width="28" height="5"/></g>
+<text x="24" y="178" font-size="14" fill="#444">Eingabe</text>
+<!-- CPU -->
+<rect x="32" y="232" width="22" height="22" fill="#6B7280"/>
+<g stroke="#6B7280" stroke-width="2"><line x1="37" y1="228" x2="37" y2="258"/><line x1="43" y1="228" x2="43" y2="258"/><line x1="49" y1="228" x2="49" y2="258"/><line x1="28" y1="237" x2="58" y2="237"/><line x1="28" y1="243" x2="58" y2="243"/><line x1="28" y1="249" x2="58" y2="249"/></g>
+<text x="24" y="276" font-size="14" fill="#444">Verarbeitung</text>
+<!-- Monitor -->
+<rect x="24" y="326" width="40" height="26" rx="2" fill="#fff" stroke="#6B7280" stroke-width="2.5"/>
+<path d="M38,352 L36,358 H52 L50,352" fill="#6B7280"/>
+<text x="24" y="374" font-size="14" fill="#444">Ausgabe</text>
+
+<!-- Unternehmen-Spalte -->
+<g fill="#E6F2E3" stroke="#2F7A22" stroke-width="2">
+<rect x="178" y="124" width="208" height="66" rx="8"/><rect x="178" y="220" width="208" height="66" rx="8"/><rect x="178" y="316" width="208" height="66" rx="8"/>
+</g>
+<g fill="#D9690B"><rect x="279" y="192" width="6" height="12"/><path d="M272,202 L282,214 L292,202 Z"/><rect x="279" y="288" width="6" height="12"/><path d="M272,298 L282,310 L292,298 Z"/><rect x="279" y="384" width="6" height="12"/><path d="M272,394 L282,406 L292,394 Z"/></g>
+<text x="190" y="148" font-size="15" font-weight="700" fill="#1F5A16">Materialwirtschaft</text>
+<text x="190" y="168" font-size="14" font-weight="700" fill="#B35A00">= EINGABE</text>
+<text x="190" y="184" font-size="13" fill="#333">Material kommt herein</text>
+<text x="190" y="244" font-size="15" font-weight="700" fill="#1F5A16">Produktion</text>
+<text x="190" y="264" font-size="14" font-weight="700" fill="#B35A00">= VERARBEITUNG</text>
+<text x="190" y="280" font-size="13" fill="#333">Material wird verarbeitet</text>
+<text x="190" y="340" font-size="15" font-weight="700" fill="#1F5A16">Absatz</text>
+<text x="190" y="360" font-size="14" font-weight="700" fill="#B35A00">= AUSGABE</text>
+<text x="190" y="376" font-size="13" fill="#333">Leistung geht hinaus</text>
+
+<!-- Abnehmer -->
+<g fill="#D9690B"><circle cx="216" cy="420" r="9"/><path d="M202,452 V438 A14,10 0 0 1 230,438 V452 Z"/></g>
+<text x="248" y="430" font-size="14" font-weight="700" fill="#B35A00">Abnehmer</text>
+<text x="248" y="447" font-size="13" fill="#B35A00">(Output)</text>
+<text x="200" y="478" text-anchor="middle" font-size="12" font-style="italic" fill="#6B7280">E-V-A-Zuordnung = Deutung (Folie zeigt nur Input und Output)</text>
+</svg>

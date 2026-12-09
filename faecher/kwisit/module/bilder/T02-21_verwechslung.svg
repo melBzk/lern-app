@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 470" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Vergleich Unternehmen, Betrieb, Firma in drei Karten. Unternehmen, Frage wer handelt: rechtliche Einheit, Beispiel Herrn Grubers Geschäft, Betriebsrat nein, nur ein Gesamtbetriebsrat bei mehreren Betriebsräten, Anzahl eines. Betrieb, Frage wo wird gearbeitet: Ort der Arbeit, Beispiel Werkhalle im Industriegebiet, Betriebsrat ja, wird hier gewählt, Anzahl einer oder mehrere je Unternehmen. Firma, Frage wie heißt es: Name im Handelsregister, Beispiel Kinderspielzeug Gruber e. K., Betriebsrat nein, Anzahl ein Name je Unternehmen.</title>
+<rect width="400" height="470" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Unternehmen, Betrieb oder Firma?</text>
+
+<!-- Unternehmen -->
+<rect x="14" y="40" width="372" height="134" rx="10" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+<path d="M14,50 A10,10 0 0 1 24,40 H376 A10,10 0 0 1 386,50 V70 H14 Z" fill="#102E69"/>
+<text x="26" y="61" font-size="15" font-weight="700" fill="#fff">UNTERNEHMEN</text>
+<text x="374" y="61" text-anchor="end" font-size="15" font-weight="700" fill="#fff">Wer handelt?</text>
+<rect x="24" y="92" width="34" height="46" rx="3" fill="#fff" stroke="#102E69" stroke-width="2.5"/>
+<rect x="24" y="92" width="8" height="46" fill="#102E69"/>
+<text x="45" y="122" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">§</text>
+<g font-size="13" fill="#555"><text x="72" y="92">Was?</text><text x="72" y="114">Beispiel</text><text x="72" y="136">Betriebsrat</text><text x="72" y="158">Wie viele?</text></g>
+<g font-size="14" fill="#222"><text x="152" y="92" font-weight="700" fill="#102E69">rechtliche Einheit</text><text x="152" y="114">Herrn Grubers Geschäft</text><text x="152" y="136">– (nur Gesamtbetriebsrat)</text><text x="152" y="158">eines</text></g>
+
+<!-- Betrieb -->
+<rect x="14" y="186" width="372" height="134" rx="10" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2"/>
+<path d="M14,196 A10,10 0 0 1 24,186 H376 A10,10 0 0 1 386,196 V216 H14 Z" fill="#2F7A22"/>
+<text x="26" y="207" font-size="15" font-weight="700" fill="#fff">BETRIEB</text>
+<text x="374" y="207" text-anchor="end" font-size="15" font-weight="700" fill="#fff">Wo wird gearbeitet?</text>
+<path d="M41,232 a13,13 0 0 1 13,13 c0,10 -13,24 -13,24 c0,0 -13,-14 -13,-24 a13,13 0 0 1 13,-13 z" fill="#2F7A22"/>
+<circle cx="41" cy="245" r="5" fill="#fff"/>
+<path d="M22,298 V280 L34,274 V280 L46,274 V280 L58,274 V298 Z" fill="#fff" stroke="#2F7A22" stroke-width="2" stroke-linejoin="round"/>
+<g font-size="13" fill="#555"><text x="72" y="238">Was?</text><text x="72" y="260">Beispiel</text><text x="72" y="282">Betriebsrat</text><text x="72" y="304">Wie viele?</text></g>
+<g font-size="14" fill="#222"><text x="152" y="238" font-weight="700" fill="#1F5A16">Ort der Arbeit</text><text x="152" y="260">Werkhalle im Industriegebiet</text><text x="152" y="282">ja, wird hier gewählt</text><text x="152" y="304">einer oder mehrere</text></g>
+
+<!-- Firma -->
+<rect x="14" y="332" width="372" height="128" rx="10" fill="#FDF0E4" stroke="#D9690B" stroke-width="2"/>
+<path d="M14,342 A10,10 0 0 1 24,332 H376 A10,10 0 0 1 386,342 V362 H14 Z" fill="#D9690B"/>
+<text x="26" y="353" font-size="15" font-weight="700" fill="#fff">FIRMA</text>
+<text x="374" y="353" text-anchor="end" font-size="15" font-weight="700" fill="#fff">Wie heißt es?</text>
+<g stroke="#555" stroke-width="2"><line x1="30" y1="390" x2="30" y2="398"/><line x1="52" y1="390" x2="52" y2="398"/></g>
+<rect x="20" y="398" width="42" height="26" rx="3" fill="#fff" stroke="#D9690B" stroke-width="2.5"/>
+<g stroke="#B35A00" stroke-width="2"><line x1="27" y1="408" x2="55" y2="408"/><line x1="27" y1="416" x2="47" y2="416"/></g>
+<g font-size="13" fill="#555"><text x="72" y="384">Was?</text><text x="72" y="406">Beispiel</text><text x="72" y="428">Betriebsrat</text><text x="72" y="450">Wie viele?</text></g>
+<g font-size="14" fill="#222"><text x="152" y="384" font-weight="700" fill="#B35A00">Name im Handelsregister</text><text x="152" y="406">„Kinderspielzeug Gruber e. K.“</text><text x="152" y="428">–</text><text x="152" y="450">ein Name je Unternehmen</text></g>
+</svg>

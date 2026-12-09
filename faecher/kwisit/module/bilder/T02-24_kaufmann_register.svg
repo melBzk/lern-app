@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" fill="#222">
+<title>Entscheidungsbaum Kaufmann und Handelsregister. Startfrage: Welche Rechtsform oder welche Tätigkeit? Ast 1: GmbH oder AG, immer Kaufmann kraft Rechtsform, Handelsregister ja, sie entsteht erst mit der Eintragung. Ast 2: Gewerbe braucht einen kaufmännischen Betrieb mit Buchhaltung, Personal, viel Umsatz: Kaufmann, Handelsregister Pflicht, zum Beispiel e. K., OHG, KG. Ast 3: kleines Gewerbe: kein Kaufmann, Handelsregister freiwillig möglich. Ast 4: Freiberufler wie Ärztin oder Architekt: kein Kaufmann. Ast 5: GbR: nicht ins Handelsregister, freiwillig ins Gesellschaftsregister, dann heißt sie eGbR. Symbol für das Handelsregister: ein Buch mit Siegel.</title>
+<rect width="400" height="500" fill="#fff"/>
+<text x="200" y="24" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Kaufmann? Handelsregister?</text>
+
+<!-- Start -->
+<rect x="60" y="38" width="280" height="34" rx="17" fill="#102E69"/>
+<text x="200" y="60" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Welche Rechtsform / Tätigkeit?</text>
+<path d="M200,72 V82" stroke="#102E69" stroke-width="2.5"/>
+<path d="M18,82 H200" stroke="#102E69" stroke-width="2.5"/>
+
+<!-- Spaltenköpfe -->
+<g font-size="13" font-weight="700" fill="#102E69">
+<text x="91" y="108" text-anchor="middle">Wer?</text>
+<text x="222" y="108" text-anchor="middle">Kaufmann?</text>
+</g>
+<!-- Buch mit Siegel -->
+<rect x="292" y="88" width="20" height="26" rx="2" fill="#102E69"/>
+<rect x="295" y="91" width="3" height="20" fill="#fff"/>
+<circle cx="310" cy="110" r="6" fill="#D9690B" stroke="#fff" stroke-width="1.5"/>
+<text x="322" y="100" font-size="13" font-weight="700" fill="#102E69">Handels-</text>
+<text x="322" y="115" font-size="13" font-weight="700" fill="#102E69">register</text>
+
+<!-- Stamm links -->
+<path d="M18,82 V444" stroke="#102E69" stroke-width="2.5"/>
+<g stroke="#102E69" stroke-width="2.5"><path d="M18,148 H26"/><path d="M18,232 H26"/><path d="M18,320 H26"/><path d="M18,380 H26"/><path d="M18,444 H26"/></g>
+
+<defs><path id="pf" d="M0,-6 L8,0 L0,6 Z" fill="#6B7280"/></defs>
+
+<!-- Zeile 1 GmbH/AG -->
+<rect x="26" y="122" width="130" height="52" rx="6" fill="#EEF2F9" stroke="#102E69" stroke-width="1.5"/>
+<text x="91" y="153" text-anchor="middle" font-weight="700" fill="#102E69">GmbH oder AG</text>
+<use href="#pf" x="157" y="148"/>
+<rect x="166" y="122" width="112" height="52" rx="6" fill="#102E69"/>
+<text x="222" y="137" text-anchor="middle" font-weight="700" fill="#fff">immer</text>
+<text x="222" y="152" text-anchor="middle" font-weight="700" fill="#fff">Kaufmann</text>
+<text x="222" y="167" text-anchor="middle" fill="#fff">kraft Rechtsform</text>
+<use href="#pf" x="279" y="148"/>
+<rect x="288" y="122" width="98" height="52" rx="6" fill="#FDF0E4" stroke="#D9690B" stroke-width="2"/>
+<text x="337" y="138" text-anchor="middle" font-weight="700" fill="#B35A00">ja – entsteht</text>
+<text x="337" y="153" text-anchor="middle" font-weight="700" fill="#B35A00">erst mit der</text>
+<text x="337" y="168" text-anchor="middle" font-weight="700" fill="#B35A00">Eintragung</text>
+
+<!-- Zeile 2 kaufm. Betrieb -->
+<rect x="26" y="184" width="130" height="96" rx="6" fill="#EEF2F9" stroke="#102E69" stroke-width="1.5"/>
+<text x="91" y="202" text-anchor="middle" font-weight="700" fill="#102E69">Gewerbe braucht</text>
+<text x="91" y="217" text-anchor="middle" font-weight="700" fill="#102E69">kaufmännischen</text>
+<text x="91" y="232" text-anchor="middle" font-weight="700" fill="#102E69">Betrieb</text>
+<text x="91" y="247" text-anchor="middle" fill="#374151">(Buchhaltung,</text>
+<text x="91" y="261" text-anchor="middle" fill="#374151">Personal,</text>
+<text x="91" y="275" text-anchor="middle" fill="#374151">viel Umsatz)</text>
+<use href="#pf" x="157" y="232"/>
+<rect x="166" y="206" width="112" height="52" rx="6" fill="#102E69"/>
+<text x="222" y="237" text-anchor="middle" font-weight="700" fill="#fff">Kaufmann</text>
+<use href="#pf" x="279" y="232"/>
+<rect x="288" y="206" width="98" height="52" rx="6" fill="#D9690B"/>
+<text x="337" y="228" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Pflicht</text>
+<text x="337" y="246" text-anchor="middle" fill="#fff">e. K., OHG, KG</text>
+
+<!-- Zeile 3 kleines Gewerbe -->
+<rect x="26" y="290" width="130" height="60" rx="6" fill="#EEF2F9" stroke="#102E69" stroke-width="1.5"/>
+<text x="91" y="325" text-anchor="middle" font-weight="700" fill="#102E69">kleines Gewerbe</text>
+<use href="#pf" x="157" y="320"/>
+<rect x="166" y="298" width="112" height="44" rx="6" fill="#fff" stroke="#6B7280" stroke-width="2"/>
+<text x="222" y="325" text-anchor="middle" font-weight="700" fill="#4B5563">kein Kaufmann</text>
+<use href="#pf" x="279" y="320"/>
+<rect x="288" y="298" width="98" height="44" rx="6" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2"/>
+<text x="337" y="317" text-anchor="middle" font-weight="700" fill="#1F5A16">freiwillig</text>
+<text x="337" y="333" text-anchor="middle" font-weight="700" fill="#1F5A16">möglich</text>
+
+<!-- Zeile 4 Freiberufler -->
+<rect x="26" y="358" width="130" height="64" rx="6" fill="#EEF2F9" stroke="#102E69" stroke-width="1.5"/>
+<text x="91" y="378" text-anchor="middle" font-weight="700" fill="#102E69">Freiberufler</text>
+<text x="91" y="395" text-anchor="middle" fill="#374151">(z. B. Ärztin,</text>
+<text x="91" y="410" text-anchor="middle" fill="#374151">Architekt)</text>
+<use href="#pf" x="157" y="390"/>
+<rect x="166" y="368" width="112" height="44" rx="6" fill="#fff" stroke="#6B7280" stroke-width="2"/>
+<text x="222" y="395" text-anchor="middle" font-weight="700" fill="#4B5563">kein Kaufmann</text>
+
+<!-- Zeile 5 GbR -->
+<rect x="26" y="430" width="130" height="44" rx="6" fill="#EEF2F9" stroke="#102E69" stroke-width="1.5"/>
+<text x="91" y="457" text-anchor="middle" font-weight="700" fill="#102E69">GbR</text>
+<use href="#pf" x="157" y="452"/>
+<rect x="166" y="430" width="220" height="62" rx="6" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2"/>
+<text x="276" y="450" text-anchor="middle" font-weight="700" fill="#1F5A16">nicht ins Handelsregister</text>
+<text x="276" y="467" text-anchor="middle" fill="#1F5A16">freiwillig ins Gesellschafts-</text>
+<text x="276" y="483" text-anchor="middle" fill="#1F5A16">register → heißt dann <tspan font-weight="700">eGbR</tspan></text>
+</svg>

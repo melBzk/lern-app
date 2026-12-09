@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 456" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Leistungen der Krankenkasse. Auf einem breiten Sockel Regelleistungen, für alle Kassen gleich, weil das Gesetz sie vorschreibt, stehen fünf Bereiche: Vorbeugung, Früherkennung, Krankengeld, Krankenbehandlung mit Arzt, Zahnarzt, Medikamenten, Krankenhaus und Reha sowie Hilfen bei Schwangerschaft und Mutterschaft. Oben drauf ein kleiner Aufsatz: Mehrleistungen, je nach Kasse, in ihrer Satzung festgelegt.</title>
+<rect width="400" height="456" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Leistungen der Krankenkasse</text>
+
+<!-- Aufsatz Mehrleistungen -->
+<rect x="86" y="44" width="228" height="62" rx="8" fill="#FDF0E4" stroke="#D9690B" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="200" y="69" text-anchor="middle" font-size="15" font-weight="700" fill="#B35A00">+ Mehrleistungen</text>
+<text x="200" y="91" text-anchor="middle" font-size="13">je nach Kasse (Satzung)</text>
+
+<!-- Sockel-Bereich -->
+<rect x="14" y="106" width="372" height="336" rx="10" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+
+<!-- Icon-Kreise -->
+<g fill="#fff" stroke="#102E69" stroke-width="2">
+<circle cx="75" cy="148" r="26"/><circle cx="200" cy="148" r="26"/><circle cx="325" cy="148" r="26"/>
+<circle cx="100" cy="246" r="26"/><circle cx="294" cy="246" r="26"/>
+</g>
+<!-- Vorbeugung: Schild mit Apfel -->
+<path d="M75,130 L90,136 V148 C90,158 83,164 75,168 C67,164 60,158 60,148 V136 Z" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="75" cy="151" r="7" fill="#2F7A22"/>
+<path d="M75,144 Q78,138 82,139" fill="none" stroke="#2F7A22" stroke-width="2"/>
+<!-- Früherkennung: Lupe -->
+<circle cx="196" cy="144" r="10" fill="none" stroke="#102E69" stroke-width="3"/>
+<line x1="203" y1="151" x2="212" y2="160" stroke="#102E69" stroke-width="4" stroke-linecap="round"/>
+<!-- Krankengeld: Geldschein -->
+<rect x="306" y="137" width="38" height="22" rx="3" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2"/>
+<text x="325" y="153" text-anchor="middle" font-size="14" font-weight="700" fill="#2F7A22">€</text>
+<!-- Behandlung: Arztkoffer -->
+<rect x="84" y="238" width="32" height="22" rx="3" fill="#102E69"/>
+<path d="M93,238 V233 H107 V238" fill="none" stroke="#102E69" stroke-width="2.5"/>
+<path d="M97,243 H103 V246 H106 V252 H103 V255 H97 V252 H94 V246 H97 Z" fill="#fff"/>
+<!-- Schwangerschaft/Mutterschaft: Kinderwagen -->
+<path d="M280,236 H308 A14,12 0 0 1 280,248 Z" fill="#DCE6F5" stroke="#102E69" stroke-width="2" stroke-linejoin="round"/>
+<path d="M280,236 A14,14 0 0 1 294,224 V236" fill="#102E69"/>
+<g fill="#102E69"><circle cx="285" cy="258" r="4"/><circle cx="303" cy="258" r="4"/></g>
+<path d="M308,236 L312,232" stroke="#102E69" stroke-width="2.5" stroke-linecap="round"/>
+
+<!-- Beschriftungen -->
+<g text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">
+<text x="75" y="194">Vorbeugung</text>
+<text x="200" y="194">Früherkennung</text>
+<text x="325" y="194">Krankengeld</text>
+<text x="100" y="292">Behandlung</text>
+<text x="294" y="292">Schwangerschaft</text>
+</g>
+<g text-anchor="middle" font-size="13">
+<text x="100" y="311">Arzt, Zahnarzt,</text>
+<text x="100" y="328">Medikamente,</text>
+<text x="100" y="345">Krankenhaus, Reha</text>
+<text x="294" y="311">und Mutterschaft</text>
+</g>
+
+<!-- Sockel-Band Regelleistungen -->
+<rect x="14" y="370" width="372" height="72" rx="10" fill="#102E69"/>
+<rect x="14" y="370" width="372" height="12" fill="#102E69"/>
+<text x="200" y="398" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">Regelleistungen</text>
+<text x="200" y="422" text-anchor="middle" font-size="13" fill="#fff">für alle Kassen gleich (Gesetz)</text>
+</svg>

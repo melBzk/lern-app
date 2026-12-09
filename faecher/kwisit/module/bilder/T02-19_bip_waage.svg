@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 496" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Das BIP auf der Waage. In der Mitte hängt ein Schild BIP an einem Waagebalken. Linke Schale, rot: zu hoch gerechnet. Ein Unfallauto wird repariert und Unfallopfer werden behandelt, das zählt mit, obwohl niemand besser lebt. Umweltschäden, also soziale Kosten, werden nicht abgezogen. Rechte Schale, blau: zu niedrig gerechnet. Kinder erziehen, zu Hause kochen, Kleingarten und Ehrenamt haben keinen Marktpreis und fehlen im BIP. Unten ein Schild: Das BIP misst Wirtschaftsleistung, es ist nur ein eindimensionaler Wohlstandsmaßstab.</title>
+<rect width="400" height="496" fill="#fff"/>
+
+<!-- Waagebalken -->
+<line x1="200" y1="8" x2="200" y2="40" stroke="#444" stroke-width="3"/>
+<line x1="60" y1="64" x2="340" y2="64" stroke="#444" stroke-width="5" stroke-linecap="round"/>
+<g stroke="#444" stroke-width="1.5" fill="none">
+<path d="M60,64 L30,120 M60,64 L166,120"/>
+<path d="M340,64 L234,120 M340,64 L370,120"/>
+</g>
+<circle cx="200" cy="64" r="26" fill="#102E69"/>
+<text x="200" y="70" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">BIP</text>
+
+<!-- linke Schale -->
+<rect x="10" y="120" width="186" height="290" rx="10" fill="#FBEAEA" stroke="#B3261E" stroke-width="2"/>
+<text x="103" y="146" text-anchor="middle" font-size="15" font-weight="700" fill="#B3261E">zu HOCH gerechnet</text>
+<!-- Unfallauto -->
+<path d="M20,186 V178 L27,170 H45 L52,178 H56 V186 Z" fill="#102E69"/>
+<path d="M34,172 L38,177 L35,180 L40,185" fill="none" stroke="#D9690B" stroke-width="2"/>
+<g fill="#333"><circle cx="29" cy="188" r="4"/><circle cx="48" cy="188" r="4"/></g>
+<text x="64" y="176" font-size="13">Unfallauto</text>
+<text x="64" y="193" font-size="13">reparieren</text>
+<!-- Behandlung -->
+<rect x="22" y="212" width="32" height="32" rx="5" fill="#fff" stroke="#B3261E" stroke-width="2"/>
+<g fill="#B3261E"><rect x="34" y="217" width="8" height="22"/><rect x="27" y="224" width="22" height="8"/></g>
+<text x="64" y="225" font-size="13">Unfallopfer</text>
+<text x="64" y="242" font-size="13">behandeln</text>
+<text x="22" y="272" font-size="13" font-weight="700" fill="#B3261E">zählt mit – obwohl</text>
+<text x="22" y="289" font-size="13" font-weight="700" fill="#B3261E">niemand besser lebt</text>
+<line x1="20" y1="302" x2="186" y2="302" stroke="#B3261E" stroke-width="1" stroke-dasharray="4 3"/>
+<!-- Schornstein -->
+<g fill="#9CA3AF"><circle cx="46" cy="316" r="5"/><circle cx="53" cy="309" r="6"/></g>
+<rect x="38" y="320" width="9" height="16" fill="#555"/>
+<rect x="20" y="334" width="36" height="18" fill="#555"/>
+<text x="64" y="331" font-size="13">Umweltschäden</text>
+<text x="64" y="348" font-size="13">(soziale Kosten)</text>
+<text x="22" y="376" font-size="13" font-weight="700" fill="#B3261E">werden nicht</text>
+<text x="22" y="393" font-size="13" font-weight="700" fill="#B3261E">abgezogen</text>
+
+<!-- rechte Schale -->
+<rect x="204" y="120" width="186" height="290" rx="10" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+<text x="297" y="146" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">zu NIEDRIG gerechnet</text>
+<!-- Elternteil mit Baby -->
+<circle cx="224" cy="168" r="6" fill="#102E69"/>
+<path d="M214,196 V184 A10,8 0 0 1 234,184 V196 Z" fill="#102E69"/>
+<circle cx="242" cy="182" r="5" fill="#D9690B"/>
+<path d="M236,196 V192 A6,5 0 0 1 248,192 V196 Z" fill="#D9690B"/>
+<text x="258" y="187" font-size="13">Kinder erziehen</text>
+<!-- Kochtopf -->
+<path d="M224,216 Q227,211 224,206 M232,216 Q235,211 232,206 M240,216 Q243,211 240,206" fill="none" stroke="#9CA3AF" stroke-width="2"/>
+<rect x="214" y="220" width="36" height="4" rx="2" fill="#102E69"/>
+<rect x="217" y="224" width="30" height="16" rx="3" fill="#102E69"/>
+<text x="258" y="235" font-size="13">zu Hause kochen</text>
+<!-- Kleingarten -->
+<line x1="232" y1="286" x2="232" y2="266" stroke="#2F7A22" stroke-width="3"/>
+<path d="M232,272 Q218,268 218,258 Q230,258 232,272 Z" fill="#2F7A22"/>
+<path d="M232,268 Q246,264 246,254 Q234,254 232,268 Z" fill="#2F7A22"/>
+<rect x="214" y="286" width="36" height="5" rx="2" fill="#8B5A2B"/>
+<text x="258" y="283" font-size="13">Kleingarten</text>
+<!-- Ehrenamt Warnweste -->
+<path d="M220,304 L227,302 L232,310 L237,302 L244,304 L246,338 H218 Z" fill="#D9690B"/>
+<rect x="219" y="322" width="26" height="4" fill="#fff"/>
+<text x="258" y="325" font-size="13">Ehrenamt</text>
+<line x1="214" y1="348" x2="380" y2="348" stroke="#102E69" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="216" y="376" font-size="13" font-weight="700" fill="#102E69">ohne Marktpreis:</text>
+<text x="216" y="393" font-size="13" font-weight="700" fill="#102E69">fehlt im BIP</text>
+
+<!-- Schild -->
+<rect x="10" y="424" width="380" height="60" rx="10" fill="#102E69"/>
+<text x="200" y="449" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Das BIP misst Wirtschaftsleistung –</text>
+<text x="200" y="472" text-anchor="middle" font-size="14" font-weight="700" fill="#FFB366">nur ein eindimensionaler Wohlstandsmaßstab</text>
+</svg>

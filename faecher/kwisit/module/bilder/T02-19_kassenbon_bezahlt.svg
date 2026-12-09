@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 344" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Der Kassenbon zählt nur, was bezahlt wird. Links ein Kassenbon mit der Überschrift BIP. Darauf: Autowerkstatt, Unfallreparatur, 3 000 Euro, und Krankenhaus, Behandlung. Grüner Haken: wird gezählt. Rechts drei Szenen ohne Bon, jeweils mit grauem Kreuz: Oma kocht, Nachbar hilft beim Zaun, Kind lernt mit Eltern. Darunter: kein Bon, wird nicht gezählt.</title>
+<defs>
+<g id="kreuz"><circle r="11" fill="#6B7280"/><path d="M-5,-5 L5,5 M5,-5 L-5,5" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/></g>
+</defs>
+<rect width="400" height="344" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Auf den Bon kommt nur, was bezahlt wird</text>
+
+<!-- Kassenbon -->
+<path d="M14,44 H184 V318 L174,328 L164,318 L154,328 L144,318 L134,328 L124,318 L114,328 L104,318 L94,328 L84,318 L74,328 L64,318 L54,328 L44,318 L34,328 L24,318 L14,328 Z" fill="#FAFAF7" stroke="#6B7280" stroke-width="1.5"/>
+<text x="99" y="74" text-anchor="middle" font-size="20" font-weight="700" fill="#102E69">BIP</text>
+<line x1="24" y1="88" x2="174" y2="88" stroke="#6B7280" stroke-dasharray="4 3"/>
+<text x="26" y="112" font-size="13" font-weight="700">Autowerkstatt:</text>
+<text x="26" y="130" font-size="13">Unfallreparatur</text>
+<text x="172" y="152" text-anchor="end" font-size="15" font-weight="700">3 000 €</text>
+<line x1="24" y1="168" x2="174" y2="168" stroke="#6B7280" stroke-dasharray="4 3"/>
+<text x="26" y="192" font-size="13" font-weight="700">Krankenhaus:</text>
+<text x="26" y="210" font-size="13">Behandlung</text>
+<line x1="24" y1="230" x2="174" y2="230" stroke="#6B7280" stroke-dasharray="4 3"/>
+<circle cx="40" cy="268" r="14" fill="#2F7A22"/>
+<path d="M33,268 L38,274 L48,262" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="62" y="273" font-size="15" font-weight="700" fill="#2F7A22">wird gezählt</text>
+
+<!-- Szenen ohne Bon -->
+<g fill="#fff" stroke="#9CA3AF" stroke-width="1.5">
+<rect x="200" y="44" width="188" height="72" rx="8"/>
+<rect x="200" y="126" width="188" height="72" rx="8"/>
+<rect x="200" y="208" width="188" height="72" rx="8"/>
+</g>
+<!-- Oma kocht -->
+<circle cx="220" cy="64" r="7" fill="#102E69"/><circle cx="220" cy="55" r="4" fill="#102E69"/>
+<path d="M208,96 V82 A12,9 0 0 1 232,82 V96 Z" fill="#102E69"/>
+<rect x="236" y="84" width="22" height="3" fill="#D9690B"/><rect x="238" y="87" width="18" height="10" rx="2" fill="#D9690B"/>
+<text x="266" y="85" font-size="14" font-weight="700">Oma kocht</text>
+<!-- Nachbar hilft beim Zaun -->
+<circle cx="220" cy="146" r="7" fill="#102E69"/>
+<path d="M208,178 V164 A12,9 0 0 1 232,164 V178 Z" fill="#102E69"/>
+<g fill="#8B5A2B"><rect x="238" y="152" width="5" height="26"/><rect x="247" y="152" width="5" height="26"/><rect x="236" y="158" width="18" height="3"/><rect x="236" y="169" width="18" height="3"/></g>
+<text x="266" y="160" font-size="14" font-weight="700">Nachbar hilft</text>
+<text x="266" y="178" font-size="14" font-weight="700">beim Zaun</text>
+<!-- Kind lernt mit Eltern -->
+<circle cx="218" cy="226" r="7" fill="#102E69"/>
+<path d="M206,260 V246 A12,9 0 0 1 230,246 V260 Z" fill="#102E69"/>
+<circle cx="242" cy="238" r="5" fill="#D9690B"/>
+<path d="M235,260 V252 A7,6 0 0 1 249,252 V260 Z" fill="#D9690B"/>
+<text x="266" y="242" font-size="14" font-weight="700">Kind lernt</text>
+<text x="266" y="260" font-size="14" font-weight="700">mit Eltern</text>
+<use href="#kreuz" x="370" y="62"/><use href="#kreuz" x="370" y="144"/><use href="#kreuz" x="370" y="226"/>
+<text x="294" y="304" text-anchor="middle" font-size="14" font-weight="700" fill="#4B5563">kein Bon:</text>
+<text x="294" y="322" text-anchor="middle" font-size="14" font-weight="700" fill="#4B5563">wird nicht gezählt</text>
+</svg>

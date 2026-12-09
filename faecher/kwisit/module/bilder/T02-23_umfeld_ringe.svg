@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 496" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Das Umfeld des Unternehmens. In der Mitte das Unternehmen. Darum ein blauer Rahmen: interne Interessenten, das sind Mitarbeiter, Manager, Eigentümer und Anteilseigner. Darum ein grüner Rahmen: externe Interessenten, das sind Kunden, Konkurrenten, Gläubiger, Vertragspartner und Öffentlichkeit. Orange Pfeile zeigen: Interessenten stellen Forderungen an das Unternehmen. In den vier Ecken die Umwelt: ökonomisch, technologisch, Natur und Verkehrswege (physikalisch-ökologisch) und gesellschaftlich. Graue Pfeile zeigen: Die Umwelt setzt Grenzen.</title>
+<defs>
+<marker id="pg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#6B7280"/></marker>
+<marker id="po" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#D9690B"/></marker>
+</defs>
+<rect width="400" height="496" fill="#fff"/>
+<text x="200" y="24" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Das Umfeld des Unternehmens</text>
+
+<!-- Umwelt-Kacheln oben -->
+<g fill="#F3F4F6" stroke="#6B7280" stroke-width="1.5">
+<rect x="8" y="38" width="160" height="48" rx="8"/><rect x="232" y="38" width="160" height="48" rx="8"/>
+<rect x="8" y="438" width="160" height="48" rx="8"/><rect x="232" y="438" width="160" height="48" rx="8"/>
+</g>
+<!-- ökonomisch: Geldschein mit Kurve -->
+<rect x="16" y="50" width="34" height="22" rx="3" fill="#2F7A22"/>
+<polyline points="20,68 28,62 34,65 46,54" fill="none" stroke="#fff" stroke-width="2.5"/>
+<text x="58" y="67" font-size="14" font-weight="700" fill="#374151">ökonomisch</text>
+<!-- technologisch: Chip -->
+<rect x="244" y="50" width="24" height="24" rx="3" fill="#102E69"/>
+<g stroke="#102E69" stroke-width="2"><path d="M250,46 V50 M256,46 V50 M262,46 V50 M250,74 V78 M256,74 V78 M262,74 V78 M240,56 H244 M240,62 H244 M240,68 H244 M268,56 H272 M268,62 H272 M268,68 H272"/></g>
+<rect x="251" y="57" width="10" height="10" fill="#D9690B"/>
+<text x="280" y="67" font-size="14" font-weight="700" fill="#374151">technologisch</text>
+<!-- physikalisch-ökologisch: Blatt -->
+<path d="M18,478 Q18,448 48,448 Q48,478 18,478 Z" fill="#2F7A22"/>
+<line x1="18" y1="478" x2="40" y2="456" stroke="#fff" stroke-width="2"/>
+<text x="58" y="457" font-size="14" font-weight="700" fill="#374151">Natur und</text>
+<text x="58" y="475" font-size="14" font-weight="700" fill="#374151">Verkehrswege</text>
+<!-- gesellschaftlich: Paragraf -->
+<text x="256" y="477" text-anchor="middle" font-size="30" font-weight="700" fill="#102E69">§</text>
+<text x="280" y="467" font-size="14" font-weight="700" fill="#374151">gesellschaftlich</text>
+
+<!-- Grenzen-Pfeile -->
+<line x1="88" y1="88" x2="88" y2="118" stroke="#6B7280" stroke-width="3" marker-end="url(#pg)"/>
+<line x1="312" y1="88" x2="312" y2="118" stroke="#6B7280" stroke-width="3" marker-end="url(#pg)"/>
+<line x1="88" y1="436" x2="88" y2="406" stroke="#6B7280" stroke-width="3" marker-end="url(#pg)"/>
+<line x1="312" y1="436" x2="312" y2="406" stroke="#6B7280" stroke-width="3" marker-end="url(#pg)"/>
+<text x="200" y="109" text-anchor="middle" font-size="13" font-weight="700" fill="#4B5563">Umwelt setzt Grenzen</text>
+<text x="200" y="427" text-anchor="middle" font-size="13" font-weight="700" fill="#4B5563">Umwelt setzt Grenzen</text>
+
+<!-- externer Rahmen -->
+<rect x="8" y="122" width="384" height="282" rx="22" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2"/>
+<text x="200" y="144" text-anchor="middle" font-size="14" font-weight="700" fill="#1F5A16">externe Interessenten</text>
+<g font-size="13" fill="#1F5A16" text-anchor="middle">
+<text x="110" y="166">Kunden</text><text x="290" y="166">Konkurrenten</text>
+<text x="76" y="392">Gläubiger</text><text x="200" y="392">Vertragspartner</text><text x="324" y="392">Öffentlichkeit</text>
+</g>
+
+<!-- interner Rahmen -->
+<rect x="44" y="176" width="312" height="196" rx="18" fill="#DCE6F5" stroke="#102E69" stroke-width="2"/>
+<text x="200" y="196" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">interne Interessenten</text>
+<g font-size="13" fill="#102E69" text-anchor="middle">
+<text x="118" y="218">Mitarbeiter</text><text x="282" y="218">Manager</text>
+<text x="118" y="360">Eigentümer</text><text x="282" y="360">Anteilseigner</text>
+</g>
+
+<!-- Unternehmen -->
+<rect x="148" y="232" width="104" height="104" rx="10" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<rect x="178" y="246" width="44" height="46" fill="#102E69"/>
+<g fill="#fff"><rect x="184" y="252" width="8" height="8"/><rect x="208" y="252" width="8" height="8"/><rect x="184" y="266" width="8" height="8"/><rect x="208" y="266" width="8" height="8"/><rect x="195" y="280" width="10" height="12"/></g>
+<text x="200" y="316" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">Unter-</text>
+<text x="200" y="331" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">nehmen</text>
+
+<!-- Forderungen-Pfeile -->
+<line x1="16" y1="290" x2="144" y2="290" stroke="#D9690B" stroke-width="3.5" marker-end="url(#po)"/>
+<line x1="384" y1="290" x2="256" y2="290" stroke="#D9690B" stroke-width="3.5" marker-end="url(#po)"/>
+<text x="98" y="280" text-anchor="middle" font-size="13" font-weight="700" fill="#B35A00">Forderungen</text>
+<text x="302" y="280" text-anchor="middle" font-size="13" font-weight="700" fill="#B35A00">Forderungen</text>
+</svg>

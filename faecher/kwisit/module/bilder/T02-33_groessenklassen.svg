@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 566" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Unternehmensgröße in vier Stufen, für Kapitalgesellschaften, Werte ab Geschäftsjahr 2024. Eine Treppe: Kleinst, Klein, Mittelgroß, Groß. Drei Messlatten: Bilanzsumme, Umsatzerlöse, Arbeitnehmer. Kleinst: bis 450 000 Euro, bis 900 000 Euro, bis 10. Klein: bis 7,5 Millionen Euro, bis 15 Millionen Euro, bis 50. Mittelgroß: bis 25 Millionen Euro, bis 50 Millionen Euro, bis 250. Groß: darüber. Regel: 2 von 3 Werten zählen; wer 2 der 3 Grenzen nicht überschreitet, gehört in diese Klasse, und das an 2 Abschlussstichtagen hintereinander. Arbeitnehmer im Jahresdurchschnitt, Azubis zählen nicht mit.</title>
+<rect width="400" height="566" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Unternehmensgröße – 4 Stufen</text>
+<text x="200" y="46" text-anchor="middle" font-size="13" fill="#374151">Kapitalgesellschaften · Werte ab Geschäftsjahr 2024</text>
+<rect x="8" y="264" width="388" height="52" fill="#FAFAFA"/>
+<rect x="8" y="320" width="388" height="52" fill="#fff"/>
+<rect x="8" y="376" width="388" height="52" fill="#FAFAFA"/>
+<rect x="100" y="236" width="72" height="204" fill="#F3F4F6" stroke="#102E69" stroke-width="2"/>
+<text x="136" y="258" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">Kleinst</text>
+<rect x="174" y="196" width="72" height="244" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+<text x="210" y="218" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">Klein</text>
+<rect x="248" y="156" width="72" height="284" fill="#DCE6F5" stroke="#102E69" stroke-width="2"/>
+<text x="284" y="176" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">Mittel-</text><text x="284" y="193" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">groß</text>
+<rect x="322" y="116" width="72" height="324" fill="#C9D7EE" stroke="#102E69" stroke-width="2"/>
+<text x="358" y="138" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">Groß</text>
+<text x="136" y="284" text-anchor="middle" font-size="13" fill="#374151">bis</text>
+<text x="136" y="302" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">450 000 €</text>
+<text x="136" y="340" text-anchor="middle" font-size="13" fill="#374151">bis</text>
+<text x="136" y="358" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">900 000 €</text>
+<text x="136" y="396" text-anchor="middle" font-size="13" fill="#374151">bis</text>
+<text x="136" y="414" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">10</text>
+<text x="210" y="284" text-anchor="middle" font-size="13" fill="#374151">bis</text>
+<text x="210" y="302" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">7,5 Mio. €</text>
+<text x="210" y="340" text-anchor="middle" font-size="13" fill="#374151">bis</text>
+<text x="210" y="358" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">15 Mio. €</text>
+<text x="210" y="396" text-anchor="middle" font-size="13" fill="#374151">bis</text>
+<text x="210" y="414" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">50</text>
+<text x="284" y="284" text-anchor="middle" font-size="13" fill="#374151">bis</text>
+<text x="284" y="302" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">25 Mio. €</text>
+<text x="284" y="340" text-anchor="middle" font-size="13" fill="#374151">bis</text>
+<text x="284" y="358" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">50 Mio. €</text>
+<text x="284" y="396" text-anchor="middle" font-size="13" fill="#374151">bis</text>
+<text x="284" y="414" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">250</text>
+<text x="358" y="295" text-anchor="middle" font-size="13" font-weight="700" fill="#B35A00">darüber</text>
+<text x="358" y="351" text-anchor="middle" font-size="13" font-weight="700" fill="#B35A00">darüber</text>
+<text x="358" y="407" text-anchor="middle" font-size="13" font-weight="700" fill="#B35A00">darüber</text>
+<g stroke="#102E69" stroke-width="2.2" fill="none"><line x1="22" y1="272" x2="22" y2="292"/><line x1="12" y1="275" x2="32" y2="275"/><path d="M9,284 L12,275 L15,284 Z M29,284 L32,275 L35,284 Z"/><line x1="16" y1="292" x2="28" y2="292"/></g>
+<text x="41" y="285" font-size="13" font-weight="700" fill="#102E69">Bilanz-</text><text x="41" y="301" font-size="13" font-weight="700" fill="#102E69">summe</text>
+<rect x="11" y="336" width="22" height="16" rx="2" fill="#102E69"/><rect x="15" y="330" width="14" height="6" fill="#102E69"/><text x="22" y="349" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">€</text>
+<text x="41" y="341" font-size="13" font-weight="700" fill="#102E69">Umsatz-</text><text x="41" y="357" font-size="13" font-weight="700" fill="#102E69">erlöse</text>
+<g fill="#102E69"><circle cx="16" cy="392" r="4.5"/><path d="M9,408 V401 A7,5 0 0 1 23,401 V408 Z"/><circle cx="29" cy="392" r="4.5"/><path d="M22,408 V401 A7,5 0 0 1 36,401 V408 Z"/></g>
+<text x="41" y="397" font-size="13" font-weight="700" fill="#102E69">Arbeit-</text><text x="41" y="413" font-size="13" font-weight="700" fill="#102E69">nehmer</text>
+<rect x="8" y="456" width="384" height="76" rx="10" fill="#FDF0E4" stroke="#D9690B" stroke-width="2.5"/>
+<text x="200" y="479" text-anchor="middle" font-size="15" font-weight="700" fill="#B35A00">Regel: 2 von 3 Werten zählen</text>
+<text x="200" y="498" text-anchor="middle" font-size="13" fill="#7A3A00">2 der 3 Grenzen nicht überschritten = diese Klasse</text>
+<text x="200" y="518" text-anchor="middle" font-size="13" font-weight="700" fill="#7A3A00">an 2 Abschlussstichtagen hintereinander</text>
+<text x="200" y="554" text-anchor="middle" font-size="13" fill="#374151">Arbeitnehmer im Jahresdurchschnitt · Azubis zählen nicht mit</text>
+</svg>

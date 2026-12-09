@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 612" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Baum-Schaubild: Renten der gesetzlichen Rentenversicherung. Oben der Kasten Rente, Deutsche Rentenversicherung. Davon gehen drei Äste ab. Erstens wegen Alter: Regelaltersrente mit Wartezeit 5 Jahre und Grenze 67; Altersrente für langjährig Versicherte mit Wartezeit 35 Jahre, mit 67, ab 63 mit Abschlag; Altersrente für besonders langjährig Versicherte mit Wartezeit 45 Jahre, ab 65 ohne Abschlag. Zweitens wegen Erwerbsminderung: teilweise, wenn man unter 6 Stunden am Tag arbeiten kann; voll, wenn man unter 3 Stunden am Tag arbeiten kann. Drittens wegen Tod: Witwen- oder Witwerrente, Erziehungsrente, Waisenrente. Altersangaben gelten für Jahrgang 1964 und jünger.</title>
+<rect width="400" height="612" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Drei Gründe für eine Rente</text>
+
+<!-- Wurzel -->
+<rect x="14" y="40" width="372" height="48" rx="10" fill="#102E69"/>
+<text x="200" y="61" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">Rente</text>
+<text x="200" y="79" text-anchor="middle" font-size="13" fill="#fff">Deutsche Rentenversicherung</text>
+
+<!-- Stamm -->
+<line x1="30" y1="88" x2="30" y2="446" stroke="#102E69" stroke-width="3"/>
+
+<!-- ===== Ast 1: ALTER ===== -->
+<line x1="30" y1="118" x2="48" y2="118" stroke="#102E69" stroke-width="3"/>
+<circle cx="62" cy="118" r="14" fill="#102E69"/>
+<circle cx="62" cy="118" r="9" fill="#fff"/>
+<path d="M62,112 V118 H67" fill="none" stroke="#102E69" stroke-width="2" stroke-linecap="round"/>
+<text x="84" y="124" font-size="15" font-weight="700" fill="#102E69">wegen ALTER</text>
+<line x1="62" y1="132" x2="62" y2="253" stroke="#102E69" stroke-width="2"/>
+<g stroke="#102E69" stroke-width="2"><line x1="62" y1="157" x2="78" y2="157"/><line x1="62" y1="205" x2="78" y2="205"/><line x1="62" y1="253" x2="78" y2="253"/></g>
+<g fill="#DCE6F5" stroke="#102E69" stroke-width="1.5">
+<rect x="78" y="136" width="308" height="42" rx="6"/>
+<rect x="78" y="184" width="308" height="42" rx="6"/>
+<rect x="78" y="232" width="308" height="42" rx="6"/>
+</g>
+<text x="88" y="153" font-weight="700" fill="#102E69">Regelaltersrente</text>
+<text x="88" y="170" font-size="13" fill="#333">Wartezeit 5 J. · mit 67</text>
+<text x="88" y="201" font-weight="700" fill="#102E69">langjährig Versicherte</text>
+<text x="88" y="218" font-size="13" fill="#333">Wartezeit 35 J. · 67, ab 63 mit Abschlag</text>
+<text x="88" y="249" font-weight="700" fill="#102E69">besonders langjährig Versicherte</text>
+<text x="88" y="266" font-size="13" fill="#333">Wartezeit 45 J. · ab 65 ohne Abschlag</text>
+
+<!-- ===== Ast 2: ERWERBSMINDERUNG ===== -->
+<line x1="30" y1="306" x2="48" y2="306" stroke="#102E69" stroke-width="3"/>
+<circle cx="62" cy="306" r="14" fill="#D9690B"/>
+<!-- Person mit Krücke -->
+<g fill="#fff"><circle cx="59" cy="298" r="3"/><rect x="56.5" y="302" width="5" height="9" rx="2"/><rect x="56.5" y="310" width="2" height="7"/><rect x="59.5" y="310" width="2" height="7"/></g>
+<line x1="67" y1="302" x2="67" y2="317" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="61" y1="305" x2="67" y2="305" stroke="#fff" stroke-width="1.5"/>
+<text x="84" y="312" font-size="15" font-weight="700" fill="#B35A00">wegen ERWERBSMINDERUNG</text>
+<line x1="62" y1="320" x2="62" y2="393" stroke="#D9690B" stroke-width="2"/>
+<g stroke="#D9690B" stroke-width="2"><line x1="62" y1="345" x2="78" y2="345"/><line x1="62" y1="393" x2="78" y2="393"/></g>
+<g fill="#FBE9D9" stroke="#D9690B" stroke-width="1.5">
+<rect x="78" y="324" width="308" height="42" rx="6"/>
+<rect x="78" y="372" width="308" height="42" rx="6"/>
+</g>
+<text x="88" y="341" font-weight="700" fill="#B35A00">teilweise Erwerbsminderung</text>
+<text x="88" y="358" font-size="13" fill="#333">unter 6 h/Tag arbeitsfähig</text>
+<text x="88" y="389" font-weight="700" fill="#B35A00">volle Erwerbsminderung</text>
+<text x="88" y="406" font-size="13" fill="#333">unter 3 h/Tag arbeitsfähig</text>
+
+<!-- ===== Ast 3: TOD ===== -->
+<line x1="30" y1="446" x2="48" y2="446" stroke="#102E69" stroke-width="3"/>
+<circle cx="62" cy="446" r="14" fill="#2F7A22"/>
+<!-- Kerze -->
+<rect x="58" y="444" width="8" height="11" fill="#fff"/>
+<path d="M62,434 C66,439 65,442 62,442 C59,442 58,439 62,434 Z" fill="#fff"/>
+<text x="84" y="452" font-size="15" font-weight="700" fill="#2F7A22">wegen TOD (an Hinterbliebene)</text>
+<line x1="62" y1="460" x2="62" y2="551" stroke="#2F7A22" stroke-width="2"/>
+<g stroke="#2F7A22" stroke-width="2"><line x1="62" y1="479" x2="78" y2="479"/><line x1="62" y1="515" x2="78" y2="515"/><line x1="62" y1="551" x2="78" y2="551"/></g>
+<g fill="#E6F2E3" stroke="#2F7A22" stroke-width="1.5">
+<rect x="78" y="464" width="308" height="30" rx="6"/>
+<rect x="78" y="500" width="308" height="30" rx="6"/>
+<rect x="78" y="536" width="308" height="30" rx="6"/>
+</g>
+<text x="88" y="484" font-weight="700" fill="#2F7A22">Witwen-/Witwerrente</text>
+<text x="88" y="520" font-weight="700" fill="#2F7A22">Erziehungsrente</text>
+<text x="88" y="556" font-weight="700" fill="#2F7A22">Waisenrente</text>
+
+<text x="200" y="594" text-anchor="middle" font-size="13" fill="#555">Altersangaben für Jahrgang 1964 und jünger</text>
+</svg>

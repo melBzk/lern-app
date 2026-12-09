@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 550" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>GmbH oder UG? Links ein kleiner Tresor: UG (haftungsbeschränkt). Rechts ein großer Tresor: GmbH. Stammkapital: UG 1 Euro bis 24 999 Euro, GmbH mindestens 25 000 Euro. Vor der Anmeldung einzahlen: UG alles, GmbH je Anteil ein Viertel und insgesamt mindestens 12 500 Euro. Sacheinlagen: UG nein, nur Geld; GmbH erlaubt, aber vor der Anmeldung voll leisten. Sparpflicht: UG ja, jedes Jahr ein Viertel; GmbH nein. Unten: gleich bei beiden sind die Haftung, nur das Gesellschaftsvermögen haftet, und die Organe.</title>
+<rect width="400" height="550" fill="#fff"/>
+<text x="200" y="24" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">GmbH oder UG?</text>
+
+<!-- Tresore -->
+<rect x="60" y="112" width="80" height="78" rx="6" fill="#102E69"/>
+<circle cx="122" cy="132" r="7" fill="none" stroke="#fff" stroke-width="2"/>
+<text x="92" y="172" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">UG</text>
+<rect x="230" y="44" width="140" height="146" rx="8" fill="#102E69"/>
+<circle cx="346" cy="70" r="11" fill="none" stroke="#fff" stroke-width="2.5"/>
+<line x1="346" y1="59" x2="346" y2="66" stroke="#fff" stroke-width="2.5"/>
+<text x="300" y="132" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">GmbH</text>
+<g fill="#374151"><rect x="66" y="190" width="14" height="6"/><rect x="120" y="190" width="14" height="6"/><rect x="240" y="190" width="18" height="6"/><rect x="342" y="190" width="18" height="6"/></g>
+<text x="100" y="216" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">(haftungsbeschränkt)</text>
+
+<!-- Zeilen -->
+<g text-anchor="middle" font-size="13" fill="#6B7280" font-weight="700">
+<text x="200" y="242">Stammkapital</text>
+<text x="200" y="310">vor der Anmeldung einzahlen</text>
+<text x="200" y="378">Sacheinlagen (Sachen statt Geld)</text>
+<text x="200" y="446">Sparpflicht</text>
+</g>
+<!-- Pillen GmbH -->
+<g fill="#EEF2F9" stroke="#102E69" stroke-width="1.5">
+<rect x="208" y="250" width="184" height="36" rx="8"/>
+<rect x="208" y="318" width="184" height="36" rx="8"/>
+<rect x="208" y="386" width="184" height="36" rx="8"/>
+<rect x="208" y="454" width="184" height="36" rx="8"/>
+</g>
+<!-- Pillen UG -->
+<g fill="#FDF0E4" stroke="#D9690B" stroke-width="1.5">
+<rect x="8" y="250" width="184" height="36" rx="8"/>
+<rect x="8" y="318" width="184" height="36" rx="8"/>
+<rect x="8" y="386" width="184" height="36" rx="8"/>
+<rect x="8" y="454" width="184" height="36" rx="8"/>
+</g>
+<g text-anchor="middle" font-size="14" font-weight="700">
+<text x="100" y="273" fill="#B35A00">1 € bis 24 999 €</text>
+<text x="100" y="341" fill="#B35A00">alles</text>
+<text x="100" y="409" fill="#B35A00">nein, nur Geld</text>
+<text x="100" y="477" fill="#B35A00">ja, jedes Jahr ¼</text>
+<text x="300" y="273" fill="#102E69">mind. 25 000 €</text>
+<text x="300" y="333" fill="#102E69" font-size="13">je Anteil ¼, zusammen</text>
+<text x="300" y="348" fill="#102E69" font-size="13">mind. 12 500 €</text>
+<text x="300" y="401" fill="#102E69" font-size="13">erlaubt, vor der</text>
+<text x="300" y="416" fill="#102E69" font-size="13">Anmeldung voll leisten</text>
+<text x="300" y="477" fill="#102E69">nein</text>
+</g>
+
+<!-- gleich -->
+<rect x="8" y="504" width="384" height="40" rx="8" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.5"/>
+<text x="200" y="529" text-anchor="middle" font-size="13" fill="#222"><tspan font-weight="700">= gleich:</tspan> Haftung (nur Gesellschaftsvermögen), Organe</text>
+</svg>

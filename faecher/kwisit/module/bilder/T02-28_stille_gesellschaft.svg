@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 530" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Die stille Gesellschaft: Geld ja, Name nein. Oben außen Kunde und Lieferant mit der Sprechblase: Wir machen Geschäfte nur mit Herrn Kaya. Eine Kette führt nur zu Jonas Kaya, dem Inhaber hinter der Ladentheke von Kaya Computer e. K.: Haftung nur Jonas. Darunter ein Vorhang, nach außen unsichtbar. Hinter dem Vorhang die stille Gesellschafterin Mira Hof. Pfeil von Mira zu Jonas: Einlage 20 000 Euro. Pfeil von Jonas zu Mira: Anteil am Gewinn. Mira hat ein Informationsrecht, aber keine Geschäftsführung. Ganz unten: Mira haftet den Gläubigern nicht, sie kann höchstens ihre Einlage durch Verluste verlieren.</title>
+<rect width="400" height="530" fill="#fff"/>
+<text x="200" y="24" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Stille Gesellschaft: Geld ja, Name nein</text>
+
+<!-- Außen: Kunde + Lieferant -->
+<g fill="#374151">
+<circle cx="36" cy="58" r="10"/><path d="M20,96 V80 A16,12 0 0 1 52,80 V96 Z"/>
+<circle cx="82" cy="58" r="10"/><path d="M66,96 V80 A16,12 0 0 1 98,80 V96 Z"/>
+</g>
+<text x="60" y="116" text-anchor="middle" font-size="13" font-weight="700" fill="#374151">Kunde, Lieferant</text>
+<!-- Sprechblase -->
+<path d="M132,44 H384 Q390,44 390,50 V100 Q390,106 384,106 H132 Q126,106 126,100 V80 L108,70 L126,66 V50 Q126,44 132,44 Z" fill="#fff" stroke="#374151" stroke-width="2"/>
+<text x="258" y="70" text-anchor="middle" font-size="14" fill="#222">„Wir machen Geschäfte</text>
+<text x="258" y="91" text-anchor="middle" font-size="14" font-weight="700" fill="#222">nur mit Herrn Kaya.“</text>
+
+<!-- Kette nur zu Jonas -->
+<path d="M44,124 V242 H138" fill="none" stroke="#D9690B" stroke-width="4" stroke-dasharray="7 4" stroke-linecap="round"/>
+<text x="56" y="198" font-size="13" font-weight="700" fill="#B35A00">Haftung:</text>
+<text x="56" y="215" font-size="13" font-weight="700" fill="#B35A00">nur Jonas</text>
+
+<!-- Laden -->
+<rect x="124" y="140" width="256" height="32" rx="5" fill="#102E69"/>
+<text x="252" y="162" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Kaya Computer e. K.</text>
+<g fill="#102E69"><circle cx="252" cy="196" r="11"/><path d="M234,236 V220 A18,13 0 0 1 270,220 V236 Z"/></g>
+<rect x="140" y="230" width="236" height="28" rx="4" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+<text x="258" y="250" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">Jonas Kaya (Inhaber)</text>
+
+<!-- Vorhang -->
+<rect x="8" y="274" width="384" height="20" fill="#9CA3AF" fill-opacity="0.35" stroke="#6B7280" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="14" y="289" font-size="13" font-weight="700" fill="#374151">Vorhang: nach außen unsichtbar</text>
+
+<!-- Pfeile Geld / Gewinn -->
+<g stroke="#2F7A22" stroke-width="3.5"><line x1="224" y1="352" x2="224" y2="270"/></g>
+<path d="M216,272 L224,260 L232,272 Z" fill="#2F7A22"/>
+<g stroke="#102E69" stroke-width="3.5"><line x1="282" y1="262" x2="282" y2="344"/></g>
+<path d="M274,342 L282,354 L290,342 Z" fill="#102E69"/>
+<text x="214" y="318" text-anchor="end" font-size="14" font-weight="700" fill="#1F5A16">Einlage</text>
+<text x="214" y="336" text-anchor="end" font-size="14" font-weight="700" fill="#1F5A16">20 000 €</text>
+<text x="292" y="318" font-size="14" font-weight="700" fill="#102E69">Anteil am</text>
+<text x="292" y="336" font-size="14" font-weight="700" fill="#102E69">Gewinn</text>
+
+<!-- Mira -->
+<g fill="#6B7280"><circle cx="253" cy="370" r="11"/><path d="M235,408 V394 A18,13 0 0 1 271,394 V408 Z"/></g>
+<text x="200" y="428" text-anchor="middle" font-size="14" font-weight="700" fill="#374151">Mira Hof – stille Gesellschafterin</text>
+
+<!-- Rechte -->
+<g fill="none" stroke="#102E69" stroke-width="3"><circle cx="26" cy="452" r="8"/><line x1="32" y1="458" x2="39" y2="465" stroke-linecap="round"/></g>
+<text x="48" y="451" font-size="13" font-weight="700" fill="#102E69">Informations-</text>
+<text x="48" y="467" font-size="13" font-weight="700" fill="#102E69">recht</text>
+<g fill="none" stroke="#9CA3AF" stroke-width="2.5"><circle cx="220" cy="456" r="11"/><line x1="209" y1="456" x2="231" y2="456"/><line x1="220" y1="456" x2="220" y2="467"/></g>
+<line x1="206" y1="470" x2="234" y2="442" stroke="#D9690B" stroke-width="3.5" stroke-linecap="round"/>
+<text x="242" y="451" font-size="13" font-weight="700" fill="#374151">keine Geschäfts-</text>
+<text x="242" y="467" font-size="13" font-weight="700" fill="#374151">führung</text>
+
+<!-- Haftung -->
+<rect x="8" y="480" width="384" height="44" rx="8" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2"/>
+<text x="200" y="499" text-anchor="middle" font-size="14" font-weight="700" fill="#1F5A16">Mira haftet den Gläubigern nicht</text>
+<text x="200" y="516" text-anchor="middle" font-size="13" fill="#1F5A16">Verlust höchstens bis zur Einlage</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 456" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Die Pflegeversicherung folgt der Krankenversicherung. Linke Spur: Wer gesetzlich krankenversichert ist, auch freiwillig, ist automatisch in der sozialen Pflegeversicherung; mitversichert sind Ehepartner ohne Beruf und Kinder. Rechte Spur: Wer privat krankenversichert ist, zum Beispiel Beamte, muss eine private Pflegeversicherung abschließen. Unten: Träger sind die Pflegekassen, ein eigener Zweig; die Krankenkassen verwalten sie mit.</title>
+<rect width="400" height="456" fill="#fff"/>
+<text x="200" y="24" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Die Pflegeversicherung folgt</text>
+<text x="200" y="45" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">der Krankenversicherung</text>
+
+<!-- linke Spur -->
+<rect x="12" y="64" width="180" height="70" rx="10" fill="#DCE6F5" stroke="#102E69" stroke-width="2"/>
+<text x="102" y="88" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">gesetzlich</text>
+<text x="102" y="106" text-anchor="middle">krankenversichert</text>
+<text x="102" y="124" text-anchor="middle" font-size="13" fill="#444">(auch freiwillig)</text>
+<line x1="102" y1="138" x2="102" y2="164" stroke="#2F7A22" stroke-width="3"/>
+<path d="M94,160 L102,174 L110,160 Z" fill="#2F7A22"/>
+<rect x="12" y="178" width="180" height="88" rx="10" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2.5"/>
+<text x="102" y="204" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">soziale</text>
+<text x="102" y="224" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">Pflegeversicherung</text>
+<text x="102" y="250" text-anchor="middle" font-size="13">automatisch dabei</text>
+
+<text x="20" y="296" font-size="13" fill="#444">mitversichert:</text>
+<g fill="#2F7A22"><circle cx="30" cy="312" r="6"/><path d="M21,332 V324 A9,7 0 0 1 39,324 V332 Z"/></g>
+<text x="46" y="328" font-size="13">Ehepartner ohne Beruf</text>
+<path d="M174,320 l5,6 l9,-12" fill="none" stroke="#2F7A22" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#2F7A22"><circle cx="30" cy="344" r="5"/><path d="M23,360 V354 A7,6 0 0 1 37,354 V360 Z"/></g>
+<text x="46" y="358" font-size="13">Kinder</text>
+<path d="M174,350 l5,6 l9,-12" fill="none" stroke="#2F7A22" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+<!-- rechte Spur -->
+<rect x="208" y="64" width="180" height="70" rx="10" fill="#DCE6F5" stroke="#102E69" stroke-width="2"/>
+<text x="298" y="88" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">privat</text>
+<text x="298" y="106" text-anchor="middle">krankenversichert</text>
+<text x="298" y="124" text-anchor="middle" font-size="13" fill="#444">(z. B. Beamte)</text>
+<line x1="298" y1="138" x2="298" y2="164" stroke="#D9690B" stroke-width="3"/>
+<path d="M290,160 L298,174 L306,160 Z" fill="#D9690B"/>
+<rect x="208" y="178" width="180" height="88" rx="10" fill="#FDF0E4" stroke="#D9690B" stroke-width="2.5"/>
+<text x="298" y="204" text-anchor="middle" font-size="15" font-weight="700" fill="#D9690B">private</text>
+<text x="298" y="224" text-anchor="middle" font-size="15" font-weight="700" fill="#D9690B">Pflegeversicherung</text>
+<text x="298" y="250" text-anchor="middle" font-size="13" font-weight="700">muss abgeschlossen werden</text>
+
+<!-- Träger -->
+<rect x="12" y="384" width="376" height="58" rx="10" fill="#F4F6FA" stroke="#C9D3E6" stroke-width="1.5"/>
+<text x="200" y="408" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">Träger: Pflegekassen – ein eigener Zweig</text>
+<text x="200" y="430" text-anchor="middle" font-size="13" fill="#444">Die Krankenkassen verwalten sie mit.</text>
+</svg>

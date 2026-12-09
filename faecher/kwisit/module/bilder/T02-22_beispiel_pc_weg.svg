@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 470" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Ein Büro-PC wandert durch die ByteWerk GmbH, in drei Schritten von oben nach unten. 1 Materialwirtschaft: Regal mit Kartons CPU, RAM, SSD und ein Klemmbrett mit drei Angeboten; sie vergleicht drei Angebote, bestellt 50 Prozessoren beim Lieferanten und lagert sie ein. 2 Produktion: Werkbank mit PC und Schraubenschlüssel; Techniker bauen aus CPU, RAM und SSD die PCs zusammen. 3 Absatz: fertiger PC und Rechnung gehen an eine Kundin; ein Steuerbüro kauft 50 PCs, ByteWerk liefert und schreibt die Rechnung.</title>
+<rect width="400" height="470" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">ByteWerk GmbH baut Büro-PCs</text>
+
+<g fill="#E6F2E3" stroke="#2F7A22" stroke-width="2">
+<rect x="14" y="40" width="372" height="118" rx="10"/>
+<rect x="14" y="186" width="372" height="118" rx="10"/>
+<rect x="14" y="332" width="372" height="118" rx="10"/>
+</g>
+<!-- Pfeile zwischen den Feldern -->
+<g fill="#D9690B"><rect x="193" y="158" width="14" height="14"/><path d="M184,170 L200,186 L216,170 Z"/>
+<rect x="193" y="304" width="14" height="14"/><path d="M184,316 L200,332 L216,316 Z"/></g>
+
+<!-- 1 Materialwirtschaft -->
+<g fill="none" stroke="#6B7280" stroke-width="2.5"><line x1="26" y1="56" x2="26" y2="146"/><line x1="98" y1="56" x2="98" y2="146"/><line x1="26" y1="84" x2="98" y2="84"/><line x1="26" y1="114" x2="98" y2="114"/><line x1="26" y1="144" x2="98" y2="144"/></g>
+<g fill="#C08A4A" stroke="#7A5226" stroke-width="1.2"><rect x="32" y="62" width="60" height="21"/><rect x="32" y="92" width="60" height="21"/><rect x="32" y="122" width="60" height="21"/></g>
+<g font-size="13" font-weight="700" fill="#fff" text-anchor="middle"><text x="62" y="78">CPU</text><text x="62" y="108">RAM</text><text x="62" y="138">SSD</text></g>
+<rect x="110" y="62" width="50" height="72" rx="4" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<rect x="125" y="56" width="20" height="10" rx="2" fill="#102E69"/>
+<g font-size="13" fill="#102E69"><text x="117" y="88">A</text><text x="117" y="108" font-weight="700">B</text><text x="117" y="127">C</text></g>
+<path d="M134,102 L139,108 L151,94" fill="none" stroke="#2F7A22" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="186" cy="64" r="12" fill="#D9690B"/><text x="186" y="69" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">1</text>
+<text x="204" y="69" font-size="15" font-weight="700" fill="#1F5A16">Materialwirtschaft</text>
+<g font-size="14"><text x="176" y="96">3 Angebote vergleichen,</text><text x="176" y="116">beim Lieferanten bestellen,</text><text x="176" y="136">ins Lager bringen</text></g>
+
+<!-- 2 Produktion -->
+<rect x="24" y="270" width="140" height="8" fill="#7A5226"/>
+<g stroke="#7A5226" stroke-width="4"><line x1="34" y1="278" x2="34" y2="296"/><line x1="154" y1="278" x2="154" y2="296"/></g>
+<rect x="50" y="204" width="46" height="66" rx="3" fill="#fff" stroke="#102E69" stroke-width="2.5"/>
+<g stroke="#102E69" stroke-width="2"><line x1="58" y1="216" x2="88" y2="216"/><line x1="58" y1="224" x2="88" y2="224"/></g>
+<circle cx="73" cy="248" r="9" fill="none" stroke="#2F7A22" stroke-width="3" stroke-dasharray="4 3"/>
+<path d="M112,262 L140,226" stroke="#6B7280" stroke-width="5" stroke-linecap="round"/>
+<circle cx="142" cy="223" r="7" fill="none" stroke="#6B7280" stroke-width="4"/>
+<circle cx="186" cy="210" r="12" fill="#D9690B"/><text x="186" y="215" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">2</text>
+<text x="204" y="215" font-size="15" font-weight="700" fill="#1F5A16">Produktion</text>
+<g font-size="14"><text x="176" y="242">Techniker bauen aus CPU,</text><text x="176" y="262">RAM und SSD die PCs</text><text x="176" y="282">zusammen</text></g>
+
+<!-- 3 Absatz -->
+<rect x="28" y="354" width="40" height="58" rx="3" fill="#fff" stroke="#102E69" stroke-width="2.5"/>
+<g stroke="#102E69" stroke-width="2"><line x1="35" y1="365" x2="61" y2="365"/><line x1="35" y1="373" x2="61" y2="373"/></g>
+<rect x="76" y="372" width="30" height="38" rx="2" fill="#fff" stroke="#D9690B" stroke-width="2"/>
+<rect x="76" y="372" width="30" height="8" fill="#D9690B"/>
+<g stroke="#9AA7BD" stroke-width="2"><line x1="81" y1="388" x2="101" y2="388"/><line x1="81" y1="396" x2="101" y2="396"/><line x1="81" y1="403" x2="94" y2="403"/></g>
+<path d="M112,392 H128" stroke="#D9690B" stroke-width="3"/><path d="M126,385 L136,392 L126,399 Z" fill="#D9690B"/>
+<g fill="#D9690B"><circle cx="154" cy="372" r="10"/><path d="M138,412 V398 A16,12 0 0 1 170,398 V412 Z"/></g>
+<text x="154" y="432" text-anchor="middle" font-size="13" fill="#B35A00">Kundin</text>
+<circle cx="186" cy="356" r="12" fill="#D9690B"/><text x="186" y="361" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">3</text>
+<text x="204" y="361" font-size="15" font-weight="700" fill="#1F5A16">Absatz</text>
+<g font-size="14"><text x="186" y="388">Steuerbüro kauft 50 PCs:</text><text x="186" y="408">ByteWerk liefert und</text><text x="186" y="428">schreibt die Rechnung</text></g>
+</svg>

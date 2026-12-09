@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Vom Gutachten zum Pflegegrad. Oben sechs Lebensbereiche, die geprüft werden: 1 Mobilität, also sich bewegen. 2 Denken und Sprechen. 3 Verhalten und Psyche. 4 Selbstversorgung, also waschen und essen. 5 Umgang mit Krankheit und Therapie. 6 Alltag und Kontakte. Alle Bereiche werden mit Punkten bewertet und fließen in einen Trichter Punkte. Daraus ergibt sich eine Treppe mit fünf Pflegegraden: 1 gering, 2 erheblich, 3 schwer, 4 schwerst, 5 schwerst mit besonderen Anforderungen an die Pflege. Pflegegrad heißt: Wie stark ist die Selbstständigkeit eingeschränkt?</title>
+<rect width="400" height="600" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Vom Gutachten zum Pflegegrad</text>
+<text x="200" y="48" text-anchor="middle" font-size="13" fill="#444">Geprüft werden 6 Lebensbereiche:</text>
+
+<!-- Kacheln -->
+<g fill="#DCE6F5" stroke="#102E69" stroke-width="1.5">
+<rect x="10" y="60" width="185" height="50" rx="8"/><rect x="205" y="60" width="185" height="50" rx="8"/>
+<rect x="10" y="118" width="185" height="50" rx="8"/><rect x="205" y="118" width="185" height="50" rx="8"/>
+<rect x="10" y="176" width="185" height="50" rx="8"/><rect x="205" y="176" width="185" height="50" rx="8"/>
+</g>
+<!-- 1 Fuß -->
+<g fill="#102E69"><ellipse cx="33" cy="90" rx="8" ry="12"/><circle cx="27" cy="74" r="2.5"/><circle cx="33" cy="72" r="2.5"/><circle cx="39" cy="74" r="2.5"/></g>
+<text x="54" y="81" font-weight="700" fill="#102E69">1 Mobilität</text>
+<text x="54" y="99" font-size="13">(sich bewegen)</text>
+<!-- 2 Kopf mit Zahnrad -->
+<circle cx="230" cy="85" r="13" fill="#102E69"/><circle cx="230" cy="85" r="5" fill="none" stroke="#fff" stroke-width="2.5" stroke-dasharray="3 2"/>
+<text x="252" y="81" font-weight="700" fill="#102E69">2 Denken und</text>
+<text x="252" y="99" font-weight="700" fill="#102E69">Sprechen</text>
+<!-- 3 Wolke -->
+<g fill="#102E69"><circle cx="28" cy="145" r="7"/><circle cx="38" cy="140" r="9"/><rect x="22" y="142" width="24" height="10" rx="5"/></g>
+<text x="54" y="139" font-weight="700" fill="#102E69">3 Verhalten</text>
+<text x="54" y="157" font-weight="700" fill="#102E69">und Psyche</text>
+<!-- 4 Teller -->
+<circle cx="230" cy="143" r="12" fill="none" stroke="#102E69" stroke-width="2.5"/><circle cx="230" cy="143" r="6" fill="#102E69"/>
+<text x="252" y="139" font-weight="700" fill="#102E69">4 Selbstversorgung</text>
+<text x="252" y="157" font-size="13">(waschen, essen)</text>
+<!-- 5 Tablette -->
+<g transform="rotate(-35 33 201)"><rect x="21" y="195" width="24" height="12" rx="6" fill="#fff" stroke="#102E69" stroke-width="2"/><path d="M33,195 H39 A6,6 0 0 1 39,207 H33 Z" fill="#102E69"/></g>
+<text x="54" y="197" font-weight="700" fill="#102E69">5 Umgang mit</text>
+<text x="54" y="215" font-size="13">Krankheit, Therapie</text>
+<!-- 6 Kalender -->
+<rect x="219" y="190" width="22" height="20" rx="2" fill="#fff" stroke="#102E69" stroke-width="2"/><rect x="219" y="190" width="22" height="6" fill="#102E69"/>
+<text x="252" y="197" font-weight="700" fill="#102E69">6 Alltag und</text>
+<text x="252" y="215" font-weight="700" fill="#102E69">Kontakte</text>
+
+<!-- Pfeile in den Trichter -->
+<g stroke="#102E69" stroke-width="2"><line x1="102" y1="228" x2="150" y2="244"/><line x1="298" y1="228" x2="250" y2="244"/></g>
+<!-- Trichter -->
+<path d="M130,244 H270 L218,282 V296 H182 V282 Z" fill="#102E69"/>
+<text x="200" y="266" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Punkte</text>
+<line x1="200" y1="298" x2="200" y2="314" stroke="#102E69" stroke-width="3"/>
+<path d="M192,310 L200,324 L208,310 Z" fill="#102E69"/>
+
+<text x="200" y="348" text-anchor="middle" font-size="15" font-weight="700" fill="#D9690B">Pflegegrad = Wie stark ist die</text>
+<text x="200" y="368" text-anchor="middle" font-size="15" font-weight="700" fill="#D9690B">Selbstständigkeit eingeschränkt?</text>
+
+<!-- Treppe -->
+<line x1="14" y1="584" x2="386" y2="584" stroke="#9aa7bd" stroke-width="2"/>
+<rect x="20" y="548" width="34" height="36" fill="#FBE3CF" stroke="#D9690B" stroke-width="1.5"/>
+<rect x="54" y="512" width="34" height="72" fill="#F6C9A2" stroke="#D9690B" stroke-width="1.5"/>
+<rect x="88" y="476" width="34" height="108" fill="#F0A86B" stroke="#D9690B" stroke-width="1.5"/>
+<rect x="122" y="440" width="34" height="144" fill="#E5873D" stroke="#D9690B" stroke-width="1.5"/>
+<rect x="156" y="404" width="34" height="180" fill="#D9690B" stroke="#D9690B" stroke-width="1.5"/>
+<g text-anchor="middle" font-size="16" font-weight="700"><text x="37" y="572" fill="#7a3a05">1</text><text x="71" y="536" fill="#7a3a05">2</text><text x="105" y="500" fill="#fff">3</text><text x="139" y="464" fill="#fff">4</text><text x="173" y="428" fill="#fff">5</text></g>
+<!-- Beschriftung je Stufe -->
+<text x="208" y="572"><tspan font-weight="700">1</tspan> gering</text>
+<text x="208" y="536"><tspan font-weight="700">2</tspan> erheblich</text>
+<text x="208" y="500"><tspan font-weight="700">3</tspan> schwer</text>
+<text x="208" y="464"><tspan font-weight="700">4</tspan> schwerst</text>
+<text x="208" y="420"><tspan font-weight="700">5</tspan> schwerst + besondere</text>
+<text x="208" y="438" font-size="13">Anforderungen an die Pflege</text>
+</svg>

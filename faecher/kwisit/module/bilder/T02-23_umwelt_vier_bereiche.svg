@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 476" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Die Umwelt des Unternehmens in vier Bereichen. 1 ökonomisch: wirtschaftliche, wirtschaftspolitische und personelle Entwicklungen, IT-Beispiel Fachkräftemangel. 2 technologisch: technischer und wissenschaftlicher Fortschritt, IT-Beispiel Cloud und künstliche Intelligenz. 3 Natur und Verkehrswege (auf der Folie: physikalisch-ökologisch): Rohstoffe, Umweltschutz, Verkehrswege wie Straßen und Bahn, IT-Beispiel seltene Rohstoffe für Chips. 4 gesellschaftlich: Gesetzgebung, Kultur, Politik, Demografie, IT-Beispiel neues Datenschutzgesetz.</title>
+<rect width="400" height="476" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Die Umwelt: vier Bereiche</text>
+
+<g fill="#F3F4F6" stroke="#6B7280" stroke-width="1.5">
+<rect x="8" y="42" width="188" height="200" rx="10"/><rect x="204" y="42" width="188" height="200" rx="10"/>
+<rect x="8" y="252" width="188" height="214" rx="10"/><rect x="204" y="252" width="188" height="214" rx="10"/>
+</g>
+<g fill="#fff" stroke="#6B7280" stroke-width="1.5">
+<circle cx="102" cy="80" r="26"/><circle cx="298" cy="80" r="26"/><circle cx="102" cy="290" r="26"/><circle cx="298" cy="290" r="26"/>
+</g>
+<g fill="#102E69"><circle cx="24" cy="58" r="11"/><circle cx="220" cy="58" r="11"/><circle cx="24" cy="268" r="11"/><circle cx="220" cy="268" r="11"/></g>
+<g font-size="13" font-weight="700" fill="#fff" text-anchor="middle"><text x="24" y="63">1</text><text x="220" y="63">2</text><text x="24" y="273">3</text><text x="220" y="273">4</text></g>
+
+<!-- Symbole -->
+<rect x="85" y="69" width="34" height="22" rx="3" fill="#2F7A22"/>
+<polyline points="89,87 97,81 103,84 115,73" fill="none" stroke="#fff" stroke-width="2.5"/>
+<rect x="286" y="68" width="24" height="24" rx="3" fill="#102E69"/>
+<g stroke="#102E69" stroke-width="2"><path d="M292,64 V68 M298,64 V68 M304,64 V68 M292,92 V96 M298,92 V96 M304,92 V96 M282,74 H286 M282,80 H286 M282,86 H286 M310,74 H314 M310,80 H314 M310,86 H314"/></g>
+<rect x="293" y="75" width="10" height="10" fill="#D9690B"/>
+<path d="M86,306 Q86,276 116,276 Q116,306 86,306 Z" fill="#2F7A22"/>
+<line x1="86" y1="306" x2="108" y2="284" stroke="#fff" stroke-width="2"/>
+<text x="298" y="302" text-anchor="middle" font-size="30" font-weight="700" fill="#102E69">§</text>
+
+<!-- Überschriften -->
+<g font-size="15" font-weight="700" fill="#102E69" text-anchor="middle">
+<text x="102" y="128">ökonomisch</text><text x="298" y="128">technologisch</text>
+<text x="102" y="338">Natur und</text><text x="102" y="356">Verkehrswege</text>
+<text x="298" y="338">gesellschaftlich</text>
+</g>
+<!-- Stichworte -->
+<g font-size="13" text-anchor="middle">
+<text x="102" y="152">wirtschaftliche,</text><text x="102" y="169">wirtschaftspolitische</text><text x="102" y="186">und personelle</text><text x="102" y="203">Entwicklungen</text>
+<text x="298" y="152">technischer und</text><text x="298" y="169">wissenschaftlicher</text><text x="298" y="186">Fortschritt</text>
+<text x="102" y="374" font-size="12" font-style="italic" fill="#6B7280">(physikalisch-ökologisch)</text><text x="102" y="393">Rohstoffe, Umweltschutz,</text><text x="102" y="410">Straßen, Bahn</text>
+<text x="298" y="362">Gesetzgebung, Kultur,</text><text x="298" y="379">Politik, Demografie</text>
+</g>
+<!-- IT-Beispiele -->
+<g font-size="13" font-weight="700" fill="#B35A00" text-anchor="middle">
+<text x="102" y="230">IT: Fachkräftemangel</text>
+<text x="298" y="222">IT: Cloud-Dienste,</text><text x="298" y="238">künstliche Intelligenz</text>
+<text x="102" y="436">IT: seltene Rohstoffe</text><text x="102" y="452">für Chips</text>
+<text x="298" y="436">IT: neues</text><text x="298" y="452">Datenschutzgesetz</text>
+</g>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 392" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Dreischichtenmodell der sozialen Absicherung, drei Schichten übereinander. Unten, breit: 1 Grundversorgung gleich Sozialversicherung, bei Krankheit, Alter, Unfall, Arbeitslosigkeit und Pflegebedürftigkeit. Mitte: 2 Zusatzversorgung, Hilfen außerhalb der Sozialversicherung, zum Beispiel Elterngeld und Kindergeld. Oben: 3 private Absicherung, eigene Vorsorge, zum Beispiel private Altersvorsorge. Schicht 1 und 2 bringt die Gemeinschaft, Schicht 3 bringst du selbst.</title>
+<rect width="400" height="392" fill="#fff"/>
+<text x="200" y="24" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Dreischichtenmodell</text>
+<text x="200" y="44" text-anchor="middle" font-size="14" fill="#444">der sozialen Absicherung</text>
+
+<!-- Schicht 3 -->
+<rect x="34" y="60" width="232" height="82" rx="10" fill="#DCE6F5" stroke="#102E69" stroke-width="2.5"/>
+<text x="150" y="86" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">3  private Absicherung</text>
+<text x="150" y="106" text-anchor="middle" font-size="13">eigene Vorsorge, z. B.</text>
+<text x="150" y="124" text-anchor="middle" font-size="13">private Altersvorsorge</text>
+
+<!-- Schicht 2 -->
+<rect x="22" y="146" width="256" height="100" rx="10" fill="#FBE3CF" stroke="#D9690B" stroke-width="2.5"/>
+<text x="150" y="172" text-anchor="middle" font-size="15" font-weight="700" fill="#B5560A">2  Zusatzversorgung</text>
+<text x="150" y="192" text-anchor="middle" font-size="13">Hilfen außerhalb der</text>
+<text x="150" y="210" text-anchor="middle" font-size="13">Sozialversicherung,</text>
+<text x="150" y="228" text-anchor="middle" font-size="13">z. B. Elterngeld, Kindergeld</text>
+
+<!-- Schicht 1 -->
+<rect x="10" y="250" width="280" height="122" rx="10" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2.5"/>
+<text x="150" y="278" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">1  Grundversorgung</text>
+<text x="150" y="300" text-anchor="middle" font-size="14" font-weight="700">= Sozialversicherung</text>
+<text x="150" y="324" text-anchor="middle" font-size="13">bei Krankheit, Alter, Unfall,</text>
+<text x="150" y="342" text-anchor="middle" font-size="13">Arbeitslosigkeit,</text>
+<text x="150" y="360" text-anchor="middle" font-size="13">Pflegebedürftigkeit</text>
+
+<!-- Klammern -->
+<path d="M296,62 q8,0 8,8 V92 q0,8 8,8 q-8,0 -8,8 V132 q0,8 -8,8" fill="none" stroke="#102E69" stroke-width="2.5"/>
+<text x="356" y="96" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">bringst du</text>
+<text x="356" y="114" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">selbst</text>
+<path d="M296,148 q8,0 8,8 V252 q0,8 8,8 q-8,0 -8,8 V362 q0,8 -8,8" fill="none" stroke="#444" stroke-width="2.5"/>
+<text x="356" y="256" text-anchor="middle" font-size="13" font-weight="700" fill="#444">bringt die</text>
+<text x="356" y="274" text-anchor="middle" font-size="13" font-weight="700" fill="#444">Gemeinschaft</text>
+</svg>

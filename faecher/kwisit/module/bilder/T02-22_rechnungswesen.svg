@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 420" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Rechnungswesen, die Zahlen im Blick. Oben: mehr als nur Bürokratie. Darunter drei Aufgaben. 1 Buchführung: jedes Geschäft aufschreiben, mit Belegen und Kassenbuch. 2 Jahresabschluss: am 31.12. Bilanz und Gewinn-und-Verlust-Rechnung. Buchführung und Jahresabschluss sind für Kaufleute Pflicht. 3 Controlling: mit Zahlen planen und prüfen, Diagramm mit Soll- und Ist-Linie.</title>
+<rect width="400" height="420" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Rechnungswesen – die Zahlen im Blick</text>
+<text x="200" y="58" text-anchor="middle" font-size="16" fill="#444">mehr als „nur Bürokratie“</text>
+
+<!-- Pflicht-Klammer -->
+<rect x="14" y="76" width="372" height="214" rx="12" fill="none" stroke="#D9690B" stroke-width="2" stroke-dasharray="7 4"/>
+<rect x="232" y="66" width="140" height="22" rx="11" fill="#D9690B"/>
+<text x="302" y="82" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Pflicht für Kaufleute</text>
+
+<g fill="#EEF2F9" stroke="#102E69" stroke-width="1.5">
+<rect x="24" y="96" width="352" height="86" rx="8"/>
+<rect x="24" y="194" width="352" height="86" rx="8"/>
+<rect x="14" y="306" width="372" height="98" rx="10"/>
+</g>
+
+<!-- 1 Buchführung -->
+<rect x="38" y="110" width="40" height="54" rx="2" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<g stroke="#9AA7BD" stroke-width="2"><line x1="44" y1="122" x2="72" y2="122"/><line x1="44" y1="131" x2="72" y2="131"/><line x1="44" y1="140" x2="72" y2="140"/><line x1="44" y1="149" x2="64" y2="149"/></g>
+<rect x="48" y="104" width="40" height="10" fill="none"/>
+<text x="98" y="126" font-size="15" font-weight="700" fill="#102E69">1 Buchführung</text>
+<text x="98" y="148" font-size="14">jedes Geschäft aufschreiben</text>
+<text x="98" y="167" font-size="13" fill="#555">Belege, Kassenbuch</text>
+
+<!-- 2 Jahresabschluss -->
+<rect x="36" y="210" width="46" height="52" rx="4" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<rect x="36" y="210" width="46" height="14" rx="3" fill="#102E69"/>
+<text x="59" y="248" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">31.12.</text>
+<text x="98" y="224" font-size="15" font-weight="700" fill="#102E69">2 Jahresabschluss</text>
+<text x="98" y="246" font-size="14">am Jahresende: Bilanz +</text>
+<text x="98" y="265" font-size="14">Gewinn-und-Verlust-Rechnung</text>
+
+<!-- 3 Controlling -->
+<g stroke="#102E69" stroke-width="2" fill="none"><polyline points="30,320 30,390 88,390"/></g>
+<polyline points="34,378 50,366 66,354 84,342" fill="none" stroke="#2F7A22" stroke-width="2.5" stroke-dasharray="5 3"/>
+<polyline points="34,382 50,374 66,370 84,360" fill="none" stroke="#D9690B" stroke-width="3"/>
+<text x="62" y="336" font-size="13" fill="#1F5A16">Soll</text>
+<text x="70" y="380" font-size="13" fill="#B35A00">Ist</text>
+<text x="98" y="330" font-size="15" font-weight="700" fill="#102E69">3 Controlling</text>
+<text x="98" y="352" font-size="14">mit den Zahlen planen</text>
+<text x="98" y="371" font-size="14">und prüfen: Werden die</text>
+<text x="98" y="390" font-size="14">Ziele erreicht?</text>
+</svg>

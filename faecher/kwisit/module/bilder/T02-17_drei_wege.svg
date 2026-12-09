@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 460" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Drei Wege zum BIP. Drei Türen nebeneinander führen mit Pfeilen in denselben Kasten BIP. Tür 1 Entstehung: Wo entstanden?, Symbol Fabrik. Tür 2 Verwendung: Wofür verwendet?, Symbol Einkaufswagen. Tür 3 Verteilung: Wie verteilt?, Symbol Lohntüte und Geldsack. Unten: Gleiches Ergebnis auf allen drei Wegen.</title>
+<rect width="400" height="460" fill="#fff"/>
+<text x="200" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Drei Wege zum BIP</text>
+
+<!-- Tür 1 Entstehung -->
+<rect x="10" y="46" width="120" height="196" rx="12" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+<circle cx="70" cy="70" r="14" fill="#102E69"/>
+<text x="70" y="75" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">1</text>
+<text x="70" y="106" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">Entstehung</text>
+<text x="70" y="130" text-anchor="middle" font-size="16" font-weight="700">WO</text>
+<text x="70" y="148" text-anchor="middle" font-size="13">entstanden?</text>
+<path d="M42,222 V196 L56,186 V196 L70,186 V196 L84,186 V222 Z" fill="#102E69"/>
+<rect x="88" y="172" width="10" height="50" fill="#102E69"/>
+<g fill="#fff"><rect x="48" y="204" width="8" height="8"/><rect x="62" y="204" width="8" height="8"/><rect x="76" y="204" width="6" height="8"/></g>
+
+<!-- Tür 2 Verwendung -->
+<rect x="140" y="46" width="120" height="196" rx="12" fill="#EAF4E7" stroke="#2F7A22" stroke-width="2"/>
+<circle cx="200" cy="70" r="14" fill="#2F7A22"/>
+<text x="200" y="75" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">2</text>
+<text x="200" y="106" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">Verwendung</text>
+<text x="200" y="130" text-anchor="middle" font-size="16" font-weight="700">WOFÜR</text>
+<text x="200" y="148" text-anchor="middle" font-size="13">verwendet?</text>
+<g fill="none" stroke="#2F7A22" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<path d="M166,182 H174 L182,210 H222 L228,190 H177"/>
+</g>
+<circle cx="186" cy="220" r="5" fill="#2F7A22"/><circle cx="218" cy="220" r="5" fill="#2F7A22"/>
+
+<!-- Tür 3 Verteilung -->
+<rect x="270" y="46" width="120" height="196" rx="12" fill="#FDF0E4" stroke="#D9690B" stroke-width="2"/>
+<circle cx="330" cy="70" r="14" fill="#D9690B"/>
+<text x="330" y="75" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">3</text>
+<text x="330" y="106" text-anchor="middle" font-size="15" font-weight="700" fill="#B35A00">Verteilung</text>
+<text x="330" y="130" text-anchor="middle" font-size="16" font-weight="700">WIE</text>
+<text x="330" y="148" text-anchor="middle" font-size="13">verteilt?</text>
+<!-- Lohntüte -->
+<rect x="290" y="190" width="34" height="28" rx="2" fill="#fff" stroke="#D9690B" stroke-width="2.5"/>
+<path d="M290,190 L307,203 L324,190" fill="none" stroke="#D9690B" stroke-width="2.5" stroke-linejoin="round"/>
+<!-- Geldsack -->
+<path d="M352,186 L346,178 H366 L360,186 C376,194 378,222 356,222 C334,222 336,194 352,186 Z" fill="#D9690B"/>
+<text x="356" y="215" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">€</text>
+
+<!-- Pfeile -->
+<g stroke-width="4" fill="none" stroke-linecap="round">
+<path d="M70,246 L150,300" stroke="#102E69"/>
+<path d="M200,246 V296" stroke="#2F7A22"/>
+<path d="M330,246 L250,300" stroke="#D9690B"/>
+</g>
+<path d="M140,300 L158,308 L152,292 Z" fill="#102E69"/>
+<path d="M192,294 L200,310 L208,294 Z" fill="#2F7A22"/>
+<path d="M260,300 L242,308 L248,292 Z" fill="#D9690B"/>
+
+<!-- BIP -->
+<rect x="90" y="312" width="220" height="64" rx="12" fill="#102E69"/>
+<text x="200" y="353" text-anchor="middle" font-size="28" font-weight="700" fill="#fff">BIP</text>
+
+<!-- Ergebnis -->
+<rect x="20" y="392" width="360" height="54" rx="10" fill="#fff" stroke="#2F7A22" stroke-width="2.5"/>
+<text x="200" y="415" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">Gleiches Ergebnis</text>
+<text x="200" y="435" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">auf allen drei Wegen</text>
+</svg>

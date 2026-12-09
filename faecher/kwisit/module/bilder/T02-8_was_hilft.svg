@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Was hilft? Eine Waage der Rentenversicherung ist nach links gekippt: Die Ausgaben sind schwer, weil es mehr Rentner gibt und die Rente länger gezahlt wird. Auf die Seite der Einnahmen kommen zwei Gewichte: 1. länger arbeiten, Rente mit 67; 2. der Bund gibt Steuergeld, die Bundesgarantien. Darunter getrennt Weg 3 für jeden selbst: private Vorsorge – jeder sorgt zusätzlich selbst vor, um im Alter den Lebensstandard zu halten; dieses Geld wird für einen selbst angespart.</title>
+<rect width="400" height="500" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Was hilft? Drei Wege</text>
+<text x="200" y="52" text-anchor="middle" font-size="14" font-weight="700" fill="#444">Waage der Rentenversicherung</text>
+
+<!-- Waage -->
+<polygon points="200,92 186,186 214,186" fill="#102E69"/>
+<rect x="170" y="186" width="60" height="8" rx="3" fill="#102E69"/>
+<line x1="60" y1="112" x2="340" y2="72" stroke="#102E69" stroke-width="7" stroke-linecap="round"/>
+<circle cx="200" cy="92" r="6" fill="#fff" stroke="#102E69" stroke-width="3"/>
+<g stroke="#102E69" stroke-width="2"><line x1="60" y1="112" x2="22" y2="170"/><line x1="60" y1="112" x2="98" y2="170"/><line x1="340" y1="72" x2="302" y2="120"/><line x1="340" y1="72" x2="378" y2="120"/></g>
+<rect x="28" y="136" width="64" height="34" rx="4" fill="#102E69"/>
+<text x="60" y="158" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">schwer</text>
+<path d="M10,170 H110 A50,16 0 0 1 10,170 Z" fill="#DCE6F5" stroke="#102E69" stroke-width="2"/>
+<path d="M290,120 H390 A50,16 0 0 1 290,120 Z" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2"/>
+
+<text x="60" y="210" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">Ausgaben</text>
+<text x="60" y="230" text-anchor="middle" font-size="13">mehr Rentner,</text>
+<text x="60" y="248" text-anchor="middle" font-size="13">längere</text>
+<text x="60" y="266" text-anchor="middle" font-size="13">Rentenzeit</text>
+
+<text x="340" y="160" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">Einnahmen</text>
+<line x1="340" y1="196" x2="340" y2="174" stroke="#D9690B" stroke-width="3"/>
+<path d="M333,178 L340,166 L347,178 Z" fill="#D9690B"/>
+
+<!-- Gewicht 1 -->
+<rect x="150" y="200" width="236" height="62" rx="10" fill="#FFF7F0" stroke="#D9690B" stroke-width="2"/>
+<circle cx="176" cy="231" r="16" fill="#fff" stroke="#D9690B" stroke-width="2.5"/>
+<g stroke="#D9690B" stroke-width="2.5" stroke-linecap="round"><line x1="176" y1="231" x2="176" y2="221"/><line x1="176" y1="231" x2="184" y2="235"/></g>
+<text x="202" y="226" font-size="14" font-weight="700">1  länger arbeiten</text>
+<text x="202" y="246" font-size="13">Rente mit 67</text>
+
+<!-- Gewicht 2 -->
+<rect x="150" y="270" width="236" height="62" rx="10" fill="#FFF7F0" stroke="#D9690B" stroke-width="2"/>
+<g fill="#D9690B"><polygon points="176,282 158,292 194,292"/><rect x="158" y="312" width="36" height="5"/></g>
+<g stroke="#D9690B" stroke-width="3"><line x1="164" y1="295" x2="164" y2="310"/><line x1="176" y1="295" x2="176" y2="310"/><line x1="188" y1="295" x2="188" y2="310"/></g>
+<text x="202" y="296" font-size="14" font-weight="700">2  Bund gibt Steuergeld</text>
+<text x="202" y="316" font-size="13">(Bundesgarantien)</text>
+
+<line x1="14" y1="352" x2="386" y2="352" stroke="#bbb" stroke-width="1.5" stroke-dasharray="6 5"/>
+
+<!-- Weg 3 -->
+<text x="200" y="378" text-anchor="middle" font-size="14" font-weight="700" fill="#444">Für jeden selbst</text>
+<rect x="14" y="390" width="372" height="94" rx="10" fill="#DCE6F5" stroke="#102E69" stroke-width="2"/>
+<g fill="#102E69"><ellipse cx="54" cy="433" rx="24" ry="17"/><circle cx="44" cy="414" r="6"/><rect x="38" y="444" width="7" height="12" rx="2"/><rect x="62" y="444" width="7" height="12" rx="2"/><rect x="76" y="427" width="8" height="10" rx="3"/></g>
+<rect x="46" y="419" width="14" height="3" rx="1.5" fill="#fff"/>
+<text x="96" y="416" font-size="14" font-weight="700" fill="#102E69">3  private Vorsorge</text>
+<text x="96" y="436" font-size="13">jeder sorgt zusätzlich selbst vor –</text>
+<text x="96" y="454" font-size="13">das Geld wird für einen selbst angespart,</text>
+<text x="96" y="472" font-size="13">um im Alter den Lebensstandard zu halten</text>
+</svg>

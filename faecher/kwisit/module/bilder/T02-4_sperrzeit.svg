@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 436" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Sperrzeit als Zeitstrahl. Start: Eine Person kündigt selbst, ohne wichtigen Grund. Danach ein langer Balken: Sperrzeit 12 Wochen, kein Arbeitslosengeld. Erst danach ein grüner Balken: Arbeitslosengeld. Darunter, nur zur Vertiefung, im gleichen Maßstab weitere Sperrzeiten: zumutbare Arbeit oder Maßnahme abgelehnt, beim 1. Mal 3 Wochen, beim 2. Mal 6 Wochen, danach 12 Wochen; zu wenig eigene Bewerbungen 2 Wochen.</title>
+<rect width="400" height="436" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Sperrzeit: erst einmal kein Geld</text>
+
+<!-- Start -->
+<g fill="#5B4A9E"><circle cx="36" cy="54" r="10"/><path d="M18,104 V78 A18,14 0 0 1 54,78 V104 Z"/></g>
+<path d="M58,62 H76 L82,68 V92 H58 Z" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<g stroke="#9aa7bd" stroke-width="1.5"><line x1="62" y1="74" x2="78" y2="74"/><line x1="62" y1="80" x2="78" y2="80"/><line x1="62" y1="86" x2="74" y2="86"/></g>
+<text x="96" y="70" font-size="15" font-weight="700" fill="#102E69">selbst gekündigt –</text>
+<text x="96" y="90" font-size="15" font-weight="700" fill="#102E69">ohne wichtigen Grund</text>
+<line x1="24" y1="108" x2="24" y2="128" stroke="#5B4A9E" stroke-width="2.5"/>
+
+<!-- Zeitstrahl -->
+<rect x="24" y="130" width="240" height="60" fill="#D9690B"/>
+<circle cx="52" cy="160" r="15" fill="none" stroke="#fff" stroke-width="2.5"/>
+<text x="52" y="166" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">€</text>
+<line x1="41" y1="171" x2="63" y2="149" stroke="#fff" stroke-width="2.5"/>
+<text x="166" y="155" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">Sperrzeit 12 Wochen</text>
+<text x="166" y="176" text-anchor="middle" font-size="13" fill="#fff">kein Arbeitslosengeld</text>
+<rect x="268" y="130" width="120" height="60" fill="#2F7A22"/>
+<text x="328" y="155" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Arbeits-</text>
+<text x="328" y="175" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">losengeld</text>
+<line x1="24" y1="200" x2="380" y2="200" stroke="#444" stroke-width="2"/>
+<path d="M378,194 L390,200 L378,206 Z" fill="#444"/>
+<g stroke="#444" stroke-width="2"><line x1="24" y1="194" x2="24" y2="206"/><line x1="266" y1="194" x2="266" y2="206"/></g>
+<text x="24" y="222" font-size="13" fill="#444">Start</text>
+<text x="266" y="222" text-anchor="middle" font-size="13" fill="#444">nach 12 Wochen</text>
+
+<!-- weitere Sperrzeiten -->
+<rect x="10" y="240" width="380" height="184" rx="10" fill="#F4F6FA" stroke="#C9D3E6" stroke-width="1.5"/>
+<text x="24" y="264" font-size="14" font-weight="700" fill="#102E69">Nur Vertiefung: weitere Sperrzeiten</text>
+<text x="24" y="288" font-size="13">zumutbare Arbeit oder Maßnahme abgelehnt</text>
+<g fill="#9aa7bd"><rect x="24" y="298" width="60" height="18" rx="3"/><rect x="24" y="322" width="120" height="18" rx="3"/><rect x="24" y="346" width="240" height="18" rx="3"/></g>
+<text x="92" y="312" font-size="13">1. Mal: 3 Wochen</text>
+<text x="152" y="336" font-size="13">2. Mal: 6 Wochen</text>
+<text x="272" y="360" font-size="13">danach: 12 Wochen</text>
+<text x="24" y="390" font-size="13">zu wenig eigene Bewerbungen</text>
+<rect x="24" y="398" width="40" height="18" rx="3" fill="#9aa7bd"/>
+<text x="72" y="412" font-size="13">2 Wochen</text>
+</svg>

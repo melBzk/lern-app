@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 528" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Drei Wege der Pflege, geordnet nach dem Ort der Pflege, von oben nach unten mit immer mehr Einrichtung. 1 Zu Hause: Pflegedienst kommt, das ist die Pflegesachleistung; Angehörige pflegen, dafür gibt es Pflegegeld. 2 Teilweise oder kurz in einer Einrichtung: Tages- oder Nachtpflege ist teilstationäre Pflege; kurz ganz in einer Einrichtung ist Kurzzeitpflege, höchstens 8 Wochen im Jahr. 3 Ganz im Heim: dauerhaft, vollstationäre Pflege. Grundsatz unten: zu Hause vor teilweise vor Heim. Ab Pflegegrad 2 gibt es aber einen Anspruch auf Heimpflege.</title>
+<rect width="400" height="528" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Drei Wege der Pflege</text>
+<text x="200" y="46" text-anchor="middle" font-size="13" fill="#444">geordnet nach dem Ort der Pflege</text>
+
+<!-- Pfeil links: mehr Einrichtung -->
+<line x1="30" y1="64" x2="30" y2="424" stroke="#9aa7bd" stroke-width="3"/>
+<path d="M23,420 L30,436 L37,420 Z" fill="#9aa7bd"/>
+<text transform="translate(10,250) rotate(90)" text-anchor="middle" font-size="13" fill="#444">immer mehr Einrichtung →</text>
+
+<!-- 1 Zu Hause -->
+<rect x="40" y="60" width="350" height="132" rx="10" fill="#F4F6FA" stroke="#102E69" stroke-width="1.5"/>
+<path d="M54,114 V88 L78,70 L102,88 V114 Z" fill="#DCE6F5" stroke="#102E69" stroke-width="2"/>
+<rect x="72" y="96" width="12" height="18" fill="#102E69"/>
+<text x="116" y="86" font-size="16" font-weight="700" fill="#102E69">1  Zu Hause</text>
+<text x="116" y="112">Pflegedienst kommt</text>
+<text x="116" y="131" font-weight="700" fill="#2F7A22">→ Pflegesachleistung</text>
+<text x="116" y="157">Angehörige pflegen</text>
+<text x="116" y="176" font-weight="700" fill="#2F7A22">→ Pflegegeld</text>
+
+<!-- 2 Teilweise oder kurz -->
+<rect x="40" y="204" width="350" height="140" rx="10" fill="#F4F6FA" stroke="#102E69" stroke-width="1.5"/>
+<path d="M54,258 V232 L78,214 L102,232 V258 Z" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<path d="M54,258 V232 L78,214 V258 Z" fill="#102E69"/>
+<text x="116" y="228" font-size="16" font-weight="700" fill="#102E69">2  Teilweise oder kurz</text>
+<text x="116" y="247" font-size="16" font-weight="700" fill="#102E69">in einer Einrichtung</text>
+<text x="116" y="272">Tag oder Nacht dort</text>
+<text x="116" y="291" font-weight="700" fill="#2F7A22">→ teilstationäre Pflege</text>
+<text x="116" y="316">kurze Zeit ganz dort</text>
+<text x="116" y="335" font-weight="700" fill="#2F7A22">→ Kurzzeitpflege <tspan font-weight="400" fill="#D9690B">(max. 8 Wochen/Jahr)</tspan></text>
+
+<!-- 3 Ganz im Heim -->
+<rect x="40" y="356" width="350" height="86" rx="10" fill="#F4F6FA" stroke="#102E69" stroke-width="1.5"/>
+<rect x="54" y="370" width="48" height="44" fill="#102E69"/>
+<rect x="60" y="392" width="36" height="10" rx="2" fill="#fff"/><rect x="60" y="384" width="10" height="8" rx="2" fill="#fff"/>
+<line x1="60" y1="402" x2="60" y2="408" stroke="#fff" stroke-width="2"/><line x1="96" y1="402" x2="96" y2="408" stroke="#fff" stroke-width="2"/>
+<text x="116" y="380" font-size="16" font-weight="700" fill="#102E69">3  Ganz im Heim</text>
+<text x="116" y="406">dauerhaft</text>
+<text x="116" y="425" font-weight="700" fill="#2F7A22">→ vollstationäre Pflege</text>
+
+<!-- Regel -->
+<rect x="12" y="456" width="376" height="62" rx="10" fill="#FDF0E4" stroke="#D9690B" stroke-width="2"/>
+<text x="200" y="481" text-anchor="middle" font-weight="700" fill="#D9690B">Grundsatz: zu Hause vor teilweise vor Heim</text>
+<text x="200" y="503" text-anchor="middle" font-size="13" fill="#D9690B">Ab Pflegegrad 2 gibt es aber Anspruch aufs Heim.</text>
+</svg>

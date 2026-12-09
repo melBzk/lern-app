@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 410" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Vier Arten, Unternehmen zu sortieren. In der Mitte ein Kasten Unternehmen. Vier Pfeile führen zu vier Brillen. Brille 1: öffentlich oder privat, mit Rathaus und Laden. Brille 2: Rechtsform, mit Paragrafenzeichen. Diese beiden sind farbig und mit dieses Modul markiert. Brille 3: Größe, mit drei verschieden großen Häusern. Brille 4: Wirtschaftszweig, mit Einkaufswagen für Handel, Kran für Bau und Laptop für IT. Diese beiden sind grau und mit später markiert.</title>
+<rect width="400" height="410" fill="#fff"/>
+<text x="200" y="24" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Vier Brillen für ein Unternehmen</text>
+
+<!-- Karte 1 -->
+<rect x="14" y="40" width="180" height="126" rx="10" fill="#FDF0E4" stroke="#D9690B" stroke-width="2.5"/>
+<g stroke="#D9690B" stroke-width="2.5" fill="none"><circle cx="36" cy="60" r="8"/><circle cx="58" cy="60" r="8"/><path d="M44,60 Q47,56 50,60"/></g>
+<text x="74" y="65" font-size="15" font-weight="700" fill="#B35A00">1</text>
+<text x="104" y="90" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">öffentlich oder privat?</text>
+<!-- Rathaus -->
+<g fill="#102E69"><polygon points="44,112 66,100 88,112"/><rect x="46" y="112" width="40" height="4"/>
+<rect x="49" y="118" width="5" height="16"/><rect x="59" y="118" width="5" height="16"/><rect x="69" y="118" width="5" height="16"/><rect x="79" y="118" width="5" height="16"/>
+<rect x="44" y="134" width="44" height="5"/></g>
+<!-- Laden -->
+<rect x="124" y="114" width="44" height="25" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<path d="M120,114 L124,102 H168 L172,114 Z" fill="#D9690B"/>
+<rect x="140" y="123" width="12" height="16" fill="#102E69"/>
+<text x="104" y="158" text-anchor="middle" font-size="13" font-weight="700" fill="#B35A00">dieses Modul</text>
+
+<!-- Karte 2 -->
+<rect x="206" y="40" width="180" height="126" rx="10" fill="#FDF0E4" stroke="#D9690B" stroke-width="2.5"/>
+<g stroke="#D9690B" stroke-width="2.5" fill="none"><circle cx="228" cy="60" r="8"/><circle cx="250" cy="60" r="8"/><path d="M236,60 Q239,56 242,60"/></g>
+<text x="266" y="65" font-size="15" font-weight="700" fill="#B35A00">2</text>
+<text x="296" y="90" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">Rechtsform?</text>
+<text x="296" y="138" text-anchor="middle" font-size="42" font-weight="700" fill="#102E69">§</text>
+<text x="296" y="158" text-anchor="middle" font-size="13" font-weight="700" fill="#B35A00">dieses Modul</text>
+
+<!-- Unternehmen -->
+<rect x="120" y="196" width="160" height="46" rx="10" fill="#102E69"/>
+<text x="200" y="225" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">Unternehmen</text>
+
+<!-- Pfeile -->
+<g stroke="#D9690B" stroke-width="3" fill="none"><path d="M150,196 L118,178"/><path d="M250,196 L282,178"/></g>
+<g fill="#D9690B"><path d="M108,172 L124,172 L116,184 Z" transform="rotate(30 116 178)"/><path d="M276,172 L292,172 L284,184 Z" transform="rotate(-30 284 178)"/></g>
+<g stroke="#9AA7BD" stroke-width="3" fill="none"><path d="M150,242 L118,260"/><path d="M250,242 L282,260"/></g>
+<g fill="#9AA7BD"><path d="M108,266 L124,266 L116,254 Z" transform="rotate(-30 116 260)"/><path d="M276,266 L292,266 L284,254 Z" transform="rotate(30 284 260)"/></g>
+
+<!-- Karte 3 -->
+<rect x="14" y="272" width="180" height="126" rx="10" fill="#F3F4F6" stroke="#9AA7BD" stroke-width="2"/>
+<g stroke="#6B7280" stroke-width="2.5" fill="none"><circle cx="36" cy="292" r="8"/><circle cx="58" cy="292" r="8"/><path d="M44,292 Q47,288 50,292"/></g>
+<text x="74" y="297" font-size="15" font-weight="700" fill="#6B7280">3</text>
+<text x="104" y="322" text-anchor="middle" font-size="15" font-weight="700" fill="#4B5563">Größe?</text>
+<g fill="#9AA7BD">
+<polygon points="40,372 40,360 48,352 56,360 56,372"/>
+<polygon points="76,372 76,352 90,340 104,352 104,372"/>
+<polygon points="124,372 124,346 146,330 168,346 168,372"/>
+</g>
+<text x="104" y="390" text-anchor="middle" font-size="13" fill="#4B5563">später (T02-33)</text>
+
+<!-- Karte 4 -->
+<rect x="206" y="272" width="180" height="126" rx="10" fill="#F3F4F6" stroke="#9AA7BD" stroke-width="2"/>
+<g stroke="#6B7280" stroke-width="2.5" fill="none"><circle cx="228" cy="292" r="8"/><circle cx="250" cy="292" r="8"/><path d="M236,292 Q239,288 242,292"/></g>
+<text x="266" y="297" font-size="15" font-weight="700" fill="#6B7280">4</text>
+<text x="296" y="322" text-anchor="middle" font-size="15" font-weight="700" fill="#4B5563">Wirtschaftszweig?</text>
+<!-- Einkaufswagen -->
+<g stroke="#6B7280" stroke-width="2.5" fill="none" stroke-linejoin="round"><path d="M218,340 H224 L230,362 H250 L254,346 H227"/></g>
+<g fill="#6B7280"><circle cx="233" cy="368" r="3"/><circle cx="248" cy="368" r="3"/></g>
+<!-- Kran -->
+<g stroke="#6B7280" stroke-width="2.5" fill="none"><path d="M284,372 V336 M272,340 H314 M284,336 L276,340 M308,340 V354"/></g>
+<rect x="303" y="354" width="10" height="8" fill="#6B7280"/>
+<!-- Laptop -->
+<rect x="334" y="346" width="34" height="22" rx="2" fill="#fff" stroke="#6B7280" stroke-width="2.5"/>
+<path d="M328,370 H374 L370,375 H332 Z" fill="#6B7280"/>
+<text x="296" y="390" text-anchor="middle" font-size="13" fill="#4B5563">später (T02-33)</text>
+</svg>

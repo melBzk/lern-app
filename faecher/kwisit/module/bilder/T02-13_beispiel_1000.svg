@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Beispiel mit Zahlen, nur Geldströme. Links Unternehmen, rechts Private Haushalte. Oben gestrichelter orangefarbener Pfeil von Unternehmen zu Haushalten: Einkommen 1 000 Milliarden GE. Unten Pfeil von Haushalten zu Unternehmen: Konsumausgaben 1 000 Milliarden GE. In jedem Kasten: rein 1 000, raus 1 000, rein gleich raus, Haken. Fußzeile: GE gleich Geldeinheiten, zum Beispiel Euro.</title>
+<defs>
+<marker id="mM" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#D9690B"/></marker>
+</defs>
+<rect width="400" height="440" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Der Kreislauf mit Zahlen</text>
+<text x="200" y="46" text-anchor="middle" font-size="13" fill="#555">nur Geldströme · Werte in Mrd. GE</text>
+
+<!-- Einkommen oben: U -> HH -->
+<path d="M84,160 V70 H316 V158" fill="none" stroke="#D9690B" stroke-width="3.5" stroke-dasharray="9 5" stroke-linejoin="round" marker-end="url(#mM)"/>
+<text x="200" y="100" text-anchor="middle" font-size="15" font-weight="700" fill="#B35A00">Einkommen</text>
+<text x="200" y="124" text-anchor="middle" font-size="18" font-weight="700" fill="#B35A00">1 000 Mrd. GE</text>
+
+<!-- Kästen -->
+<rect x="14" y="160" width="150" height="138" rx="10" fill="#EEF2F9" stroke="#102E69" stroke-width="2.5"/>
+<text x="89" y="186" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">Unternehmen</text>
+<rect x="236" y="160" width="150" height="138" rx="10" fill="#EEF2F9" stroke="#102E69" stroke-width="2.5"/>
+<text x="311" y="186" text-anchor="middle" font-size="14.5" font-weight="700" fill="#102E69">Private Haushalte</text>
+<g font-size="14">
+<text x="30" y="216">rein: <tspan font-weight="700">1 000</tspan></text>
+<text x="30" y="238">raus: <tspan font-weight="700">1 000</tspan></text>
+<text x="252" y="216">rein: <tspan font-weight="700">1 000</tspan></text>
+<text x="252" y="238">raus: <tspan font-weight="700">1 000</tspan></text>
+</g>
+<rect x="26" y="252" width="126" height="32" rx="6" fill="#E6F2E3" stroke="#2F7A22" stroke-width="1.5"/>
+<text x="89" y="273" text-anchor="middle" font-size="14" font-weight="700" fill="#2F7A22">rein = raus ✓</text>
+<rect x="248" y="252" width="126" height="32" rx="6" fill="#E6F2E3" stroke="#2F7A22" stroke-width="1.5"/>
+<text x="311" y="273" text-anchor="middle" font-size="14" font-weight="700" fill="#2F7A22">rein = raus ✓</text>
+
+<!-- Konsumausgaben unten: HH -> U -->
+<path d="M316,298 V388 H84 V300" fill="none" stroke="#D9690B" stroke-width="3.5" stroke-dasharray="9 5" stroke-linejoin="round" marker-end="url(#mM)"/>
+<text x="200" y="336" text-anchor="middle" font-size="15" font-weight="700" fill="#B35A00">Konsumausgaben</text>
+<text x="200" y="360" text-anchor="middle" font-size="18" font-weight="700" fill="#B35A00">1 000 Mrd. GE</text>
+
+<text x="200" y="424" text-anchor="middle" font-size="13" fill="#555">GE = Geldeinheiten (z. B. Euro)</text>
+</svg>

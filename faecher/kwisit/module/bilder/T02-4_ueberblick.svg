@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Überblick Arbeitsförderung. Oben der Träger: die Bundesagentur für Arbeit mit Sitz in Nürnberg, darunter die Regionaldirektionen, darunter die Agenturen für Arbeit vor Ort. Unten zwei Aufgaben. Aufgabe 1, Arbeit oder Ausbildung finden: Beratung, Vermittlung, Eingliederung zum Beispiel durch Kurse oder Bewerbungskosten. Aufgabe 2, Geld, wenn der Lohn fehlt: Arbeitslosengeld, Kurzarbeitergeld, Insolvenzgeld.</title>
+<rect width="400" height="520" fill="#fff"/>
+
+<!-- Träger-Aufbau -->
+<rect x="70" y="12" width="260" height="50" rx="10" fill="#102E69"/>
+<text x="200" y="34" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">Bundesagentur für Arbeit</text>
+<text x="200" y="53" text-anchor="middle" font-size="13" fill="#DCE6F5">Träger · Sitz in Nürnberg</text>
+<line x1="200" y1="64" x2="200" y2="76" stroke="#102E69" stroke-width="2.5"/>
+<path d="M194,74 L200,84 L206,74 Z" fill="#102E69"/>
+<rect x="115" y="86" width="170" height="30" rx="8" fill="#DCE6F5" stroke="#102E69" stroke-width="2"/>
+<text x="200" y="106" text-anchor="middle" font-weight="700" fill="#102E69">Regionaldirektionen</text>
+<g stroke="#102E69" stroke-width="2"><line x1="200" y1="118" x2="110" y2="140"/><line x1="200" y1="118" x2="200" y2="140"/><line x1="200" y1="118" x2="290" y2="140"/></g>
+<g fill="#DCE6F5" stroke="#102E69" stroke-width="2">
+<path d="M94,172 V152 L110,140 L126,152 V172 Z"/><path d="M184,172 V152 L200,140 L216,152 V172 Z"/><path d="M274,172 V152 L290,140 L306,152 V172 Z"/>
+</g>
+<g fill="#102E69"><rect x="106" y="160" width="8" height="12"/><rect x="196" y="160" width="8" height="12"/><rect x="286" y="160" width="8" height="12"/></g>
+<text x="200" y="194" text-anchor="middle" font-weight="700" fill="#102E69">Agenturen für Arbeit vor Ort</text>
+
+<text x="200" y="228" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">Zwei Aufgaben</text>
+
+<!-- Korb 1 -->
+<rect x="12" y="240" width="182" height="268" rx="12" fill="#F4F6FA" stroke="#102E69" stroke-width="2"/>
+<path d="M12,252 A12,12 0 0 1 24,240 H182 A12,12 0 0 1 194,252 V290 H12 Z" fill="#102E69"/>
+<text x="103" y="261" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">1  Arbeit oder</text>
+<text x="103" y="281" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Ausbildung finden</text>
+<!-- Beratung -->
+<path d="M24,312 h30 a4,4 0 0 1 4,4 v16 a4,4 0 0 1 -4,4 h-18 l-8,7 v-7 h-4 a4,4 0 0 1 -4,-4 v-16 a4,4 0 0 1 4,-4 Z" fill="#DCE6F5" stroke="#102E69" stroke-width="2"/>
+<text x="68" y="330" font-weight="700" fill="#102E69">Beratung</text>
+<!-- Vermittlung -->
+<circle cx="32" cy="382" r="10" fill="none" stroke="#102E69" stroke-width="2.5"/><circle cx="48" cy="382" r="10" fill="none" stroke="#2F7A22" stroke-width="2.5"/>
+<text x="68" y="387" font-weight="700" fill="#102E69">Vermittlung</text>
+<!-- Eingliederung -->
+<path d="M22,460 H32 V450 H42 V440 H52 V430 H58 V460 Z" fill="#102E69"/>
+<text x="68" y="436" font-weight="700" fill="#102E69">Eingliederung</text>
+<text x="68" y="455" font-size="13">z. B. Kurse,</text>
+<text x="68" y="473" font-size="13">Bewerbungskosten</text>
+
+<!-- Korb 2 -->
+<rect x="206" y="240" width="182" height="268" rx="12" fill="#F4F6FA" stroke="#2F7A22" stroke-width="2"/>
+<path d="M206,252 A12,12 0 0 1 218,240 H376 A12,12 0 0 1 388,252 V290 H206 Z" fill="#2F7A22"/>
+<text x="297" y="261" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">2  Geld, wenn</text>
+<text x="297" y="281" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">der Lohn fehlt</text>
+<g fill="#E6F2E3" stroke="#2F7A22" stroke-width="2"><circle cx="232" cy="325" r="14"/><circle cx="232" cy="382" r="14"/><circle cx="232" cy="439" r="14"/></g>
+<g text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22"><text x="232" y="330">€</text><text x="232" y="387">€</text><text x="232" y="444">€</text></g>
+<text x="254" y="330" font-weight="700" fill="#2F7A22">Arbeitslosengeld</text>
+<text x="254" y="387" font-weight="700" fill="#2F7A22">Kurzarbeitergeld</text>
+<text x="254" y="444" font-weight="700" fill="#2F7A22">Insolvenzgeld</text>
+</svg>

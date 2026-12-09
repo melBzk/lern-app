@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Wozu das BIP wichtig ist. Oben ein Säulendiagramm mit drei Säulen BIP für Jahr 1, Jahr 2 und Jahr 3, die leicht steigen. Darüber ein Pfeil nach oben mit der Frage: Wachstum? Mehr dazu in Modul T02-16. Links ein Klemmbrett: Das Statistische Amt misst. Unten ein Regierungsgebäude mit der Sprechblase: Wirkt unsere Wirtschaftspolitik?</title>
+<defs>
+<marker id="po" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#D9690B"/></marker>
+</defs>
+<rect width="400" height="500" fill="#fff"/>
+<text x="14" y="28" font-size="17" font-weight="700" fill="#102E69">Wozu ist das BIP wichtig?</text>
+
+<!-- Klemmbrett -->
+<rect x="22" y="150" width="62" height="80" rx="5" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2.5"/>
+<rect x="40" y="143" width="26" height="12" rx="3" fill="#2F7A22"/>
+<g stroke="#2F7A22" stroke-width="2.5"><path d="M32,174 l4,4 l7,-8 M48,175 H74 M32,194 l4,4 l7,-8 M48,195 H74 M32,214 l4,4 l7,-8 M48,215 H74" fill="none"/></g>
+<text x="53" y="252" text-anchor="middle" font-size="13" font-weight="700" fill="#2F7A22">Statistisches</text>
+<text x="53" y="268" text-anchor="middle" font-size="13" font-weight="700" fill="#2F7A22">Amt misst</text>
+
+<!-- Säulen -->
+<g fill="#102E69">
+<rect x="124" y="160" width="64" height="150"/>
+<rect x="210" y="145" width="64" height="165"/>
+<rect x="296" y="130" width="64" height="180"/>
+</g>
+<g text-anchor="middle" font-size="15" font-weight="700" fill="#fff">
+<text x="156" y="296">BIP</text><text x="242" y="296">BIP</text><text x="328" y="296">BIP</text>
+</g>
+<line x1="110" y1="310" x2="376" y2="310" stroke="#444" stroke-width="2"/>
+<g text-anchor="middle" font-size="14">
+<text x="156" y="330">Jahr 1</text><text x="242" y="330">Jahr 2</text><text x="328" y="330">Jahr 3</text>
+</g>
+
+<!-- Wachstum? -->
+<line x1="140" y1="140" x2="340" y2="102" stroke="#D9690B" stroke-width="4" marker-end="url(#po)"/>
+<text x="130" y="80" font-size="16" font-weight="700" fill="#B35A00">Wachstum?</text>
+<text x="226" y="80" font-size="14" fill="#B35A00">→ mehr in T02-16</text>
+
+<!-- Regierungsgebäude -->
+<g fill="#102E69">
+<path d="M18,402 L74,374 L130,402 Z"/>
+<rect x="28" y="406" width="9" height="46"/><rect x="50" y="406" width="9" height="46"/><rect x="72" y="406" width="9" height="46"/><rect x="94" y="406" width="9" height="46"/><rect x="113" y="406" width="9" height="46"/>
+<rect x="18" y="452" width="112" height="8"/>
+</g>
+<text x="74" y="482" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">Politik</text>
+
+<!-- Sprechblase -->
+<path d="M168,372 H382 a8,8 0 0 1 8,8 V436 a8,8 0 0 1 -8,8 H168 a8,8 0 0 1 -8,-8 V424 L138,414 L160,404 V380 a8,8 0 0 1 8,-8 Z" fill="#DCE6F5" stroke="#102E69" stroke-width="2"/>
+<text x="276" y="402" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">Wirkt unsere</text>
+<text x="276" y="424" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">Wirtschaftspolitik?</text>
+</svg>

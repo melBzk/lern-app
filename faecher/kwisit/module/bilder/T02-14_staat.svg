@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 516" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Der Staat nimmt ein und gibt aus. Alle Pfeile sind Geldströme. Oben Haushalte, in der Mitte der Staat mit Rathaus-Symbol, unten Unternehmen. Haushalte zahlen an den Staat Steuern und Abgaben. Der Staat zahlt an Haushalte Löhne und Gehälter für Staatsbedienstete sowie Sozialleistungen. Unternehmen zahlen an den Staat Steuern und Abgaben. Der Staat zahlt an Unternehmen für Staatsaufträge und gibt Subventionen. Hinweis: Staat gleich Bund, Länder, Kreise, Gemeinden, Sozialversicherung.</title>
+<defs>
+<marker id="mM" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#D9690B"/></marker>
+</defs>
+<rect width="400" height="516" fill="#fff"/>
+<text x="14" y="26" font-size="13" fill="#B35A00">alle Pfeile = Geldströme</text>
+
+<!-- Haushalte -->
+<rect x="80" y="38" width="240" height="54" rx="10" fill="#EEF2F9" stroke="#102E69" stroke-width="2.5"/>
+<text x="200" y="71" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">Private Haushalte</text>
+
+<!-- obere Pfeile -->
+<line x1="176" y1="94" x2="176" y2="194" stroke="#D9690B" stroke-width="3.5" stroke-dasharray="9 5" marker-end="url(#mM)"/>
+<line x1="224" y1="194" x2="224" y2="94" stroke="#D9690B" stroke-width="3.5" stroke-dasharray="9 5" marker-end="url(#mM)"/>
+<g font-size="14" font-weight="700" fill="#B35A00" text-anchor="end">
+<text x="166" y="138">Steuern und</text><text x="166" y="157">Abgaben</text>
+</g>
+<g font-size="14" fill="#B35A00">
+<text x="234" y="124" font-weight="700">Löhne, Gehälter</text>
+<text x="234" y="142">(Staatsbedienstete),</text>
+<text x="234" y="166" font-weight="700">Sozialleistungen</text>
+</g>
+
+<!-- Staat -->
+<rect x="80" y="196" width="240" height="80" rx="10" fill="#102E69"/>
+<g fill="#fff">
+<polygon points="104,226 128,212 152,226"/>
+<rect x="106" y="228" width="44" height="4"/>
+<rect x="109" y="234" width="6" height="22"/><rect x="125" y="234" width="6" height="22"/><rect x="141" y="234" width="6" height="22"/>
+<rect x="104" y="257" width="48" height="5"/>
+</g>
+<text x="236" y="245" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">Staat</text>
+
+<!-- untere Pfeile -->
+<line x1="176" y1="376" x2="176" y2="278" stroke="#D9690B" stroke-width="3.5" stroke-dasharray="9 5" marker-end="url(#mM)"/>
+<line x1="224" y1="278" x2="224" y2="376" stroke="#D9690B" stroke-width="3.5" stroke-dasharray="9 5" marker-end="url(#mM)"/>
+<g font-size="14" font-weight="700" fill="#B35A00" text-anchor="end">
+<text x="166" y="322">Steuern und</text><text x="166" y="341">Abgaben</text>
+</g>
+<g font-size="14" font-weight="700" fill="#B35A00">
+<text x="234" y="322">Staatsaufträge,</text><text x="234" y="341">Subventionen</text>
+</g>
+
+<!-- Unternehmen -->
+<rect x="80" y="378" width="240" height="54" rx="10" fill="#EEF2F9" stroke="#102E69" stroke-width="2.5"/>
+<text x="200" y="411" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">Unternehmen</text>
+
+<!-- Hinweis -->
+<rect x="14" y="448" width="372" height="56" rx="8" fill="#F1F1F1" stroke="#888" stroke-width="1.5"/>
+<text x="200" y="471" text-anchor="middle" font-size="13" fill="#444"><tspan font-weight="700">Staat</tspan> = Bund, Länder, Kreise,</text>
+<text x="200" y="491" text-anchor="middle" font-size="13" fill="#444">Gemeinden, Sozialversicherung</text>
+</svg>

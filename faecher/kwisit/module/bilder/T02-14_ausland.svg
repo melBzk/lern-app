@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Das Ausland: Export und Import. Links Unternehmen in Deutschland, rechts das Ausland mit Weltkugel. Oben EXPORT: Waren und Dienstleistungen gehen vom Unternehmen ins Ausland, durchgezogener dunkelblauer Güterpfeil. Dafür fließen Exporterlöse vom Ausland zum Unternehmen, gestrichelter orangefarbener Geldpfeil. Unten IMPORT: Waren und Dienstleistungen kommen vom Ausland zum Unternehmen. Dafür fließen Importausgaben vom Unternehmen ins Ausland. Merkhilfe: EXport wie EXit, die Ware geht raus.</title>
+<defs>
+<marker id="mG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#102E69"/></marker>
+<marker id="mM" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#D9690B"/></marker>
+</defs>
+<rect width="400" height="500" fill="#fff"/>
+
+<!-- Kästen -->
+<rect x="8" y="14" width="100" height="340" rx="10" fill="#EEF2F9" stroke="#102E69" stroke-width="2.5"/>
+<text x="58" y="40" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">Unter-</text>
+<text x="58" y="58" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">nehmen</text>
+<text x="58" y="76" text-anchor="middle" font-size="13" fill="#102E69">(Deutsch-</text>
+<text x="58" y="92" text-anchor="middle" font-size="13" fill="#102E69">land)</text>
+<rect x="292" y="14" width="100" height="340" rx="10" fill="#EEF2F9" stroke="#102E69" stroke-width="2.5"/>
+<circle cx="342" cy="44" r="18" fill="#fff" stroke="#102E69" stroke-width="2.5"/>
+<ellipse cx="342" cy="44" rx="8" ry="18" fill="none" stroke="#102E69" stroke-width="2"/>
+<line x1="324" y1="44" x2="360" y2="44" stroke="#102E69" stroke-width="2"/>
+<text x="342" y="84" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">Ausland</text>
+
+<!-- EXPORT -->
+<rect x="114" y="104" width="172" height="110" rx="8" fill="#F5F7FB"/>
+<text x="200" y="124" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">EXPORT</text>
+<text x="200" y="146" text-anchor="middle" font-size="13" fill="#102E69">Waren, Dienstleistungen</text>
+<line x1="110" y1="158" x2="288" y2="158" stroke="#102E69" stroke-width="3.5" marker-end="url(#mG)"/>
+<line x1="288" y1="186" x2="110" y2="186" stroke="#D9690B" stroke-width="3.5" stroke-dasharray="9 5" marker-end="url(#mM)"/>
+<text x="200" y="206" text-anchor="middle" font-size="14" font-weight="700" fill="#B35A00">Exporterlöse</text>
+
+<!-- IMPORT -->
+<rect x="114" y="230" width="172" height="110" rx="8" fill="#F5F7FB"/>
+<text x="200" y="250" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">IMPORT</text>
+<text x="200" y="272" text-anchor="middle" font-size="13" fill="#102E69">Waren, Dienstleistungen</text>
+<line x1="288" y1="284" x2="110" y2="284" stroke="#102E69" stroke-width="3.5" marker-end="url(#mG)"/>
+<line x1="110" y1="312" x2="288" y2="312" stroke="#D9690B" stroke-width="3.5" stroke-dasharray="9 5" marker-end="url(#mM)"/>
+<text x="200" y="332" text-anchor="middle" font-size="14" font-weight="700" fill="#B35A00">Importausgaben</text>
+
+<!-- Merkhilfe -->
+<rect x="8" y="370" width="384" height="56" rx="10" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2"/>
+<text x="200" y="394" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">EXport = EXit: Ware geht raus,</text>
+<text x="200" y="414" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">Geld kommt rein</text>
+
+<!-- Legende -->
+<line x1="14" y1="452" x2="60" y2="452" stroke="#102E69" stroke-width="3.5" marker-end="url(#mG)"/>
+<text x="68" y="457" font-size="14" fill="#102E69"><tspan font-weight="700">Güterstrom</tspan> = realer Strom</text>
+<line x1="14" y1="480" x2="60" y2="480" stroke="#D9690B" stroke-width="3.5" stroke-dasharray="9 5" marker-end="url(#mM)"/>
+<text x="68" y="485" font-size="14" fill="#B35A00"><tspan font-weight="700">Geldstrom</tspan> = monetärer Strom</text>
+</svg>

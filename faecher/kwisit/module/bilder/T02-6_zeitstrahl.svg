@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Zeitstrahl nach einem Arbeitsunfall, von oben nach unten. Oben ein Balken: Die Heilbehandlung zahlt die Berufsgenossenschaft von Tag 1 an, die ganze Zeit. Woche 1 bis 6, grün: Der Betrieb zahlt den Lohn weiter, Entgeltfortzahlung. Darin der Hinweis: mehr als 3 Tage krank, dann schickt der Betrieb die Unfallanzeige an die BG. Ab Woche 7, orange: Die BG zahlt Verletztengeld, 80 Prozent vom Brutto, höchstens das Netto, solange man arbeitsunfähig ist. Bei Woche 26 eine Weiche: Bleiben Folgen mit einer Minderung der Erwerbsfähigkeit von mindestens 20 Prozent über die 26. Woche hinaus, gibt es Unfallrente. Ist man wieder gesund oder liegt die Minderung unter 20 Prozent, gibt es keine Unfallrente.</title>
+<defs>
+<marker id="an" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#102E69"/></marker>
+</defs>
+<rect width="400" height="520" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="18" font-weight="700" fill="#102E69">Nach dem Arbeitsunfall: Wer zahlt wann?</text>
+
+<!-- Heilbehandlung -->
+<rect x="8" y="40" width="384" height="56" rx="10" fill="#102E69"/>
+<path d="M30,58 h8 v6 h6 v8 h-6 v6 h-8 v-6 h-6 v-8 h6 Z" fill="#fff"/>
+<text x="58" y="63" font-size="15" font-weight="700" fill="#fff">Heilbehandlung zahlt die BG</text>
+<text x="58" y="84" font-size="13" fill="#fff">von Tag 1 an – die ganze Zeit</text>
+
+<!-- Zeitachse -->
+<line x1="74" y1="110" x2="74" y2="368" stroke="#102E69" stroke-width="3"/>
+<g stroke="#102E69" stroke-width="3"><line x1="66" y1="118" x2="82" y2="118"/><line x1="66" y1="252" x2="82" y2="252"/><line x1="66" y1="366" x2="82" y2="366"/></g>
+<g font-size="13" font-weight="700" fill="#102E69" text-anchor="end">
+<text x="62" y="123">Tag 1</text>
+<text x="62" y="248">ab</text><text x="62" y="264">Woche 7</text>
+<text x="62" y="362">über</text><text x="62" y="378">Woche 26</text>
+</g>
+
+<!-- Woche 1-6 -->
+<rect x="90" y="110" width="300" height="128" rx="10" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2"/>
+<text x="102" y="133" font-size="15" font-weight="700" fill="#2F7A22">Woche 1 – 6</text>
+<text x="102" y="154" font-size="14">Betrieb zahlt den <tspan font-weight="700">Lohn</tspan> weiter</text>
+<text x="102" y="172" font-size="13" fill="#444">(Entgeltfortzahlung)</text>
+<rect x="100" y="182" width="280" height="46" rx="6" fill="#fff" stroke="#102E69" stroke-width="1.5"/>
+<rect x="110" y="192" width="34" height="24" rx="2" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<path d="M110,192 L127,206 L144,192" fill="none" stroke="#102E69" stroke-width="2"/>
+<text x="154" y="201" font-size="13" fill="#444">mehr als 3 Tage krank:</text>
+<text x="154" y="219" font-size="13" font-weight="700" fill="#102E69">Unfallanzeige an die BG</text>
+
+<!-- ab Woche 7 -->
+<rect x="90" y="248" width="300" height="102" rx="10" fill="#FDF0E6" stroke="#D9690B" stroke-width="2.5"/>
+<text x="102" y="272" font-size="15" font-weight="700" fill="#B35A00">BG zahlt Verletztengeld</text>
+<text x="102" y="296" font-size="14"><tspan font-weight="700">80 %</tspan> vom Brutto,</text>
+<text x="102" y="316" font-size="14">aber <tspan font-weight="700">höchstens das Netto</tspan></text>
+<text x="102" y="338" font-size="13" fill="#444">solange man arbeitsunfähig ist</text>
+
+<!-- Weiche -->
+<path d="M74,368 V384 Q74,392 82,392 H150 Q160,392 160,402 V412" fill="none" stroke="#102E69" stroke-width="3" marker-end="url(#an)"/>
+<path d="M150,392 H300 Q310,392 310,402 V412" fill="none" stroke="#102E69" stroke-width="3" marker-end="url(#an)"/>
+
+<rect x="8" y="420" width="190" height="90" rx="10" fill="#FDF0E6" stroke="#D9690B" stroke-width="2.5"/>
+<text x="20" y="442" font-size="14" font-weight="700" fill="#B35A00">Folgen bleiben:</text>
+<text x="20" y="462" font-size="13">MdE mindestens 20 %</text>
+<text x="20" y="480" font-size="13">über Woche 26 hinaus</text>
+<text x="20" y="500" font-size="14" font-weight="700" fill="#B35A00">→ Unfallrente</text>
+
+<rect x="210" y="420" width="182" height="90" rx="10" fill="#f3f3f3" stroke="#9e9e9e" stroke-width="2"/>
+<text x="222" y="442" font-size="14" font-weight="700" fill="#555">wieder gesund</text>
+<text x="222" y="462" font-size="13" fill="#555">oder MdE unter 20 %</text>
+<text x="222" y="500" font-size="14" font-weight="700" fill="#555">→ keine Unfallrente</text>
+</svg>

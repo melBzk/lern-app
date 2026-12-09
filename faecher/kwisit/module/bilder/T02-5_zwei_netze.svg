@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Zwei Netze und ein Boden: drei Ebenen der Absicherung übereinander. Ein Mensch fällt durch eine Lücke im oberen Netz: Das Arbeitslosengeld ist zu Ende oder er hat nie eingezahlt. Netz 1, blau: Arbeitslosenversicherung mit Arbeitslosengeld, bezahlt aus Beiträgen, von der Agentur für Arbeit, nur nach versicherter Arbeit. Netz 2, orange, fängt ihn auf: Grundsicherung für Arbeitsuchende mit Grundsicherungsgeld, bezahlt aus Steuern, vom Jobcenter, nur wenn er hilfebedürftig ist, das wird geprüft. Ganz unten, grau, der Boden: Sozialhilfe vom Sozialamt für alle ohne andere Sozialleistung. Reihenfolge: erst Netz 1, dann Netz 2.</title>
+<defs>
+<pattern id="m1" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M0,0 L14,14 M14,0 L0,14" stroke="#102E69" stroke-width="1.5"/></pattern>
+<pattern id="m2" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M0,0 L14,14 M14,0 L0,14" stroke="#D9690B" stroke-width="1.5"/></pattern>
+<marker id="pf" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#5B4A9E"/></marker>
+</defs>
+<rect width="400" height="520" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="18" font-weight="700" fill="#102E69">Zwei Netze und ein Boden</text>
+
+<!-- fallende Figur -->
+<g fill="#5B4A9E">
+<circle cx="62" cy="56" r="9"/>
+<path d="M54,68 H70 V92 H54 Z"/>
+</g>
+<g stroke="#5B4A9E" stroke-width="4" stroke-linecap="round" fill="none">
+<path d="M55,70 L44,52 M69,70 L80,52 M58,92 L54,106 M66,92 L70,106"/>
+</g>
+<!-- Lücke-Beschriftung -->
+<text x="96" y="62" font-size="13" font-weight="700" fill="#5B4A9E">Lücke: Arbeitslosengeld zu Ende</text>
+<text x="96" y="80" font-size="13" fill="#5B4A9E">oder nie eingezahlt</text>
+
+<!-- Netz 1 mit Lücke -->
+<rect x="96" y="116" width="284" height="18" fill="url(#m1)"/>
+<rect x="20" y="116" width="10" height="18" fill="url(#m1)"/>
+<g stroke="#102E69" stroke-width="3" stroke-linecap="round">
+<line x1="96" y1="116" x2="380" y2="116"/><line x1="96" y1="134" x2="380" y2="134"/>
+<line x1="20" y1="116" x2="30" y2="116"/><line x1="20" y1="134" x2="30" y2="134"/>
+</g>
+<g stroke="#102E69" stroke-width="2" stroke-linecap="round" fill="none">
+<path d="M30,116 l6,6 M30,134 l7,-5 M96,116 l-6,7 M96,134 l-7,-4"/>
+</g>
+
+<!-- Fallweg -->
+<line x1="62" y1="112" x2="62" y2="270" stroke="#5B4A9E" stroke-width="3" stroke-dasharray="7 6" marker-end="url(#pf)"/>
+
+<!-- Box Netz 1 -->
+<circle cx="112" cy="168" r="13" fill="#102E69"/>
+<text x="112" y="173" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">1</text>
+<rect x="132" y="146" width="256" height="98" rx="10" fill="#EEF2F8" stroke="#102E69" stroke-width="2"/>
+<text x="144" y="168" font-size="15" font-weight="700" fill="#102E69">Arbeitslosenversicherung</text>
+<text x="144" y="188" font-size="14" fill="#102E69">→ Arbeitslosengeld</text>
+<text x="144" y="210" font-size="13">aus <tspan font-weight="700">BEITRÄGEN</tspan> · Agentur für Arbeit</text>
+<text x="144" y="230" font-size="13">nur nach versicherter Arbeit</text>
+
+<!-- Netz 2 -->
+<rect x="20" y="292" width="360" height="18" fill="url(#m2)"/>
+<g stroke="#D9690B" stroke-width="3" stroke-linecap="round">
+<line x1="20" y1="292" x2="380" y2="292"/><line x1="20" y1="310" x2="380" y2="310"/>
+</g>
+<!-- aufgefangene Figur (liegend) -->
+<g fill="#5B4A9E">
+<circle cx="88" cy="280" r="8"/>
+<rect x="34" y="274" width="44" height="13" rx="5"/>
+</g>
+<text x="104" y="284" font-size="13" font-weight="700" fill="#B35A00">aufgefangen</text>
+
+<!-- Box Netz 2 -->
+<circle cx="112" cy="344" r="13" fill="#D9690B"/>
+<text x="112" y="349" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">2</text>
+<rect x="132" y="322" width="256" height="118" rx="10" fill="#FDF0E6" stroke="#D9690B" stroke-width="2.5"/>
+<text x="144" y="344" font-size="15" font-weight="700" fill="#B35A00">Grundsicherung</text>
+<text x="144" y="362" font-size="15" font-weight="700" fill="#B35A00">für Arbeitsuchende</text>
+<text x="144" y="382" font-size="14" fill="#B35A00">→ Grundsicherungsgeld</text>
+<text x="144" y="404" font-size="13">aus <tspan font-weight="700">STEUERN</tspan> · Jobcenter</text>
+<text x="144" y="424" font-size="13">nur wenn <tspan font-weight="700">hilfebedürftig</tspan> (geprüft)</text>
+
+<!-- Sozialhilfe -->
+<rect x="12" y="456" width="376" height="52" rx="8" fill="#EEEEEE" stroke="#757575" stroke-width="2"/>
+<circle cx="38" cy="482" r="13" fill="#757575"/>
+<text x="38" y="487" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">3</text>
+<text x="62" y="477" font-size="15" font-weight="700" fill="#555">Sozialhilfe · Sozialamt</text>
+<text x="62" y="497" font-size="13" fill="#555">ganz unten: für alle ohne andere Sozialleistung</text>
+</svg>

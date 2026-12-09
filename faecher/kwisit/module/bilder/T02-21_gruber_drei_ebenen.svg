@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Beispiel Herr Gruber: ein Geschäft, drei Blickwinkel. Oben die Firma, also der Name: ein Schild mit der Aufschrift Kinderspielzeug Gruber e. K. In der Mitte das Unternehmen, die rechtliche Einheit, also wer handelt: Herr Gruber mit Aktenordner, er schließt Verträge, trägt Gewinn und Verlust und führt Buch. Unten der Betrieb, also der Ort, wo gearbeitet wird: eine Werkhalle im Industriegebiet, in der Holzautos auf einem Band gefertigt werden.</title>
+<rect width="400" height="520" fill="#fff"/>
+<text x="200" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Herr Gruber: ein Geschäft – drei Wörter</text>
+
+<!-- 1 FIRMA -->
+<rect x="14" y="46" width="372" height="122" rx="10" fill="#FDF0E4" stroke="#D9690B" stroke-width="2"/>
+<rect x="26" y="58" width="76" height="28" rx="14" fill="#D9690B"/>
+<text x="64" y="77" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">FIRMA</text>
+<text x="114" y="77" font-size="15" font-weight="700" fill="#B35A00">= der Name · Wie heißt es?</text>
+<g stroke="#555" stroke-width="2"><line x1="90" y1="98" x2="90" y2="110"/><line x1="310" y1="98" x2="310" y2="110"/></g>
+<rect x="34" y="108" width="332" height="46" rx="6" fill="#fff" stroke="#D9690B" stroke-width="3"/>
+<text x="200" y="138" text-anchor="middle" font-size="18" font-weight="700" fill="#102E69">Kinderspielzeug Gruber e. K.</text>
+
+<!-- 2 UNTERNEHMEN -->
+<rect x="14" y="180" width="372" height="148" rx="10" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+<rect x="26" y="192" width="138" height="28" rx="14" fill="#102E69"/>
+<text x="95" y="211" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">UNTERNEHMEN</text>
+<text x="174" y="211" font-size="15" font-weight="700" fill="#102E69">= Wer handelt?</text>
+<text x="26" y="242" font-size="14" fill="#102E69">die rechtliche Einheit</text>
+<!-- Person -->
+<g fill="#102E69"><circle cx="52" cy="266" r="11"/><path d="M34,316 V292 A18,14 0 0 1 70,292 V316 Z"/></g>
+<!-- Ordner -->
+<rect x="80" y="258" width="40" height="56" rx="3" fill="#fff" stroke="#102E69" stroke-width="2.5"/>
+<rect x="80" y="258" width="10" height="56" fill="#102E69"/>
+<text x="106" y="294" text-anchor="middle" font-size="20" font-weight="700" fill="#102E69">§</text>
+<g font-size="14" fill="#222">
+<text x="138" y="266">• schließt Verträge</text>
+<text x="138" y="289">• trägt Gewinn und Verlust</text>
+<text x="138" y="312">• führt Buch</text>
+</g>
+
+<!-- 3 BETRIEB -->
+<rect x="14" y="340" width="372" height="168" rx="10" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2"/>
+<rect x="26" y="352" width="88" height="28" rx="14" fill="#2F7A22"/>
+<text x="70" y="371" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">BETRIEB</text>
+<text x="124" y="371" font-size="15" font-weight="700" fill="#1F5A16">= der Ort · Wo wird gearbeitet?</text>
+<!-- Halle -->
+<path d="M30,494 V420 L70,398 V420 L110,398 V420 L150,398 V420 L190,398 V420 L230,398 V494 Z" fill="#fff" stroke="#2F7A22" stroke-width="2.5" stroke-linejoin="round"/>
+<!-- Band -->
+<rect x="44" y="462" width="172" height="10" rx="5" fill="#9AA7BD"/>
+<g fill="#555"><circle cx="54" cy="476" r="4"/><circle cx="90" cy="476" r="4"/><circle cx="130" cy="476" r="4"/><circle cx="170" cy="476" r="4"/><circle cx="206" cy="476" r="4"/></g>
+<!-- Holzautos -->
+<g fill="#C08A4A" stroke="#7A5226" stroke-width="1.5">
+<path d="M62,460 V446 H74 L80,438 H94 L100,446 H106 V460 Z"/>
+<path d="M140,460 V446 H152 L158,438 H172 L178,446 H184 V460 Z"/>
+</g>
+<g fill="#333"><circle cx="72" cy="460" r="4"/><circle cx="96" cy="460" r="4"/><circle cx="150" cy="460" r="4"/><circle cx="174" cy="460" r="4"/></g>
+<!-- Ortsnadel -->
+<path d="M262,398 a14,14 0 0 1 14,14 c0,11 -14,26 -14,26 c0,0 -14,-15 -14,-26 a14,14 0 0 1 14,-14 z" fill="#2F7A22"/>
+<circle cx="262" cy="412" r="5" fill="#fff"/>
+<g font-size="14" fill="#222">
+<text x="248" y="460">Werkhalle im</text>
+<text x="248" y="478">Industriegebiet:</text>
+<text x="248" y="496">Holzautos entstehen</text>
+</g>
+</svg>

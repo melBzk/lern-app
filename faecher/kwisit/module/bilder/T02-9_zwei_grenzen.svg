@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 480" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Zwei Arten von Grenzen auf einer Gehaltsleiter, Monatsbrutto, Stand 2026. Von unten nach oben: 5 812,50 Euro, Beitragsbemessungsgrenze für Kranken- und Pflegeversicherung, Deckel-Symbol, Frage: Wie viel? Dann 6 450 Euro, Versicherungspflichtgrenze, Tür-Symbol, Frage: Muss ich? Darüber ein Wegweiser: über 6 450 Euro freie Wahl in der Krankenversicherung, freiwillig gesetzlich oder privat. Ganz oben 8 450 Euro, Beitragsbemessungsgrenze für Renten- und Arbeitslosenversicherung, Deckel-Symbol, Frage: Wie viel?</title>
+<defs>
+<g id="deckel">
+<path d="M-15,6 A15,9 0 0 1 15,6 Z" fill="#102E69"/>
+<rect x="-4" y="-7" width="8" height="5" rx="2" fill="#102E69"/>
+</g>
+</defs>
+<rect width="400" height="480" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Zwei Arten von Grenzen</text>
+<text x="200" y="46" text-anchor="middle" font-size="13" fill="#555">Monatsbrutto · Stand 2026</text>
+
+<!-- Leiter -->
+<line x1="34" y1="384" x2="34" y2="70" stroke="#555" stroke-width="3"/>
+<line x1="62" y1="384" x2="62" y2="70" stroke="#555" stroke-width="3"/>
+<path d="M26,74 L34,60 L42,74 Z" fill="#555"/><path d="M54,74 L62,60 L70,74 Z" fill="#555"/>
+<g stroke="#bbb" stroke-width="2">
+<line x1="34" y1="84" x2="62" y2="84"/><line x1="34" y1="116" x2="62" y2="116"/><line x1="34" y1="148" x2="62" y2="148"/><line x1="34" y1="180" x2="62" y2="180"/><line x1="34" y1="212" x2="62" y2="212"/><line x1="34" y1="244" x2="62" y2="244"/><line x1="34" y1="276" x2="62" y2="276"/><line x1="34" y1="308" x2="62" y2="308"/><line x1="34" y1="340" x2="62" y2="340"/><line x1="34" y1="372" x2="62" y2="372"/>
+</g>
+
+<!-- 8 450 -->
+<line x1="28" y1="104" x2="80" y2="104" stroke="#102E69" stroke-width="5"/>
+<use xlink:href="#deckel" x="98" y="100"/>
+<text x="124" y="102" font-size="15" font-weight="700" fill="#102E69">8 450 € · <tspan fill="#102E69">Wie viel?</tspan></text>
+<text x="124" y="120" font-size="13" fill="#333">Beitragsbemessungsgrenze RV/ALV</text>
+
+<!-- Wegweiser -->
+<line x1="134" y1="150" x2="134" y2="250" stroke="#8a6a45" stroke-width="4"/>
+<text x="148" y="160" font-size="13" font-weight="700" fill="#B35A00">über 6 450 €: freie Wahl</text>
+<path d="M146,168 H300 L312,182 L300,196 H146 Z" fill="#FBE9D9" stroke="#D9690B" stroke-width="2"/>
+<text x="226" y="187" text-anchor="middle" font-size="13" font-weight="700" fill="#7A3A00">freiwillig gesetzlich</text>
+<text x="330" y="212" text-anchor="middle" font-size="13" font-weight="700" fill="#B35A00">ODER</text>
+<path d="M146,204 H290 L302,218 L290,232 H146 Z" fill="#FBE9D9" stroke="#D9690B" stroke-width="2"/>
+<text x="222" y="223" text-anchor="middle" font-size="13" font-weight="700" fill="#7A3A00">privat</text>
+
+<!-- 6 450 -->
+<line x1="28" y1="264" x2="80" y2="264" stroke="#D9690B" stroke-width="5"/>
+<rect x="87" y="248" width="22" height="30" rx="2" fill="#D9690B"/>
+<rect x="92" y="253" width="12" height="25" fill="#fff"/>
+<circle cx="101" cy="266" r="1.8" fill="#D9690B"/>
+<text x="124" y="266" font-size="15" font-weight="700" fill="#B35A00">6 450 € · Muss ich?</text>
+<text x="124" y="284" font-size="13" fill="#333">Versicherungspflichtgrenze (KV/PV)</text>
+
+<!-- 5 812,50 -->
+<line x1="28" y1="315" x2="80" y2="315" stroke="#102E69" stroke-width="5"/>
+<use xlink:href="#deckel" x="98" y="314"/>
+<text x="124" y="318" font-size="15" font-weight="700" fill="#102E69">5 812,50 € · Wie viel?</text>
+<text x="124" y="336" font-size="13" fill="#333">Beitragsbemessungsgrenze KV/PV</text>
+
+<!-- Merkkasten -->
+<rect x="14" y="400" width="372" height="68" rx="10" fill="#EEF2F8" stroke="#102E69" stroke-width="1.5"/>
+<text x="26" y="425" font-size="14" fill="#222"><tspan font-weight="700" fill="#B35A00">Tür</tspan> = Muss ich in die gesetzliche KV?</text>
+<text x="26" y="452" font-size="14" fill="#222"><tspan font-weight="700" fill="#102E69">Deckel</tspan> = Bis wohin wird der Beitrag berechnet?</text>
+</svg>

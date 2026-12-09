@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 476" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Haftungs-Ampel. Rot: unbeschränkt und persönlich, mit dem Privatvermögen. Das gilt für Einzelunternehmen, GbR, OHG und den Komplementär der KG. Das Privathaus hat ein Warnschild. Gelb: bis zur Haftsumme. Das gilt für den Kommanditisten der KG. Sein Haus ist halb geschützt. Grün: nur das Gesellschaftsvermögen, die Gesellschafter haften nicht persönlich. Das gilt für GmbH, UG und AG. Das Privathaus steht hinter einem Schutzschild; davor ein Tresor: Die Gesellschaft haftet mit allem, was sie hat.</title>
+<rect width="400" height="476" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Haftungs-Ampel</text>
+
+<!-- Ampel -->
+<rect x="14" y="42" width="58" height="420" rx="16" fill="#102E69"/>
+<circle cx="43" cy="106" r="20" fill="#B42318"/>
+<circle cx="43" cy="236" r="20" fill="#E0A800"/>
+<circle cx="43" cy="382" r="20" fill="#2F7A22"/>
+
+<!-- ROT -->
+<rect x="84" y="42" width="308" height="128" rx="10" fill="#FBE4E2" stroke="#B42318" stroke-width="2.5"/>
+<text x="98" y="74" font-size="15" font-weight="700" fill="#8A1C14">unbeschränkt + persönlich</text>
+<text x="98" y="96" font-size="13" fill="#8A1C14">auch mit dem Privatvermögen</text>
+<!-- Haus mit Warnschild -->
+<polygon points="318,82 346,58 374,82" fill="#B42318"/>
+<rect x="324" y="82" width="44" height="28" fill="#fff" stroke="#B42318" stroke-width="2.5"/>
+<rect x="340" y="92" width="12" height="18" fill="#B42318"/>
+<polygon points="374,84 390,112 358,112" fill="#E0A800" stroke="#fff" stroke-width="1.5"/>
+<text x="374" y="109" text-anchor="middle" font-size="14" font-weight="700" fill="#222">!</text>
+<!-- Chips -->
+<g fill="#fff" stroke="#B42318" stroke-width="2">
+<rect x="96" y="124" width="40" height="28" rx="6"/><rect x="142" y="124" width="44" height="28" rx="6"/><rect x="192" y="124" width="48" height="28" rx="6"/><rect x="246" y="124" width="138" height="28" rx="6"/>
+</g>
+<g text-anchor="middle" font-size="13" font-weight="700" fill="#8A1C14">
+<text x="116" y="143">EU</text><text x="164" y="143">GbR</text><text x="216" y="143">OHG</text><text x="315" y="143">KG: Komplementär</text>
+</g>
+
+<!-- GELB -->
+<rect x="84" y="182" width="308" height="108" rx="10" fill="#FFF4CC" stroke="#C99700" stroke-width="2.5"/>
+<text x="98" y="210" font-size="15" font-weight="700" fill="#6B5200">bis zur Haftsumme</text>
+<text x="98" y="230" font-size="13" fill="#6B5200">höchstens dieser Betrag</text>
+<!-- Haus halb geschützt -->
+<polygon points="318,222 346,198 374,222" fill="#C99700"/>
+<rect x="324" y="222" width="44" height="28" fill="#fff" stroke="#C99700" stroke-width="2.5"/>
+<rect x="340" y="232" width="12" height="18" fill="#C99700"/>
+<path d="M352,206 H384 V234 C384,250 368,258 368,258 C368,258 352,250 352,234 Z" fill="#2F7A22" opacity="0.85"/>
+<g fill="#fff" stroke="#C99700" stroke-width="2"><rect x="96" y="246" width="138" height="28" rx="6"/></g>
+<text x="165" y="265" text-anchor="middle" font-size="13" font-weight="700" fill="#6B5200">KG: Kommanditist</text>
+
+<!-- GRÜN -->
+<rect x="84" y="302" width="308" height="160" rx="10" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2.5"/>
+<text x="98" y="328" font-size="15" font-weight="700" fill="#1F5A16">nur das Gesellschaftsvermögen</text>
+<text x="98" y="348" font-size="13" fill="#1F5A16">Gesellschafter haften nicht persönlich</text>
+<g fill="#fff" stroke="#2F7A22" stroke-width="2">
+<rect x="96" y="362" width="52" height="28" rx="6"/><rect x="154" y="362" width="40" height="28" rx="6"/><rect x="200" y="362" width="40" height="28" rx="6"/>
+</g>
+<g text-anchor="middle" font-size="13" font-weight="700" fill="#1F5A16">
+<text x="122" y="381">GmbH</text><text x="174" y="381">UG</text><text x="220" y="381">AG</text>
+</g>
+<!-- Haus hinter Schild -->
+<polygon points="318,384 346,360 374,384" fill="#6B7280"/>
+<rect x="324" y="384" width="44" height="28" fill="#fff" stroke="#6B7280" stroke-width="2.5"/>
+<rect x="340" y="394" width="12" height="18" fill="#6B7280"/>
+<path d="M290,372 H320 V398 C320,414 305,422 305,422 C305,422 290,414 290,398 Z" fill="#2F7A22"/>
+<path d="M297,396 l6,7 l10,-13" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<!-- Tresor -->
+<rect x="98" y="408" width="38" height="38" rx="3" fill="#2F7A22"/>
+<circle cx="117" cy="427" r="9" fill="none" stroke="#fff" stroke-width="2.5"/>
+<text x="146" y="424" font-size="13" fill="#1F5A16">die Gesellschaft haftet</text>
+<text x="146" y="442" font-size="14" font-weight="700" fill="#1F5A16">mit ALLEM, was sie hat</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 350" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Beispiel Krankengeld. Angenommen: Bruttolohn 3 000 Euro, Nettolohn 2 000 Euro. Schritt 1: 70 Prozent vom Brutto, 3 000 Euro mal 70 Prozent gleich 2 100 Euro, grauer Balken. Schritt 2: Grenze 90 Prozent vom Netto, 2 000 Euro mal 90 Prozent gleich 1 800 Euro, grüner kürzerer Balken mit Haken. Ergebnis: Der kleinere Wert zählt, 1 800 Euro Krankengeld im Monat.</title>
+<rect width="400" height="350" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Beispiel: Wie viel Krankengeld?</text>
+<text x="200" y="48" text-anchor="middle" font-size="13" fill="#444">angenommen: Brutto 3 000 € · Netto 2 000 €</text>
+
+<!-- Schritt 1 -->
+<text x="20" y="84" font-size="14" font-weight="700" fill="#102E69">1  70 % vom Brutto</text>
+<rect x="20" y="94" width="300" height="34" rx="6" fill="#C9CFDB"/>
+<text x="30" y="116" font-size="13">3 000 € × 70 %</text>
+<text x="314" y="117" text-anchor="end" font-size="15" font-weight="700">2 100 €</text>
+
+<!-- Schritt 2 -->
+<text x="20" y="166" font-size="14" font-weight="700" fill="#2F7A22">2  höchstens 90 % vom Netto</text>
+<rect x="20" y="176" width="257" height="34" rx="6" fill="#2F7A22"/>
+<text x="30" y="198" font-size="13" fill="#fff">2 000 € × 90 %</text>
+<text x="271" y="199" text-anchor="end" font-size="15" font-weight="700" fill="#fff">1 800 €</text>
+<path d="M292,192 L302,202 L322,180" fill="none" stroke="#2F7A22" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+<!-- Ergebnis -->
+<rect x="20" y="236" width="360" height="92" rx="8" fill="#D9690B"/>
+<text x="200" y="264" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Der kleinere Wert zählt:</text>
+<text x="200" y="292" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">1 800 € im Monat</text>
+<text x="200" y="314" text-anchor="middle" font-size="12" fill="#fff">(erst nach 6 Wochen Lohnfortzahlung)</text>
+</svg>

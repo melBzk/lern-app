@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 548" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Entscheidungsbaum: Welche Rechtsform passt? Start: Wie viele Gründer? Ast 1 Gründer: Privat haften okay? Ja: Einzelunternehmen, mit Eintrag im Handelsregister als e. K., rot. Nein: GmbH mit 25 000 Euro oder UG ab 1 Euro, grün. Ast 2 oder mehr Gründer: Wer soll privat haften? Alle: nächste Frage Handelsgewerbe? Ja: OHG, nein: GbR, beide rot. Einige: KG, der Komplementär haftet voll, rot, der Kommanditist bis zur Haftsumme, gelb. Niemand: GmbH oder UG, bei sehr großem Kapitalbedarf AG mit 50 000 Euro, grün. Die Farben sind die der Haftungs-Ampel.</title>
+<rect width="400" height="548" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Welche Rechtsform passt?</text>
+<rect x="56" y="38" width="288" height="36" rx="8" fill="#102E69"/><text x="200" y="62" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">Wie viele Gründer?</text>
+<path d="M56,56 H22 V256 H48" fill="none" stroke="#102E69" stroke-width="2.5"/><line x1="22" y1="110" x2="48" y2="110" stroke="#102E69" stroke-width="2.5"/>
+<path d="M46,104 L56,110 L46,116 Z" fill="#102E69"/><path d="M46,250 L56,256 L46,262 Z" fill="#102E69"/>
+<rect x="56" y="94" width="300" height="32" rx="8" fill="#EEF2F9" stroke="#102E69" stroke-width="2.5"/>
+<text x="206.0" y="115" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">1 Gründer: Privat haften okay?</text>
+<line x1="76" y1="126" x2="76" y2="198" stroke="#102E69" stroke-width="2.5"/>
+<line x1="76" y1="152" x2="136" y2="152" stroke="#102E69" stroke-width="2.5"/><path d="M134,146 L144,152 L134,158 Z" fill="#102E69"/><text x="111.0" y="146" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">ja</text><rect x="144" y="136" width="248" height="32" rx="8" fill="#FBE4E2" stroke="#B42318" stroke-width="2.5"/>
+<text x="268.0" y="150" text-anchor="middle" font-size="15" font-weight="700" fill="#8A1C14">Einzelunternehmen</text>
+<text x="268.0" y="164" text-anchor="middle" font-size="12" fill="#8A1C14">(eingetragen: e. K.)</text>
+<line x1="76" y1="198" x2="136" y2="198" stroke="#102E69" stroke-width="2.5"/><path d="M134,192 L144,198 L134,204 Z" fill="#102E69"/><text x="111.0" y="192" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">nein</text><rect x="144" y="176" width="248" height="46" rx="8" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2.5"/>
+<text x="268.0" y="195" text-anchor="middle" font-size="15" font-weight="700" fill="#1F5A16">GmbH (25 000 €)</text>
+<text x="268.0" y="213" text-anchor="middle" font-size="15" font-weight="700" fill="#1F5A16">oder UG (ab 1 €)</text>
+<rect x="56" y="240" width="336" height="32" rx="8" fill="#EEF2F9" stroke="#102E69" stroke-width="2.5"/>
+<text x="224.0" y="261" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">2 oder mehr: Wer soll privat haften?</text>
+<line x1="76" y1="272" x2="76" y2="482" stroke="#102E69" stroke-width="2.5"/>
+<line x1="76" y1="300" x2="136" y2="300" stroke="#102E69" stroke-width="2.5"/><path d="M134,294 L144,300 L134,306 Z" fill="#102E69"/><text x="111.0" y="294" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">alle</text><rect x="144" y="286" width="156" height="30" rx="8" fill="#EEF2F9" stroke="#102E69" stroke-width="2.5"/>
+<text x="222.0" y="306" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">Handelsgewerbe?</text>
+<path d="M222,316 V324 M190,324 H330 M190,324 V332 M330,324 V332" fill="none" stroke="#102E69" stroke-width="2.5"/>
+<rect x="144" y="332" width="112" height="32" rx="8" fill="#FBE4E2" stroke="#B42318" stroke-width="2.5"/>
+<text x="200.0" y="353" text-anchor="middle" font-size="15" font-weight="700" fill="#8A1C14">ja → OHG</text>
+<rect x="266" y="332" width="126" height="32" rx="8" fill="#FBE4E2" stroke="#B42318" stroke-width="2.5"/>
+<text x="329.0" y="353" text-anchor="middle" font-size="15" font-weight="700" fill="#8A1C14">nein → GbR</text>
+<line x1="76" y1="404" x2="136" y2="404" stroke="#102E69" stroke-width="2.5"/><path d="M134,398 L144,404 L134,410 Z" fill="#102E69"/><text x="111.0" y="398" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">einige</text>
+<rect x="144" y="378" width="248" height="74" rx="8" fill="#fff" stroke="#102E69" stroke-width="2.5"/>
+<text x="268" y="398" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">KG</text>
+<path d="M146,406 H268 V450 H152 A6,6 0 0 1 146,444 Z" fill="#FBE4E2"/><path d="M268,406 H390 V444 A6,6 0 0 1 384,450 H268 Z" fill="#FFF4CC"/>
+<line x1="268" y1="406" x2="268" y2="450" stroke="#102E69" stroke-width="1.5"/><line x1="146" y1="406" x2="390" y2="406" stroke="#102E69" stroke-width="1.5"/>
+<text x="207" y="424" text-anchor="middle" font-size="13" font-weight="700" fill="#8A1C14">Komplementär</text><text x="207" y="441" text-anchor="middle" font-size="13" fill="#8A1C14">haftet voll</text>
+<text x="329" y="424" text-anchor="middle" font-size="13" font-weight="700" fill="#6B5200">Kommanditist</text><text x="329" y="441" text-anchor="middle" font-size="13" fill="#6B5200">bis Haftsumme</text>
+<line x1="76" y1="482" x2="136" y2="482" stroke="#102E69" stroke-width="2.5"/><path d="M134,476 L144,482 L134,488 Z" fill="#102E69"/><text x="111.0" y="476" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">niemand</text>
+<rect x="144" y="462" width="248" height="74" rx="8" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2.5"/>
+<text x="268.0" y="486" text-anchor="middle" font-size="15" font-weight="700" fill="#1F5A16">GmbH / UG</text>
+<text x="268.0" y="504" text-anchor="middle" font-size="13" fill="#1F5A16">sehr großer Kapitalbedarf:</text>
+<text x="268.0" y="522" text-anchor="middle" font-size="15" font-weight="700" fill="#1F5A16">AG (50 000 €)</text>
+</svg>

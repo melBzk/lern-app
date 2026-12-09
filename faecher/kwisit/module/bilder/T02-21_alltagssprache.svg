@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Im Alltag klingt alles gleich. Drei Sätze aus dem Büro mit fachlicher Korrektur. 1: Meine Firma ist umgezogen. Fachlich: Der Betrieb ist umgezogen, der Name bleibt. 2: Meine Firma hat mir einen Vertrag gegeben. Fachlich: Das Unternehmen ist Vertragspartner. 3: Unser Betrieb hat einen neuen Namen. Fachlich: Das Unternehmen hat eine neue Firma.</title>
+<defs>
+<g id="p"><circle cx="0" cy="0" r="10" fill="#6B7280"/><path d="M-16,40 V22 A16,12 0 0 1 16,22 V40 Z" fill="#6B7280"/></g>
+</defs>
+<rect width="400" height="440" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Alltag sagt „Firma“ – fachlich genau</text>
+
+<!-- 1 -->
+<use href="#p" x="30" y="58"/>
+<rect x="60" y="44" width="326" height="36" rx="12" fill="#F1F2F4" stroke="#6B7280" stroke-width="1.5"/>
+<text x="74" y="67" font-size="15" fill="#333">„Meine Firma ist umgezogen.“</text>
+<rect x="60" y="88" width="326" height="50" rx="8" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2"/>
+<rect x="60" y="88" width="8" height="50" fill="#2F7A22"/>
+<text x="80" y="109" font-size="14" fill="#1F5A16">fachlich: Der <tspan font-weight="700">BETRIEB</tspan> ist umgezogen.</text>
+<text x="80" y="128" font-size="13" fill="#333">Der Name bleibt.</text>
+
+<!-- 2 -->
+<use href="#p" x="30" y="190"/>
+<rect x="60" y="176" width="326" height="36" rx="12" fill="#F1F2F4" stroke="#6B7280" stroke-width="1.5"/>
+<text x="74" y="199" font-size="14" fill="#333">„Meine Firma hat mir einen Vertrag gegeben.“</text>
+<rect x="60" y="220" width="326" height="50" rx="8" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+<rect x="60" y="220" width="8" height="50" fill="#102E69"/>
+<text x="80" y="241" font-size="14" fill="#102E69">fachlich: Das <tspan font-weight="700">UNTERNEHMEN</tspan></text>
+<text x="80" y="260" font-size="14" fill="#102E69">ist Vertragspartner.</text>
+
+<!-- 3 -->
+<use href="#p" x="30" y="322"/>
+<rect x="60" y="308" width="326" height="36" rx="12" fill="#F1F2F4" stroke="#6B7280" stroke-width="1.5"/>
+<text x="74" y="331" font-size="15" fill="#333">„Unser Betrieb hat einen neuen Namen.“</text>
+<rect x="60" y="352" width="326" height="50" rx="8" fill="#FDF0E4" stroke="#D9690B" stroke-width="2"/>
+<rect x="60" y="352" width="8" height="50" fill="#D9690B"/>
+<text x="80" y="373" font-size="14" fill="#B35A00">fachlich: Das Unternehmen hat</text>
+<text x="80" y="392" font-size="14" fill="#B35A00">eine neue <tspan font-weight="700">FIRMA</tspan> (= Name).</text>
+
+<text x="200" y="428" text-anchor="middle" font-size="13" fill="#333">wer = Unternehmen · wo = Betrieb · Name = Firma</text>
+</svg>
