@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 460" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>SMART-Checkliste für ein Ziel. Auf dem Notizzettel steht: Bis 30.06.2027 beantworten wir 90 % aller Support-Tickets innerhalb von 24 Stunden. Markiert sind Bis 30.06.2027, 90 %, Support-Tickets und 24 Stunden. Darunter fünf grüne Häkchen: S spezifisch – Support-Tickets. M messbar – 90 %, 24 Stunden. A akzeptiert – passt zum Leitbild: schnell helfen; im Unterricht erreichbar – mit unseren Mitteln zu schaffen. R realistisch – heute 70 %, 90 % ist machbar, nicht utopisch. T terminiert – bis 30.06.2027.</title>
+<rect width="400" height="460" fill="#fff"/>
+<text x="200" y="24" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Ist das Ziel SMART?</text>
+
+<!-- Notizzettel -->
+<rect x="14" y="40" width="372" height="112" rx="4" fill="#FFF8DC" stroke="#C9A227" stroke-width="1.5"/>
+<rect x="160" y="34" width="80" height="14" fill="#E5E7EB" opacity="0.9"/>
+<!-- Markierungen -->
+<g fill="#D7EDD2">
+<rect x="26" y="57" width="124" height="24" rx="4"/>
+<rect x="26" y="87" width="42" height="24" rx="4"/>
+<rect x="116" y="87" width="136" height="24" rx="4"/>
+<rect x="128" y="117" width="94" height="24" rx="4"/>
+</g>
+<g font-size="16">
+<text x="30" y="75" font-weight="700" fill="#1F5A16">Bis 30.06.2027</text><text x="156" y="75">beantworten wir</text>
+<text x="30" y="105" font-weight="700" fill="#1F5A16">90 %</text><text x="74" y="105">aller</text><text x="120" y="105" font-weight="700" fill="#1F5A16">Support-Tickets</text>
+<text x="30" y="135">innerhalb von</text><text x="132" y="135" font-weight="700" fill="#1F5A16">24 Stunden</text><text x="224" y="135">.</text>
+</g>
+
+<!-- Checkliste -->
+<g fill="#2F7A22"><circle cx="34" cy="190" r="14"/><circle cx="34" cy="246" r="14"/><circle cx="34" cy="302" r="14"/><circle cx="34" cy="358" r="14"/><circle cx="34" cy="414" r="14"/></g>
+<g fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<polyline points="27,190 32,196 41,184"/><polyline points="27,246 32,252 41,240"/><polyline points="27,302 32,308 41,296"/><polyline points="27,358 32,364 41,352"/><polyline points="27,414 32,420 41,408"/>
+</g>
+<g font-size="28" font-weight="700" fill="#102E69" text-anchor="middle">
+<text x="72" y="200">S</text><text x="72" y="256">M</text><text x="72" y="312">A</text><text x="72" y="368">R</text><text x="72" y="424">T</text>
+</g>
+<g font-size="15" font-weight="700" fill="#102E69">
+<text x="96" y="185">spezifisch</text><text x="96" y="241">messbar</text><text x="96" y="292">akzeptiert / erreichbar</text><text x="96" y="353">realistisch</text><text x="96" y="409">terminiert</text>
+</g>
+<g font-size="14" fill="#1F5A16">
+<text x="96" y="205">„Support-Tickets“</text>
+<text x="96" y="261">„90 %“, „24 Stunden“</text>
+<text x="96" y="310" font-size="12.5">akzeptiert: passt zum Leitbild (schnell helfen)</text>
+<text x="96" y="325" font-size="12.5">erreichbar: mit unseren Mitteln zu schaffen</text>
+<text x="96" y="373">heute 70 % – 90 % ist machbar</text>
+<text x="96" y="429">„bis 30.06.2027“</text>
+</g>
+<g stroke="#E5E7EB" stroke-width="1"><path d="M20,218 H386 M20,274 H386 M20,330 H386 M20,386 H386"/></g>
+</svg>

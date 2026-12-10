@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 510" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Der Weg zur Arbeit. Start ist Zuhause, Ziel ist das Büro um 8:00 Uhr. Drei Wege: 1 Taxi – pünktlich, 25 Euro: effektiv, aber nicht effizient. 2 Fahrrad – pünktlich, 0 Euro: effektiv und effizient. 3 Bus in die falsche Richtung – 2 Euro, kommt nicht an: nicht effektiv.</title>
+<rect width="400" height="510" fill="#fff"/>
+<text x="200" y="24" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Ziel: um 8:00 Uhr im Büro</text>
+
+<!-- Straßen -->
+<g stroke="#D1D5DB" stroke-width="10" stroke-linecap="round">
+<line x1="70" y1="80" x2="70" y2="440"/>
+<line x1="200" y1="80" x2="200" y2="440"/>
+<line x1="330" y1="80" x2="330" y2="290"/>
+</g>
+<g fill="#6B7280"><path d="M58,428 H82 L70,444 Z"/><path d="M188,428 H212 L200,444 Z"/></g>
+<!-- Bus: falsche Richtung -->
+<path d="M330,290 V330 Q330,350 350,350 H378" fill="none" stroke="#B42318" stroke-width="3" stroke-dasharray="7 5"/>
+<path d="M376,342 L392,350 L376,358 Z" fill="#B42318"/>
+<text x="326" y="380" text-anchor="middle" font-size="14" font-weight="700" fill="#B42318">falsche</text>
+<text x="326" y="398" text-anchor="middle" font-size="14" font-weight="700" fill="#B42318">Richtung</text>
+
+<!-- Zuhause -->
+<rect x="10" y="38" width="380" height="42" rx="8" fill="#DCE6F7" stroke="#102E69" stroke-width="2"/>
+<path d="M26,72 V58 L38,48 L50,58 V72 Z" fill="#102E69"/><rect x="35" y="62" width="6" height="10" fill="#fff"/>
+<text x="60" y="65" font-size="16" font-weight="700" fill="#102E69">Start: Zuhause</text>
+
+<!-- Karten -->
+<g fill="#fff" stroke-width="1.5">
+<rect x="7" y="96" width="126" height="192" rx="8" stroke="#102E69"/>
+<rect x="137" y="96" width="126" height="192" rx="8" stroke="#102E69"/>
+<rect x="267" y="96" width="126" height="192" rx="8" stroke="#B42318"/>
+</g>
+<g fill="#102E69"><circle cx="28" cy="116" r="11"/><circle cx="158" cy="116" r="11"/><circle cx="288" cy="116" r="11"/></g>
+<g fill="#fff" font-weight="700" text-anchor="middle"><text x="28" y="121">1</text><text x="158" y="121">2</text><text x="288" y="121">3</text></g>
+<g font-size="16" font-weight="700" fill="#102E69"><text x="45" y="122">Taxi</text><text x="175" y="122">Fahrrad</text><text x="305" y="122">Bus</text></g>
+
+<!-- Taxi -->
+<path d="M54,146 L60,136 H80 L86,146 Z" fill="#F2C230" stroke="#374151" stroke-width="1.5"/>
+<rect x="40" y="145" width="60" height="15" rx="4" fill="#F2C230" stroke="#374151" stroke-width="1.5"/>
+<g fill="#374151"><circle cx="54" cy="161" r="5"/><circle cx="86" cy="161" r="5"/></g>
+<!-- Fahrrad -->
+<g fill="none" stroke="#102E69" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+<circle cx="182" cy="156" r="10"/><circle cx="218" cy="156" r="10"/>
+<polyline points="182,156 198,156 210,140 192,140 182,156"/>
+<line x1="210" y1="140" x2="218" y2="156"/><line x1="206" y1="134" x2="214" y2="134"/><line x1="210" y1="134" x2="210" y2="140"/>
+</g>
+<!-- Bus -->
+<rect x="300" y="134" width="60" height="25" rx="4" fill="#6B7280" stroke="#374151" stroke-width="1.5"/>
+<g fill="#fff"><rect x="305" y="139" width="10" height="8"/><rect x="319" y="139" width="10" height="8"/><rect x="333" y="139" width="10" height="8"/><rect x="347" y="139" width="9" height="8"/></g>
+<g fill="#374151"><circle cx="314" cy="161" r="5"/><circle cx="346" cy="161" r="5"/></g>
+
+<!-- Schilder -->
+<g fill="#FFF8DC" stroke="#C9A227" stroke-width="1.5">
+<rect x="18" y="174" width="104" height="46" rx="6"/><rect x="148" y="174" width="104" height="46" rx="6"/><rect x="278" y="174" width="104" height="46" rx="6"/>
+</g>
+<g text-anchor="middle" font-size="14">
+<text x="70" y="193">pünktlich</text><text x="70" y="212" font-weight="700">25 €</text>
+<text x="200" y="193">pünktlich</text><text x="200" y="212" font-weight="700">0 €</text>
+<text x="330" y="193" font-weight="700">2 €</text><text x="330" y="212" font-size="13">kommt nicht an</text>
+</g>
+
+<!-- Urteile -->
+<g fill="#2F7A22"><circle cx="24" cy="244" r="9"/><circle cx="154" cy="244" r="9"/><circle cx="154" cy="268" r="9"/></g>
+<circle cx="24" cy="268" r="9" fill="#9CA3AF"/>
+<circle cx="284" cy="244" r="9" fill="#B42318"/>
+<g fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<polyline points="19,244 23,248 29,240"/><polyline points="149,244 153,248 159,240"/><polyline points="149,268 153,272 159,264"/>
+<path d="M20,264 L28,272 M28,264 L20,272"/>
+<path d="M280,240 L288,248 M288,240 L280,248"/>
+</g>
+<g font-size="13" font-weight="700">
+<text x="38" y="249" fill="#1F5A16">effektiv</text><text x="38" y="273" fill="#4B5563">nicht effizient</text>
+<text x="168" y="249" fill="#1F5A16">effektiv</text><text x="168" y="273" fill="#1F5A16">effizient</text>
+<text x="298" y="249" fill="#B42318">nicht effektiv</text>
+</g>
+
+<!-- Büro -->
+<rect x="10" y="446" width="252" height="50" rx="8" fill="#D7EDD2" stroke="#2F7A22" stroke-width="2"/>
+<rect x="24" y="456" width="20" height="30" fill="#2F7A22"/>
+<g fill="#fff"><rect x="28" y="461" width="4" height="4"/><rect x="36" y="461" width="4" height="4"/><rect x="28" y="469" width="4" height="4"/><rect x="36" y="469" width="4" height="4"/></g>
+<text x="54" y="477" font-size="16" font-weight="700" fill="#1F5A16">Ziel: Büro, 8:00 Uhr</text>
+</svg>

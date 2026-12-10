@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 492" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Stabliniensystem bei ByteWerk. Dasselbe Organigramm wie vorher: Geschäftsführung, darunter Leitung Technik und Leitung Kaufmännisch mit je drei Stellen. Neu sind zwei grüne Stabsstellen seitlich an der Linie unter der Geschäftsführung: links die Stabsstelle Datenschutz, rechts die Assistenz der Geschäftsführung. Beide sind mit einer waagerechten Linie mit der Geschäftsführung verbunden und sagen: Ich berate. Unter den grünen Kästchen hängen keine Stellen. Ein roter, durchgestrichener Pfeil von der Stabsstelle Datenschutz zum IT-Support bedeutet: darf nicht anweisen. Unten: blau = Linie, darf anweisen; grün = Stab, berät.</title>
+<rect width="400" height="492" fill="#fff"/>
+<text x="200" y="24" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Stabliniensystem bei ByteWerk</text>
+<path d="M200,84 V194 M107,194 H302 M107,194 V210 M302,194 V210" stroke="#102E69" stroke-width="2.5" fill="none"/>
+<path d="M128,124 H272" stroke="#2F7A22" stroke-width="3" fill="none"/>
+<circle cx="200" cy="124" r="4" fill="#102E69"/>
+<rect x="126" y="44" width="148" height="40" rx="8" fill="#102E69"/><path d="M132.0,49.0 L132.0,38.0 L137.0,43.0 L142.0,35.0 L147.0,43.0 L152.0,38.0 L152.0,49.0 Z" fill="#D9690B" stroke="#fff" stroke-width="1"/>
+<text x="200" y="69" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Geschäftsführung</text>
+<rect x="8" y="98" width="120" height="52" rx="8" fill="#E7F3E3" stroke="#2F7A22" stroke-width="2.5"/>
+<text x="68" y="119" text-anchor="middle" font-size="13" font-weight="700" fill="#2F7A22">Stabsstelle</text><text x="68" y="138" text-anchor="middle" font-size="13" font-weight="700" fill="#2F7A22">Datenschutz</text>
+<rect x="272" y="98" width="120" height="52" rx="8" fill="#E7F3E3" stroke="#2F7A22" stroke-width="2.5"/>
+<text x="332" y="119" text-anchor="middle" font-size="13" font-weight="700" fill="#2F7A22">Assistenz der</text><text x="332" y="138" text-anchor="middle" font-size="13" font-weight="700" fill="#2F7A22">Geschäftsführung</text>
+<path d="M53,78 L60,96 L67,78" fill="#fff" stroke="#2F7A22" stroke-width="1.8" stroke-linejoin="round"/><rect x="10" y="44" width="100" height="34" rx="10" fill="#fff" stroke="#2F7A22" stroke-width="1.8"/><rect x="54" y="76" width="12" height="3" fill="#fff"/><text x="60.0" y="65.9" text-anchor="middle" font-size="14" font-weight="700" fill="#2F7A22">Ich berate</text>
+<path d="M333,78 L340,96 L347,78" fill="#fff" stroke="#2F7A22" stroke-width="1.8" stroke-linejoin="round"/><rect x="290" y="44" width="100" height="34" rx="10" fill="#fff" stroke="#2F7A22" stroke-width="1.8"/><rect x="334" y="76" width="12" height="3" fill="#fff"/><text x="340.0" y="65.9" text-anchor="middle" font-size="14" font-weight="700" fill="#2F7A22">Ich berate</text>
+<rect x="30" y="210" width="158" height="40" rx="8" fill="#102E69"/><path d="M36.0,215.0 L36.0,204.0 L41.0,209.0 L46.0,201.0 L51.0,209.0 L56.0,204.0 L56.0,215.0 Z" fill="#D9690B" stroke="#fff" stroke-width="1"/>
+<text x="109.0" y="235" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Leitung Technik</text>
+<rect x="212" y="210" width="176" height="40" rx="8" fill="#102E69"/><path d="M218.0,215.0 L218.0,204.0 L223.0,209.0 L228.0,201.0 L233.0,209.0 L238.0,204.0 L238.0,215.0 Z" fill="#D9690B" stroke="#fff" stroke-width="1"/>
+<text x="300.0" y="235" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Leitung Kaufmännisch</text>
+<path d="M176,250 V372 M224,250 V372" stroke="#102E69" stroke-width="2.5"/>
+<path d="M164,284 H176 M224,284 H236" stroke="#102E69" stroke-width="2.5"/>
+<rect x="38" y="266" width="126" height="36" rx="8" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+<text x="101" y="289" text-anchor="middle" font-size="13" fill="#102E69">PC-Montage</text>
+<rect x="236" y="266" width="140" height="36" rx="8" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+<text x="306" y="289" text-anchor="middle" font-size="13" fill="#102E69">Einkauf</text>
+<path d="M164,328 H176 M224,328 H236" stroke="#102E69" stroke-width="2.5"/>
+<rect x="38" y="310" width="126" height="36" rx="8" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+<text x="101" y="333" text-anchor="middle" font-size="13" fill="#102E69">IT-Support (Lena)</text>
+<rect x="236" y="310" width="140" height="36" rx="8" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+<text x="306" y="333" text-anchor="middle" font-size="13" fill="#102E69">Buchhaltung</text>
+<path d="M164,372 H176 M224,372 H236" stroke="#102E69" stroke-width="2.5"/>
+<rect x="38" y="354" width="126" height="36" rx="8" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+<text x="101" y="377" text-anchor="middle" font-size="13" fill="#102E69">Azubi FISI</text>
+<rect x="236" y="354" width="140" height="36" rx="8" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+<text x="306" y="377" text-anchor="middle" font-size="13" fill="#102E69">Vertrieb</text>
+<path d="M18,152 V328 H26" stroke="#B91C1C" stroke-width="3" stroke-dasharray="7 5" fill="none"/><path d="M37.0,328.0 L24.0,320.9 L24.0,335.1 Z" fill="#B91C1C"/>
+<circle cx="18" cy="178" r="12" fill="#fff" stroke="#B91C1C" stroke-width="2.5"/><path d="M13.05,173.05 L22.95,182.95 M22.95,173.05 L13.05,182.95" stroke="#B91C1C" stroke-width="3" stroke-linecap="round"/>
+<text x="38" y="184" text-anchor="start" font-size="15" font-weight="700" fill="#B91C1C">darf nicht anweisen</text>
+<rect x="8" y="408" width="384" height="76" rx="10" fill="#F5F6F8" stroke="#C7CCD4" stroke-width="1.5"/>
+<rect x="20" y="420" width="34" height="20" rx="5" fill="#102E69"/>
+<text x="66" y="436" text-anchor="start" font-size="15" fill="#222"><tspan font-weight="700" fill="#102E69">blau</tspan> = Linie (darf anweisen)</text>
+<rect x="20" y="452" width="34" height="20" rx="5" fill="#E7F3E3" stroke="#2F7A22" stroke-width="2.5"/>
+<text x="66" y="468" text-anchor="start" font-size="15" fill="#222"><tspan font-weight="700" fill="#2F7A22">grün</tspan> = Stab (berät)</text>
+</svg>

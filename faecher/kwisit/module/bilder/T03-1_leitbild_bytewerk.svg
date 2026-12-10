@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Plakat an der Bürowand: Unser Leitbild – ByteWerk GmbH. Fünf Abschnitte mit Symbol. Pfeil nach oben: Wir wachsen profitabel. Kunde: Unsere Kunden – Büro-IT, die einfach funktioniert. Bei Problemen helfen wir schnell. Personengruppe: Unsere Mitarbeiter – Wir bilden weiter und sichern Arbeitsplätze. Zahnrad mit Blatt: Unsere Prozesse – Wir sparen Strom und Material. Sprechblasen: Wir informieren offen. Lena steht davor und liest. Hinweis: Im Leitbild stehen keine Zahlen und keine Termine.</title>
+<rect width="400" height="440" fill="#fff"/>
+
+<!-- Plakat -->
+<rect x="10" y="10" width="318" height="372" rx="6" fill="#fff" stroke="#102E69" stroke-width="2.5"/>
+<rect x="10" y="10" width="318" height="58" rx="6" fill="#102E69"/>
+<text x="169" y="35" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">Unser Leitbild</text>
+<text x="169" y="57" text-anchor="middle" font-size="14" fill="#fff">ByteWerk GmbH</text>
+
+<!-- Symbolkreise -->
+<g fill="#EEF2F9" stroke="#102E69" stroke-width="1.5">
+<circle cx="40" cy="96" r="18"/><circle cx="40" cy="146" r="18"/><circle cx="40" cy="214" r="18"/><circle cx="40" cy="282" r="18"/><circle cx="40" cy="340" r="18"/>
+</g>
+<!-- 1 Pfeil nach oben -->
+<path d="M40,84 L50,96 H44 V108 H36 V96 H30 Z" fill="#2F7A22"/>
+<!-- 2 Kunde -->
+<circle cx="40" cy="140" r="5" fill="#102E69"/>
+<path d="M31,157 Q31,147 40,147 Q49,147 49,157 Z" fill="#102E69"/>
+<!-- 3 Personengruppe -->
+<circle cx="33" cy="208" r="4" fill="#6B7280"/><circle cx="47" cy="208" r="4" fill="#6B7280"/>
+<path d="M26,222 Q26,213 33,213 Q40,213 40,222 Z M40,222 Q40,213 47,213 Q54,213 54,222 Z" fill="#6B7280"/>
+<circle cx="40" cy="211" r="5" fill="#102E69"/>
+<path d="M32,226 Q32,217 40,217 Q48,217 48,226 Z" fill="#102E69"/>
+<!-- 4 Zahnrad mit Blatt -->
+<g transform="translate(36,284)">
+<path d="M-3,-12 H3 L4,-8 L8,-10 L10,-6 L7,-3 L12,-1 V3 L7,4 L9,8 L6,11 L3,8 L2,12 H-2 L-3,8 L-7,11 L-10,8 L-7,4 L-12,3 V-1 L-7,-3 L-10,-7 L-7,-10 L-3,-8 Z" fill="#102E69"/>
+<circle cx="0" cy="0" r="4" fill="#EEF2F9"/>
+</g>
+<path d="M44,292 Q44,276 56,274 Q56,290 44,292 Z" fill="#2F7A22"/>
+<!-- 5 Sprechblasen -->
+<path d="M26,330 H44 Q48,330 48,334 V342 Q48,346 44,346 H34 L29,351 L30,346 H26 Q22,346 22,342 V334 Q22,330 26,330 Z" fill="#102E69"/>
+<path d="M40,337 H54 Q58,337 58,341 V347 Q58,351 54,351 H52 L54,356 L48,351 H40 Q36,351 36,347 V341 Q36,337 40,337 Z" fill="#D9690B"/>
+
+<!-- Texte -->
+<g font-size="14" font-weight="700" fill="#102E69">
+<text x="68" y="101">Wir wachsen profitabel.</text>
+<text x="68" y="134">Unsere Kunden:</text>
+<text x="68" y="202">Unsere Mitarbeiter:</text>
+<text x="68" y="270">Unsere Prozesse:</text>
+<text x="68" y="345">Wir informieren offen.</text>
+</g>
+<g font-size="13">
+<text x="68" y="152">Büro-IT, die einfach funktioniert.</text>
+<text x="68" y="169">Bei Problemen helfen wir schnell.</text>
+<text x="68" y="220">Wir bilden weiter und</text>
+<text x="68" y="237">sichern Arbeitsplätze.</text>
+<text x="68" y="288">Wir sparen Strom und Material.</text>
+</g>
+<g stroke="#D1D5DB" stroke-width="1"><path d="M22,121 H316 M22,187 H316 M22,255 H316 M22,312 H316"/></g>
+
+<!-- Boden -->
+<line x1="334" y1="414" x2="398" y2="414" stroke="#9CA3AF" stroke-width="1.5"/>
+
+<!-- Lena liest -->
+<g transform="translate(364,414)">
+<rect x="-7" y="-26" width="5" height="26" fill="#102E69"/><rect x="2" y="-26" width="5" height="26" fill="#102E69"/>
+<path d="M-13,-26 L-10,-56 Q0,-60 10,-56 L13,-26 Z" fill="#2F7A22"/>
+<circle cx="0" cy="-68" r="10" fill="#F2C9A0"/>
+<path d="M-10,-69 Q-11,-81 0,-80 Q11,-81 10,-69 Q9,-62 13,-58 Q6,-62 6,-72 Q0,-74 -6,-72 Q-5,-74 -10,-69 Z" fill="#5A3A22"/>
+<path d="M-10,-54 L-22,-44" stroke="#2F7A22" stroke-width="5" stroke-linecap="round"/>
+</g>
+<text x="364" y="322" text-anchor="middle" font-size="13" font-weight="700" fill="#2F7A22">Lena</text>
+
+<!-- Hinweis -->
+<text x="12" y="406" font-size="14" font-weight="700" fill="#B35A00">Keine Zahlen, keine Termine:</text>
+<text x="12" y="426" font-size="14" font-weight="700" fill="#B35A00">nur die Richtung.</text>
+</svg>

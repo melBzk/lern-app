@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 450" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Vier-Felder-Tafel. Waagerecht die Frage: Ziel erreicht? (effektiv) – nein oder ja. Senkrecht die Frage: Wenig Aufwand? (effizient) – nein unten, ja oben. Oben rechts grün: effektiv und effizient – richtig und sparsam. Unten rechts gelb: effektiv, nicht effizient – richtig, aber teuer oder langsam. Oben links orange: effizient, nicht effektiv – sparsam, aber am Ziel vorbei. Unten links rot: weder effektiv noch effizient. Rechts zeigen die Laptops ein Häkchen (Ziel erreicht), links ein Kreuz. Am besten ist oben rechts.</title>
+<rect width="400" height="450" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Zwei Fragen – vier Fälle</text>
+
+<!-- Achse senkrecht -->
+<text transform="translate(26,207) rotate(-90)" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">Wenig Aufwand? (effizient)</text>
+<g font-size="14" font-weight="700" fill="#4B5563" text-anchor="middle">
+<text x="58" y="133">ja</text><text x="56" y="291">nein</text>
+<text x="152" y="386">nein</text><text x="310" y="386">ja</text>
+</g>
+<!-- Achse waagerecht -->
+<text x="231" y="410" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">Ziel erreicht? (effektiv)</text>
+
+<!-- Felder -->
+<rect x="74" y="50" width="156" height="156" rx="6" fill="#FBE9D9" stroke="#D9690B" stroke-width="2"/>
+<rect x="232" y="50" width="156" height="156" rx="6" fill="#D7EDD2" stroke="#2F7A22" stroke-width="3.5"/>
+<rect x="74" y="208" width="156" height="156" rx="6" fill="#FADBD8" stroke="#B42318" stroke-width="2"/>
+<rect x="232" y="208" width="156" height="156" rx="6" fill="#FFF3C4" stroke="#C9A227" stroke-width="2"/>
+
+<!-- Laptops -->
+<g fill="#fff" stroke="#374151" stroke-width="2">
+<rect x="126" y="64" width="52" height="34" rx="3"/><rect x="284" y="64" width="52" height="34" rx="3"/>
+<rect x="126" y="222" width="52" height="34" rx="3"/><rect x="284" y="222" width="52" height="34" rx="3"/>
+</g>
+<g fill="#374151">
+<path d="M118,100 H186 L182,106 H122 Z"/><path d="M276,100 H344 L340,106 H280 Z"/>
+<path d="M118,258 H186 L182,264 H122 Z"/><path d="M276,258 H344 L340,264 H280 Z"/>
+</g>
+<g fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M144,73 L160,89 M160,73 L144,89" stroke="#B42318"/>
+<path d="M144,231 L160,247 M160,231 L144,247" stroke="#B42318"/>
+<polyline points="300,81 307,88 320,73" stroke="#2F7A22"/>
+<polyline points="300,239 307,246 320,231" stroke="#2F7A22"/>
+</g>
+
+<!-- Texte -->
+<g text-anchor="middle" font-weight="700">
+<text x="152" y="134" font-size="15" fill="#8A4500">effizient,</text>
+<text x="152" y="154" font-size="15" fill="#8A4500">nicht effektiv</text>
+<text x="310" y="132" font-size="16" fill="#1F5A16">effektiv +</text>
+<text x="310" y="152" font-size="16" fill="#1F5A16">effizient</text>
+<text x="152" y="290" font-size="15" fill="#8E1B12">weder effektiv</text>
+<text x="152" y="310" font-size="15" fill="#8E1B12">noch effizient</text>
+<text x="310" y="290" font-size="15" fill="#6B5200">effektiv,</text>
+<text x="310" y="310" font-size="15" fill="#6B5200">nicht effizient</text>
+</g>
+<g text-anchor="middle" font-size="13">
+<text x="310" y="176" fill="#1F5A16">richtig und sparsam</text>
+<text x="152" y="176" fill="#8A4500">sparsam, aber</text>
+<text x="152" y="194" fill="#8A4500">am Ziel vorbei</text>
+<text x="152" y="332" fill="#8E1B12">falsch und</text>
+<text x="152" y="350" fill="#8E1B12">teuer/langsam</text>
+<text x="310" y="332" fill="#6B5200">richtig, aber</text>
+<text x="310" y="350" fill="#6B5200">teuer/langsam</text>
+</g>
+
+<text x="231" y="438" text-anchor="middle" font-size="14" font-weight="700" fill="#1F5A16">Am besten: oben rechts</text>
+</svg>

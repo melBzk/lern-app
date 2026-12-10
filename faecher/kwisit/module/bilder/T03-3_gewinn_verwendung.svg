@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 540" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Wohin geht der Gewinn eines öffentlichen Unternehmens? Aus einem Topf mit dem Gewinn führen drei nummerierte Pfeile. 1 zu einem Schwimmbad: Verluste anderer Bereiche ausgleichen. 2 zu einem Sparschwein im Firmengebäude: Rücklage, das Geld bleibt im Unternehmen für seine Weiterentwicklung. 3 zu einem Rathaus: Ertrag an den Träger, z. B. die Gemeinde, nur wenn der öffentliche Zweck nicht leidet. Fußzeile: Der öffentliche Zweck geht immer vor.</title>
+<rect width="400" height="540" fill="#fff"/>
+
+<!-- Topf -->
+<text x="200" y="24" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">Gewinn des öffentlichen Unternehmens</text>
+<ellipse cx="200" cy="60" rx="20" ry="7" fill="#E0B000" stroke="#8A6A00" stroke-width="1.5"/>
+<ellipse cx="180" cy="64" rx="20" ry="7" fill="#E0B000" stroke="#8A6A00" stroke-width="1.5"/>
+<ellipse cx="220" cy="64" rx="20" ry="7" fill="#E0B000" stroke="#8A6A00" stroke-width="1.5"/>
+<path d="M140,66 H260 L252,118 Q250,128 240,128 H160 Q150,128 148,118 Z" fill="#102E69"/>
+<rect x="134" y="62" width="132" height="10" rx="4" fill="#102E69"/>
+<text x="200" y="106" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">€</text>
+
+<!-- Pfeile: Hauptstrang links -->
+<path d="M148,100 H30 V420" fill="none" stroke="#D9690B" stroke-width="4"/>
+<g fill="none" stroke="#D9690B" stroke-width="4">
+<path d="M30,196 H48"/><path d="M30,306 H48"/><path d="M30,416 H48"/>
+</g>
+<g fill="#D9690B">
+<path d="M46,188 L60,196 L46,204 Z"/><path d="M46,298 L60,306 L46,314 Z"/><path d="M46,408 L60,416 L46,424 Z"/>
+</g>
+
+<!-- Karten -->
+<g fill="#EEF2F9" stroke="#102E69" stroke-width="2">
+<rect x="62" y="152" width="330" height="88" rx="8"/>
+<rect x="62" y="262" width="330" height="88" rx="8"/>
+<rect x="62" y="372" width="330" height="88" rx="8"/>
+</g>
+<!-- Nummern -->
+<g fill="#102E69"><circle cx="64" cy="154" r="11"/><circle cx="64" cy="264" r="11"/><circle cx="64" cy="374" r="11"/></g>
+<g font-size="13" font-weight="700" fill="#fff" text-anchor="middle"><text x="64" y="159">1</text><text x="64" y="269">2</text><text x="64" y="379">3</text></g>
+
+<!-- 1 Schwimmbad -->
+<rect x="78" y="186" width="60" height="34" rx="3" fill="#BFDBFE" stroke="#1F6FD1" stroke-width="2"/>
+<path d="M80,200 q7,-5 14,0 t14,0 t14,0 t14,0" fill="none" stroke="#1F6FD1" stroke-width="2"/>
+<path d="M80,210 q7,-5 14,0 t14,0 t14,0 t14,0" fill="none" stroke="#1F6FD1" stroke-width="2"/>
+<g stroke="#6B7280" stroke-width="2.5" fill="none"><path d="M124,198 V172 Q124,166 130,166"/><path d="M134,198 V172 Q134,166 140,166"/></g>
+<g stroke="#6B7280" stroke-width="2"><line x1="124" y1="178" x2="134" y2="178"/><line x1="124" y1="188" x2="134" y2="188"/></g>
+
+<!-- 2 Sparschwein im Firmengebäude -->
+<path d="M78,334 V292 L108,276 L138,292 V334 Z" fill="#fff" stroke="#102E69" stroke-width="2" stroke-linejoin="round"/>
+<ellipse cx="108" cy="316" rx="18" ry="12" fill="#F4A6B8"/>
+<circle cx="124" cy="313" r="5" fill="#F4A6B8"/>
+<path d="M98,305 l4,-6 l3,6 z" fill="#F4A6B8"/>
+<rect x="96" y="325" width="5" height="7" fill="#F4A6B8"/><rect x="113" y="325" width="5" height="7" fill="#F4A6B8"/>
+<rect x="104" y="303" width="9" height="2.5" fill="#7A2E3E"/>
+<circle cx="116" cy="312" r="1.6" fill="#222"/>
+
+<!-- 3 Rathaus -->
+<path d="M76,400 L108,386 L140,400 Z" fill="#102E69"/>
+<rect x="78" y="400" width="60" height="6" fill="#102E69"/>
+<g fill="#102E69"><rect x="82" y="408" width="6" height="24"/><rect x="95" y="408" width="6" height="24"/><rect x="115" y="408" width="6" height="24"/><rect x="128" y="408" width="6" height="24"/></g>
+<rect x="76" y="432" width="64" height="7" fill="#102E69"/>
+<line x1="108" y1="386" x2="108" y2="372" stroke="#102E69" stroke-width="2"/>
+<path d="M108,372 h12 v7 h-12 z" fill="#D9690B"/>
+
+<!-- Texte -->
+<g font-size="15" font-weight="700" fill="#102E69">
+<text x="152" y="186">Verluste anderer</text>
+<text x="152" y="205">Bereiche ausgleichen</text>
+<text x="152" y="294">Rücklage</text>
+<text x="152" y="404">Ertrag an den Träger</text>
+</g>
+<g font-size="13">
+<text x="152" y="226" fill="#4B5563">z. B. das Schwimmbad</text>
+<text x="152" y="314">bleibt im Unternehmen –</text>
+<text x="152" y="332">für die Weiterentwicklung</text>
+<text x="152" y="424">z. B. an die Gemeinde –</text>
+<text x="152" y="442" font-weight="700" fill="#B35A00">nur wenn der Zweck nicht leidet</text>
+</g>
+
+<!-- Fußzeile -->
+<rect x="8" y="478" width="384" height="50" rx="8" fill="#102E69"/>
+<rect x="8" y="478" width="10" height="50" fill="#D9690B"/>
+<text x="205" y="509" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">Der öffentliche Zweck geht immer vor.</text>
+</svg>

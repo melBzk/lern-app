@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 470" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Lena aus dem IT-Support der ByteWerk GmbH vor einer Pinnwand mit drei Spalten: intern, nah (Mikro), fern (Makro). Spalte intern: Zettel 1, Techniker kennen sich mit Servern aus – gehört zu Schritt 2. Spalte nah: Zettel 2, Stadtwerke wollen 50 PCs mieten – Chance; Zettel 3, neuer PC-Händler eröffnet im Ort – Risiko. Spalte fern: Zettel 4, Chips werden knapp und teuer – Risiko; Zettel 5, neues Gesetz: mehr Datensicherheit – Chance; Zettel 6, immer mehr Menschen im Homeoffice – Chance.</title>
+<rect width="400" height="470" fill="#fff"/>
+<rect x="6" y="6" width="388" height="354" rx="8" fill="#EFE3CC" stroke="#8B6B3E" stroke-width="3"/>
+<path d="M136,14 V352 M264,14 V352" stroke="#C9B48E" stroke-width="2"/>
+<g font-size="15" font-weight="700" fill="#102E69" text-anchor="middle">
+<text x="72" y="34">intern</text><text x="200" y="34">nah (Mikro)</text><text x="328" y="34">fern (Makro)</text>
+</g>
+<rect x="14" y="48" width="116" height="94" fill="#FFF6B8" stroke="#CDBE6A" stroke-width="1.5"/>
+<circle cx="72" cy="53" r="4" fill="#B91C1C"/>
+<circle cx="29" cy="67" r="10" fill="#102E69"/><text x="29" y="72" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">1</text>
+<text x="45" y="72" font-size="13">Techniker</text>
+<text x="21" y="90" font-size="13">kennen sich mit</text>
+<text x="21" y="107" font-size="13">Servern aus</text>
+<path d="M22,126 H34" stroke="#6B7280" stroke-width="2.5"/><path d="M32,121 L39,126 L32,131 Z" fill="#6B7280"/><text x="44" y="131" font-size="13" font-weight="700" fill="#4B5563">Schritt 2</text>
+<rect x="142" y="48" width="116" height="94" fill="#FFF6B8" stroke="#CDBE6A" stroke-width="1.5"/>
+<circle cx="200" cy="53" r="4" fill="#B91C1C"/>
+<circle cx="157" cy="67" r="10" fill="#102E69"/><text x="157" y="72" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">2</text>
+<text x="173" y="72" font-size="13">Stadtwerke</text>
+<text x="149" y="90" font-size="13">wollen 50 PCs</text>
+<text x="149" y="107" font-size="13">mieten</text>
+<circle cx="158" cy="126" r="9" fill="#2F7A22"/><path d="M153,126 H163 M158,121 V131" stroke="#fff" stroke-width="2.5"/><text x="172" y="131" font-size="13" font-weight="700" fill="#2F7A22">Chance</text>
+<rect x="142" y="150" width="116" height="94" fill="#FFF6B8" stroke="#CDBE6A" stroke-width="1.5"/>
+<circle cx="200" cy="155" r="4" fill="#B91C1C"/>
+<circle cx="157" cy="169" r="10" fill="#102E69"/><text x="157" y="174" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">3</text>
+<text x="173" y="174" font-size="13">neuer PC-</text>
+<text x="149" y="192" font-size="13">Händler eröffnet</text>
+<text x="149" y="209" font-size="13">im Ort</text>
+<circle cx="158" cy="228" r="9" fill="#B91C1C"/><path d="M153,228 H163" stroke="#fff" stroke-width="2.5"/><text x="172" y="233" font-size="13" font-weight="700" fill="#B91C1C">Risiko</text>
+<rect x="270" y="48" width="116" height="94" fill="#FFF6B8" stroke="#CDBE6A" stroke-width="1.5"/>
+<circle cx="328" cy="53" r="4" fill="#B91C1C"/>
+<circle cx="285" cy="67" r="10" fill="#102E69"/><text x="285" y="72" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">4</text>
+<text x="301" y="72" font-size="13">Chips</text>
+<text x="277" y="90" font-size="13">werden knapp</text>
+<text x="277" y="107" font-size="13">und teuer</text>
+<circle cx="286" cy="126" r="9" fill="#B91C1C"/><path d="M281,126 H291" stroke="#fff" stroke-width="2.5"/><text x="300" y="131" font-size="13" font-weight="700" fill="#B91C1C">Risiko</text>
+<rect x="270" y="150" width="116" height="94" fill="#FFF6B8" stroke="#CDBE6A" stroke-width="1.5"/>
+<circle cx="328" cy="155" r="4" fill="#B91C1C"/>
+<circle cx="285" cy="169" r="10" fill="#102E69"/><text x="285" y="174" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">5</text>
+<text x="301" y="174" font-size="13">Neues</text>
+<text x="277" y="192" font-size="13">Gesetz: mehr</text>
+<text x="277" y="209" font-size="13">Datensicherheit</text>
+<circle cx="286" cy="228" r="9" fill="#2F7A22"/><path d="M281,228 H291 M286,223 V233" stroke="#fff" stroke-width="2.5"/><text x="300" y="233" font-size="13" font-weight="700" fill="#2F7A22">Chance</text>
+<rect x="270" y="252" width="116" height="94" fill="#FFF6B8" stroke="#CDBE6A" stroke-width="1.5"/>
+<circle cx="328" cy="257" r="4" fill="#B91C1C"/>
+<circle cx="285" cy="271" r="10" fill="#102E69"/><text x="285" y="276" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">6</text>
+<text x="301" y="276" font-size="13">Immer</text>
+<text x="277" y="294" font-size="13">mehr Menschen</text>
+<text x="277" y="311" font-size="13">im Homeoffice</text>
+<circle cx="286" cy="330" r="9" fill="#2F7A22"/><path d="M281,330 H291 M286,325 V335" stroke="#fff" stroke-width="2.5"/><text x="300" y="335" font-size="13" font-weight="700" fill="#2F7A22">Chance</text>
+<!-- Hinweis in der intern-Spalte -->
+<text x="72" y="176" text-anchor="middle" font-size="13" fill="#4B5563">innen: gehört</text>
+<text x="72" y="193" text-anchor="middle" font-size="13" fill="#4B5563">nicht in die</text>
+<text x="72" y="210" text-anchor="middle" font-size="13" fill="#4B5563">Umweltanalyse</text>
+<!-- Lena -->
+<line x1="10" y1="462" x2="200" y2="462" stroke="#9CA3AF" stroke-width="1.5"/>
+<g transform="translate(60,462)">
+<rect x="-7" y="-26" width="5" height="26" fill="#102E69"/><rect x="2" y="-26" width="5" height="26" fill="#102E69"/>
+<path d="M-13,-26 L-10,-56 Q0,-60 10,-56 L13,-26 Z" fill="#2F7A22"/>
+<circle cx="0" cy="-68" r="10" fill="#F2C9A0"/>
+<path d="M-10,-69 Q-11,-81 0,-80 Q11,-81 10,-69 Q9,-62 13,-58 Q6,-62 6,-72 Q0,-74 -6,-72 Q-5,-74 -10,-69 Z" fill="#5A3A22"/>
+<path d="M-11,-68 Q-12,-84 0,-84 Q12,-84 11,-68" fill="none" stroke="#222" stroke-width="2.5"/>
+<rect x="-14" y="-73" width="5" height="10" rx="2" fill="#222"/>
+<path d="M-12,-64 Q-12,-58 -4,-58" fill="none" stroke="#222" stroke-width="2"/>
+<path d="M10,-54 L24,-74" stroke="#2F7A22" stroke-width="5" stroke-linecap="round"/>
+</g>
+<text x="96" y="410" font-size="15" font-weight="700" fill="#2F7A22">Lena (IT-Support)</text>
+<text x="96" y="430" font-size="14" fill="#222">sortiert die Faktoren</text>
+<text x="96" y="449" font-size="14" fill="#222">der ByteWerk GmbH</text>
+</svg>

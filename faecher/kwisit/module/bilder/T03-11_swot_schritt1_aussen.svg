@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 548" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>SWOT-Analyse in drei Schritten von oben nach unten. Schritt 1 ist hervorgehoben: Aus dem Fenster der ByteWerk GmbH schaut eine Person mit Fernglas nach draußen – Umweltanalyse, Blick nach außen: Chancen und Risiken. Schritt 2 blass: Lupe auf das eigene Gebäude – Unternehmensanalyse, Blick nach innen: Stärken und Schwächen. Schritt 3 blass: zwei Puzzleteile – SWOT-Matrix, beides zusammen. Ein Pfeil führt weiter zum Ordner Businessplan.</title>
+<rect width="400" height="548" fill="#fff"/>
+<text x="200" y="28" text-anchor="middle" font-size="18" font-weight="700" fill="#102E69">SWOT-Analyse: 3 Schritte</text>
+
+<!-- Schritt 1 hervorgehoben -->
+<rect x="8" y="44" width="384" height="146" rx="10" fill="#FFF4EA" stroke="#D9690B" stroke-width="2.5"/>
+<!-- Gebäude -->
+<rect x="20" y="62" width="116" height="116" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+<rect x="20" y="62" width="116" height="24" fill="#102E69"/>
+<text x="78" y="79" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">ByteWerk GmbH</text>
+<rect x="30" y="96" width="26" height="22" fill="#fff" stroke="#102E69" stroke-width="1.5"/>
+<rect x="38" y="146" width="22" height="32" fill="#102E69"/>
+<!-- Fenster mit Person und Fernglas -->
+<rect x="74" y="96" width="62" height="42" fill="#fff" stroke="#102E69" stroke-width="1.5"/>
+<circle cx="92" cy="116" r="9" fill="#F2C9A0"/>
+<path d="M83,114 Q83,104 92,104 Q101,104 101,112 L96,110 Q90,109 86,116 Z" fill="#5A3A22"/>
+<path d="M80,138 Q80,126 92,126 Q100,126 102,132 L102,138 Z" fill="#2F7A22"/>
+<rect x="98" y="108" width="24" height="7" rx="2" fill="#102E69"/>
+<rect x="98" y="117" width="24" height="7" rx="2" fill="#102E69"/>
+<rect x="120" y="106" width="8" height="11" rx="2" fill="#102E69"/>
+<rect x="120" y="115" width="8" height="11" rx="2" fill="#102E69"/>
+<!-- Blickrichtung -->
+<path d="M132,116 H146" stroke="#D9690B" stroke-width="3" stroke-dasharray="4,3"/>
+<path d="M146,110 L156,116 L146,122 Z" fill="#D9690B"/>
+<!-- Text 1 -->
+<circle cx="178" cy="88" r="13" fill="#D9690B"/>
+<text x="178" y="93" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">1</text>
+<text x="198" y="94" font-size="17" font-weight="700" fill="#102E69">Umweltanalyse</text>
+<text x="166" y="126" font-size="15" fill="#222">Blick nach außen:</text>
+<text x="166" y="152" font-size="16" font-weight="700" fill="#2F7A22">Chancen</text>
+<text x="238" y="152" font-size="15" fill="#222">und</text>
+<text x="270" y="152" font-size="16" font-weight="700" fill="#B91C1C">Risiken</text>
+
+<!-- Pfeil -->
+<path d="M192,194 H208 L200,206 Z" fill="#9CA3AF"/>
+
+<!-- Schritt 2 blass -->
+<rect x="8" y="210" width="384" height="122" rx="10" fill="#F5F6F8" stroke="#C7CCD4" stroke-width="2"/>
+<rect x="30" y="232" width="84" height="84" fill="#fff" stroke="#9CA3AF" stroke-width="2"/>
+<rect x="30" y="232" width="84" height="18" fill="#9CA3AF"/>
+<rect x="40" y="260" width="18" height="16" fill="#fff" stroke="#9CA3AF" stroke-width="1.5"/>
+<rect x="86" y="260" width="18" height="16" fill="#fff" stroke="#9CA3AF" stroke-width="1.5"/>
+<rect x="62" y="292" width="20" height="24" fill="#9CA3AF"/>
+<circle cx="80" cy="276" r="22" fill="#FFFFFF" fill-opacity="0.55" stroke="#4B5563" stroke-width="4"/>
+<path d="M96,292 L118,314" stroke="#4B5563" stroke-width="7" stroke-linecap="round"/>
+<circle cx="178" cy="246" r="13" fill="#9CA3AF"/>
+<text x="178" y="251" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">2</text>
+<text x="198" y="252" font-size="16" font-weight="700" fill="#4B5563">Unternehmensanalyse</text>
+<text x="166" y="284" font-size="15" fill="#4B5563">Blick nach innen:</text>
+<text x="166" y="306" font-size="15" fill="#4B5563">Stärken und Schwächen</text>
+
+<!-- Pfeil -->
+<path d="M192,336 H208 L200,348 Z" fill="#9CA3AF"/>
+
+<!-- Schritt 3 blass -->
+<rect x="8" y="352" width="384" height="112" rx="10" fill="#F5F6F8" stroke="#C7CCD4" stroke-width="2"/>
+<path d="M26,386 H62 V396 A8,8 0 1 1 62,412 V422 H26 Z" fill="#9CA3AF"/>
+<path d="M78,386 H114 V422 H78 V412 A8,8 0 1 0 78,396 Z" fill="#C7CCD4" stroke="#9CA3AF" stroke-width="1.5"/>
+<path d="M64,436 H90 M84,431 L91,436 L84,441" stroke="#4B5563" stroke-width="2" fill="none"/>
+<circle cx="178" cy="388" r="13" fill="#9CA3AF"/>
+<text x="178" y="393" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">3</text>
+<text x="198" y="394" font-size="16" font-weight="700" fill="#4B5563">SWOT-Matrix</text>
+<text x="166" y="426" font-size="15" fill="#4B5563">beides zusammen</text>
+
+<!-- Pfeil zum Businessplan -->
+<path d="M200,466 V492" stroke="#102E69" stroke-width="3"/>
+<path d="M192,490 H208 L200,502 Z" fill="#102E69"/>
+<!-- Ordner -->
+<path d="M120,508 H138 L144,514 H170 V540 H120 Z" fill="#102E69"/>
+<rect x="120" y="516" width="50" height="24" fill="#3B5A99"/>
+<text x="180" y="532" font-size="17" font-weight="700" fill="#102E69">Businessplan</text>
+</svg>

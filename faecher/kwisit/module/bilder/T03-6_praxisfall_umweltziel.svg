@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 404" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Praxisfall: Oben ein grünes Blatt mit dem Umweltschutz-Ziel der ByteWerk GmbH, daneben Lena mit Notizblock. Von dort führen Pfeile mit Fragezeichen zu drei Zielen: 1 langfristige Gewinnmaximierung, 2 Arbeitsplätze sichern und schaffen, 3 besseres Image. Bei jedem Ziel ein leeres Feld: Harmonie oder Konflikt?</title>
+<defs>
+<marker id="sp" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#102E69"/></marker>
+</defs>
+<rect width="400" height="404" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Fördert oder behindert es?</text>
+
+<!-- Umweltziel -->
+<rect x="60" y="40" width="250" height="70" rx="10" fill="#E8F3E5" stroke="#2F7A22" stroke-width="2.5"/>
+<path d="M76,96 C76,70 94,64 110,64 C110,84 100,98 76,96 Z" fill="#2F7A22"/>
+<path d="M78,94 L104,70" stroke="#fff" stroke-width="2"/>
+<text x="122" y="70" font-size="15" font-weight="700" fill="#1F5A16">Umweltschutz-Ziel</text>
+<text x="122" y="92" font-size="13">der ByteWerk GmbH</text>
+
+<!-- Lena -->
+<circle cx="352" cy="54" r="9" fill="#D9690B"/>
+<path d="M338,92 V74 A14,10 0 0 1 366,74 V92 Z" fill="#D9690B"/>
+<rect x="364" y="70" width="20" height="26" rx="2" fill="#fff" stroke="#4B5563" stroke-width="2"/>
+<path d="M368,78 H380 M368,84 H380 M368,90 H376" stroke="#4B5563" stroke-width="1.5"/>
+<text x="352" y="114" text-anchor="middle" font-size="13" font-weight="700" fill="#7A3A00">Lena</text>
+
+<!-- Stamm -->
+<path d="M60,75 H30 V354" stroke="#102E69" stroke-width="3" fill="none"/>
+<g stroke="#102E69" stroke-width="3">
+<line x1="30" y1="174" x2="54" y2="174" marker-end="url(#sp)"/>
+<line x1="30" y1="264" x2="54" y2="264" marker-end="url(#sp)"/>
+<line x1="30" y1="354" x2="54" y2="354" marker-end="url(#sp)"/>
+</g>
+<g font-size="14" font-weight="700" text-anchor="middle">
+<circle cx="30" cy="150" r="11" fill="#D9690B"/><text x="30" y="155" fill="#fff">?</text>
+<circle cx="30" cy="240" r="11" fill="#D9690B"/><text x="30" y="245" fill="#fff">?</text>
+<circle cx="30" cy="330" r="11" fill="#D9690B"/><text x="30" y="335" fill="#fff">?</text>
+</g>
+
+<!-- Zielkästchen -->
+<g fill="#fff" stroke="#102E69" stroke-width="2">
+<rect x="60" y="136" width="330" height="78" rx="10"/>
+<rect x="60" y="226" width="330" height="78" rx="10"/>
+<rect x="60" y="316" width="330" height="78" rx="10"/>
+</g>
+<g fill="#F3F4F6" stroke="#9CA3AF" stroke-width="1.5" stroke-dasharray="5 4">
+<rect x="118" y="174" width="262" height="30" rx="6"/>
+<rect x="118" y="264" width="262" height="30" rx="6"/>
+<rect x="118" y="354" width="262" height="30" rx="6"/>
+</g>
+<g font-size="13" fill="#6B7280" text-anchor="middle">
+<text x="249" y="194">Harmonie oder Konflikt?</text>
+<text x="249" y="284">Harmonie oder Konflikt?</text>
+<text x="249" y="374">Harmonie oder Konflikt?</text>
+</g>
+
+<!-- 1 Gewinn -->
+<g font-size="13" font-weight="700" text-anchor="middle">
+<circle cx="76" cy="152" r="10" fill="#102E69"/><text x="76" y="157" fill="#fff">1</text>
+<circle cx="76" cy="242" r="10" fill="#102E69"/><text x="76" y="247" fill="#fff">2</text>
+<circle cx="76" cy="332" r="10" fill="#102E69"/><text x="76" y="337" fill="#fff">3</text>
+</g>
+<g fill="#E8A317" stroke="#9A6A00" stroke-width="1.5">
+<ellipse cx="90" cy="200" rx="13" ry="5"/><ellipse cx="90" cy="193" rx="13" ry="5"/><ellipse cx="90" cy="186" rx="13" ry="5"/>
+</g>
+<text x="94" y="160" font-size="14" font-weight="700">langfristige Gewinnmaximierung</text>
+
+<!-- 2 Arbeitsplätze -->
+<g fill="#102E69">
+<circle cx="82" cy="270" r="5"/><path d="M75,288 V281 A7,6 0 0 1 89,281 V288 Z"/>
+<circle cx="98" cy="270" r="5"/><path d="M91,288 V281 A7,6 0 0 1 105,281 V288 Z"/>
+</g>
+<text x="94" y="250" font-size="14" font-weight="700">Arbeitsplätze sichern und schaffen</text>
+
+<!-- 3 Image -->
+<polygon points="90,360 94.7,369.5 105.2,371 97.6,378.4 99.4,388.9 90,383.9 80.6,388.9 82.4,378.4 74.8,371 85.3,369.5" fill="#E8A317" stroke="#9A6A00" stroke-width="1.5"/>
+<text x="94" y="340" font-size="14" font-weight="700">besseres Image</text>
+</svg>

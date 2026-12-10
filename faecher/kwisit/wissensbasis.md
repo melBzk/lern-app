@@ -7,10 +7,11 @@
 |---|---|---|---|
 | Di 08.12. | Ausbildung und Umschulung, Arbeits-, Gesundheits- und Umweltschutz, Betriebsrat, Tarifverträge | Kap. 1–4 (S. 13–53) | 1–17 |
 | Mi 09.12. | Soziale Sicherung: Sozialversicherung (5 Zweige, Beiträge), Generationenvertrag, Dreischichtenmodell · Wirtschaft (Kreislauf, BIP, Inflation, Unternehmen) · Rechtsformen | Kap. 5 (S. 54–74) · Wirtschaft: S. 75–96, 175–208, 250–287 | 18–43 |
+| Do 10.12. | Unternehmensziele: Leitbild und SMART, Umsatz/Gewinn/Rentabilität/Rendite/Amortisation, effektiv/effizient, Gewinn als Oberziel und Zielarten, Ziele öffentlicher Unternehmen (Dataport), Zielharmonie/Zielkonflikt · ökonomisches Prinzip, Produktionsfaktoren · Markt: Angebot, Nachfrage, Gleichgewichtspreis · Businessplan · Zeitmanagement (ALPEN, Eisenhower) · Umfeld analysieren (Umwelt-, Stakeholder-Analyse) · Unternehmensanalyse und SWOT · Organisationssysteme (Aufbauorganisation, Einlinien-, Stablinien-, Mehrliniensystem, Matrix) | S. 284–293 · S. 115–124 · S. 238–243 · Buch 2: S. 12–15, 25, 30–38, 62, 127–136, 183–189, 437, 446, 479, 493–497 · Folie Unternehmen S. 36–38 · Folien F-W, F-K, F-B, F-O · Grafiken F-A, F-E, SMART | 44–57 |
 
-Beide Tage sind Prüfungsstoff für den Teil Wirtschafts- und Sozialkunde (WiSo) der IHK-Abschlussprüfung – Berufsbildung, Arbeitsrecht und Mitbestimmung (Tag 1) ebenso wie Sozialversicherung, Wirtschaft (Kreislauf, BIP, Inflation, Unternehmen) und Rechtsformen (Tag 2), für Azubis und Umschüler gleich. Die Zahlen im Buch zu Tag 2 sind Stand 2022; hier stehen die Werte **Stand 2026**.
+Alle Tage sind Prüfungsstoff für den Teil Wirtschafts- und Sozialkunde (WiSo) der IHK-Abschlussprüfung – Berufsbildung, Arbeitsrecht und Mitbestimmung (Tag 1) ebenso wie Sozialversicherung, Wirtschaft (Kreislauf, BIP, Inflation, Unternehmen) und Rechtsformen (Tag 2) sowie Unternehmensziele, Markt, Businessplan, Umfeld- und Unternehmensanalyse und Organisationssysteme (Tag 3), für Azubis und Umschüler gleich. Die Zahlen im Buch zu Tag 2 sind Stand 2022; hier stehen die Werte **Stand 2026**.
 
-Kürzel: **Buch S.** = gedruckte Buchseite · **§ …** = Gesetz · **R** = FISI-Rahmen · **BAG** = Bundesarbeitsgericht · **Stand 2026** = amtlicher Wert, am 09.12.2026 am Gesetz geprüft · **KV, PV, RV, ALV, UV** = Kranken-, Pflege-, Renten-, Arbeitslosen-, Unfallversicherung · **Folie BIP S. …** = Unterrichtsfolien „Bruttoinlandsprodukt“ · **Folie Unternehmen S. …** = Unterrichtsfolien „Unternehmen & Betrieb“ (auch die Rechtsformen) · **Unterricht** = Aussage aus dem Unterricht (Mitschrift, gegen Buch/Gesetz geprüft) · **Vorkurs WISO §…** = Wissensbasis des Vorkurses WISO · **Gabler** = Gabler Wirtschaftslexikon · **Destatis** = Statistisches Bundesamt · **EZB** = Europäische Zentralbank (geldpolitische Strategie) · **bpb** = Bundeszentrale für politische Bildung · **HGB, BGB, GmbHG, AktG, GenG, AO, EStG, GewStG, DrittelbG, MitbestG, GBO** = Gesetze, geprüft am 09.12.2026.
+Kürzel: **Buch S.** = gedruckte Buchseite · **Buch 2 S.** = Buchseite in Gratzke, *Wirtschafts- und Geschäftsprozesse für IT-Berufe*, westermann 2022 (zweites Lehrbuch, ab Tag 3) · **F-O S. …** = Unterrichtsfolien „Organisationssysteme“ (10.12.) · **BWL-Lexikon** = BWL-Lexikon.de · **Art. 38 DSGVO** = Datenschutz-Grundverordnung · **IHK Region Stuttgart** = IHK-Seite „Der betriebliche Datenschutzbeauftragte“ · **u-form Prüfungstrainer** = Prüfungstrainer Abschlussprüfung Teil 1 (Leseprobe) · **§ …** = Gesetz · **R** = FISI-Rahmen · **BAG** = Bundesarbeitsgericht · **Stand 2026** = amtlicher Wert, am 09.12.2026 am Gesetz geprüft · **KV, PV, RV, ALV, UV** = Kranken-, Pflege-, Renten-, Arbeitslosen-, Unfallversicherung · **Folie BIP S. …** = Unterrichtsfolien „Bruttoinlandsprodukt“ · **Folie Unternehmen S. …** = Unterrichtsfolien „Unternehmen & Betrieb“ (auch die Rechtsformen) · **F-W S. …** = Unterrichtsfolien „Wirtschaftlichkeitsprinzipien – Das ökonomische Prinzip“ (10.12.) · **F-K S. …** = Unterrichtsfolien „Einfacher-Vollständiger Wirtschaftskreislauf“ (10.12.) · **MBS** = Munich Business School, BWL-Lexikon · **F-B S. …** = Unterrichtsfolien „Businessplan“ (10.12., auch SWOT/Umweltanalyse) · **F-A** = Grafik „Die ALPEN-Methode“ · **F-E** = Grafik „Eisenhower-Matrix“ · **Grafiken SMART** = SMART-Grafiken aus dem Unterricht (10.12.) · **Fachquellen ALPEN** = Hochschul-Handreichungen (TU Darmstadt, Hochschule Darmstadt, Hochschule Mainz) · **Fachquellen Eisenhower** = Haufe, Uni Marburg, Uni Frankfurt, Uni Paderborn · **Haufe** = Haufe-Fachbeitrag „SWOT-Analyse“ · **Kotler** = Armstrong/Kotler, *Marketing: An Introduction*, Kap. 4 · **IHK Limburg / Schleswig-Holstein / Nordschwarzwald** = Gründungs- bzw. SWOT-Seiten der IHK · **Existenzgründungsportal** = Portal des Bundeswirtschaftsministeriums · **Vorkurs ITE1** = Vorkurs-Skript „Management-Arbeitsmethoden“ (Kursmaterial) · **Unterricht** = Aussage aus dem Unterricht (Mitschrift, gegen Buch/Gesetz geprüft) · **Lernhilfe** = eigene Merk- oder Praxishilfe, keine Quellenaussage · **(eigenes Beispiel)** = zur Veranschaulichung ausgedacht, nicht aus der Quelle · **Vorkurs WISO §…** = Wissensbasis des Vorkurses WISO · **Gabler** = Gabler Wirtschaftslexikon · **Destatis** = Statistisches Bundesamt · **EZB** = Europäische Zentralbank (geldpolitische Strategie) · **bpb** = Bundeszentrale für politische Bildung (bei Tag 3: Lexikon der Wirtschaft, Stichwort in „…“) · **Gabler „…“** = Stichwort im Gabler Wirtschaftslexikon · **Gabler Banklexikon** = Gabler Banklexikon · **GO NRW** = Gemeindeordnung Nordrhein-Westfalen (Fassung ab 01.01.2026) · **Dataport** = Unternehmensseite der Dataport AöR · **Staatsvertrag Dataport** = Gesetz zum Staatsvertrag über Dataport (Brem. GBl. 2013 Nr. 86) · Lexika und Webseiten zu Tag 3 abgerufen am 10.12.2026 · **HGB, BGB, GmbHG, AktG, GenG, AO, EStG, GewStG, DrittelbG, MitbestG, GBO** = Gesetze, geprüft am 09.12.2026.
 
 ## 100. Prüfungsfallen & Zahlen, die man kennen muss
 
@@ -90,6 +91,32 @@ Kürzel: **Buch S.** = gedruckte Buchseite · **§ …** = Gesetz · **R** = FIS
 | Größenklassen (ab 2024) | Kleinst ≤ 450 000 € / 900 000 € / 10 AN · klein ≤ 7,5 Mio. / 15 Mio. / 50 · mittelgroß ≤ 25 Mio. / 50 Mio. / 250 · 2 von 3 Merkmalen, 2 Stichtage hintereinander, Azubis zählen nicht | §§ 267, 267a HGB |
 | Buchführungsbefreiung Einzelkaufleute | bis 800 000 € Umsatz und 80 000 € Gewinn | § 241a HGB |
 | Häufigste Rechtsform | Einzelunternehmen (2025: 57 %) · Kapitalgesellschaften zusammen etwa ein Viertel | Destatis |
+| SMART | **s**pezifisch · **m**essbar · **a**kzeptiert / erreichbar (beide nennen) · **r**ealistisch (*reasonable*) · **t**erminiert | Buch S. 290 · Unterricht · MBS |
+| Gewinn | **Umsatz − Kosten** (vereinfacht) · negativ = Verlust · Umsatz = Menge × Preis, ohne Rabatte und Umsatzsteuer | Gabler · bpb · § 277 Abs. 1 HGB |
+| Rentabilität | **Gewinn ÷ eingesetztes Kapital × 100** in % pro Jahr (80 000 € ÷ 1 000 000 € = 8 %) · rentabel, wenn mehr als eine langfristige Geldanlage | Gabler Banklexikon · bpb · Buch 2 S. 437 |
+| Rendite · real | jährlicher Ertrag ÷ angelegtes Geld × 100, in % (30 € auf 1 000 € = 3 %) · **real ≈ Rendite − Inflationsrate** (3 % − 2 % ≈ 1 %) · soll höher sein als die Inflation | bpb „Rendite“, „Realzins“ · Unterricht |
+| Amortisationsdauer | **Investition ÷ Rückfluss pro Jahr** in Jahren (10 000 € ÷ 2 500 € = 4 Jahre; vereinfacht) · je kürzer, desto besser | Gabler „Amortisationsrechnung“ |
+| Produktivität | **Ergebnis-Menge ÷ Einsatz-Menge**, meist ohne Euro (24 Tickets ÷ 8 h = 3 pro Stunde; Buch 2 auch Umsatz je Mitarbeiter) | Gabler · bpb · Buch 2 S. 34 |
+| Wirtschaftlichkeit | **Ertrag ÷ Aufwand** in € (60 000 € ÷ 50 000 € = 1,2) · **> 1** = wirtschaftlich | bpb · Buch 2 S. 446 |
+| Marktanteil | **eigener Absatz (oder Umsatz) ÷ Absatz (Umsatz) aller Anbieter × 100** (1 000 von 20 000 = 5 %) | Gabler · bpb · Buch S. 291 |
+| Optimumprinzip | **Kosten ÷ Menge = Kosten je Stück**, das niedrigste gewinnt (900 € ÷ 1.000 Laptops = 0,90 €) | F-W S. 7 · bpb |
+| Markt: Umsatz | **Umsatz = Preis × verkaufte Menge**; verkauft wird die **kleinere** Zahl aus Angebot und Nachfrage (Gleichgewicht 400 € × 600 = 240 000 €) | Buch S. 123 |
+| ALPEN · Puffer | Aufgaben · Länge · Puffer · Entscheidungen · Nachkontrolle · **60:40**: höchstens 60 % verplanen, mindestens 40 % Puffer (8 h → 4,8 h / 3,2 h) | F-A · Unterricht · Fachquellen ALPEN |
+| Eisenhower | A wichtig + dringend: sofort selbst · B wichtig: Termin · C dringend: delegieren · D weder noch: Papierkorb | F-E · Fachquellen Eisenhower |
+| Businessplan | meist **3–5 Jahre** · Ertragsvorschau **3 Jahre** · Textteil + Zahlenteil | Buch S. 240, 242 |
+| Ziele öffentlicher Unternehmen | 4: Bedarfsdeckung · Verlustminimierung (Minus klein) · Kostendeckung (genau 0) · angemessener Gewinn (Plus zum Ausgleich) | Folie Unternehmen S. 36 |
+| SWOT | 3 Schritte (Umwelt außen · Unternehmen innen · Matrix) · Unternehmensanalyse 3 Teile (Ressourcenprofil · Konkurrenzanalyse · Stärken-Schwächen-Profil) · Matrix 4 Felder | F-B S. 4, 13, 17 |
+
+### Organisationssysteme im Vergleich – Organigramm erkennen (Klausurhinweis)
+
+| System | Chefs je Stelle | Erkennungsmerkmal im Organigramm | Vorteil | Nachteil |
+|---|---|---|---|---|
+| **Einlinien** (Kapitel 156) | **1** | Pyramide, je **eine** Linie nach oben | klare Zuständigkeiten, überschaubar | lange Wege, Chefs überlastet, wenig flexibel |
+| **Stablinien** (Kapitel 156) | **1** (die Instanz wird beraten) | Kästchen **seitlich** an einer Instanz, **ohne** Stellen darunter | Chefs entlastet, besser beraten | Streit Stab ↔ Linie, weiter lange Wege |
+| **Mehrlinien** (Kapitel 157) | **mehrere** (je Fachgebiet einer, auch 3) | Linien **kreuzen sich frei**, kein Gitter | Spezialisten, kurze Wege | Kompetenzüberschneidungen, widersprüchliche Anweisungen, Überforderung |
+| **Matrix** (Kapitel 157) | **2**, gleichberechtigt | **Gitter** aus Zeilen und Spalten (z. B. Funktion × Produkt) | zwei Sichtweisen, Teamarbeit | Streit der zwei Chefs, viel Abstimmung |
+
+Fundstellen: F-O S. 2–5 · Buch 2 S. 134–136 · Gabler · BWL-Lexikon · Unterricht (IHK-Frage: Organigramm erkennen, System benennen) · Tipp: Zähle bei einer Stelle die Linien nach oben; ein seitliches Kästchen ohne Linien nach unten ist **kein** Chef.
 
 ### Typische Verwechslungen
 
@@ -143,6 +170,36 @@ Kürzel: **Buch S.** = gedruckte Buchseite · **§ …** = Gesetz · **R** = FIS
 - **GmbH** (≥ 25 000 €) ≠ **UG (haftungsbeschränkt)** (1–24 999 €, voll einzahlen, keine Sacheinlagen, Sparpflicht; keine eigene Rechtsform) – §§ 5, 5a GmbHG.
 - **KGaA** (Aktien-Form, Kapitalgesellschaft) ≠ **GmbH & Co. KG** (eine KG mit GmbH als Vollhafter) – § 278 AktG · § 161 HGB.
 - **§ 241a HGB** (Buchführungsbefreiung Einzelkaufleute) ≠ **§ 267 HGB** (Größe von Kapitalgesellschaften) – §§ 241a, 267 HGB.
+- **Unternehmensphilosophie** (Grundwerte, Regeln, Symbole) ≠ **Leitbild** (die Philosophie, aufgeschrieben) ≠ **Unternehmensziel** (konkreter Zustand in der Zukunft, aus dem Leitbild abgeleitet) · **Unternehmensziele** (Betrieb) ≠ **Ziele der Wirtschaftspolitik** (Staat, magisches Sechseck) – Buch S. 288–291 · Vorkurs WISO §3–§4.
+- **Umsatz** (kommt durch Verkäufe herein) ≠ **Ertrag** (was in einem Zeitraum hereinkommt, z. B. Zinsen) ≠ **Gewinn** (bleibt nach den Kosten übrig) – bpb · Gabler.
+- **Rentabilität/Rendite** (wie viel **Prozent** im Jahr?) ≠ **Amortisation** (wie viele **Jahre**, bis das Geld zurück ist?) · Gewinn und Ertrag in **€**, Rendite und Rentabilität in **%** – Gabler · bpb.
+- **Effektiv** (Ziel erreicht, Aufwand egal) ≠ **effizient** (mit wenig **Aufwand** – Zeit, Geld, Material, Energie; nicht nur „schnell“) – Gabler „Effektivität“, „Effizienz“.
+- **Produktivität** (meist Menge ÷ Menge) ≠ **Wirtschaftlichkeit** (Ertrag ÷ Aufwand in €) ≠ **Rentabilität** (Gewinn ÷ Kapital × 100, %) · **Ergebnis** (Menge) ≠ **Ertrag** (€) · **Aufwand** (Zeit, Geld, Material) ≠ **Kosten** (immer €) – Gabler · bpb.
+- **Gewinnerzielung** (überhaupt Gewinn, Oberziel privater Unternehmen) ≠ **Gewinnmaximierung** (möglichst viel, meist langfristig) ≠ **angemessener Gewinn** (öffentlich, nur zum Ausgleich) ≠ **Kostendeckung** (kein Gewinn) – Folie Unternehmen S. 36–38 · Buch S. 285.
+- **Marktanteil** (Anteil an **allen Verkäufen** des Markts) ≠ Zahl der Kunden – Gabler · bpb.
+- **Bilanz** (Stichtag, immer ausgeglichen, nie „positiv“) ≠ **Gewinn- und Verlustrechnung** (Geschäftsjahr, Gewinn oder Verlust) – § 242 HGB · bpb.
+- **ökonomisch** (Geld) ≠ **ökologisch** (Umwelt) ≠ **sozial** (Menschen, v. a. Mitarbeiter) – Buch S. 290.
+- **Zielharmonie** (komplementär, fördert) ≠ **Zielkonflikt** (konkurrierend, behindert) ≠ **Zielneutralität** (indifferent, kein Einfluss) – Buch S. 291 · Vorkurs WISO §4.
+- **Maximalprinzip** (Input fest → Output maximal) ≠ **Minimalprinzip** (Output fest → Input minimal) ≠ **Optimumprinzip** (nichts fest → bestes Verhältnis) · „mit möglichst wenig möglichst viel“ = **kein** Prinzip – F-W S. 4–7 · Vorkurs WISO §1.
+- **Ökonomisches Prinzip** (Regel: wie handeln) ≠ **Produktivität/Wirtschaftlichkeit** (Kennzahlen: messen das Verhältnis) – Gabler · bpb.
+- **Boden** (von Natur aus da: Grundstück, Rohstoffe) ≠ **Kapital** (von Menschen geschaffen: Gebäude, Hallen, Lager, Maschinen, Barmittel) – Buch S. 76 · Buch 2 S. 31 · bpb.
+- **Angebotslücke** (Ware fehlt, Preis steigt, Verkäufermarkt) = **Nachfrageüberhang** ≠ **Nachfragelücke** (Käufer fehlen, Preis sinkt, Käufermarkt) = **Angebotsüberhang** – Buch S. 123–124 · bpb.
+- **Wichtig** (bringt das Ziel voran, schlimme Folgen sonst) ≠ **dringend** (muss sofort sein; nur Zeit) – dringend ist nicht automatisch wichtig (Feld C) – F-E · Fachquellen Eisenhower.
+- **Eisenhower-Matrix** (2 Fragen, 4 Felder A–D mit Handlung) ≠ **ABC-Analyse** (1 Frage: Wert, 3 Klassen A–C) ≠ ALPEN-A (Aufgaben aufschreiben) – F-E · bpb „ABC-Analyse“.
+- **Ertragsvorschau** (Prognose: Umsatz, Kosten, Gewinn für 3 Jahre) ≠ **Vorschuss** (vorab ausgezahltes Geld) – Buch S. 242 · IHK Schleswig-Holstein · Existenzgründungsportal.
+- **Darlehen** (Kredit, wird zurückgezahlt; bei Förderprogrammen meist) ≠ **Zuschuss** (muss nicht zurückgezahlt werden; seltener) – Buch S. 242.
+- **Mikro-Umwelt** (≈ nah: Kunden, Lieferanten, Konkurrenten – beeinflussbar) ≠ **Makro-Umwelt** (≈ fern: Gesellschaft, Technik, Wirtschaft, Politik, Ökologie – nicht beeinflussbar) · **Umweltanalyse** ≠ Umweltschutz prüfen – F-B S. 6–8 · Haufe · Kotler.
+- **Güterkreislauf** (= realer Strom) ≠ **Geldkreislauf** (= monetärer Strom) · **Faktorentgelte** (Folie) = **Faktoreinkommen** – F-K S. 4–6, 15 · bpb.
+- **Stationär** (Buch: einfacher Kreislauf, wächst nicht) ≠ „**statisch**“ (nur Folie F-K S. 14, auch für den vollständigen Kreislauf – ungenau) – mit Sparen und Investieren wächst die Wirtschaft – Buch S. 77–78 · F-K S. 14.
+- **Kaufkraft** beim Markt (= Geld, das man zum Kaufen hat; Bedarf = Bedürfnis mit Kaufkraft) ≠ **Kaufkraft des Geldes** (= was ein Euro wert ist, sinkt bei Inflation) – Buch S. 116, 196–197 · Buch 2 S. 25.
+- Umwelt-Bereiche: „neues Gesetz“ = **gesellschaftlich** (Folie Unternehmensumfeld) = **politisch** (Umweltanalyse) – Modell aus der Aufgabe nehmen – Folie Unternehmen S. 7 · F-B S. 6.
+- **Stärke/Schwäche** (innen, selbst änderbar) ≠ **Chance/Risiko** (außen, nicht steuerbar) – Gabler · IHK Nordschwarzwald.
+- **Primär-/Sekundärforschung** (Infos selbst erheben / vorhandene nutzen; Buch 2: -erhebung) ≠ **Primär-/Sekundärsektor** (Wirtschaftsbereiche) – Buch 2 S. 183–184 · bpb · Buch S. 87–88.
+- **Aufbauorganisation** (wer ist wem unterstellt, wer ist zuständig?) ≠ **Ablauforganisation** (Reihenfolge, wann, wo wird gearbeitet?) – Buch 2 S. 127 · Gabler.
+- **Stelle** (Aufgabenpaket, nicht die Person) ≠ **Instanz** (Stelle, die anweisen darf; in der Linie) ≠ **Stabsstelle** (seitlich, berät nur, weist nicht an) ≠ **Abteilung** (mehrere Stellen unter einer Instanz) – Buch 2 S. 129, 133–134 · Gabler.
+- **Stab**linie (1 Chef, Stab berät) ≠ **Mehr**linie (mehrere Chefs, Linien kreuzen sich frei) ≠ **Matrix** (Gitter, genau 2 gleichberechtigte Chefs; spezielles Mehrliniensystem) – F-O S. 3–5 · Buch 2 S. 134–135.
+- **Matrixorganisation** (dauerhaft, ganze Firma nach zwei Merkmalen) ≠ **Projektorganisation** (befristet, nur für ein Projekt; kann als Matrix-Projektorganisation aufgebaut sein) – Buch 2 S. 135, 493–494 · Gabler.
+- **Organigramm** (stellt den Aufbau dar) ≠ **Organisationssystem** (regelt, wer wem Anweisungen gibt) – Buch 2 S. 127, 135 · Gabler.
 
 ### Buch und Gesetz weichen ab – für die Klausur gilt
 
@@ -190,7 +247,7 @@ Kürzel: **Buch S.** = gedruckte Buchseite · **§ …** = Gesetz · **R** = FIS
 | Anhebung auf 67 | abgeschlossen 2030 | **2031** (Jahrgang 1964 + 67) | § 235 SGB VI |
 | Erwerbsminderungsrente | bis zum 65. Lebensjahr | bis zur **Regelaltersgrenze** | § 43 SGB VI |
 | Elterngeld | bei den Leistungen der Krankenversicherung (S. 58) | **Zusatzversorgung**, Kosten trägt der Bund; von der Krankenkasse kommt das Mutterschaftsgeld | § 12 BEEG · Buch S. 68 |
-| Namen der Kreislauf-Stufen | erweitert = + Banken · vollständig = + Staat + Ausland (Unterricht: erweitert/vollständig = + Banken + Staat, offen = + Ausland) | ⚠ **noch offen** – immer die Sektoren mitnennen („erweitert um Banken und Staat“) | Buch S. 77–79 · Unterricht |
+| Namen der Kreislauf-Stufen | Buch: erweitert = + Banken · vollständig = + Staat + Ausland · Folien F-K: Titel uneinheitlich (S. 11 „Erweiterter / Vollständiger“, S. 12 Titel „Vollständiger“, Bild „Erweiterter“) | ⚠ **teilweise geklärt:** erweitert = + Banken · „vollständig“ nur für alle 5 Sektoren · immer die Sektoren mitnennen („erweitert um Banken und Staat“) | Buch S. 77–79 · F-K S. 11–14 |
 | Reales BIP: feste Preise | Preise des **Vorjahres** (Unterricht: Preisniveau eines **Basisjahres**) | beides richtig; **real = preisbereinigt** | Buch S. 86 · Folie BIP S. 5 · Destatis |
 | Schattenwirtschaft | Hausarbeit, Kindererziehung, Kleingärtner als „legale Schattenwirtschaft“, „Schätzgröße“ | Hausarbeit, Kindererziehung, Ehrenamt **fehlen** im BIP; **Schwarzarbeit** wird geschätzt | Buch S. 91 |
 | Entstehungsrechnung | Folie: Produktion, Lohn, Gewinn, Abschreibungen, Steuern | Bruttowertschöpfung der Wirtschaftsbereiche + Gütersteuern − Gütersubventionen | Folie BIP S. 10 · Buch S. 87–88 |
@@ -217,6 +274,29 @@ Kürzel: **Buch S.** = gedruckte Buchseite · **§ …** = Gesetz · **R** = FIS
 | gUG, eG | Folie: gUG „Kleine Rechtsform“ · eG-Kapital „durch Mitgliedsbeiträge“ | UG = Variante der GmbH · eG-Kapital über **Geschäftsanteile** | Folie Unternehmen S. 28, 30 · § 5a GmbHG · § 7 GenG |
 | Größenklassen | Folie: Werte vor 2024 (z. B. Kleinst 350 000 €) | Werte ab 2024 (Kleinst 450 000 € …), Kleinst in § 267a | Folie Unternehmen S. 34 · §§ 267, 267a HGB |
 | § 241a HGB | 600 000 € / 60 000 € | **800 000 € / 80 000 €** | Buch S. 250 · § 241a HGB |
+| Rendite | Mitschrift: „Rendite in € und Rentabilität in Prozent“ | **beide in Prozent** pro Jahr; Gewinn und Ertrag in € | Unterricht · bpb „Rendite“, „Realzins“ |
+| Rentabilität | Mitschrift: „wie schnell bekomme ich meine Investitionen zurück“ | das ist die **Amortisation** (Jahre); Rentabilität = **Prozent** | Unterricht · Gabler „Amortisationsrechnung“ |
+| Effizienz | Mitschrift: „Effizienz schnell und effektiv besser“ | effektiv = **Ziel erreicht** · effizient = **wenig Aufwand** (nicht nur Zeit) | Unterricht · Gabler „Effektivität“, „Effizienz“ |
+| Gewinn als Oberziel | Folie: „Ohne eine positive Bilanz …“ | Bilanz ist immer ausgeglichen – gemeint ist der **Gewinn** | Folie Unternehmen S. 37 · bpb „Bilanz“ · § 242 HGB |
+| Marktanteil | Mitschrift: „mehr Kunden am Markt bedienen“ | Anteil an **allen Verkäufen** des Markts (Stück oder €) | Unterricht · Gabler · bpb „Marktanteil“ |
+| Ethische Ziele | Folie: eigene Gruppe „ethische Ziele“ (u. a. gerechte Entlohnung) | ⚠ **noch offen** (keine anerkannte Grenze zu sozial) – Klausur: **drei** Zielarten, gerechte Entlohnung = **sozial** | Folie Unternehmen S. 37 · Buch S. 290 |
+| SMART: A | Buch: **akzeptiert** · Unterricht: **erreichbar** (*achievable*), R = *reasonable* | **beide nennen**: „akzeptiert / erreichbar“ | Buch S. 290 · Unterricht · MBS |
+| Optimumprinzip | Folie: „möglichst viele Laptops bei möglichst geringen Transportkosten“, „hoher Nutzen für wenig Aufwand“ | **bestes Verhältnis** von Output zu Input; „mit möglichst wenig möglichst viel“ ist **kein** Prinzip | F-W S. 4, 7 · bpb · Vorkurs WISO §1 |
+| Lager, Produktionshallen | Folie: beim **Boden**; Kapital nur „finanzielle Faktoren“ | **Kapital** (Gebäude); Boden = nur das Grundstück (beide Lehrbücher) · fragt eine Aufgabe nach der Folie: „Kapital (Gebäude) – auf der Folie beim Boden“ | F-W S. 4 · Buch S. 76 · Buch 2 S. 31 · bpb „Kapital“ |
+| „Statische Volkswirtschaft“ | Folie F-K S. 14: auch der vollständige Kreislauf „statisch“, kann ohne Zutun nicht wachsen | **Buch:** stationär ist nur der **einfache** Kreislauf; mit Sparen und Investieren wächst die Wirtschaft | F-K S. 14 · Buch S. 77–78 |
+| Ziele öffentlicher Unternehmen | Buch 2: Bedarfsdeckung bei öffentlichen **Haushalten**, bei öffentlichen Unternehmen „Kostenminimierung“ | **Folie:** Bedarfsdeckung ist Ziel öffentlicher Unternehmen; Kostenminimierung ≠ Kostendeckung | Buch 2 S. 38 · Folie Unternehmen S. 36 |
+| SWOT: Reihenfolge, Strategienamen | Buch 2: erst innen, dann außen · Ausbauen / Aufholen / Absichern / Vermeiden | **Folie:** erst außen (Umwelt), dann innen · Matching / Umwandlung / Neutralisierung / Verteidigung; die Matrix ist dieselbe | F-B S. 4, 17 · Buch 2 S. 188–189 |
+| Stärken und Schwächen | Folie: im Vergleich zur Konkurrenz · Buch 2: Ist-, Zeit- und Konkurrenzvergleich | nur **im Vergleich** – im Stärken-Schwächen-Profil **vor allem** zur Konkurrenz | F-B S. 16 · Buch 2 S. 186 · Haufe |
+| Stabsstelle | Mitschrift: z. B. Unternehmensberater, vorübergehend eingestellt | Stabsstelle = Stelle **im eigenen Unternehmen**: angestellt (auch befristet) → möglich · **extern beauftragt → keine** Stabsstelle | Unterricht · Buch 2 S. 129, 134 · Gabler „Stab“ |
+| Mehrliniensystem | Folie F-O S. 4: dient dazu, den Aufbau „überschaubar darzustellen“ | **darstellen** tut das **Organigramm**; das Mehrliniensystem regelt, wer wem Anweisungen gibt | F-O S. 4 · Buch 2 S. 127, 135 · Gabler |
+| Matrix | Folie F-O S. 5: „Aufgaben aus einem Projekt“ werden auf Abteilungen, Teams, Mitarbeiter aufgeteilt | Matrix = **dauerhafter** Aufbau nach zwei Merkmalen; Projekte nur **eine** mögliche Richtung (≠ befristete Projektorganisation) | F-O S. 5 · Buch 2 S. 135, 494 · Gabler |
+| Ertragsvorschau | Buch: „Ertrags**vorschuss** für 3 Jahre“ | **Ertragsvorschau** (Prognose) | Buch S. 242 · IHK Schleswig-Holstein · Existenzgründungsportal |
+| Gliederung Businessplan | Folie und Buch gliedern verschieden (Folie: Kurzzusammenfassung, Realisierungsplan · Buch: Standort, Gründerperson) | **Folien-Gliederung lernen**, Buch-Namen gelten ebenso; feste Regeln gibt es nicht | F-B S. 3 · Buch S. 240–242 |
+| Puffer | Unterricht: „mindestens 40 %“ · Fachquellen: höchstens 60 % verplanen | **beide Zahlen nennen**: höchstens 60 % / mindestens 40 % | Unterricht · Fachquellen ALPEN |
+| Ferne Umwelt | Folie: soziokulturell, technologisch, ökonomisch, politisch | **+ ökologisch** ergänzen | F-B S. 6 · Haufe · Kotler · Folie Unternehmen S. 7 |
+| Mikro/Makro | Folie: nah = Mikro, fern = Makro | **≈** (ungefähr gleich): Mikro ≈ nah, Makro ≈ fern | F-B S. 7–8 · Haufe · Kotler |
+| SMART: A | Grafiken aus dem Unterricht: **attraktiv** | akzeptiert / erreichbar nennen; attraktiv ist ebenfalls anerkannt | Grafiken SMART · MBS |
+| Gewinn öffentlicher Unternehmen | Mitschrift: „Gewinne müssen hier immer reinvestiert werden“ | dient dem öffentlichen Zweck: Verluste ausgleichen, **Rücklage**, **Ertrag an den Träger** · ⚠ **noch offen**, wie es gemeint war | Unterricht · Folie Unternehmen S. 36 · § 109 GO NRW |
 
 ## 101. 1. Wer ist wer? Ausbildender, Ausbilder, Auszubildender – und das BBiG
 
@@ -1104,13 +1184,19 @@ Fundstellen: Buch S. 66–67
 - **Wirtschaftskreislauf** = vereinfachtes Bild (**Modell**), wie Güter und Geld in einer Volkswirtschaft immer wieder hin und her fließen; es zeigt das Wichtigste, nicht alles. – Buch S. 76–77 · Vorkurs WISO §2
 - **Zwei Wirtschaftssubjekte:** **private Haushalte** = Nachfrager (kaufen Güter, die sie nicht selbst herstellen) · **Unternehmen** = Anbieter (stellen Güter her und verkaufen sie). Firma, Betrieb, IT-Systemhaus sind im Kreislauf alle dasselbe Kästchen: **Unternehmen**. – Buch S. 75–76
 
-**Produktionsfaktoren** – die Haushalte stellen sie bereit – Buch S. 76 · Vorkurs WISO §1
+**Produktionsfaktoren** – die Haushalte stellen sie bereit; die Unternehmen brauchen sie, um etwas herzustellen – Buch S. 76 · Vorkurs WISO §1
 
-| Faktor | Beispiel | Haushalt bekommt dafür |
+| Faktor | was? | Haushalt bekommt dafür (**Faktoreinkommen**) |
 |---|---|---|
 | **Arbeit** | Arbeitsleistung der Mitarbeiter | Lohn |
-| **Boden** | Grundstück | Miete/Pacht |
-| **Kapital** | Gebäude, Maschinen, Barmittel | Gewinn/Zinsen |
+| **Boden** | was die **Natur** liefert: Grundstück, Standort, Rohstoffe (Bodenschätze) | Miete/Pacht |
+| **Kapital** | was **Menschen geschaffen** haben: Gebäude, Maschinen, Werkzeuge, auch Barmittel/Geldvermögen | Gewinn/Zinsen |
+
+Fundstellen: Buch S. 76 · Buch 2 S. 31 · bpb „Boden“, „Kapital“, „Faktoreinkommen“ · F-K S. 12 · Vorkurs WISO §1
+
+- Im Unterricht (10.12.): die Produktionsfaktoren Boden, Arbeit, Kapital **und ihre Verbindung zum Wirtschaftskreislauf** sind **prüfungsrelevant**. – Unterricht · F-K S. 9 · Buch S. 76–77
+- **Faktoreinkommen** = Geld der Haushalte für ihre Produktionsfaktoren (Lohn, Miete/Pacht, Zinsen/Gewinn). – Buch S. 76 · bpb „Faktoreinkommen“ · F-K S. 12
+- **Boden oder Kapital?** Boden ist von Natur aus da, Kapital haben Menschen geschaffen (gebaut, hergestellt, angespart). Eine **Lagerhalle** ist ein Gebäude → **Kapital**; nur das Grundstück darunter ist Boden. (Folie F-W ordnet Hallen und Lager anders zu – siehe Kapitel 150.) – Buch S. 76 · Buch 2 S. 31 · bpb „Kapital“
 
 **Vier Ströme** – Güter und Geld laufen **gegeneinander** – Buch S. 76–77, Schaubild
 
@@ -1120,10 +1206,11 @@ Fundstellen: Buch S. 66–67
 | **monetär** (Geldstrom) | **Konsumausgaben** (Einkauf) | **Einkommen** (Lohn, Miete, Zinsen) |
 
 - **Realer Strom** = Sachgüter, Dienstleistungen, Faktorleistungen (z. B. Arbeitsstunden) ≠ **monetärer Strom** = Geld (Einnahmen, Ausgaben); gezählt wird je Zeitraum, z. B. ein Jahr. – Buch S. 76–77
-- Im Unterricht: „Jeder reale Strom hat einen entgegengerichteten monetären Strom in gleicher Höhe.“ Das gilt im **einfachen** Kreislauf, weil die Haushalte ihr **ganzes Einkommen** für Konsumgüter ausgeben. Mit dem **Staat** nicht mehr (Kapitel 129). – Buch S. 77, 79–80
+- Im Unterricht: „Jeder reale Strom hat einen entgegengerichteten monetären Strom in gleicher Höhe.“ Das gilt im **einfachen** Kreislauf, weil die Haushalte ihr **ganzes Einkommen** für Konsumgüter ausgeben. Mit dem **Staat** nicht mehr (Kapitel 129). – Buch S. 77, 79–80 · F-K S. 15
 - Beispiel: Haushalte sparen nicht, Konsumausgaben 1 000 Mrd. GE → Einkommen ebenfalls **1 000 Mrd. GE**; bei jedem Kasten rein = raus. – Buch S. 77, 81 · Vorkurs WISO §2
 - Im einfachen Kreislauf wird alles verbraucht → die Wirtschaft ist **stationär**, sie **kann nicht wachsen**; dafür braucht es Sparen und Investieren (Kapitel 129). – Buch S. 77–78
 - „**real**“ beim Strom = **Güter** ≠ „real“ beim **realen BIP** = **ohne Preissteigerung** (Kapitel 131).
+- Folie: **Güterkreislauf** = realer Strom · **Geldkreislauf** = monetärer Strom · **Gehälter** = Einkommen · **Ausgaben** = Konsumausgaben · **Faktorentgelte** = **Faktoreinkommen** (siehe oben). – F-K S. 4–6, 8, 10, 15 · bpb „Faktoreinkommen“
 
 ## 129. 12. Der erweiterte und vollständige Kreislauf – Banken, Staat und Ausland
 
@@ -1131,7 +1218,9 @@ Fundstellen: Buch S. 66–67
 
 **Banken: vom Sparen zur Investition** – Buch S. 77–78
 - Haushalte **sparen** einen Teil bei der Bank → die Bank gibt **Kredit** an Unternehmen → die Unternehmen **investieren** (z. B. Maschinen, Server, Vorräte).
-- Investiert werden kann nur so viel, wie gespart wird: **I = S**. Beispiel: Einkommen 500 − Konsum 450 = Sparen **50** = Investition **50** Mrd. GE. – Buch S. 78
+- Investiert werden kann nur so viel, wie gespart wird: **I = S** (Folie: S = I; Weg des Ersparten über die Banken = **Kapitalmarkt**). Beispiel: Einkommen 500 − Konsum 450 = Sparen **50** = Investition **50** Mrd. GE. – Buch S. 78 · F-K S. 11
+- Mit **Sparen und Investieren** ist die Wirtschaft eine **wachsende** (sich entwickelnde) Wirtschaft; **stationär** (wächst nicht) ist nur der **einfache** Kreislauf (Kapitel 128). – Buch S. 77–78
+- ⚠ Folie F-K S. 14 nennt auch den vollständigen Kreislauf eine „**statische** Volkswirtschaft, die ohne weiteres Zutun nicht wachsen kann“ – ungenau. **Für die Klausur gilt das Buch:** „stationär“ = nur der einfache Kreislauf; mit Sparen und Investieren kann die Wirtschaft wachsen. – F-K S. 14 · Buch S. 77–78
 - Banken geben **Konsumkredite** an Haushalte und **Investitionskredite** an Unternehmen. Ein Kredit vom **Lieferanten** ist **kein** Strom Banken → Unternehmen. – Buch S. 78–79 · Vorkurs WISO §2
 
 **Staat** (Bund, Länder, Landkreise, Gemeinden, Sozialversicherungsträger) – Buch S. 79
@@ -1156,16 +1245,16 @@ Fundstellen: Buch S. 81, Aufg. 7 · Vorkurs WISO §2
 
 **Welche Stufe heißt wie?**
 
-| Was ist dabei? | Buch | Unterricht |
+| Was ist dabei? | Buch | Folien (F-K) |
 |---|---|---|
-| Haushalte, Unternehmen | einfach | einfach |
-| + Banken | **erweitert** | – |
-| + Banken + Staat | – | **erweitert / vollständig** |
-| + Banken + Staat + Ausland | **vollständig** (offene Wirtschaft) | **offen** |
+| Haushalte, Unternehmen | einfach | einfach (S. 1–10) |
+| + Banken | **erweitert** | **erweitert** (Bild S. 11; Titel „Erweiterter / Vollständiger“) |
+| + Banken + Staat | – | Titel „Vollständiger“, Bild „Erweiterter“ (S. 12) – widersprechen sich |
+| + Banken + Staat + Ausland | **vollständig** (offene Wirtschaft) | „Vollständiger / Offener“ (S. 13–14) |
 
-Fundstellen: Buch S. 77–79 · Vorkurs WISO §2 · Unterricht
+Fundstellen: Buch S. 77–79 · F-K S. 1–14 · Vorkurs WISO §2 · Unterricht
 
-- ⚠ **Noch offen:** Die Namen sind nicht einheitlich (eine Fachquelle nennt den Kreislauf mit Staat ebenfalls „erweitert“). **Für die Klausur** immer die Sektoren mitnennen, z. B. „erweitert **um Banken und Staat**“. – Buch S. 77–79 · Unterricht · bpb
+- ⚠ **Teilweise geklärt (Folien F-K, 10.12.):** Buch und Folien sind sich einig – einfach = Haushalte + Unternehmen, **erweitert = + Banken**, mit Ausland = offen bzw. vollständig. Uneinheitlich sind nur die Folien-Titel (S. 11–12); der Stufe mit Staat ohne Ausland gibt das Buch keinen Namen. **Für die Klausur:** „**vollständig**“ nur für **alle 5 Sektoren**, immer die Sektoren mitnennen, z. B. „erweitert **um Banken und Staat**“. – Buch S. 77–79 · F-K S. 11–14
 
 ## 130. 13. Das Bruttoinlandsprodukt (BIP) und das Bruttonationaleinkommen (BNE)
 
@@ -1288,7 +1377,8 @@ Fundstellen: Folie Unternehmen S. 2, 4, 5 · Buch S. 253 · § 17 HGB · §§ 1,
 - **Betrieb:** **örtlich gebunden** · stellt Güter her oder erbringt Dienstleistungen · wirtschaftlicher Zweck · Betriebsrat ab 5 ständigen wahlberechtigten Arbeitnehmern, davon 3 wählbar. – Folie Unternehmen S. 4 · Buch S. 37 · § 1 BetrVG
 - ⚠ Folie: Betrieb „selbstständig“ **und** „unselbstständig“ – richtig zusammen: **organisatorisch selbstständig, rechtlich unselbstständig** (rechtliche Einheit ist das Unternehmen). – Folie Unternehmen S. 4 · Gabler
 - ⚠ Folie: „agiert **autonom**: Staat kann keine Vorschriften machen“ – gemeint ist das **Autonomieprinzip**: das Unternehmen **entscheidet selbst**, was es herstellt und verkauft; **Gesetze** (z. B. Arbeitsschutz, Buchführungspflicht) muss es trotzdem einhalten. – Folie Unternehmen S. 4 · Gabler · Buch S. 24 · § 238 HGB
-- ⚠ **Gewinnmaximierung** (Folie) gilt für **private** Unternehmen; **öffentliche** Unternehmen verfolgen vorrangig öffentliche Zwecke. **Buchführung und Jahresabschluss** (Bilanz, Gewinn-und-Verlust-Rechnung) sind Pflicht für **Kaufleute**; kleine Einzelkaufleute sind befreit. – Folie Unternehmen S. 4, 9 · Buch S. 285 · §§ 238, 241a, 242 HGB
+- ⚠ **Gewinnmaximierung** (Folie) gilt nur für **private** Unternehmen – mehr in Kapitel 138 (privat/öffentlich) und 148 (Ziele öffentlicher Unternehmen). – Folie Unternehmen S. 4, 9 · Buch 2 S. 38
+- ⚠ **Buchführung und Jahresabschluss** (Bilanz, Gewinn-und-Verlust-Rechnung) sind Pflicht für **Kaufleute**, nicht für jedes Unternehmen; kleine Einzelkaufleute sind befreit (Grenzen nach § 241a HGB: Kapitel 143). – Folie Unternehmen S. 4 · §§ 238, 241a, 242 HGB
 - **Kaufmann** = wer ein **Handelsgewerbe** betreibt (kaufmännisch eingerichteter Geschäftsbetrieb nötig) · **Handelsregister** = öffentliches Verzeichnis, geführt vom Amtsgericht. – §§ 1, 8, 9 HGB
 - **Firma:** darunter betreibt der Kaufmann seine Geschäfte, unterschreibt, **klagt und wird verklagt**. Folie: „Name des Unternehmens“ – nach Gesetz Name **des Kaufmanns**; beides meint: nur der Name. – Folie Unternehmen S. 2, 5 · Buch S. 253 · § 17 HGB
 - Pflicht: **Rechtsformzusatz**, beim Einzelunternehmen **e. K.** (eingetragener Kaufmann/eingetragene Kauffrau). ⚠ Folie nur „Kinderspielzeug Gruber“ – richtig **„Kinderspielzeug Gruber e. K.“**. – Folie Unternehmen S. 5 · Buch S. 253 · § 19 HGB
@@ -1312,7 +1402,7 @@ Fundstellen: Folie Unternehmen S. 6 · Buch S. 78, 286 · Vorkurs WISO §1 · §
 
 - **Hauptweg** (untere Etage): Lieferanten (**Input**) → Materialwirtschaft → Produktion → Absatz → Abnehmer (**Output**); Dach und obere Etage **steuern und ermöglichen** ihn. – Folie Unternehmen S. 6
 - **EVA** (Eingabe – Verarbeitung – Ausgabe) im Unternehmen, als **Deutung**: Eingabe = Materialwirtschaft · Verarbeitung = Produktion · Ausgabe = Absatz. Wie die Lehrkraft die Frage im Unterricht auflöst, steht noch aus. – Folie Unternehmen S. 6 · Gabler · Unterricht
-- Mitschrift „Rechnungswesen → Bürokratie, Rechnungen, Controlling“ stimmt; Kern sind **Buchführung und Jahresabschluss** – für Kaufleute Pflicht (ganz kleine Einzelkaufleute befreit). – Unterricht · §§ 238, 241a, 242 HGB
+- Mitschrift „Rechnungswesen → Bürokratie, Rechnungen, Controlling“ stimmt; Kern sind **Buchführung und Jahresabschluss** (wer sie führen muss: Kapitel 135). – Unterricht · §§ 238, 241a, 242 HGB
 - Mitschrift „Absatz = Umsatz und Lager“ genauer: **Absatz** als Bereich = **verkaufen**; als Zahl meist die verkaufte **Menge** · **Umsatz** = **Wert** (Menge × Preis; 50 PCs × 800 € = 40 000 €) · das **Materiallager** gehört zur **Materialwirtschaft**. – Unterricht · Gabler
 - Im Haus-Schaubild stehen manche Bereiche mit anderem Namen (z. B. „Beschaffung & Materialwirtschaft“, „Finanzen & Investment“) – gemeint ist dasselbe; lernen: die **Listen-Namen**. – Folie Unternehmen S. 6
 
@@ -1338,7 +1428,8 @@ Fundstellen: Folie Unternehmen S. 7 (Gruppen) · Buch S. 286 (will/gibt)
 - **technologisch:** technischer und wissenschaftlicher Fortschritt,
 - **physikalisch-ökologisch** (Natur und Verkehrswege): Rohstoffe, Umweltschutz, Verkehrswege,
 - **gesellschaftlich:** Gesetzgebung, Kultur, Politik, Demografie.
-- **Umwelt** meint hier alle äußeren Gegebenheiten (auch Gesetze, Technik), nicht nur die Natur · **Umfeld** = Interessenten **plus** Umwelt. – Folie Unternehmen S. 7
+- **Umwelt** meint hier alle äußeren Gegebenheiten (auch Gesetze, Technik), nicht nur die Natur · **Umfeld** = Interessenten **plus** Umwelt. In der **Umweltanalyse** (Kapitel 154) meint „Umwelt“ dagegen das **ganze Unternehmensumfeld** – auch Kunden, Lieferanten und Konkurrenten. – Folie Unternehmen S. 7 · Unterricht · F-B S. 6
+- Dort gilt auch ein **anderes Modell** mit anderen Namen: Ein neues Gesetz heißt hier **gesellschaftlich**, in der Umweltanalyse **politisch** (Vergleich in Kapitel 154). – Folie Unternehmen S. 7 · F-B S. 6
 - **Interessenskonflikt:** Wünsche widersprechen sich – **innerhalb** einer Gruppe (Kunden: hohe Qualität **und** niedrige Preise) oder **zwischen** Gruppen (Mitarbeiter mehr Lohn, Eigentümer mehr Gewinn) → **Kompromiss** oder **klar festlegen**, wofür das Unternehmen steht. – Folie Unternehmen S. 7 · Buch S. 286
 
 | | Shareholder-Konzept | Stakeholder-Konzept |
@@ -1350,9 +1441,9 @@ Fundstellen: Buch S. 285–287 · In der Praxis überwiegt das Shareholder-Konze
 
 ## 138. 21. Rechtsformen im Überblick – privat/öffentlich, Familien, haften, führen, vertreten
 
-- Im Unterricht: Rechtsformen und ihre Unterscheidung sind **prüfungs- und IHK-relevant**. – Unterricht
+- Im Unterricht: Rechtsformen und ihre Unterscheidung sind **prüfungs- und IHK-relevant** (09.12.); am 10.12. wiederholt, **z. B. welche Rechtsformen auch mit dem Privatvermögen haften** (Vergleich: Kapitel 143). – Unterricht
 - Unternehmen unterscheiden nach: **öffentlich/privat · Rechtsform · Größe · Wirtschaftszweig** (Größe und Branche: Kapitel 143). – Folie Unternehmen S. 8
-- **Privat** = Staat hat keinen Anteil, **muss Gewinn machen** (sonst Konkurs/Insolvenz) ≠ **öffentlich** = rein staatlich oder größtenteils/ganz in Staatshand, verfolgt vor allem „öffentliche Zwecke“ (z. B. Stadtwerke). – Folie Unternehmen S. 9
+- **Privat** = Staat hat keinen Anteil, **muss Gewinn machen** – sonst kann es Gehälter, Miete und Produktion nicht bezahlen und muss Konkurs (heute meist: Insolvenz) anmelden ≠ **öffentlich** = rein staatlich oder größtenteils/ganz in Staatshand, verfolgt vor allem „**öffentliche Zwecke**“ (nicht genau festgelegt, schließt aber Unternehmen aus, die **nur** Gewinn wollen; z. B. Stadtwerke). Diese Unterscheidung ist hier zu Hause; die **Ziele** darauf bauen Kapitel 147 (privat) und 148 (öffentlich) auf. – Folie Unternehmen S. 9
 - Die **Rechtsform** ist eine **konstitutive (grundlegende) Führungsentscheidung** – steuerlich, wirtschaftlich, finanziell; Buch: „wesentliche Gründungsentscheidung“. Fragen: Haftung mit Privatvermögen? Wer entscheidet? Wie einfach und günstig die Gründung? – Folie Unternehmen S. 10 · Buch S. 255, 281–282
 - **Familien:** **Einzelunternehmen** (Kapitel 139) · **Personengesellschaften** GbR, OHG (Kapitel 139), KG, stille Gesellschaft (Kapitel 140) · **Kapitalgesellschaften** GmbH, UG (Kapitel 141), AG, KGaA (Kapitel 142). – Folie Unternehmen S. 10, 12–22
 - ⚠ Auf der Folie steht die **KG** auch bei den Kapitalgesellschaften, Gewerkschaft und Reederei bei „Sonstige“. **Für die Klausur:** KG = **Personengesellschaft**; Gewerkschaft (Verband der Arbeitnehmer) und Reederei (Branche) sind **keine Rechtsformen**. – Folie Unternehmen S. 10, 32–33 · Buch S. 265 · § 161 HGB
@@ -1370,7 +1461,7 @@ Fundstellen: Folie Unternehmen S. 13–18 · Buch S. 262, 272–273, 281 · §§
 - **Unbeschränkt haften** = mit Geschäfts- **und** Privatvermögen ≠ **„beschränkte Haftung“** (GmbH) = nur das **Firmenvermögen** steht ein; die GmbH haftet mit allem, was ihr gehört, die Gesellschafter riskieren nur ihre Einlage (**Risikohaftung**). – Buch S. 257, 261, 273 · § 13 Abs. 2 GmbHG
 - **Geschäftsführung** = nach **innen** leiten (Innenverhältnis) ≠ **Vertretung** = nach **außen** Verträge mit Dritten schließen (Außenverhältnis; auch die Haftung betrifft das Außenverhältnis). Merkhilfe: Ist ein **Dritter** beteiligt (Kunde, Lieferer, Bank, Vermieter) → Vertretung. – Buch S. 257, 261
 - Häufigste Rechtsform: **Einzelunternehmen** (gut die Hälfte; 2025: 57 %); alle Kapitalgesellschaften zusammen etwa ein Viertel. ⚠ Im Unterricht hieß es „80–90 % sind GmbHs“ – richtig ist die Destatis-Zahl. – Destatis · Unterricht
-- **Kaufmann** = wer einen Betrieb mit kaufmännischer Einrichtung braucht (nicht Kleinbetriebe, Freiberufler) · GmbH, AG immer Kaufmann · OHG **muss** ins Handelsregister · GbR nicht, freiwillig ins **Gesellschaftsregister**. Im Handelsregister steht u. a., wer vertreten darf. – Buch S. 250–252 · §§ 1, 6, 106 HGB · § 707 BGB
+- **Kaufmann** (was das ist: Kapitel 135; Kleingewerbe und Freiberufler: siehe unten) · GmbH, AG immer Kaufmann · OHG **muss** ins Handelsregister · GbR nicht, freiwillig ins **Gesellschaftsregister**. Im Handelsregister steht u. a., wer vertreten darf. – Buch S. 250–252 · §§ 1, 6, 106 HGB · § 707 BGB
 
 ## 139. 22. Einzelunternehmen, GbR und OHG – allein oder gemeinsam, immer mit voller Haftung
 
@@ -1474,6 +1565,8 @@ Fundstellen: Folie Unternehmen S. 21 · Buch S. 279
 
 Fundstellen: Folie Unternehmen S. 10, 12, 14–21 · Buch S. 257–279 · § 709 Abs. 3, §§ 707a, 715, 720, 721 BGB · §§ 19, 116, 120, 124, 126, 161, 164, 171 HGB · §§ 4, 5, 5a, 7, 13 GmbHG · §§ 1, 4, 7 AktG
 
+- 🎯 **Klausurhinweis:** Rechtsformen sind prüfungsrelevant – **z. B. wer auch mit dem Privatvermögen haftet** (Spalte 1 der Tabelle): EU-Inhaber, alle GbR- und OHG-Gesellschafter, der Komplementär der KG (Kommanditist nur bis zur Haftsumme); bei GmbH, UG und AG kein Gesellschafter. – Unterricht (Mitschrift 09.12. und 10.12.)
+
 - **OHG, außergewöhnliche Geschäfte:** **innen** nur mit Zustimmung aller – **nach außen** gilt der Vertrag trotzdem. ⚠ Folie bei der OHG „gemeinsame Geschäftsführung und Vertretung durch alle“ = GbR-Regel. – Folie Unternehmen S. 15 · §§ 116 Abs. 2, 124 Abs. 4 HGB · Buch S. 261
 - ⚠ **Korrektur zum Buch:** „4 % auf den Kapitalanteil vorab“ bei OHG und KG gilt seit 2024 nicht mehr – nur, wenn ein Vertrag es vereinbart. – Buch S. 262, 268 · § 120 HGB · § 709 Abs. 3 BGB
 - Merkhilfe „**beschränkt**“: Die GmbH haftet mit **allem**, was sie hat – nur die **Gesellschafter** haften nicht privat. Ist die Gesellschaft selbst eine GmbH oder UG (haftungsbeschränkt), haftet kein Gesellschafter privat; bei der **GmbH & Co. KG** haftet nur kein Mensch privat **unbeschränkt** (Kommanditisten bis zur Haftsumme). – Buch S. 273 · § 13 Abs. 2 GmbHG · §§ 19 Abs. 2, 171 HGB
@@ -1495,6 +1588,391 @@ Fundstellen: Folie Unternehmen S. 10, 12, 14–21 · Buch S. 257–279 · § 709
 - **Wirtschaftszweig** (Branche, z. B. Handel, Bau, IT) ≠ **Wirtschaftsbereich/Sektor** (nur drei Gruppen: primär, sekundär, tertiär; Kapitel 132). – Folie Unternehmen S. 35 · Buch S. 88
 - **§ 241a HGB** (wann Einzelkaufleute keine Bücher führen müssen: seit 2024 **800 000 € Umsatz / 80 000 € Gewinn**; Buch noch 600 000 € / 60 000 €) ≠ **§ 267 HGB** (Größe von Kapitalgesellschaften). – Buch S. 250 · §§ 241a, 267 HGB
 
+## 144. 27. Leitbild und Unternehmensziele – Philosophie, Leitbild, SMART
+
+- **Unternehmensphilosophie** = wofür das Unternehmen steht; drei Bausteine: **Grundwerte und Überzeugungen** (fragen nach dem Warum, geben Orientierung) · **Verhaltensregeln** (alle richten sich nach den Grundwerten) · **Standards und Symbole** (Erkennungszeichen in Verhalten, Kommunikation, Erscheinungsbild). – Buch S. 288
+- **Unternehmensleitbild** = die Philosophie, **aufgeschrieben**, meist von der **Unternehmensleitung**; spricht viele **Anspruchsgruppen** (Stakeholder, Kapitel 137) an: Kunden, Mitarbeiter, Lieferanten. Buch 2: die „obersten ausformulierten Zielvorstellungen“. – Buch S. 288–289 · Buch 2 S. 62
+- **Unternehmensziel** = **zukünftiger, erstrebenswerter Zustand**, den die Zuständigen anstreben müssen · **aus dem Leitbild abgeleitet** und **konkreter** · gibt allen Orientierung → Abläufe **steuern und kontrollieren** · darum **eindeutig** formuliert und **verbindlich** festgelegt. – Buch S. 289, 291
+- Reihenfolge, immer konkreter: **Philosophie → Leitbild → Ziele → Aufgaben** der Mitarbeiter. Beispiel: Leitbild „Unsere Kunden“ → Ziel „Wir liefern pünktlich.“ – konkreter, aber noch nicht SMART (Kennzahl und Termin fehlen). – Buch S. 288–291
+
+| | Eigenschaft | Bedeutung |
+|---|---|---|
+| **S** | spezifisch, simpel | genau beschrieben, einfach, für alle nachvollziehbar |
+| **M** | messbar | festgelegte **Kennzahlen** (z. B. 90 %) zeigen, ob das Ziel erreicht ist |
+| **A** | akzeptiert (Buch) / **erreichbar** (Unterricht, engl. *achievable*); auch **attraktiv** | akzeptiert = passt zu den Werten des Leitbilds · erreichbar = mit unseren Mitteln zu schaffen |
+| **R** | realistisch (Unterricht, engl. *reasonable* = vernünftig, angemessen) | nicht utopisch, sonst demotiviert es (R: nicht zu groß? – A: schaffen wir es?) |
+| **T** | terminiert | Zeitpunkt steht fest |
+
+Fundstellen: Buch S. 290 · Buch 2 S. 497 · Unterricht · MBS „SMART-Ziele“ · Auch **Projektziele** formuliert man SMART (Unterricht · Buch 2 S. 497). **Für die Klausur:** beim A **beide** nennen – „akzeptiert / erreichbar“; SMART ist nicht einheitlich festgelegt, beide Fassungen sind richtig. Auf den SMART-Grafiken im Unterricht steht beim A auch **attraktiv** (= lohnend, man will es erreichen) – ebenfalls eine anerkannte Variante (Grafiken SMART · MBS · Buch 2 S. 497).
+
+- Beispiel: „Unser Support soll besser werden.“ (nicht SMART) → „Bis 30.06.2027 beantworten wir 90 % aller Support-Tickets innerhalb von 24 Stunden.“ – Buch S. 290
+- **Operationalisiert** = so formuliert, dass man danach handeln kann: **Inhaltsteil** (worum geht es?) + **Verhaltensteil** (was sollen die Mitarbeiter tun? – darin steckt das Tun-Wort). Buch: „Sämtliche Aufträge müssen innerhalb einer Woche …“ (Inhalt) „… mindestens einmal terminlich bearbeitet werden.“ (Verhalten). – Buch S. 289
+- **Zukunftskonferenz** = Treffen der Führungskräfte, um gemeinsam Leitbild und Ziele zu entwerfen. – Buch S. 284
+- Lernfeld 1 nennt **ökonomische** (Geld), **ökologische** (Umwelt) und **soziale** (Menschen) Unternehmensziele (Leitbild); geprüft in WiSo (AP2). – R §2 LF 1 · Buch S. 290
+- **Unternehmensziele** (setzt sich **ein Betrieb**) ≠ **Ziele der Wirtschaftspolitik** (magisches Sechseck, verfolgt der **Staat**; Kapitel 131). – Buch S. 289 · Vorkurs WISO §3–§4
+
+## 145. 28. Umsatz, Gewinn, Rentabilität, Rendite, Amortisation – „Erfolg“ in Zahlen
+
+- Folie: ökonomische Ziele **Gewinnmaximierung** und **Rentabilität**. Die Begriffe stehen nicht im Merkur-Buch → Definitionen aus Gesetz und Fachlexika, Umsatz und Rentabilität zusätzlich aus Buch 2. Umsatz = Menge × Preis kennst du aus Kapitel 136. – Folie Unternehmen S. 37 · Buch 2 S. 15, 437
+
+| Kennzahl | Rechnung | Einheit | Frage | Beispiel |
+|---|---|---|---|---|
+| **Umsatz** | verkaufte Menge × Preis (ohne Rabatte und Umsatzsteuer) | € | Was kommt durch Verkäufe herein? | 1 000 PCs × 800 € = 800 000 € |
+| **Gewinn** | Umsatz − Kosten (vereinfacht); negativ = **Verlust** | € | Was bleibt übrig? | 800 000 € − 720 000 € = 80 000 € · Kosten 850 000 € → −50 000 € |
+| **Rentabilität** | Gewinn ÷ eingesetztes Kapital × 100 | % pro Jahr | Wie viel % Gewinn bringt das Kapital? | 80 000 € ÷ 1 000 000 € × 100 = 8 % |
+| **Rendite** | jährlicher Ertrag ÷ angelegtes Geld × 100 | % pro Jahr | Wie viel % bringt eine Geldanlage? | 30 € Zinsen auf 1 000 € = 3 % |
+| **Amortisationsdauer** | Investition ÷ Rückfluss pro Jahr (vereinfacht, gleicher Rückfluss) | Jahre | Wann ist das Geld zurück? | 10 000 € ÷ 2 500 € = 4 Jahre |
+
+Fundstellen: § 277 Abs. 1 HGB · bpb „Umsatz“, „Kosten“, „Gewinn“, „Jahresüberschuss“, „Rendite“, „Rentabilität“ · Gabler „Gewinnmaximierung“, „Rentabilität“, „Amortisationsrechnung“ · Gabler Banklexikon „Rentabilität“ · Buch 2 S. 15 (Umsatz), S. 437 (Rentabilität)
+
+- **Umsatzerlöse** (Gesetz) = aus Verkauf und Vermietung von Produkten und aus **Dienstleistungen**, abzüglich Rabatte und Umsatzsteuer – auch Reparaturen und Wartungsverträge zählen. – § 277 Abs. 1 HGB · bpb „Umsatz“
+- **Kosten** = was das Unternehmen für seine Arbeit verbraucht, in Euro (Teile, Löhne, Miete, Strom). Ob Gewinn entsteht, entscheiden **Umsatz und Kosten zusammen**; der Gewinn zeigt den **Erfolg**. – bpb „Kosten“, „Gewinn“, „Jahresüberschuss“
+- **Eigenkapitalrentabilität** = Gewinn ÷ Eigenkapital × 100 (wie sich das Geld der Eigentümer „verzinst“) · rentabel, wenn mehr als eine **langfristige Geldanlage**. Vergleich: A 50 000 € ÷ 1 000 000 € = **5 %**, B 30 000 € ÷ 300 000 € = **10 %** → B rentabler, obwohl weniger Gewinn. Richtwert aus Buch 2: Bankkonto ca. 1–4 %, ein Unternehmen sollte wegen des Risikos mindestens 10 % bringen. – Gabler Banklexikon „Rentabilität“ · bpb „Rentabilität“ · Buch 2 S. 437
+- **Rendite** und Rentabilität sind im Fachlexikon **dieselbe Kennzahl**; „Rendite“ eher bei Geldanlagen, „Rentabilität“ eher beim Unternehmen. – Gabler „Rendite“
+- ⚠ Mitschrift: „Rendite in € und Rentabilität in Prozent“ – richtig: **beide in Prozent pro Jahr**; Gewinn und Ertrag in €. – Unterricht · bpb „Rendite“, „Realzins“
+- **Reale Rendite ≈ Rendite − Inflationsrate**: 3 % − 2 % ≈ **+1 %** · 1 % − 2 % ≈ **−1 %** → mehr Euro, aber weniger Kaufkraft. Unterricht: Rendite muss **mindestens höher als die Inflation** sein (wie beim Reallohn, Kapitel 134). – Unterricht · bpb „Realzins“
+- **Amortisation** = das eingesetzte Geld ist wieder hereingekommen · **Rückfluss** = was jedes Jahr dadurch zurückkommt (Ersparnis oder Einnahme) · je **kürzer**, desto besser. – Gabler „Amortisationsrechnung“
+- ⚠ Mitschrift bei Rentabilität: „wie schnell bekomme ich meine Investitionen zurück“ – das ist die **Amortisation**. **Für die Klausur:** Rentabilität = wie viel **Prozent** pro Jahr · Amortisation = wie viele **Jahre** bis zurück. – Unterricht · Gabler „Amortisationsrechnung“, „Rentabilität“
+- AP1 (Projektmanagement): „Rentabilitäts- und Amortisationsrechnung“; Amortisation ist eine typische Rechenaufgabe. – R §3.1, §3.3
+
+## 146. 29. Effektiv oder effizient? – Wirksamkeit, Produktivität, Wirtschaftlichkeit
+
+- Folie: bei den Zielen für die **Prozesse** „effektiv“ und „effizient“; Unterziel „**Steigerung der Produktivität**“. Im Unterricht gefragt: Unterschied effizient ↔ effektiv. – Folie Unternehmen S. 37 · Unterricht
+
+| | **effektiv** (Effektivität) | **effizient** (Effizienz) |
+|---|---|---|
+| Frage | Wird das **Ziel** erreicht? | Mit wenig **Aufwand**? |
+| heißt | wirksam; Aufwand spielt keine Rolle | gutes Verhältnis von Ergebnis zu Aufwand; sparsam, wirtschaftlich |
+| Merkhilfe | die richtigen Dinge tun | die Dinge richtig tun |
+
+Fundstellen: Gabler „Effektivität“, „Effizienz“, „Drei-Ebenen-Konzept“
+
+- **Vier Fälle:** Ziel erreicht + wenig Aufwand = effektiv **und** effizient · Ziel erreicht, viel Aufwand = effektiv, nicht effizient · wenig Aufwand, Ziel verfehlt = effizient, **nicht effektiv** · weder noch. Beispiel Drucker Raum 2: A repariert in 20 min den in Raum 3 → effizient, nicht effektiv · B den richtigen in 3 Tagen → effektiv, nicht effizient · C den richtigen in 1 h → beides. Erst „effektiv?“ prüfen, dann „effizient?“. – Gabler „Effektivität“, „Effizienz“
+- ⚠ Mitschrift: „Effizienz schnell und effektiv besser“ – richtig: **effektiv** = Ziel erreicht · **effizient** = mit möglichst wenig **Aufwand**; Zeit ist nur **ein** Aufwand, dazu Geld, Material, Energie (schnell, aber teuer kann unwirtschaftlich sein). – Unterricht · Gabler „Effektivität“, „Effizienz“
+- Effizient handeln = nach dem **ökonomischen Prinzip** (**Wirtschaftlichkeitsprinzip**) handeln – alle drei Formen und die Klausurfalle: Kapitel 150. – Gabler „Wirtschaftlichkeitsprinzip“ · Vorkurs WISO §1 · Buch 2 S. 38
+
+| | **Produktivität** | **Wirtschaftlichkeit** | **Rentabilität** (Kapitel 145) |
+|---|---|---|---|
+| Rechnung | Ergebnis-**Menge** ÷ Einsatz-**Menge** | **Ertrag ÷ Aufwand** in € (= Leistung ÷ Kosten) | Gewinn ÷ Kapital × 100 |
+| Einheit | meist in Mengen, z. B. Tickets pro Stunde | Zahl; **> 1** = wirtschaftlich | % |
+| Beispiel | 24 Tickets ÷ 8 h = 3 pro Stunde | 60 000 € ÷ 50 000 € = 1,2 | 8 % |
+
+Fundstellen: Gabler „Produktivität“, „Wirtschaftlichkeit“, „Rentabilität“ · bpb „Produktivität“, „Wirtschaftlichkeit“ · Buch 2 S. 34, 62, 446
+
+- **Arbeitsproduktivität** = Produktivität bezogen auf die **Arbeit**: z. B. Stück pro Stunde, Stück pro Mitarbeiter, manchmal auch **Umsatz je Mitarbeiter** (dann in €). – bpb „Produktivität“ · Buch 2 S. 34
+- Produktivität ist **nicht** dasselbe wie Wirtschaftlichkeit oder Rentabilität – mehr Tickets pro Stunde heißt nicht automatisch wirtschaftlicher. – bpb, Gabler „Produktivität“
+- Die **Wirtschaftlichkeit** misst die Effizienz **in Euro**. – Gabler „Effizienz“, „Wirtschaftlichkeit“
+- **Ergebnis** (Menge) ≠ **Ertrag** (€) · **Aufwand** (Zeit, Geld, Material, Energie) ≠ **Kosten** (immer €). – Gabler „Drei-Ebenen-Konzept“ · bpb „Kosten“, „Wirtschaftlichkeit“
+- Prüfung: AP1 „Wirtschaftlichkeit von IT-Systemen bestimmen und beurteilen“ · LF 12b: Projektergebnis nach **Zielerreichung** (effektiv?) und **Wirtschaftlichkeit** bewerten. – R §3.2 · R §2 LF 12b
+
+## 147. 30. Gewinn als Oberziel – das Zielsystem: ökonomisch, ökologisch, sozial
+
+- **Oberziel** jedes **privatwirtschaftlichen** Unternehmens = **Gewinnerzielung** – warum es Gewinn machen muss: Kapitel 138. Die Ziel-Folie sagt es noch deutlicher: ohne Gewinn **langfristig nicht überlebensfähig**. **Unterziele** sind von Unternehmen zu Unternehmen verschieden und sollen dem Gewinn dienen. – Folie Unternehmen S. 9, 37 · bpb „Unternehmensziele“
+- ⚠ Folie: „Ohne eine **positive Bilanz** …“ – eine Bilanz ist immer ausgeglichen. **Für die Klausur:** gemeint ist der **Gewinn**. – Folie Unternehmen S. 37 · bpb „Bilanz“ · § 242 Abs. 2 HGB
+- **Gewinnerzielung** = überhaupt Gewinn machen (mehr als 0 €) ≠ **Gewinnmaximierung** = **möglichst hoher** Gewinn, meist **langfristig** (wer kurzfristig alles herausholt, verliert Kunden); gilt für **private** Unternehmen. – Folie Unternehmen S. 37, 38 · Buch S. 285, 290 · Buch 2 S. 38 · Gabler „Gewinnmaximierung“
+- Folie „Unternehmensziele“: **Gewinn maximieren · Marktanteil erhöhen · Kunden gewinnen und halten**. Marktanteil ist ein **Unterziel** (dient dem Gewinn; Preise unter den Kosten → mehr Marktanteil, aber Verlust). – Folie Unternehmen S. 38 · bpb „Unternehmensziele“
+- **Marktanteil** = Anteil der eigenen Verkäufe an **allen Verkäufen** eines Markts, in **Stück (Absatz)** oder **Euro (Umsatz)**: **eigener Absatz ÷ Absatz aller Anbieter × 100**. Beispiel: 1 000 von 20 000 Büro-PCs = **5 %**; 1 500 von 20 000 = **7,5 %**. – Gabler „Marktanteil“ · bpb „Marktanteil“ · Buch S. 291
+- ⚠ Mitschrift: Marktanteil = „mehr Kunden am Markt bedienen“ – **für die Klausur:** Anteil an **allen Verkäufen** des Markts, nicht die Zahl der Kunden. – Unterricht · Gabler „Marktanteil“ · bpb „Marktanteil“
+
+| Zielart | wofür? | Beispiele Buch | Beispiele Folie |
+|---|---|---|---|
+| **ökonomisch** (Geld) | Erfolg erzielen | Gewinn erzielen, Umsatz steigern, jederzeit zahlen können, Marktmacht | Gewinnmaximierung, Rentabilität, Wachstum, Shareholder-Value |
+| **ökologisch** (Umwelt) | Verantwortung für die Umwelt | Abfall vermeiden, recycelbare Produkte, erneuerbare Energien | Abfallvermeidung, Recycling, Ressourcenschonung |
+| **sozial** (Menschen) | Verantwortung für die Mitarbeiter | gerechte Entlohnung, gleiches Entgelt für Mann und Frau, Arbeitsplätze sichern | Gehaltsperspektive, gute Arbeitsbedingungen, Arbeitsplatzsicherheit, Mitbestimmung (über den Betriebsrat, Kapitel 110–111) |
+
+Fundstellen: Buch S. 290 · Buch 2 S. 62 · Folie Unternehmen S. 37 · R §2 LF 1 · Abfall vermeiden und Recycling: Reihenfolge = **Abfallhierarchie** (Kapitel 108) · **Für die Klausur: drei Zielarten.** Buchaufgabe: Umsatzsteigerung, Wachstum, Kostendeckung = ökonomisch · Verminderung der Umweltbelastungen = ökologisch (Buch S. 293, Aufgabe 49).
+
+- **Ökologische Ziele nützen auch dem Unternehmen:** Ressourcen sparen senkt Kosten; gelungener Umweltschutz kann Umsatz, Marktanteil, langfristigen Gewinn und **Image** steigern (= **Zielharmonie**, Kapitel 149). – Unterricht · Buch S. 291–292 · Folie Unternehmen S. 37
+- Folie zusätzlich: **Prozessziele** – kundenorientiert, betriebssicher, rechtssicher, effektiv, effizient (Kapitel 146); **kundenorientiert** = Kunden kennen, in Kontakt bleiben, wissen, was sie wollen und brauchen. – Folie Unternehmen S. 37 · Unterricht · Buch S. 291
+- Folie: **ethische Ziele** (z. B. gerechte Entlohnung, Rücksicht auf Anwohner, Gesundheitsförderung); laut Fußnote stecken sie **in den anderen Zielgruppen**. – Folie Unternehmen S. 37
+- ⚠ **Noch offen:** Eine anerkannte Grenze zwischen **ethischen** und **sozialen** Zielen gibt es in Buch und Fachlexika nicht. **Für die Klausur:** drei Zielarten; „gerechte Entlohnung“ = **sozial**. – Buch S. 290 · Folie Unternehmen S. 37
+- **Bilanz** (Vermögen und Kapital an einem **Stichtag**, beide Seiten immer gleich groß – nie „positiv“) ≠ **Gewinn- und Verlustrechnung** (Erträge und Aufwendungen eines **Geschäftsjahres**; Plus = Gewinn, Minus = Verlust); zusammen = **Jahresabschluss**. – § 242 Abs. 1–3, § 247 Abs. 1 HGB · bpb „Bilanz“, „Gewinn“
+
+## 148. 31. Ziele öffentlicher Unternehmen – Bedarf statt Gewinn (Beispiel Dataport)
+
+- Was ein **öffentliches Unternehmen** ist: Kapitel 138. Es erzielt **nicht zwangsläufig Gewinn**, häufig geht es um **Bedarfsdeckung**. **Träger** = die öffentliche Stelle (Stadt, Land), der es ganz oder mehrheitlich gehört. – Folie Unternehmen S. 9, 36 · Unterricht · Gabler „öffentliche Unternehmen“
+
+| Ziel | heißt | Geld-Ergebnis | Beispiel |
+|---|---|---|---|
+| **Bedarfsdeckung** | Bevölkerung **ausreichend versorgen** (Wasser, Strom, Gas) | – (beschreibt die Aufgabe) | Stadtwerke versorgen jedes Haus |
+| **Verlustminimierung** | kein Gewinn, auf **öffentliche Gelder** angewiesen; Verlust so klein wie möglich | **Minus**, möglichst klein | **Museen, Theater** |
+| **Kostendeckung** | Preis deckt die **Kosten der Bereitstellung**; **kein Gewinn** | **genau 0** | Wasser-, Gaspreis: 2 000 000 € Kosten ÷ 1 000 000 m³ = 2 €/m³ |
+| **angemessener Gewinn** | **bestimmter** Gewinn, der **Verluste in anderen Bereichen ausgleicht** (dient auch der Kostendeckung) | **Plus**, so viel wie zum Ausgleich nötig | Strom + 400 000 € trägt Schwimmbad − 400 000 € |
+
+Fundstellen: Folie Unternehmen S. 36 · Vorkurs WISO §1 (Kollektivbedürfnisse) · Buchaufgabe: „Kostendeckung“, „Versorgung der Bevölkerung“ (Buch S. 293, Aufgabe 49)
+
+- ⚠ **Buch 2 gliedert anders:** Bedarfsdeckung beim **Staat selbst** (öffentliche Haushalte), bei öffentlichen Unternehmen „**Kostenminimierung**“ (= Kosten so klein wie möglich – nicht dasselbe wie Kostendeckung). **Für die Klausur gilt die Folie:** Bedarfsdeckung ist ein Ziel öffentlicher Unternehmen. – Buch 2 S. 38 · Folie Unternehmen S. 36
+
+- Gegenstück: **privat** = Gewinn als **Oberziel**, **Gewinnmaximierung** (Kapitel 147). **Kosten**deckung = **kein** Gewinn ≠ **angemessener Gewinn** = **ein** Gewinn, nur so viel wie zum Ausgleich nötig. – Folie Unternehmen S. 36–38 · Buch S. 285
+- **Wohin geht ein Gewinn?** Er dient der **öffentlichen Aufgabe**: Verluste anderer Bereiche ausgleichen · **Rücklagen** im Unternehmen bilden · **Ertrag an den Träger** (z. B. Gemeinde), wenn der öffentliche Zweck nicht leidet (so z. B. NRW für Unternehmen der Gemeinden). – Folie Unternehmen S. 36 · § 109 Abs. 1–2 GO NRW
+- ⚠ Mitschrift: „Gewinne müssen hier immer reinvestiert werden“ – **für die Klausur:** Der Gewinn dient dem öffentlichen Zweck (Ausgleich, Rücklage, Ertrag an den Träger); „reinvestieren“ (Rücklage) ist nur **ein** Weg. ⚠ **Noch offen:** ob „reinvestiert“ im weiten Sinn gemeint war („bleibt in öffentlicher Hand“) – im Unterricht nachfragen. – Unterricht · Folie Unternehmen S. 36 · § 109 Abs. 1–2 GO NRW
+- **Dataport** = **IT-Dienstleister für die öffentliche Verwaltung** · Rechtsform **Anstalt des öffentlichen Rechts (AöR**; eigenständige, **rechtsfähige** Einrichtung des Staates für eine öffentliche Aufgabe) · **Träger:** sechs Bundesländer (Hamburg, Bremen, Schleswig-Holstein, Niedersachsen, Mecklenburg-Vorpommern, Sachsen-Anhalt) und die Kommunen in Schleswig-Holstein über den **IT-Verbund Schleswig-Holstein** · eigene Aussage: „nicht um große Gewinne“ → **öffentliches Unternehmen**. – Unterricht · Dataport · Staatsvertrag Dataport
+- Lernfeld 1: das eigene Ausbildungsunternehmen und seine Ziele beschreiben – bei einem öffentlichen passen die vier Ziele, nicht die Gewinnmaximierung. – R §2 LF 1 · Folie Unternehmen S. 36
+
+## 149. 32. Zielharmonie und Zielkonflikt bei Unternehmenszielen
+
+- Ein Unternehmen verfolgt immer **mehrere Ziele zugleich**. Prüffrage: Ziel A wird stärker verfolgt – was passiert mit Ziel B? Gilt zwischen allen Zielarten und auch innerhalb einer Zielart. – Buch S. 290–292
+
+| | **Zielharmonie** | **Zielkonflikt** | **Zielneutralität** |
+|---|---|---|---|
+| Fachwort | **komplementär** (ergänzend) | **konkurrierend** (behindernd) | **indifferent** (gleichgültig) |
+| Ziel B wird … | **gefördert** | **beeinträchtigt oder verhindert** | nicht beeinflusst |
+| Beispiel | Umweltschutz ↔ Image · Schulung Kundenberatung ↔ Kundenzufriedenheit | Kosten senken ↔ Arbeitsplätze sichern | neues Licht im Lager ↔ Kundenzufriedenheit · gutes Arbeitsklima ↔ Kartons recyceln |
+
+Fundstellen: Buch S. 291–292 · Vorkurs WISO §4 · Das Buch nennt nur Harmonie und Konflikt; Neutralität und die Fachwörter aus dem Vorkurs.
+
+- **Ökologisch ↔ ökonomisch:** grundsätzlich **Harmonie** (zumindest in größeren, von Umweltproblemen betroffenen Unternehmen): Umweltschutz → neue Ideen (z. B. umweltschonende Rohstoffe) → Umsatz, Marktanteil, Marktmacht, langfristiger Gewinn, **Image** steigen → Arbeitsplätze gesichert und neue geschaffen. Ressourcen sparen senkt Kosten. Wie Umweltschutz im Betrieb konkret aussieht: Kapitel 108. – Buch S. 291–292 · Unterricht
+- **Ökonomisch ↔ sozial:** **häufig Konflikt** – Kosten sparende Maschinen → weniger Arbeitskräfte → Entlassungen. – Buch S. 292
+- Gegenbeispiel **Harmonie ökonomisch ↔ sozial: Kurzarbeit** (Arbeitszeit vorübergehend verkürzt, ganzer Betrieb oder einzelne Abteilungen, Kurzarbeitergeld, Kapitel 121) statt Stellenabbau → Arbeitsplätze bleiben (sozial), im Aufschwung sind die Fachkräfte schon da (ökonomisch). – Buch S. 292 mit Fußnote
+- Dieselbe Kombination kann je nach **Lage und Zeit** Konflikt oder Harmonie sein: teurere Recyclingverpackung ↔ Gewinn = **kurzfristig Konflikt**, langfristig Harmonie möglich (Image) → immer begründen, welche Wirkung gemeint ist. Buchaufgabe „Betriebserhaltung“ (ökonomisch) ↔ „Umweltbewusstsein“ (ökologisch) → meist Harmonie, gelungener Umweltschutz sichert die Existenz. – Buch S. 291–293 · Vorkurs WISO §4
+- **Harmonie** (Ziele helfen sich) ≠ **Neutralität** (nichts miteinander zu tun) – „kein Streit“ reicht nicht für Harmonie · **ko**mplementär (Harmonie) ≠ **ko**nkurrierend (Konflikt) · dieselben Wörter beim **magischen Sechseck** (Ziele des **Staates**) ≠ hier Ziele **eines Unternehmens**. – Vorkurs WISO §4 · Buch S. 291
+
+## 150. 33. Das ökonomische Prinzip – Maximal-, Minimal-, Optimumprinzip; Produktionsfaktoren als Input
+
+- **Knappheit:** Bedürfnisse sind unbegrenzt, Güter und Einkommen **knapp** → dieser Konflikt **zwingt zum Wirtschaften** (planvoll mit knappen Mitteln umgehen). **Bedürfnis** = Gefühl eines Mangels mit dem Wunsch, ihn zu beseitigen. – F-W S. 2 · bpb „ökonomisches Prinzip“ · Vorkurs WISO §1
+- **Ökonomisches Prinzip** = **Wirtschaftlichkeitsprinzip** = ein **Grundsatz** (Handlungsregel), wie man vernünftig wirtschaftet; **drei Formen**. Schlüsselfrage: **Was steht fest?** – Unterricht · F-W S. 1–2 · Gabler „Wirtschaftlichkeitsprinzip“ · bpb
+
+| | fest | gesucht | Beispiel Folie |
+|---|---|---|---|
+| **Maximalprinzip** | **Input** | möglichst **viel Output** | möglichst viele Laptops für genau 10.000 € transportieren |
+| **Minimalprinzip** | **Output** | möglichst **wenig Input** | 1.000 Laptops bei möglichst geringen Transportkosten; laut Folie in der Praxis besonders wichtig |
+| **Optimumprinzip** (auch **Extremumprinzip**) | **nichts** | **bestes Verhältnis** von Output zu Input („Balance“) | Folie: „möglichst viele Laptops bei möglichst geringen Transportkosten“ – wörtlich die Klausurfalle; gemeint: Kosten je Laptop am niedrigsten (eigenes Beispiel) |
+
+Fundstellen: F-W S. 4–7 · Unterricht · bpb „ökonomisches Prinzip“ · Gabler „Wirtschaftlichkeitsprinzip“ · Vorkurs WISO §1
+
+- Der Name sagt, was mit der **offenen** Größe passiert: **Maxi**mal → Ergebnis maximal · **Mini**mal → Einsatz minimal.
+- Optimum rechnen: **Kosten ÷ Menge = Kosten je Stück**, das niedrigste gewinnt. Beispiel: 400 € ÷ 200 = 2,00 € · 900 € ÷ 500 = 1,80 € · **900 € ÷ 1.000 = 0,90 €** · 1.800 € ÷ 1.500 = 1,20 € → LKW voll; nicht die billigste Fahrt, nicht die meisten Laptops. – F-W S. 7 · bpb
+- ⚠ **Klausurfalle:** Folie „möglichst viele Laptops bei möglichst geringen Transportkosten“ / „hoher Nutzen für wenig Aufwand“ – wörtlich unmöglich (geringste Kosten = 0 € = 0 Laptops); gemeint ist das **beste Verhältnis**. **Für die Klausur:** „Mit möglichst wenig möglichst viel“ ist **kein** ökonomisches Prinzip. – F-W S. 4, 7 · Unterricht · bpb · Vorkurs WISO §1
+- Das ökonomische Prinzip ist die **Regel** (wie handeln) ≠ **Produktivität** und **Wirtschaftlichkeit** **messen**, wie gut das Verhältnis ist (Kapitel 146). – Gabler „Wirtschaftlichkeitsprinzip“ · bpb
+- Im Buch 2 heißen Maximal- und Minimalprinzip auch **Maximum-** und **Minimumprinzip** – gleiche Bedeutung; das Optimumprinzip steht dort nicht. – Buch 2 S. 38
+- **Produktionsfaktoren = Input** des Unternehmens: Arbeit, Boden, Kapital (Definition, Boden oder Kapital, Faktoreinkommen: Kapitel 128). Die Folie nennt bei der Arbeit z. B. **Arbeitsstunden** und **Mitarbeiterzahl**. Das Unternehmen **kombiniert** die Faktoren so, dass es seine Ziele erreicht; beim ökonomischen Prinzip geht es um das Verhältnis dieses **Inputs** zum **Output** (Güter, Leistung). – F-W S. 4 · Buch S. 76 · Buch 2 S. 30 · bpb
+- **Brücke zum Kreislauf:** Der Input kommt von den privaten Haushalten; sie bekommen dafür Faktoreinkommen und kaufen damit Konsumgüter (Kapitel 128). Klausurhinweis: Produktionsfaktoren + Kreislauf **prüfungsrelevant** (Kapitel 128). – Buch S. 76–77 · F-K S. 9, 12 · Unterricht
+- ⚠ Folie: Lager und Produktionshallen beim **Boden**, Kapital nur „finanzielle Faktoren“ – richtig: **Hallen und Lager sind Gebäude → Kapital**, Boden ist nur das Grundstück darunter; Kapital ist mehr als Geld (beide Lehrbücher). **Für die Klausur gilt:** Hallen und Lager = Kapital. Fragt eine Aufgabe ausdrücklich nach der Folie: „Kapital (Gebäude) – auf der Folie steht es beim Boden.“ – F-W S. 4 · Buch S. 76 · Buch 2 S. 31 · bpb „Kapital“
+
+## 151. 34. Markt – Angebot, Nachfrage, Gleichgewichtspreis
+
+- **Markt** = Ort, an dem **Angebot und Nachfrage** aufeinandertreffen (Wochenmarkt, Supermarkt, Arbeitsmarkt …). Anbieter und Nachfrager kennst du aus dem Kreislauf (Kapitel 128). Anbieter wollen möglichst viel **Gewinn**, Nachfrager möglichst viel **Nutzen**; über den **Preis** finden sie zusammen. – Buch S. 115
+- Im Unterricht nur als Grafik (Angebots- und Nachfrage**funktion** = Kurve), nicht weiter erklärt; Inhalt nach Buch. – F-W S. 3 · Buch S. 115–124
+- **Nachfrage** = Bedarf, der auf dem Markt erscheint (**Bedarf** = Bedürfnisse mit Kaufkraft, siehe nächster Punkt) · **Gesetz der Nachfrage:** Preis ↑ → Nachfrage ↓ → Kurve **fällt** (Ausnahme: hoher Preis gilt als Qualitätszeichen). – Buch S. 116–117 · Buch 2 S. 25
+- ⚠ **Kaufkraft – zwei Bedeutungen:** hier = **Geld, das du zum Kaufen hast** (ohne Geld keine Nachfrage) ≠ **Kaufkraft des Geldes** (Kapitel 134) = **was du für einen Euro bekommst**, sinkt bei steigenden Preisen. – Buch S. 116, 196–197 · Buch 2 S. 25
+- **Angebot** = Verkaufswünsche auf dem Markt · **Gesetz des Angebots:** Preis ↑ → Angebot ↑ (mehr Gewinn erwartet) → Kurve **steigt**. – Buch S. 119, 124
+- **Gleichgewichtspreis** (Buch auch **Einheitspreis**) = Preis, bei dem Angebot = Nachfrage; zu ihm werden **die meisten Waren** umgesetzt, er **räumt den Markt**; im Diagramm der **Schnittpunkt**. **Gleichgewichtsmenge** = die dort angebotene und nachgefragte Menge. Wer teurer verkaufen oder billiger kaufen will, geht leer aus. – Buch S. 123–124 · bpb „Gleichgewichtspreis“, „Gleichgewichtsmenge“
+- Rechnen: **verkauft wird immer die kleinere Zahl** · **Umsatz = Preis × verkaufte Menge**. Beispiel: 300 € (900 N / 300 A) → 90 000 € · **400 € (600 / 600) → 240 000 €** = Gleichgewicht · 500 € (300 / 900) → 150 000 €. Buch: 62 € × 160 dt = 9 920 €. – Buch S. 117, 123
+
+| | **Angebotslücke** | **Nachfragelücke** |
+|---|---|---|
+| was fehlt? | **Ware** (Angebot < Nachfrage) | **Käufer** (Nachfrage < Angebot) |
+| Preis liegt | **unter** dem Gleichgewichtspreis | **über** dem Gleichgewichtspreis |
+| Preis wird | **steigen** | **sinken** |
+| Marktlage | **Verkäufermarkt** | **Käufermarkt** |
+| anderes Wort | **Nachfrageüberhang** | **Angebotsüberhang** |
+
+Fundstellen: Buch S. 123–124 · bpb „Angebotslücke“, „Nachfragelücke“, „Angebotsüberhang“
+
+- ⚠ **Angebotslücke = Nachfrageüberhang** – Angebots**lücke** und Angebots**überhang** sind **Gegenteile**. Merkhilfe: Das Wort vor „-lücke“ sagt, **was fehlt**. – bpb · Buch S. 123–124
+- Prüfung: LF 1 Marktstruktur der Branche · AP1 Marktbeobachtung (Wettbewerberpreise) · AP2 WiSo Marktformen. – R §2 LF 1, §3.1, §4.4
+
+## 152. 35. Der Businessplan – vom Einfall zum Plan für Bank und Investoren
+
+- Im Unterricht: **Inhalt** des Businessplans prüfungsrelevant, die Schritte grob. – Unterricht
+- **Businessplan** = schriftliches Konzept für eine Gründung; **Grundlage, um die Erfolgschancen** einer Geschäftsidee zu beurteilen; beschreibt **Ziele, Strategien** (Wege) und **Maßnahmen** (Schritte) für meist **3–5 Jahre**. – Buch S. 240 · IHK Schleswig-Holstein
+- Er ist eine **Machbarkeits- und Wirtschaftlichkeitsstudie** (geht das? lohnt es sich?): systematisch vorbereiten, **durchrechnen**, Wissenslücken schließen, Entscheidungen **begründen**. Die Gründerin schreibt ihn **selbst**; Beratung z. B. bei **IHK**, Handwerkskammer, Gründungsinitiativen. – Buch S. 240
+- **Aufgaben** u. a.: Machbarkeit prüfen, Kapitalbedarf, Partner, Schritte der Umsetzung, Basis für **Soll-Ist-Vergleich** (geplant ↔ tatsächlich), Chancen und Risiken, Ziele für die Weiterentwicklung. – Buch S. 240
+- **Adressaten:** die Gründerin selbst · **Investoren** (geben Eigenkapital, erhalten Anteil; Buch: „Beteiligungskapitalgeber“) · **Kreditgeber** (z. B. Banken, Fremdkapital) · wichtige Geschäftspartner · **Agentur für Arbeit** → für sie ein **wichtiges Entscheidungsdokument**. – Buch S. 242–243 · Unterricht · IHK Limburg
+- **Keine festen Regeln** für den Aufbau; meist **Textteil** (Idee und Umsetzung in Worten) + **Zahlenteil** (Finanzierung, Umsatzentwicklung, Wirtschaftlichkeit). Rechnen muss man den Zahlenteil nicht (Buch, FISI-Rahmen). – Buch S. 240 mit Fn. 2 · R §2 LF 1
+
+| Folie (Unterricht) | Buch |
+|---|---|
+| Kurzzusammenfassung (vorn, zuletzt geschrieben) | – |
+| Produktidee | Geschäftsidee/Produkt/Dienstleistung |
+| Unternehmensteam | Gründerperson (Qualifikation, Erfahrung) |
+| Markt und Wettbewerb | Markt/Wettbewerb |
+| Strategie und Marketing | Marketing (Angebot, Preis, Vertrieb, Werbung) |
+| Geschäftssystem, Personal, Organisation und Rechtsform | Organisation/Mitarbeiter/Rechtsform (Wahl begründen) |
+| Realisierungsplan (Schritte der Umsetzung) | – |
+| Risiken | Risiken/Chancen |
+| Ergebnis- und Finanzierungsplanung, Finanzierung | **Finanzplanung** + **Ertragsvorschau** für 3 Jahre |
+| – | Standort |
+
+Fundstellen: F-B S. 3 · Unterricht · Buch S. 240–242 · Existenzgründungsportal
+
+- ⚠ **Folie ↔ Buch-Gliederung** weichen ab (das Buch sagt selbst: keine festen Regeln). **Für die Klausur:** die Folien-Gliederung lernen; die Buch-Namen (z. B. Gründerperson, Standort) sind genauso richtig. – F-B S. 3 · Buch S. 240–242
+- **Finanzplanung** = **Kapitalbedarf**, davon Eigen- und Fremdkapital, Förderprogramme · **Ertragsvorschau** = Prognose für **3 Jahre**: Umsatz, Kosten, Gewinn. ⚠ Buch: „Ertrags**vorschuss**“ – richtig **Ertrags­vorschau** (Blick nach vorn); ein Vorschuss ist vorab ausgezahltes Geld. – Buch S. 242 · IHK Schleswig-Holstein · Existenzgründungsportal
+- **Förderprogramme:** **meist Darlehen** (Kredit, zurückzahlen; günstige Zinsen, lange Laufzeit, oft anfangs tilgungsfrei) · **seltener Zuschüsse** (nicht zurückzahlen). Beispiele: Zuschüsse zur **Gründungsplanung** (vor der Gründung, z. B. Beratungsscheine) · Gründercoaching (nach der Gründung) · Gründungskredite über die **KfW** (Buch: „ERP-Kapital für Gründung“). Gehört in die Finanzplanung. – Buch S. 242–243
+- **Risiken der Selbstständigkeit:** hohe Arbeitsbelastung · große Verantwortung (auch für Mitarbeiter) · Einkommen und Vermögen können verloren gehen · soziale Absicherung fehlt (nicht automatisch rentenversichert) → durch **Recherchieren und Planen** verringern. – Buch S. 238
+- **Leitbild** (Richtung, keine Zahlen) ≠ **Unternehmensziel** (SMART: Kennzahl, Termin) ≠ **Businessplan** (ganzes Konzept mit Zahlenteil, 3–5 Jahre). Die **SWOT-Analyse** (Kapitel 154 und 155) liefert Empfehlungen für den Businessplan. – Buch S. 240 · F-B S. 4
+
+## 153. 36. Zeitmanagement – ALPEN-Methode und Eisenhower-Matrix
+
+- **ALPEN-Methode** = Tagesplan (auch für kleine Projekte) in **5 Schritten**, meist morgens. Schon bekannt aus dem Vorkurs-Skript „Arbeitsmethoden“. – F-A · Unterricht · Fachquellen ALPEN · Vorkurs ITE1
+
+| | Schritt | heißt |
+|---|---|---|
+| **A** | **Aufgaben** aufschreiben | alle Aufgaben, Aktivitäten, Termine auf eine Liste |
+| **L** | **Länge** schätzen | wie lange dauert jede Aufgabe? |
+| **P** | **Pufferzeit** einplanen | freie Zeit für Unvorhergesehenes und Pausen |
+| **E** | **Entscheidungen** treffen | Prioritäten setzen; kürzen, delegieren, verschieben, weglassen – Werkzeug: Eisenhower-Matrix |
+| **N** | **Nachkontrolle** | Plan und Ergebnis vergleichen; Unerledigtes auf morgen; daraus lernen |
+
+Fundstellen: F-A · Unterricht · Fachquellen ALPEN · Vorkurs ITE1
+
+- **60:40-Regel** (Faustregel): **höchstens 60 %** der Zeit fest verplanen, **mindestens 40 % Puffer** (Unterricht: „mindestens 40 %“). **Für die Klausur:** beide Zahlen nennen. Rechnung: 8 h → 0,6 × 8 = **4,8 h** (4 h 48 min) planen, 0,4 × 8 = **3,2 h** (3 h 12 min) Puffer · 7,5 h → 4,5 h / 3 h. – Unterricht · Fachquellen ALPEN · Vorkurs ITE1
+- Nachkontrolle laut Unterricht auch **nach jedem Arbeitsschritt** – selbst, im Team oder mit Rückmeldung vom **Kunden**. – Unterricht · Fachquellen ALPEN
+
+| Feld | wichtig? | dringend? | was tun? |
+|---|---|---|---|
+| **A** | ja | ja | **sofort selbst** erledigen (Server ausgefallen) |
+| **B** | ja | nein | **Termin** festlegen, selbst erledigen (Schulung nächste Woche) |
+| **C** | nein | ja | **delegieren** (Routine-Anruf zum Passwort) |
+| **D** | nein | nein | **Papierkorb** (Werbemail) |
+
+Fundstellen: F-E · Fachquellen Eisenhower · Buch 2 S. 479 (dort Feld B: „in der Zeitplanung berücksichtigen“ = Termin festlegen)
+
+- ⚠ **Eisenhower A–D:** die Feldnamen A–D nach der Grafik aus dem Unterricht lernen. **Wichtig** = bringt mein Ziel voran / schlimme Folgen, wenn es nicht passiert ≠ **dringend** = muss sofort passieren (nur eine Frage der **Zeit**). Dringend ist **nicht** automatisch wichtig (Feld C). – F-E · Fachquellen Eisenhower
+- **Eisenhower-Matrix** (zwei Fragen, 4 Felder A–D mit Handlung) ≠ **ABC-Analyse** (eine Frage: Wert; 3 Klassen A–C, A = größter Wert) · ALPEN-A = Aufgaben aufschreiben ≠ Matrix-A = sofort selbst ≠ ABC-A = größter Wert. – F-E · bpb „ABC-Analyse“ · Vorkurs ITE1
+- Prüfung: AP1 „Arbeitsplanung: … Zeitplan, Terminüberwachung“. – R §3.1
+
+## 154. 37. Das Umfeld analysieren – Umweltanalyse und Stakeholder-Analyse
+
+- Im Unterricht: die **Stakeholder-Analyse** ist **prüfungsrelevant** (SWOT als Ganzes weniger). – Unterricht
+- **SWOT-Analyse** (Bestandsaufnahme vor dem Businessplan) in 3 Schritten: **1. Umweltanalyse** (außen: Chancen und Risiken) → 2. Unternehmensanalyse (innen: Stärken und Schwächen) → 3. SWOT-Matrix (Schritt 2 und 3: Kapitel 155). – F-B S. 4–5 · Gabler „SWOT-Analyse“ · IHK Nordschwarzwald
+- **Umweltanalyse** = Blick nach **außen**: alle wichtigen **Chancen und Risiken**, die den Erfolg beeinflussen können (Buch 2: „externe Sicht“). **„Umwelt“ meint hier das ganze Unternehmensumfeld** (Kapitel 137) – auch Kunden, Lieferanten, Konkurrenten, nicht nur die Natur (kein „Umweltschutz prüfen“). – F-B S. 5–6 · Buch 2 S. 187 · Unterricht · Haufe „SWOT-Analyse“ · Gabler „SWOT-Analyse“
+
+| Ring (Drei-Umwelten-Modell) | anderer Name | Kontrolle des Managements | Beispiele |
+|---|---|---|---|
+| **intern** | – | direkt **steuern** | Mitarbeiter, Ressourcen, Gebäude, Maschinen, Anlagen (→ erst Schritt 2) |
+| **nah** | ≈ **Mikro-Umwelt** | nicht steuern, aber **beeinflussen** | Kunden, Lieferanten, direkte Konkurrenten |
+| **fern** | ≈ **Makro-Umwelt** | **weder** steuern **noch** beeinflussen, nur reagieren | soziokulturell, technologisch, ökonomisch, politisch (+ **ökologisch**) |
+
+Fundstellen: F-B S. 6–8 · Haufe „SWOT-Analyse“ · Kotler (Mikro-/Makroumwelt)
+
+- ⚠ **Ferne Umwelt + ökologisch:** Auf der Folie fehlt **ökologisch** (Natur, Rohstoffe, Umweltschutz); Fachquellen und die Folie „Unternehmensumfeld“ („physikalisch-ökologisch“, Kapitel 137) zählen es dazu. **Für die Klausur:** die vier von der Folie nennen und **ökologisch** ergänzen. – F-B S. 6 · Folie Unternehmen S. 7 · Haufe · Kotler
+- ⚠ **Mikro ≈ nah, Makro ≈ fern** (Mikro wie „mini“: nah dran · Makro wie „maxi“: das ganze Bild) – die Folie setzt die Namen gleich, die Modelle decken sich aber nicht ganz (Kotler hat vier Ebenen). – F-B S. 7–8, 12 · Haufe · Kotler
+- Beispiele: Kunde will 50 PCs mieten = nah, Chance · neuer PC-Händler im Ort = nah, Risiko · Chips knapp und teuer = fern, Risiko · neues Datenschutzgesetz = fern (politisch), Chance · mehr Homeoffice = fern (soziokulturell), Chance · „unsere Techniker können Server“ = intern → Stärke (Schritt 2). – F-B S. 6 · Haufe
+- **Stakeholder-Analyse** (vor allem nahe/Mikro-Umwelt): für jede Anspruchsgruppe zwei Fragen – **Einstellung** (gut / neutral / schlecht) und **Einfluss** (hoch / mittel / gering); Ergebnis als Karte. Zuerst kümmern um Gruppen mit **hohem Einfluss und schlechter Einstellung** (Lernhilfe; z. B. zweifelnde Bank beim Kredit, eigenes Beispiel). – F-B S. 9 · Unterricht
+
+Was die Gruppen wollen und geben: Kapitel 137. Die Folie ergänzt nur wenig:
+
+| Gruppe | neu auf der Folie |
+|---|---|
+| **Wettbewerber** (Konkurrenten; ganz neue Gruppe) | **wollen:** faire Regeln im Wettbewerb, beide verdienen mehr · **geben:** Zusammenarbeit, Wissensaustausch |
+| **Manager** | **geben:** **dispositive Arbeit** (leitend, planend) |
+| **Fremdkapitalgeber** (z. B. Bank) | **wollen:** **Bonität** (= Kreditwürdigkeit) |
+| **Staat und Gesellschaft** | **wollen** auch **sichere Arbeitsplätze** · **geben:** **Subventionen** |
+
+Fundstellen: F-B S. 10–11 · Buch S. 286 · Buch 2 S. 12 (Wettbewerber), S. 15 (Bonität)
+
+- Zusatz, nur kennen: **Kotler** – vier Ebenen: Aufgaben-Umwelt · Konkurrenz-Umwelt · Öffentlichkeit · Makro-Umwelt (= ferne Umwelt). **Porter** – Branchenstrukturanalyse mit **fünf Kräften**: Wettbewerb in der Branche · neue Konkurrenten · Verhandlungsstärke der Lieferanten · der Abnehmer · Ersatzprodukte. – F-B S. 5, 7, 12
+
+| Welche Bereiche? | Folie „Unternehmensumfeld“ (Kapitel 137) | Umweltanalyse, ferne Umwelt (hier) |
+|---|---|---|
+| Namen | ökonomisch · technologisch · physikalisch-ökologisch · **gesellschaftlich** | soziokulturell · technologisch · ökonomisch · **politisch** (+ ökologisch) |
+| neues Gesetz heißt | **gesellschaftlich** (Gesetzgebung) | **politisch** |
+
+Fundstellen: Folie Unternehmen S. 7 · F-B S. 6 · Haufe · Kotler · **Für die Klausur:** Die Namen hängen vom Modell ab – nimm das Modell aus der Aufgabe; ist keins genannt, nenne beide Namen (Lernhilfe, keine Quellenregel).
+- Prüfung: LF 1 Unternehmen mit Markt- und Kundenbeziehungen einordnen, Marktstruktur der Branche · AP1: SWOT als Beispiel. – R §2 LF 1, §3.1
+
+## 155. 38. Das eigene Unternehmen prüfen – Unternehmensanalyse und SWOT im Überblick
+
+- **SWOT-Analyse** in drei Schritten: 1 Umweltanalyse (außen, Kapitel 154) → **2 Unternehmensanalyse** (innen) → **3 SWOT-Matrix** (beides zusammen). Laut Unterricht wichtig: die **ersten beiden Schritte**; die SWOT-Matrix selbst ist für die Prüfung **nicht so wichtig**. – F-B S. 4, 13 · Unterricht
+- **Unternehmensanalyse** = Blick nach **innen**: Wie leistungsfähig ist die eigene Firma, was können wir gut, was schlecht? Drei Teile: **Ressourcenprofil** (Was haben wir?) → **Konkurrenzanalyse** (Was haben die anderen?) → **Stärken-Schwächen-Profil** (Wo sind wir besser oder schlechter?). – F-B S. 13 · Gabler „SWOT-Analyse“
+- **Ressourcenprofil** = Liste der Mittel der Firma: **materiell** (zum Anfassen: Kapital, Grundstück, Gebäude, Anlagen, Arbeitskräfte, Rohstoffe – ähnlich wie die Produktionsfaktoren, Kapitel 128) · **immateriell** (nicht zum Anfassen: technisches Know-how, Qualifikationen, Marken-Image). Diese eine Einteilung reicht. Nur zur Info: Die Folie nennt noch eine zweite Einteilung in Bereiche – sie kündigt fünf an, nennt aber nur vier (physisch, Human-, organisatorisch, technologisch). – F-B S. 14
+- **Konkurrenzanalyse** = die wichtigsten **Mitbewerber** anschauen: wirtschaftliche Lage, Marktposition, Organisation, Sortiment, Beziehungen zu Lieferanten und Kunden; über andere weiß man fast immer weniger als über sich selbst. – F-B S. 15 · Buch 2 S. 183, 186
+
+| | **Primärquelle** | **Sekundärquelle** |
+|---|---|---|
+| heißt | Daten **selbst erheben** | Daten nutzen, die **schon da** sind |
+| Beispiele | Interviews, Befragungen, Messen | Geschäftsberichte, Branchenzeitungen, Fachdatenbanken, Patente |
+| Prüfungswort | **Primärforschung** (Buch 2: Primärerhebung) | **Sekundärforschung** (Buch 2: Sekundärerhebung) |
+
+Fundstellen: F-B S. 15 · Buch 2 S. 183–184 · bpb „Marktforschung“ · R §3.1
+
+- **Stärken-Schwächen-Profil** = eigene Werte **neben die Konkurrenz** legen → Vor- und Nachteile im Wettbewerb. Eine Stärke ist nur eine Stärke **im Vergleich** – im Profil vor allem zur Konkurrenz (Buch 2 nennt drei Vergleiche: Ist-, Zeit-, Konkurrenzvergleich). Beispiel: „Wir liefern in 3 Tagen“ ist eine Schwäche, wenn die Konkurrenz in 1 Tag liefert. – F-B S. 16 · Buch S. 241 · Buch 2 S. 186 · Haufe
+
+| | **hilft uns** | **schadet uns** |
+|---|---|---|
+| **innen** (können wir ändern) | **S** Strengths = Stärken | **W** Weaknesses = Schwächen |
+| **außen** (können wir nicht steuern) | **O** Opportunities = Chancen | **T** Threats = Risiken |
+
+Fundstellen: F-B S. 4, 17 · Buch 2 S. 189 · Gabler „SWOT-Analyse“ · IHK Nordschwarzwald · Prüffrage: „Könnten wir das selbst ändern?“ Ja → Stärke/Schwäche, nein → Chance/Risiko.
+
+- **Schritt 3 (SWOT-Matrix):** Stärken für Chancen nutzen, Schwächen vor Risiken schützen; für jede Kombination eine Strategie. – F-B S. 17 · Buch 2 S. 188–189 · Gabler
+
+| Kombination | Folie (für die Klausur) | Buch 2 |
+|---|---|---|
+| S-O | Matching-Strategie | Ausbauen |
+| W-O | Umwandlungsstrategie | Aufholen |
+| S-T | Neutralisierungsstrategie | Absichern |
+| W-T | Verteidigungsstrategie | Vermeiden |
+
+Fundstellen: F-B S. 17 · Buch 2 S. 189
+
+- ⚠ **Buch 2 ↔ Folie:** Buch 2 beginnt **innen** (Stärken/Schwächen), dann außen; die Folie beginnt **außen**. Am Ende steht dieselbe Matrix. **Für die Klausur:** Reihenfolge und Strategienamen von der Folie. – F-B S. 4, 17 · Buch 2 S. 188–189
+- Beispiel ByteWerk: Server-Zertifikate der Techniker (Konkurrenz hat keine) = **S** · alter, langsamer Webshop = **W** · neues Gesetz verlangt mehr Datensicherheit = **O** (ByteWerk kann Hilfe anbieten; ob Chance oder Risiko, hängt vom Ziel der Firma ab) · Online-Händler mit Kampfpreisen = **T** · „Chips werden teurer“ = außen → Umweltanalyse, nicht Unternehmensanalyse. – Gabler · IHK Nordschwarzwald · Haufe
+- **Primär-/Sekundärforschung** (woher die Infos kommen) ≠ **Primär-/Sekundärsektor** (Wirtschaftsbereiche, Kapitel 132) · Stärke/Schwäche ≠ Chance/Risiko: Tabelle und Prüffrage oben. – bpb
+- Prüfung: AP1 nennt **SWOT** und **Primär- und Sekundärforschung** als Beispiele; LF 1 Marktstruktur der Branche analysieren. Auch der Businessplan fragt nach Stärken und Schwächen gegenüber der Konkurrenz (Kapitel 152). – R §2 LF 1, §3.1 · Buch S. 241
+
+## 156. 39. Aufbauorganisation – Stelle, Instanz, Einliniensystem und Stabliniensystem
+
+- **Aufbauorganisation** = das feste Gerüst der Firma: **wer macht was, wer ist wem unterstellt?** · **Organigramm** = Schaubild dazu aus Kästchen und Linien (Stabsstellen manchmal als Ovale). – Buch 2 S. 127 · Gabler „Aufbauorganisation“, „Organigramm“
+- **Aufbauorganisation** (das Gerüst, siehe oben) ≠ **Ablauforganisation** (in welcher Reihenfolge, wann und wo wird gearbeitet? z. B. Ticket annehmen → prüfen → lösen → schließen). – Buch 2 S. 127 · Gabler · u-form Prüfungstrainer
+
+| Baustein | heißt | Beispiel ByteWerk |
+|---|---|---|
+| **Stelle** | kleinster Baustein: Aufgabenpaket für **eine** Person – **nicht** die Person selbst; bleibt beim Wechsel bestehen | IT-Support |
+| **Instanz** | Stelle **mit Weisungsbefugnis** (darf den Stellen darunter Anweisungen geben) | Leitung Technik |
+| **ausführende Stelle** | Stelle ohne Weisungsbefugnis | IT-Support |
+| **Abteilung** | mehrere Stellen unter **einer** Leitung (Instanz) | Abteilung Technik |
+| **Stabsstelle** | berät eine Instanz, bereitet Entscheidungen vor, darf der Linie **nichts anweisen** | Datenschutz, Assistenz der Geschäftsführung |
+
+Fundstellen: Buch 2 S. 129, 133, 134 · Gabler „Stelle“, „Instanz“, „organisatorischer Teilbereich“, „Stab“ · Leitung hieß im Vorkurs WISO **dispositiver Faktor**; „I report to …“ (Vorkurs ITE1) beschreibt eine Linie im Organigramm.
+
+- **Einliniensystem** = **Grundform** eines Leitungssystems: jede Stelle hat **genau einen** weisungsbefugten Vorgesetzten; ein Vorgesetzter darf **mehrere** Stellen unter sich haben. Weisungen nur von einer Instanz = **Prinzip der Einheit der Auftragserteilung**. Weisungen und Meldungen laufen über den **Dienstweg** (Stufe für Stufe entlang der Linie). Merkhilfe: **Ein**linie = **ein** Auftraggeber. – F-O S. 2 · Buch 2 S. 134 · Gabler „Einliniensystem“, „Dienstweg“
+- Beispiel Dienstweg (eigenes Beispiel): Server fällt aus, neuer kostet 4 000 €, nur die Geschäftsführung darf entscheiden → Lena meldet an Leitung Technik → weiter an Geschäftsführung → „Kaufen!“ → Antwort zurück über Leitung Technik. Klar, wer entscheidet – aber langer Weg, Fehler bei jeder Übergabe möglich. – Buch 2 S. 134
+- **Stabliniensystem** = **Einliniensystem plus Stabsstellen**; die Linie bleibt (jeder hat **einen** direkten Vorgesetzten). Stabsstellen = **Experten** oder **Ausschüsse**, die Instanzen **beraten oder entlasten**; sie dürfen sich meist Infos aus allen Linienstellen holen. Im Organigramm hängen sie **seitlich** an einer Instanz, ohne Stellen darunter. – F-O S. 3 · Buch 2 S. 127, 129, 134 · Unterricht
+- Beispiele für Stabsstellen: Assistenz der Geschäftsleitung, Qualitätsmanagement, Sicherheitsbeauftragte, angestellter Rechtsanwalt; auch die **Datenschutzbeauftragte** kann Stabsstelle sein (keine Pflicht). Die Datenschutzbeauftragte darf dem Admin nicht anweisen „Stell die Backup-Software um!“ – sie berät und empfiehlt der Geschäftsführung; anweisen darf nur die Instanz des Admins (eigenes Beispiel). – Buch 2 S. 129, 134 · Art. 38 DSGVO · IHK Region Stuttgart
+- ⚠ **Berater ↔ Stabsstelle:** Mitschrift-Beispiel „Unternehmensberater, vorübergehend eingestellt“. Genau gilt: Stabsstelle = Stelle **im eigenen Unternehmen** (Teil der Aufbauorganisation). **Angestellt** (auch befristet) → kann Stabsstelle sein · **extern beauftragt** (fremde Beratungsfirma) → **keine** Stabsstelle. – Unterricht · Buch 2 S. 129, 134 · Gabler „Stab“
+
+| | **Einliniensystem** | **Stabliniensystem** |
+|---|---|---|
+| Vorteile | **klare Zuständigkeiten** · **überschaubar** · feste Kommunikationswege | Vorteile der Linie bleiben · Chefs **entlastet** und **besser beraten** · Entscheidungen gründlicher vorbereitet |
+| Nachteile | **lange, langsame Wege** · Chefs oben **überlastet** · Fehler beim Weitergeben · **wenig flexibel** | weiter **lange Wege** · **Streit Stab ↔ Linie** (wer ist zuständig?) · Chef **abhängig** vom Wissen des Stabs |
+
+Fundstellen: Buch 2 S. 134 · Gabler „Einliniensystem“, „Stab-Linienorganisation“
+
+- Das Stabliniensystem soll die Nachteile des Einlinien- **und** des Mehrliniensystems (Kapitel 157) vermeiden: Stäbe entlasten die Chefs, aber jeder behält **einen** Chef. – F-O S. 3 · Buch 2 S. 134 · Gabler „Stab-Linienorganisation“
+- 🎯 **Klausurhinweis:** In der IHK-Prüfung kommt eine Frage zu den Organisationssystemen, z. B. ein **Organigramm erkennen und das System benennen** (Vergleich aller vier: Abschnitt 100 und Kapitel 157). – Unterricht · R §4.4 · Buch 2 S. 136
+- Prüfung: LF 1 „Aufbauorganisation“ · AP2 WiSo „Aufbau und Organisation des Betriebs“, gebundene Aufgaben (ankreuzen, zuordnen; typisch „Aufbau oder Ablauf?“). – R §2 LF 1, §4.4 · u-form Prüfungstrainer
+
+## 157. 40. Mehrliniensystem und Matrixorganisation – mehrere Chefs
+
+- **Mehrliniensystem** (Buch 2: Mehrlinienorganisation; anderer Name **Funktionsmeistersystem**) = eine Stelle bekommt Anweisungen von **mehreren** Instanzen, jede für **ihr Fachgebiet**. Zwei Grundsätze: **Mehrfachunterstellung** (mehrere Chefs) · **Prinzip der kürzesten Wege** (Fach-Chef spricht direkt mit der Stelle, kein Dienstweg). Im Organigramm **kreuzen** sich die Linien. Gehört wie das Einliniensystem zu den **Liniensystemen**. – F-O S. 4 · Buch 2 S. 135 · Gabler „Mehrliniensystem“, „Funktionsmeistersystem“, „Liniensystem“ · BWL-Lexikon
+- ⚠ Folie (Unterricht): Das Mehrliniensystem diene dazu, den Aufbau des Betriebs „überschaubar darzustellen“. Richtig: **Darstellen** tut das **Organigramm** (Kapitel 156); das Mehrliniensystem regelt, **wer wem Anweisungen gibt**. – F-O S. 4 · Buch 2 S. 127, 135 · Gabler
+- Beispiel: Leitung Netzwerk will „sofort Switch konfigurieren“, Leitung IT-Sicherheit „sofort Firewall-Regel“ – Lena lernt direkt von Fachleuten, aber wer hat Vorrang? Nicht geregelt → Überforderung. – Buch 2 S. 135 · Gabler · BWL-Lexikon
+- **Matrixorganisation** (Matrixsystem) = Firma **gleichzeitig nach zwei Merkmalen** (Dimensionen) gegliedert, z. B. **Funktion × Produkt** → ein **Gitter**; wer im Kreuzungsfeld sitzt, hat **zwei gleichberechtigte** Chefs (Spalte + Zeile); wichtige Entscheidungen treffen sie gemeinsam. Die Matrix ist ein **spezielles Mehrliniensystem** (Buch 2: Weiterentwicklung des Mehrliniensystems). – F-O S. 5 · Unterricht · Buch 2 S. 135 · Gabler „Matrixorganisation“ · bpb „Aufbauorganisation“
+- Nur kennen: **Spartenorganisation** = Aufgaben **nur** nach Produkten (Sparten, z. B. „Computer und Zubehör“) gebündelt. – Buch 2 S. 131 · Gabler „Spartenorganisation“
+
+| | **Mehrliniensystem** | **Matrixorganisation** |
+|---|---|---|
+| Vorteile | **Spezialisten** als Chefs (Spezialisierung durch Funktionsteilung, Fachautorität) · Mitarbeiter **flexibel einsetzbar** · **kurze, schnelle Wege** · Chefs entlastet | **zwei Sichtweisen** → bessere Ergebnisse · **Teamarbeit** · stärker an Produkten und Arbeitsabläufen ausgerichtet |
+| Nachteile | **Kompetenzüberschneidungen** (Zuständigkeiten schwer abzugrenzen) → Konflikte, **widersprüchliche Anweisungen** · Mitarbeiter **überfordert** · unklar, wer verantwortlich ist | **Streit** um Zuständigkeiten und Einsatz der Leute · Aufgaben **ungleich verteilt** · viel **Abstimmung**, Entscheidungen dauern · unklar, wem Erfolg/Misserfolg gehört |
+
+Fundstellen: F-O S. 4 · Buch 2 S. 135 · Gabler · BWL-Lexikon · Merksatz Mehrlinien: schneller und fachkundiger – aber mehr Streit.
+
+- ⚠ Folie (Unterricht): Bei der Matrix würden „Aufgaben aus einem Projekt“ verteilt. Richtig: Die Matrix ist ein **dauerhafter** Aufbau nach zwei Merkmalen; **Projekte** sind nur **eine** mögliche zweite Richtung. – F-O S. 5 · Buch 2 S. 135 · Gabler „Matrixorganisation“
+
+| | **Matrixorganisation** | **Projektorganisation** |
+|---|---|---|
+| Dauer | **dauerhaft** – so ist die Firma aufgebaut | **befristet** – nur solange das Projekt läuft |
+| Frage | Wie ist die ganze Firma gegliedert? | Wer ist für **dieses** Projekt zuständig? |
+| Beispiel | ByteWerk immer Funktion × Produkt | ByteWerk zieht 6 Monate lang ins neue Gebäude um |
+
+Fundstellen: Buch 2 S. 135, 493–494 · Gabler „Matrixorganisation“, „Projektorganisation“
+
+- **Matrix-Projektorganisation:** Projektleitung gibt **fachliche** Anweisungen für das Projekt, die Abteilungsleitung bleibt **disziplinarisch** Chef (Personalfragen wie Urlaub) → zwei weisungsbefugte Stellen. „Die Leute bleiben in ihrer Abteilung“ allein reicht nicht (gibt es auch, wenn die Projektleitung nur berät); nicht jede Matrix hat mit Projekten zu tun. – Buch 2 S. 493–494 · Gabler „Projektorganisation“
+- Die **vier Systeme erkennen** (Organigramm): Tabelle in Abschnitt 100 („Organisationssysteme im Vergleich“). 🎯 Klausurhinweis wie Kapitel 156: Organigramm erkennen, System benennen; typisch auch Vor-/Nachteile einem System zuordnen. – Unterricht · R §4.4 · Buch 2 S. 136
+- Im IT-Alltag: Wer zwei Chefs mit widersprüchlichen Aufträgen hat, sollte **nachfragen**, welcher Vorrang hat. – Lernhilfe
+
 ---
 
-Stand 09.12.2026 · geprüft (Fach-, Verständlichkeits-, Vollständigkeitsprüfung)
+Stand 10.12.2026 · geprüft (Fach-, Verständlichkeits-, Vollständigkeitsprüfung) · Kapitel 155–157 und tagesübergreifende Zusammenführung Tag 1–3 nach den geprüften Modulen nachgetragen (10.12.2026)

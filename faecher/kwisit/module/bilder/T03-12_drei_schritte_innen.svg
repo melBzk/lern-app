@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 590" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>SWOT-Analyse als Treppe mit drei Stufen von unten nach oben. Stufe 1 blass, schon gelernt in T03-11: Fernglas – Umweltanalyse, nach außen schauen: Chancen und Risiken. Stufe 2 hervorgehoben und am größten: Spiegel – Unternehmensanalyse, nach innen schauen: Stärken und Schwächen. Sie hat drei Teile nacheinander: a Ressourcenprofil – was haben wir? b Konkurrenzanalyse – was haben die anderen? c Stärken-Schwächen-Profil – wo sind wir besser oder schlechter? Stufe 3 blass: zwei Puzzleteile – SWOT-Matrix, beides zusammen. Oben rechts führt ein Pfeil zum Businessplan.</title>
+<rect width="400" height="590" fill="#fff"/>
+<text x="16" y="30" font-size="18" font-weight="700" fill="#102E69">SWOT-Analyse:</text>
+<text x="16" y="52" font-size="18" font-weight="700" fill="#102E69">3 Stufen</text>
+
+<!-- Businessplan oben rechts -->
+<path d="M300,12 H336 L348,24 V70 H300 Z" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<path d="M336,12 V24 H348" fill="none" stroke="#102E69" stroke-width="2"/>
+<path d="M308,36 H340 M308,46 H340 M308,56 H330" stroke="#102E69" stroke-width="2"/>
+<text x="290" y="46" text-anchor="end" font-size="15" font-weight="700" fill="#102E69">Businessplan</text>
+<path d="M324,106 V86" stroke="#102E69" stroke-width="3"/>
+<path d="M316,88 H332 L324,76 Z" fill="#102E69"/>
+
+<!-- Stufe 3 (oben, blass) -->
+<rect x="150" y="108" width="242" height="78" rx="8" fill="#F5F6F8" stroke="#C7CCD4" stroke-width="2"/>
+<path d="M162,128 H184 V134 A6,6 0 1 1 184,146 V152 H162 Z" fill="#9CA3AF"/>
+<path d="M192,128 H214 V152 H192 V146 A6,6 0 1 0 192,134 Z" fill="#C7CCD4" stroke="#9CA3AF" stroke-width="1.5"/>
+<circle cx="238" cy="130" r="12" fill="#9CA3AF"/>
+<text x="238" y="135" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">3</text>
+<text x="256" y="136" font-size="16" font-weight="700" fill="#4B5563">SWOT-Matrix</text>
+<text x="228" y="166" font-size="14" fill="#4B5563">beides zusammen</text>
+
+<!-- Pfeil 2 -> 3 -->
+<path d="M110,192 V160 H140" fill="none" stroke="#9CA3AF" stroke-width="3"/>
+<path d="M138,153 L150,160 L138,167 Z" fill="#9CA3AF"/>
+
+<!-- Stufe 2 (hervorgehoben) -->
+<rect x="70" y="196" width="322" height="290" rx="10" fill="#FFF4EA" stroke="#D9690B" stroke-width="2.5"/>
+<!-- Spiegel -->
+<ellipse cx="104" cy="234" rx="18" ry="24" fill="#DCE6F5" stroke="#102E69" stroke-width="3"/>
+<path d="M95,224 L104,214 M95,238 L112,220" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+<path d="M104,258 V268 M92,270 H116" stroke="#102E69" stroke-width="3" stroke-linecap="round"/>
+<circle cx="144" cy="222" r="13" fill="#D9690B"/>
+<text x="144" y="227" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">2</text>
+<text x="164" y="228" font-size="17" font-weight="700" fill="#102E69">Unternehmens-</text>
+<text x="164" y="248" font-size="17" font-weight="700" fill="#102E69">analyse</text>
+<text x="132" y="272" font-size="14" fill="#222">nach <tspan font-weight="700">innen</tspan> schauen:</text>
+<text x="132" y="291" font-size="15" font-weight="700" fill="#D9690B">Stärken und Schwächen</text>
+
+<!-- Teile a b c -->
+<rect x="82" y="304" width="298" height="46" rx="6" fill="#fff" stroke="#102E69" stroke-width="1.5"/>
+<circle cx="100" cy="327" r="11" fill="#102E69"/>
+<text x="100" y="332" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">a</text>
+<text x="118" y="322" font-size="14" font-weight="700" fill="#102E69">Ressourcenprofil</text>
+<text x="118" y="340" font-size="14" fill="#222">Was haben wir?</text>
+<path d="M226,352 V360" stroke="#102E69" stroke-width="2.5"/>
+<path d="M220,358 H232 L226,366 Z" fill="#102E69"/>
+
+<rect x="82" y="368" width="298" height="46" rx="6" fill="#fff" stroke="#102E69" stroke-width="1.5"/>
+<circle cx="100" cy="391" r="11" fill="#102E69"/>
+<text x="100" y="396" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">b</text>
+<text x="118" y="386" font-size="14" font-weight="700" fill="#102E69">Konkurrenzanalyse</text>
+<text x="118" y="404" font-size="14" fill="#222">Was haben die anderen?</text>
+<path d="M226,416 V424" stroke="#102E69" stroke-width="2.5"/>
+<path d="M220,422 H232 L226,430 Z" fill="#102E69"/>
+
+<rect x="82" y="432" width="298" height="46" rx="6" fill="#fff" stroke="#102E69" stroke-width="1.5"/>
+<circle cx="100" cy="455" r="11" fill="#102E69"/>
+<text x="100" y="460" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">c</text>
+<text x="118" y="450" font-size="14" font-weight="700" fill="#102E69">Stärken-Schwächen-Profil</text>
+<text x="118" y="468" font-size="14" fill="#222">Wo sind wir besser oder schlechter?</text>
+
+<!-- Pfeil 1 -> 2 -->
+<path d="M36,500 V420 H60" fill="none" stroke="#9CA3AF" stroke-width="3"/>
+<path d="M58,413 L70,420 L58,427 Z" fill="#9CA3AF"/>
+
+<!-- Stufe 1 (unten, blass) -->
+<rect x="8" y="502" width="384" height="80" rx="8" fill="#F5F6F8" stroke="#C7CCD4" stroke-width="2"/>
+<!-- Fernglas -->
+<rect x="20" y="524" width="16" height="24" rx="4" fill="#9CA3AF"/>
+<rect x="40" y="524" width="16" height="24" rx="4" fill="#9CA3AF"/>
+<rect x="34" y="530" width="8" height="10" fill="#9CA3AF"/>
+<circle cx="28" cy="552" r="8" fill="#C7CCD4" stroke="#9CA3AF" stroke-width="3"/>
+<circle cx="48" cy="552" r="8" fill="#C7CCD4" stroke="#9CA3AF" stroke-width="3"/>
+<circle cx="84" cy="526" r="12" fill="#9CA3AF"/>
+<text x="84" y="531" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">1</text>
+<text x="102" y="532" font-size="16" font-weight="700" fill="#4B5563">Umweltanalyse</text>
+<text x="226" y="531" font-size="13" fill="#6B7280">schon gelernt: T03-11</text>
+<text x="72" y="566" font-size="14" fill="#4B5563">nach außen schauen: Chancen und Risiken</text>
+</svg>

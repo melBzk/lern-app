@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 518" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Organigramm der ByteWerk GmbH. Oben die Geschäftsführung, darunter die Leitung Technik und die Leitung Kaufmännisch. Unter der Leitung Technik hängen die Stellen PC-Montage, IT-Support (Lena) und Azubi FISI, unter der Leitung Kaufmännisch Einkauf, Buchhaltung und Vertrieb. Jede Stelle ist mit einer Linie nach oben verbunden. Die drei Kästchen mit Krone sind Instanzen und dürfen anweisen. Die Leitung Technik und ihre drei Stellen sind gestrichelt umrahmt: die Abteilung Technik. Unten erklärt ein Kasten: Kästchen = Stelle, Krone = Instanz, Linie = ist unterstellt, Rahmen = Abteilung.</title>
+<rect width="400" height="518" fill="#fff"/>
+<text x="200" y="24" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Organigramm der ByteWerk GmbH</text>
+<rect x="4" y="128" width="192" height="232" rx="12" fill="#F1F6FD" stroke="#6C9BD2" stroke-width="2" stroke-dasharray="7 5"/>
+<rect x="118" y="42" width="164" height="40" rx="8" fill="#102E69"/>
+<text x="200" y="67" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Geschäftsführung</text>
+<path d="M124.0,47.0 L124.0,36.0 L129.0,41.0 L134.0,33.0 L139.0,41.0 L144.0,36.0 L144.0,47.0 Z" fill="#D9690B" stroke="#fff" stroke-width="1"/>
+<path d="M200,82 V112 M98,112 H302 M98,112 V138 M302,112 V138" stroke="#102E69" stroke-width="2.5" fill="none"/>
+<rect x="12" y="138" width="176" height="40" rx="8" fill="#102E69"/>
+<text x="100" y="163" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Leitung Technik</text>
+<path d="M18.0,143.0 L18.0,132.0 L23.0,137.0 L28.0,129.0 L33.0,137.0 L38.0,132.0 L38.0,143.0 Z" fill="#D9690B" stroke="#fff" stroke-width="1"/>
+<rect x="212" y="138" width="176" height="40" rx="8" fill="#102E69"/>
+<text x="300" y="163" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Leitung Kaufmännisch</text>
+<path d="M218.0,143.0 L218.0,132.0 L223.0,137.0 L228.0,129.0 L233.0,137.0 L238.0,132.0 L238.0,143.0 Z" fill="#D9690B" stroke="#fff" stroke-width="1"/>
+<path d="M176,178 V306" stroke="#102E69" stroke-width="2.5"/>
+<path d="M224,178 V306" stroke="#102E69" stroke-width="2.5"/>
+<path d="M164,214 H176 M224,214 H236" stroke="#102E69" stroke-width="2.5"/>
+<rect x="24" y="196" width="140" height="36" rx="8" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+<text x="94" y="219" text-anchor="middle" font-size="13" fill="#102E69">PC-Montage</text>
+<rect x="236" y="196" width="140" height="36" rx="8" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+<text x="306" y="219" text-anchor="middle" font-size="13" fill="#102E69">Einkauf</text>
+<path d="M164,260 H176 M224,260 H236" stroke="#102E69" stroke-width="2.5"/>
+<rect x="24" y="242" width="140" height="36" rx="8" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+<text x="94" y="265" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">IT-Support (Lena)</text>
+<rect x="236" y="242" width="140" height="36" rx="8" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+<text x="306" y="265" text-anchor="middle" font-size="13" fill="#102E69">Buchhaltung</text>
+<path d="M164,306 H176 M224,306 H236" stroke="#102E69" stroke-width="2.5"/>
+<rect x="24" y="288" width="140" height="36" rx="8" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+<text x="94" y="311" text-anchor="middle" font-size="13" fill="#102E69">Azubi FISI</text>
+<rect x="236" y="288" width="140" height="36" rx="8" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+<text x="306" y="311" text-anchor="middle" font-size="13" fill="#102E69">Vertrieb</text>
+<text x="100" y="348" text-anchor="middle" font-size="14" font-weight="700" fill="#3F6FA8">Abteilung Technik</text>
+<g transform="translate(0,-22)">
+<rect x="8" y="394" width="384" height="138" rx="10" fill="#F5F6F8" stroke="#C7CCD4" stroke-width="1.5"/>
+<text x="20" y="416" text-anchor="start" font-size="14" font-weight="700" fill="#102E69">So liest du das Bild:</text>
+<rect x="20" y="428" width="34" height="20" rx="5" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+<text x="66" y="443" text-anchor="start" font-size="14" fill="#222"><tspan font-weight="700">Kästchen</tspan> = Stelle (Aufgabenpaket)</text>
+<rect x="20" y="458" width="34" height="18" rx="5" fill="#102E69"/><path d="M22.5,462.5 L22.5,454.2 L26.2,458.0 L30.0,452.0 L33.8,458.0 L37.5,454.2 L37.5,462.5 Z" fill="#D9690B" stroke="#fff" stroke-width="1"/>
+<text x="66" y="470" text-anchor="start" font-size="14" fill="#222"><tspan font-weight="700">Krone</tspan> = Instanz (darf anweisen)</text>
+<path d="M37,480 V500" stroke="#102E69" stroke-width="2.5"/>
+<text x="66" y="496" text-anchor="start" font-size="14" fill="#222"><tspan font-weight="700">Linie</tspan> = ist unterstellt</text>
+<rect x="20" y="506" width="34" height="20" rx="5" fill="#F1F6FD" stroke="#6C9BD2" stroke-width="2" stroke-dasharray="5 3"/>
+<text x="66" y="521" text-anchor="start" font-size="14" fill="#222"><tspan font-weight="700">Rahmen</tspan> = Abteilung</text>
+</g>
+</svg>

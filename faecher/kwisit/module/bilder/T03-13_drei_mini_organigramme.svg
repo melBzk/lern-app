@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Drei kleine Organigramme derselben Firma, beschriftet A, B und C. A: Chef oben, darunter zwei Leitungen, darunter je zwei Stellen; jede Stelle hat genau eine Linie nach oben. B: wie A, zusätzlich ein grünes Kästchen Rechtsberatung seitlich am Chef mit waagerechter Linie, ohne Stellen darunter. C, grau abgeschwächt: oben die Leitungen Technik und Vertrieb, darunter zwei Stellen; jede Stelle hat zwei Linien nach oben, zu beiden Leitungen. Hinweis: kommt in T03-14.</title>
+<rect width="400" height="600" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">Welches Organigramm ist welches System?</text>
+<circle cx="24" cy="63" r="17" fill="#102E69"/><text x="24" y="70" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">A</text>
+<path d="M225,78 V91 M140,91 H310 M140,91 V104 M310,91 V104" stroke="#102E69" stroke-width="2.5" fill="none"/>
+<rect x="175" y="48" width="100" height="30" rx="7" fill="#102E69"/><text x="225.0" y="68" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Chef</text>
+<line x1="90" y1="164" x2="124" y2="134" stroke="#102E69" stroke-width="2.5" fill="none"/>
+<line x1="178" y1="164" x2="156" y2="134" stroke="#102E69" stroke-width="2.5" fill="none"/>
+<line x1="266" y1="164" x2="294" y2="134" stroke="#102E69" stroke-width="2.5" fill="none"/>
+<line x1="354" y1="164" x2="326" y2="134" stroke="#102E69" stroke-width="2.5" fill="none"/>
+<rect x="80" y="104" width="120" height="30" rx="7" fill="#102E69"/><text x="140.0" y="124" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Leitung</text><rect x="250" y="104" width="120" height="30" rx="7" fill="#102E69"/><text x="310.0" y="124" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Leitung</text>
+<rect x="52" y="164" width="76" height="30" rx="7" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/><text x="90" y="184" text-anchor="middle" font-size="13" fill="#102E69">Stelle</text>
+<rect x="140" y="164" width="76" height="30" rx="7" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/><text x="178" y="184" text-anchor="middle" font-size="13" fill="#102E69">Stelle</text>
+<rect x="228" y="164" width="76" height="30" rx="7" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/><text x="266" y="184" text-anchor="middle" font-size="13" fill="#102E69">Stelle</text>
+<rect x="316" y="164" width="76" height="30" rx="7" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/><text x="354" y="184" text-anchor="middle" font-size="13" fill="#102E69">Stelle</text>
+<line x1="10" y1="212" x2="390" y2="212" stroke="#C7CCD4" stroke-width="1.5" stroke-dasharray="6 5"/>
+<circle cx="24" cy="243" r="17" fill="#102E69"/><text x="24" y="250" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">B</text>
+<path d="M225,258 V315 M140,315 H310 M140,315 V328 M310,315 V328" stroke="#102E69" stroke-width="2.5" fill="none"/>
+<path d="M172,284 H225" stroke="#2F7A22" stroke-width="3" fill="none"/>
+<rect x="52" y="268" width="120" height="32" rx="7" fill="#E7F3E3" stroke="#2F7A22" stroke-width="2.5"/><text x="112" y="289" text-anchor="middle" font-size="13" font-weight="700" fill="#2F7A22">Rechtsberatung</text>
+<rect x="175" y="228" width="100" height="30" rx="7" fill="#102E69"/><text x="225.0" y="248" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Chef</text>
+<line x1="90" y1="388" x2="124" y2="358" stroke="#102E69" stroke-width="2.5" fill="none"/>
+<line x1="178" y1="388" x2="156" y2="358" stroke="#102E69" stroke-width="2.5" fill="none"/>
+<line x1="266" y1="388" x2="294" y2="358" stroke="#102E69" stroke-width="2.5" fill="none"/>
+<line x1="354" y1="388" x2="326" y2="358" stroke="#102E69" stroke-width="2.5" fill="none"/>
+<rect x="80" y="328" width="120" height="30" rx="7" fill="#102E69"/><text x="140.0" y="348" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Leitung</text><rect x="250" y="328" width="120" height="30" rx="7" fill="#102E69"/><text x="310.0" y="348" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Leitung</text>
+<rect x="52" y="388" width="76" height="30" rx="7" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/><text x="90" y="408" text-anchor="middle" font-size="13" fill="#102E69">Stelle</text>
+<rect x="140" y="388" width="76" height="30" rx="7" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/><text x="178" y="408" text-anchor="middle" font-size="13" fill="#102E69">Stelle</text>
+<rect x="228" y="388" width="76" height="30" rx="7" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/><text x="266" y="408" text-anchor="middle" font-size="13" fill="#102E69">Stelle</text>
+<rect x="316" y="388" width="76" height="30" rx="7" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/><text x="354" y="408" text-anchor="middle" font-size="13" fill="#102E69">Stelle</text>
+<line x1="10" y1="434" x2="390" y2="434" stroke="#C7CCD4" stroke-width="1.5" stroke-dasharray="6 5"/>
+<circle cx="24" cy="467" r="17" fill="#9CA3AF"/><text x="24" y="474" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">C</text>
+<g opacity="0.95">
+<line x1="152" y1="532" x2="132" y2="482" stroke="#9CA3AF" stroke-width="2.5" fill="none"/>
+<line x1="168" y1="532" x2="298" y2="482" stroke="#9CA3AF" stroke-width="2.5" fill="none"/>
+<line x1="282" y1="532" x2="152" y2="482" stroke="#9CA3AF" stroke-width="2.5" fill="none"/>
+<line x1="298" y1="532" x2="318" y2="482" stroke="#9CA3AF" stroke-width="2.5" fill="none"/>
+<rect x="80" y="452" width="120" height="30" rx="7" fill="#E5E7EB" stroke="#9CA3AF" stroke-width="2"/><text x="140" y="472" text-anchor="middle" font-size="13" font-weight="700" fill="#4B5563">Technik</text>
+<rect x="250" y="452" width="120" height="30" rx="7" fill="#E5E7EB" stroke="#9CA3AF" stroke-width="2"/><text x="310" y="472" text-anchor="middle" font-size="13" font-weight="700" fill="#4B5563">Vertrieb</text>
+<rect x="122" y="532" width="76" height="30" rx="7" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="2"/><text x="160" y="552" text-anchor="middle" font-size="13" fill="#4B5563">Stelle</text>
+<rect x="252" y="532" width="76" height="30" rx="7" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="2"/><text x="290" y="552" text-anchor="middle" font-size="13" fill="#4B5563">Stelle</text>
+</g>
+<text x="200" y="588" text-anchor="middle" font-size="14" font-weight="700" fill="#4B5563" font-style="italic">kommt in T03-14</text>
+</svg>

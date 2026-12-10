@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 620" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Praxisfall: Lokalzeitung mit fünf nummerierten Meldungen. 1 Theatermaske: Stadttheater spart an der Werbung, das Minus soll kleiner werden. 2 Wassertropfen: Wasserwerk – der Preis deckt genau die Kosten. 3 Blitz und Bus: Stadtwerke – Strom-Gewinn gleicht das Minus der Stadtbusse aus. 4 Gasflamme mit Häusern: Stadtwerke – jedes Haus bekommt genug Gas. 5 PC mit Firmenschild: ByteWerk GmbH will so viel Gewinn wie möglich. Darunter fünf leere Felder zum Zuordnen: Bedarfsdeckung, Verlustminimierung, Kostendeckung, angemessener Gewinn, Gewinnmaximierung (privat).</title>
+<rect width="400" height="620" fill="#fff"/>
+
+<!-- Zeitung -->
+<rect x="8" y="8" width="384" height="384" rx="4" fill="#FAFAF7" stroke="#374151" stroke-width="2"/>
+<text x="200" y="40" text-anchor="middle" font-size="20" font-weight="700" fill="#102E69">Lokalzeitung</text>
+<line x1="20" y1="52" x2="380" y2="52" stroke="#374151" stroke-width="2"/>
+<g stroke="#D1D5DB" stroke-width="1.5">
+<line x1="20" y1="122" x2="380" y2="122"/><line x1="20" y1="190" x2="380" y2="190"/>
+<line x1="20" y1="258" x2="380" y2="258"/><line x1="20" y1="326" x2="380" y2="326"/>
+</g>
+
+<!-- Nummern -->
+<g fill="#102E69"><circle cx="30" cy="70" r="11"/><circle cx="30" cy="138" r="11"/><circle cx="30" cy="206" r="11"/><circle cx="30" cy="274" r="11"/><circle cx="30" cy="342" r="11"/></g>
+<g font-size="13" font-weight="700" fill="#fff" text-anchor="middle"><text x="30" y="75">1</text><text x="30" y="143">2</text><text x="30" y="211">3</text><text x="30" y="279">4</text><text x="30" y="347">5</text></g>
+
+<!-- 1 Theatermaske -->
+<path d="M52,70 Q52,62 60,62 H86 Q94,62 94,70 V84 Q94,110 73,110 Q52,110 52,84 Z" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<path d="M60,77 q5,-5 10,0" fill="none" stroke="#102E69" stroke-width="2.5"/>
+<path d="M76,77 q5,-5 10,0" fill="none" stroke="#102E69" stroke-width="2.5"/>
+<path d="M62,92 Q73,103 84,92 Z" fill="#B91C1C"/>
+
+<!-- 2 Wassertropfen -->
+<path d="M73,132 C60,150 58,162 73,170 C88,162 86,150 73,132 Z" fill="#1F6FD1"/>
+<path d="M67,155 q0,8 6,10" fill="none" stroke="#fff" stroke-width="2"/>
+
+<!-- 3 Blitz und Bus -->
+<path d="M62,198 L52,220 H60 L55,240 L72,214 H64 L70,198 Z" fill="#E0B000" stroke="#8A6A00" stroke-width="1"/>
+<rect x="74" y="212" width="26" height="20" rx="3" fill="#2F7A22"/>
+<rect x="77" y="215" width="8" height="7" fill="#fff"/><rect x="88" y="215" width="8" height="7" fill="#fff"/>
+<circle cx="80" cy="233" r="3" fill="#222"/><circle cx="94" cy="233" r="3" fill="#222"/>
+
+<!-- 4 Gasflamme mit Häusern -->
+<path d="M73,264 C63,277 62,287 73,292 C84,287 83,277 73,264 Z" fill="#D9690B"/>
+<path d="M50,310 V298 L58,291 L66,298 V310 Z" fill="#fff" stroke="#102E69" stroke-width="1.8"/>
+<path d="M80,310 V298 L88,291 L96,298 V310 Z" fill="#fff" stroke="#102E69" stroke-width="1.8"/>
+
+<!-- 5 PC mit Firmenschild -->
+<rect x="50" y="334" width="40" height="28" rx="2" fill="#102E69"/>
+<rect x="54" y="338" width="32" height="20" fill="#DCE6F7"/>
+<rect x="64" y="362" width="12" height="6" fill="#102E69"/>
+<rect x="56" y="368" width="28" height="4" rx="1" fill="#102E69"/>
+<rect x="64" y="342" width="12" height="6" fill="#102E69"/>
+<line x1="94" y1="340" x2="94" y2="372" stroke="#6B7280" stroke-width="2"/>
+<rect x="92" y="332" width="14" height="10" rx="1" fill="#D9690B"/>
+
+<!-- Meldungen -->
+<g font-size="14" font-weight="700" fill="#102E69">
+<text x="114" y="80">Stadttheater spart an</text>
+<text x="114" y="148">Wasserwerk: Preis deckt</text>
+<text x="114" y="216">Stadtwerke verdienen am</text>
+<text x="114" y="284">Stadtwerke: jedes Haus</text>
+<text x="114" y="352">ByteWerk GmbH will so</text>
+</g>
+<g font-size="13">
+<text x="114" y="99">der Werbung – das Minus</text>
+<text x="114" y="116">soll kleiner werden</text>
+<text x="114" y="167">genau die Kosten</text>
+<text x="114" y="235">Strom und gleichen damit</text>
+<text x="114" y="252">das Minus der Stadtbusse aus</text>
+<text x="114" y="303">bekommt genug Gas</text>
+<text x="114" y="371">viel Gewinn wie möglich</text>
+</g>
+
+<!-- Zuordnen -->
+<text x="8" y="422" font-size="15" font-weight="700" fill="#B35A00">Ordne zu: Welche Nummer passt?</text>
+<g fill="#fff" stroke="#102E69" stroke-width="1.5">
+<rect x="8" y="434" width="384" height="32" rx="6"/>
+<rect x="8" y="470" width="384" height="32" rx="6"/>
+<rect x="8" y="506" width="384" height="32" rx="6"/>
+<rect x="8" y="542" width="384" height="32" rx="6"/>
+<rect x="8" y="578" width="384" height="32" rx="6"/>
+</g>
+<g fill="#fff" stroke="#D9690B" stroke-width="2" stroke-dasharray="4 3">
+<rect x="16" y="439" width="30" height="22" rx="3"/>
+<rect x="16" y="475" width="30" height="22" rx="3"/>
+<rect x="16" y="511" width="30" height="22" rx="3"/>
+<rect x="16" y="547" width="30" height="22" rx="3"/>
+<rect x="16" y="583" width="30" height="22" rx="3"/>
+</g>
+<g font-size="14" fill="#102E69">
+<text x="58" y="455">Bedarfsdeckung</text>
+<text x="58" y="491">Verlustminimierung</text>
+<text x="58" y="527">Kostendeckung</text>
+<text x="58" y="563">angemessener Gewinn</text>
+<text x="58" y="599">Gewinnmaximierung (privat)</text>
+</g>
+</svg>

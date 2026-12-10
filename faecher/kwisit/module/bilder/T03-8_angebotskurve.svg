@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 450" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Die Angebotskurve. Senkrechte Achse: Preis, waagerechte Achse: Menge. Die rote Angebotskurve A steigt von links unten nach rechts oben. Markiert: Bei 300 Euro je Grafikkarte werden 300 Stück angeboten, bei 500 Euro 900 Stück. Merkhilfe: Preis rauf, Angebot rauf.</title>
+<rect width="400" height="450" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Angebot: je teurer, desto mehr</text>
+
+<!-- Achsen -->
+<g stroke="#102E69" stroke-width="2.5" fill="none"><path d="M60,62 V370 H386"/></g>
+<g fill="#102E69"><path d="M53,66 L60,54 L67,66 Z"/><path d="M382,363 L394,370 L382,377 Z"/></g>
+<text x="60" y="47" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">Preis</text>
+<text x="392" y="358" text-anchor="end" font-size="15" font-weight="700" fill="#102E69">Menge</text>
+
+<!-- Hilfslinien -->
+<g stroke="#6B7280" stroke-width="1.5" stroke-dasharray="5 4" fill="none">
+<path d="M60,300 H150 V370"/><path d="M60,120 H330 V370"/>
+</g>
+<g font-size="13" fill="#374151">
+<text x="54" y="125" text-anchor="end">500 €</text><text x="54" y="305" text-anchor="end">300 €</text>
+<text x="150" y="389" text-anchor="middle">300</text><text x="330" y="389" text-anchor="middle">900</text>
+</g>
+
+<!-- Angebotskurve -->
+<line x1="105" y1="345" x2="360" y2="90" stroke="#C62828" stroke-width="5" stroke-linecap="round"/>
+<text x="392" y="70" text-anchor="end" font-size="15" font-weight="700" fill="#A31F1F">Angebotskurve A</text>
+
+<!-- Punkte -->
+<g fill="#C62828" stroke="#fff" stroke-width="2"><circle cx="150" cy="300" r="7"/><circle cx="330" cy="120" r="7"/></g>
+<g font-size="14" font-weight="700" fill="#A31F1F">
+<text x="318" y="92" text-anchor="end">500 € → 900 Stück</text>
+<text x="318" y="110" text-anchor="end">angeboten</text>
+<text x="162" y="324">300 € → 300 Stück</text>
+<text x="162" y="342">angeboten</text>
+</g>
+
+<!-- Verkäufer-Symbol: Kiste -->
+<g fill="#E8C9A0" stroke="#8A5A2B" stroke-width="1.5"><rect x="230" y="232" width="40" height="32"/></g>
+<rect x="239" y="242" width="22" height="12" rx="1" fill="#374151"/>
+<g fill="#9CA3AF"><circle cx="246" cy="248" r="3.5"/><circle cx="254" cy="248" r="3.5"/></g>
+<text x="250" y="282" text-anchor="middle" font-size="13" fill="#A31F1F">Verkäufer</text>
+
+<!-- Merkhilfe -->
+<rect x="70" y="402" width="260" height="38" rx="10" fill="#FBE9D9" stroke="#D9690B" stroke-width="2"/>
+<text x="200" y="427" text-anchor="middle" font-size="17" font-weight="700" fill="#B35A00">Preis ↑ → Angebot ↑</text>
+</svg>

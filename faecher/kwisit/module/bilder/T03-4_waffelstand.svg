@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Waffelstand beim Schulfest. Links eine offene Geldkassette: Umsatz – 150 Waffeln mal 2 Euro gleich 300 Euro. Rechts ein Zettel Kosten: Mehl, Eier, Butter 80 Euro, Standgebühr 20 Euro, zusammen 100 Euro. Zwei Pfeile führen nach unten in einen grünen Kasten: Gewinn – 300 Euro minus 100 Euro gleich 200 Euro.</title>
+<defs>
+<marker id="pf" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#6B7280"/></marker>
+</defs>
+<rect width="400" height="400" fill="#fff"/>
+<text x="200" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Waffelstand beim Schulfest</text>
+
+<!-- Links: Umsatz -->
+<rect x="10" y="44" width="182" height="184" rx="12" fill="#F3F6FC" stroke="#102E69" stroke-width="2"/>
+<text x="101" y="68" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Umsatz</text>
+<!-- Geldkassette -->
+<path d="M46,118 L58,82 H144 L156,118 Z" fill="#B9C8E6" stroke="#102E69" stroke-width="1.5"/>
+<rect x="52" y="106" width="34" height="16" rx="2" fill="#8CC47E" stroke="#2F7A22"/>
+<rect x="62" y="100" width="34" height="16" rx="2" fill="#A9D69C" stroke="#2F7A22"/>
+<circle cx="118" cy="112" r="8" fill="#F2C94C" stroke="#B8860B"/>
+<circle cx="134" cy="114" r="8" fill="#F2C94C" stroke="#B8860B"/>
+<rect x="44" y="118" width="114" height="34" rx="4" fill="#DCE6F7" stroke="#102E69" stroke-width="2"/>
+<rect x="90" y="130" width="22" height="8" rx="2" fill="#102E69"/>
+<text x="101" y="182" text-anchor="middle" font-size="15">150 Waffeln × 2 €</text>
+<text x="101" y="212" text-anchor="middle" font-size="20" font-weight="700" fill="#102E69">= 300 €</text>
+
+<!-- Rechts: Kosten-Zettel -->
+<path d="M208,44 H372 L390,62 V228 H208 Z" fill="#FFF8DC" stroke="#C9A227" stroke-width="1.5"/>
+<path d="M372,44 V62 H390" fill="none" stroke="#C9A227" stroke-width="1.5"/>
+<text x="299" y="68" text-anchor="middle" font-size="17" font-weight="700" fill="#4B5563">Kosten</text>
+<text x="220" y="100" font-size="14">Mehl, Eier, Butter</text>
+<text x="378" y="120" text-anchor="end" font-size="15" font-weight="700">80 €</text>
+<text x="220" y="148" font-size="14">Standgebühr</text>
+<text x="378" y="168" text-anchor="end" font-size="15" font-weight="700">20 €</text>
+<path d="M220,182 H378" stroke="#4B5563" stroke-width="1.5"/>
+<text x="378" y="212" text-anchor="end" font-size="20" font-weight="700" fill="#4B5563">= 100 €</text>
+
+<!-- Pfeile -->
+<g stroke="#6B7280" stroke-width="2.5" fill="none">
+<path d="M101,232 L150,282" marker-end="url(#pf)"/>
+<path d="M299,232 L250,282" marker-end="url(#pf)"/>
+</g>
+
+<!-- Gewinn -->
+<rect x="40" y="290" width="320" height="94" rx="12" fill="#D7EDD2" stroke="#2F7A22" stroke-width="2.5"/>
+<text x="200" y="324" text-anchor="middle" font-size="18" font-weight="700" fill="#1F5A16">Gewinn</text>
+<text x="200" y="360" text-anchor="middle" font-size="20" font-weight="700" fill="#1F5A16">300 € − 100 € = 200 €</text>
+</svg>

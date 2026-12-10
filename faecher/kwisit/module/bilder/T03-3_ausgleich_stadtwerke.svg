@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Angemessener Gewinn gleicht aus. Eine Balkenwaage im Gleichgewicht. Linke Schale grün: Strom plus 400 000 Euro. Rechte Schale rot: Schwimmbad minus 400 000 Euro. Darunter: plus 400 000 Euro minus 400 000 Euro, zusammen 0 Euro – die Kosten sind gedeckt.</title>
+<rect width="400" height="400" fill="#fff"/>
+<text x="200" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Angemessener Gewinn gleicht aus</text>
+<text x="200" y="50" text-anchor="middle" font-size="13" fill="#4B5563">Beispiel: Stadtwerke, ein Jahr</text>
+
+<!-- Ständer -->
+<rect x="194" y="84" width="12" height="196" fill="#374151"/>
+<rect x="150" y="280" width="100" height="12" rx="3" fill="#374151"/>
+<!-- Balken waagerecht -->
+<rect x="80" y="80" width="240" height="8" rx="4" fill="#374151"/>
+<circle cx="200" cy="84" r="9" fill="#D9690B"/>
+
+<!-- Seile -->
+<g stroke="#6B7280" stroke-width="2">
+<line x1="90" y1="88" x2="32" y2="214"/><line x1="90" y1="88" x2="148" y2="214"/>
+<line x1="310" y1="88" x2="252" y2="214"/><line x1="310" y1="88" x2="368" y2="214"/>
+</g>
+<!-- Schalen -->
+<path d="M24,214 H156 Q150,246 90,246 Q30,246 24,214 Z" fill="#9CA3AF"/>
+<path d="M244,214 H376 Q370,246 310,246 Q250,246 244,214 Z" fill="#9CA3AF"/>
+
+<!-- Inhalt Schalen -->
+<rect x="34" y="150" width="112" height="60" rx="6" fill="#2F7A22"/>
+<text x="90" y="174" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Strom</text>
+<text x="90" y="198" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">+ 400 000 €</text>
+<rect x="254" y="150" width="112" height="60" rx="6" fill="#B91C1C"/>
+<text x="310" y="174" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Schwimmbad</text>
+<text x="310" y="198" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">− 400 000 €</text>
+<text x="90" y="268" text-anchor="middle" font-size="13" fill="#1F5A16">Gewinn</text>
+<text x="310" y="268" text-anchor="middle" font-size="13" fill="#991B1B">Verlust</text>
+
+<!-- Ergebnis -->
+<rect x="24" y="310" width="352" height="78" rx="8" fill="#EEF2F9" stroke="#D9690B" stroke-width="2.5"/>
+<text x="200" y="334" text-anchor="middle" font-size="14">+ 400 000 € − 400 000 € = 0 €</text>
+<text x="200" y="356" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">zusammen: 0 €</text>
+<text x="200" y="377" text-anchor="middle" font-size="14" font-weight="700" fill="#B35A00">→ die Kosten sind gedeckt</text>
+</svg>

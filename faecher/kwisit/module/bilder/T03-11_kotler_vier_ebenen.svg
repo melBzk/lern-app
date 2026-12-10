@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Vier Umwelt-Ebenen nach Kotler, von nah (oben) nach fern (unten), die Kacheln werden heller. 1 Aufgaben-Umwelt, Symbol Personen: Eigentümer, Geldgeber, Mitarbeiter, Kunden, Lieferanten. 2 Konkurrenz-Umwelt, Symbol zwei Läden: Wettbewerber beim Einkaufen und Verkaufen. 3 Öffentlichkeit, Symbol Zeitung: Aufsichtsbehörden, Presse, allgemeine Öffentlichkeit. 4 Makro-Umwelt, Symbol Weltkugel: gleich ferne Umwelt im Drei-Umwelten-Modell, also Gesellschaft, Technik, Wirtschaft, Politik und Natur.</title>
+<rect width="400" height="500" fill="#fff"/>
+<text x="200" y="28" text-anchor="middle" font-size="18" font-weight="700" fill="#102E69">Vier Umwelt-Ebenen nach Kotler</text>
+
+<!-- nah → fern -->
+<text x="22" y="60" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">nah</text>
+<path d="M22,68 V470" stroke="#9CA3AF" stroke-width="3"/>
+<path d="M14,466 H30 L22,480 Z" fill="#9CA3AF"/>
+<text x="22" y="496" text-anchor="middle" font-size="13" font-weight="700" fill="#4B5563">fern</text>
+
+<!-- Kacheln -->
+<rect x="44" y="44" width="348" height="94" rx="10" fill="#102E69"/>
+<rect x="44" y="148" width="348" height="94" rx="10" fill="#34558F"/>
+<rect x="44" y="252" width="348" height="94" rx="10" fill="#BCCBE6"/>
+<rect x="44" y="356" width="348" height="112" rx="10" fill="#EEF2F9" stroke="#BCCBE6" stroke-width="2"/>
+<g fill="#fff"><circle cx="86" cy="91" r="30"/><circle cx="86" cy="195" r="30"/><circle cx="86" cy="299" r="30"/><circle cx="86" cy="412" r="30" stroke="#BCCBE6" stroke-width="2"/></g>
+
+<!-- 1 Personen -->
+<circle cx="76" cy="82" r="7" fill="#F2C9A0"/><path d="M65,108 Q65,91 76,91 Q87,91 87,108 Z" fill="#2F7A22"/>
+<circle cx="96" cy="84" r="7" fill="#C9A27E"/><path d="M85,110 Q85,93 96,93 Q107,93 107,110 Z" fill="#D9690B"/>
+<!-- 2 zwei Läden -->
+<g>
+<rect x="64" y="192" width="18" height="18" fill="#102E69"/><path d="M62,186 H84 V192 H62 Z" fill="#D9690B"/><rect x="70" y="200" width="6" height="10" fill="#fff"/>
+<rect x="90" y="192" width="18" height="18" fill="#102E69"/><path d="M88,186 H110 V192 H88 Z" fill="#2F7A22"/><rect x="96" y="200" width="6" height="10" fill="#fff"/>
+</g>
+<!-- 3 Zeitung -->
+<rect x="68" y="282" width="36" height="34" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<rect x="72" y="287" width="28" height="6" fill="#102E69"/>
+<path d="M72,299 H84 M72,304 H84 M72,309 H84" stroke="#6B7280" stroke-width="2"/>
+<rect x="88" y="298" width="12" height="13" fill="#9CA3AF"/>
+<!-- 4 Weltkugel -->
+<circle cx="86" cy="412" r="19" fill="#CFE3F7" stroke="#102E69" stroke-width="2"/>
+<path d="M74,400 Q82,398 84,404 Q80,410 86,414 Q84,422 78,422 Q72,416 70,408 Z M92,398 Q100,400 102,408 Q96,412 92,408 Z M90,420 Q98,418 100,424 Q94,430 88,428 Z" fill="#2F7A22"/>
+<ellipse cx="86" cy="412" rx="8" ry="19" fill="none" stroke="#102E69" stroke-width="1"/>
+<path d="M67,412 H105" stroke="#102E69" stroke-width="1"/>
+
+<!-- Texte -->
+<text x="128" y="74" font-size="16" font-weight="700" fill="#fff">Aufgaben-Umwelt</text>
+<text x="128" y="98" font-size="14" fill="#fff">Eigentümer, Geldgeber,</text>
+<text x="128" y="117" font-size="14" fill="#fff">Mitarbeiter, Kunden, Lieferanten</text>
+
+<text x="128" y="178" font-size="16" font-weight="700" fill="#fff">Konkurrenz-Umwelt</text>
+<text x="128" y="202" font-size="14" fill="#fff">Wettbewerber beim</text>
+<text x="128" y="221" font-size="14" fill="#fff">Einkaufen und Verkaufen</text>
+
+<text x="128" y="282" font-size="16" font-weight="700" fill="#102E69">Öffentlichkeit</text>
+<text x="128" y="306" font-size="14" fill="#102E69">Aufsichtsbehörden, Presse,</text>
+<text x="128" y="325" font-size="14" fill="#102E69">allgemeine Öffentlichkeit</text>
+
+<text x="128" y="386" font-size="16" font-weight="700" fill="#102E69">Makro-Umwelt</text>
+<text x="128" y="409" font-size="15" font-weight="700" fill="#B35A00">= ferne Umwelt</text>
+<text x="128" y="431" font-size="14" fill="#222">Gesellschaft, Technik,</text>
+<text x="128" y="450" font-size="14" fill="#222">Wirtschaft, Politik, Natur</text>
+</svg>

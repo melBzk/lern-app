@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Wem gehört Dataport? Oben die Träger: sechs Bundesländer – Hamburg, Schleswig-Holstein, Bremen, Niedersachsen, Mecklenburg-Vorpommern und Sachsen-Anhalt – und dazu der IT-Verbund Schleswig-Holstein, über den die Kommunen in Schleswig-Holstein beteiligt sind. Ein Pfeil mit der Aufschrift Träger führt nach unten zu Dataport, einer Anstalt des öffentlichen Rechts (AöR), mit Serverschrank. Sprechblase mit dem Zitat: Als Anstalt des öffentlichen Rechts geht es uns nicht um große Gewinne. Ein Pfeil führt weiter zur Behörde: IT für die öffentliche Verwaltung.</title>
+<rect width="400" height="560" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Wem gehört Dataport?</text>
+
+<!-- Rahmen um alle Träger -->
+<rect x="4" y="38" width="392" height="200" rx="10" fill="#F7F9FD" stroke="#102E69" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="14" y="60" font-size="14" font-weight="700" fill="#102E69">6 Bundesländer</text>
+
+<g fill="#fff" stroke="#102E69" stroke-width="2">
+<rect x="14" y="70" width="110" height="38" rx="6"/>
+<rect x="132" y="70" width="170" height="38" rx="6"/>
+<rect x="310" y="70" width="76" height="38" rx="6"/>
+<rect x="14" y="116" width="118" height="38" rx="6"/>
+<rect x="141" y="116" width="118" height="38" rx="6"/>
+<rect x="268" y="116" width="118" height="38" rx="6"/>
+</g>
+<g font-size="14" font-weight="700" fill="#102E69" text-anchor="middle">
+<text x="69" y="94">Hamburg</text>
+<text x="217" y="94">Schleswig-Holstein</text>
+<text x="348" y="94">Bremen</text>
+</g>
+<g font-size="13" font-weight="700" fill="#102E69" text-anchor="middle">
+<text x="73" y="140">Niedersachsen</text>
+<text x="200" y="132">Mecklenburg-</text>
+<text x="200" y="147">Vorpommern</text>
+<text x="327" y="140">Sachsen-Anhalt</text>
+</g>
+
+<text x="14" y="180" font-size="14" font-weight="700" fill="#102E69">+ IT-Verbund Schleswig-Holstein</text>
+<rect x="14" y="188" width="372" height="40" rx="6" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<text x="200" y="213" text-anchor="middle" font-size="13">die Kommunen in Schleswig-Holstein</text>
+
+<!-- Pfeil Träger -->
+<path d="M140,240 H260 V262 H288 L200,300 L112,262 H140 Z" fill="#D9690B"/>
+<text x="200" y="262" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Träger</text>
+
+<!-- Dataport-Karte -->
+<rect x="12" y="306" width="232" height="110" rx="10" fill="#102E69"/>
+<!-- Serverschrank -->
+<rect x="26" y="324" width="40" height="74" rx="3" fill="#fff"/>
+<g fill="#102E69"><rect x="31" y="330" width="30" height="12"/><rect x="31" y="347" width="30" height="12"/><rect x="31" y="364" width="30" height="12"/></g>
+<g fill="#2F7A22"><circle cx="55" cy="336" r="2.2"/><circle cx="55" cy="353" r="2.2"/><circle cx="55" cy="370" r="2.2"/></g>
+<text x="80" y="342" font-size="19" font-weight="700" fill="#fff">Dataport</text>
+<text x="80" y="366" font-size="13" fill="#fff">Anstalt des öffentlichen</text>
+<text x="80" y="384" font-size="13" fill="#fff">Rechts</text>
+<text x="80" y="404" font-size="14" font-weight="700" fill="#F7B267">(AöR)</text>
+
+<!-- Sprechblase mit wörtlichem Zitat -->
+<path d="M258,306 H388 Q396,306 396,314 V396 Q396,404 388,404 H276 L248,416 L264,404 H258 Q250,404 250,396 V314 Q250,306 258,306 Z" fill="#FBE9D9" stroke="#D9690B" stroke-width="2"/>
+<g font-size="12" fill="#7A3E00" font-weight="700" text-anchor="middle">
+<text x="323" y="328">„Als Anstalt des</text>
+<text x="323" y="345">öffentlichen Rechts</text>
+<text x="323" y="362">geht es uns nicht</text>
+<text x="323" y="379">um große</text>
+<text x="323" y="396">Gewinne.“</text>
+</g>
+
+<!-- Pfeil zur Verwaltung -->
+<rect x="126" y="418" width="8" height="26" fill="#102E69"/>
+<path d="M118,442 L142,442 L130,458 Z" fill="#102E69"/>
+<text x="150" y="444" font-size="13" fill="#4B5563">liefert</text>
+
+<!-- Behörde -->
+<rect x="12" y="464" width="380" height="84" rx="10" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+<path d="M24,494 L56,480 L88,494 Z" fill="#102E69"/>
+<g fill="#102E69"><rect x="28" y="497" width="6" height="30"/><rect x="41" y="497" width="6" height="30"/><rect x="65" y="497" width="6" height="30"/><rect x="78" y="497" width="6" height="30"/></g>
+<rect x="24" y="527" width="64" height="7" fill="#102E69"/>
+<text x="104" y="500" font-size="15" font-weight="700" fill="#102E69">IT für die</text>
+<text x="104" y="522" font-size="15" font-weight="700" fill="#102E69">öffentliche Verwaltung</text>
+</svg>

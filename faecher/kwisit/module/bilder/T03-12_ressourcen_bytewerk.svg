@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Ressourcenprofil als Regal der ByteWerk GmbH mit der Frage: Was haben wir? Oberes Fach materiell, kann man anfassen: Kapital (Geld), Gebäude (Werkstatt), Anlagen (PCs, Prüfgeräte), Arbeitskräfte (Techniker), Rohstoffe (Chips, Teile). Unteres Fach immateriell, kann man nicht anfassen: Know-how (Server-Wissen), Qualifikationen (Zertifikate), Marken-Image (guter Ruf).</title>
+<rect width="400" height="520" fill="#fff"/>
+<text x="200" y="28" text-anchor="middle" font-size="19" font-weight="700" fill="#102E69">Was haben wir?</text>
+
+<!-- Regal -->
+<rect x="8" y="42" width="384" height="470" rx="6" fill="#F5EBDD" stroke="#8B5E34" stroke-width="3"/>
+<rect x="8" y="42" width="384" height="28" rx="6" fill="#8B5E34"/>
+<text x="200" y="62" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Regal der ByteWerk GmbH</text>
+
+<!-- Fach 1 materiell -->
+<rect x="18" y="80" width="364" height="250" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<rect x="18" y="80" width="364" height="30" fill="#102E69"/>
+<text x="30" y="101" font-size="15" font-weight="700" fill="#fff">materiell <tspan font-weight="400">= kann man anfassen</tspan></text>
+
+<!-- Kapital -->
+<rect x="38" y="126" width="64" height="36" rx="3" fill="#DDEFD6" stroke="#2F7A22" stroke-width="2"/>
+<circle cx="70" cy="144" r="10" fill="none" stroke="#2F7A22" stroke-width="2"/>
+<text x="70" y="149" text-anchor="middle" font-size="13" font-weight="700" fill="#2F7A22">€</text>
+<text x="70" y="186" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">Kapital</text>
+<text x="70" y="204" text-anchor="middle" font-size="13" fill="#4B5563">Geld</text>
+
+<!-- Gebäude -->
+<path d="M170,140 L200,120 L230,140 Z" fill="#102E69"/>
+<rect x="174" y="140" width="52" height="28" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+<rect x="194" y="150" width="12" height="18" fill="#102E69"/>
+<text x="200" y="186" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">Gebäude</text>
+<text x="200" y="204" text-anchor="middle" font-size="13" fill="#4B5563">Werkstatt</text>
+
+<!-- Anlagen -->
+<rect x="306" y="124" width="48" height="32" rx="3" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+<rect x="312" y="130" width="36" height="20" fill="#3B5A99"/>
+<path d="M330,156 V162 M316,164 H344" stroke="#102E69" stroke-width="3"/>
+<text x="330" y="186" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">Anlagen</text>
+<text x="330" y="204" text-anchor="middle" font-size="13" fill="#4B5563">PCs, Prüfgeräte</text>
+
+<!-- Arbeitskräfte -->
+<circle cx="112" cy="234" r="9" fill="#F2C9A0"/>
+<path d="M98,264 Q98,246 112,246 Q126,246 126,264 Z" fill="#102E69"/>
+<circle cx="140" cy="234" r="9" fill="#F2C9A0"/>
+<path d="M126,264 Q126,246 140,246 Q154,246 154,264 Z" fill="#3B5A99"/>
+<text x="126" y="286" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">Arbeitskräfte</text>
+<text x="126" y="304" text-anchor="middle" font-size="13" fill="#4B5563">Techniker</text>
+
+<!-- Rohstoffe -->
+<path d="M240,240 H310 V266 H240 Z" fill="#E8D3B5" stroke="#8B5E34" stroke-width="2"/>
+<rect x="250" y="226" width="20" height="16" fill="#2F7A22"/>
+<path d="M254,226 V222 M260,226 V222 M266,226 V222" stroke="#2F7A22" stroke-width="2"/>
+<rect x="278" y="226" width="20" height="16" fill="#2F7A22"/>
+<path d="M282,226 V222 M288,226 V222 M294,226 V222" stroke="#2F7A22" stroke-width="2"/>
+<text x="275" y="286" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">Rohstoffe</text>
+<text x="275" y="304" text-anchor="middle" font-size="13" fill="#4B5563">Chips, Teile</text>
+
+<!-- Fachboden -->
+<rect x="8" y="330" width="384" height="10" fill="#8B5E34"/>
+
+<!-- Fach 2 immateriell -->
+<rect x="18" y="350" width="364" height="152" fill="#fff" stroke="#D9690B" stroke-width="2"/>
+<rect x="18" y="350" width="364" height="30" fill="#D9690B"/>
+<text x="30" y="371" font-size="15" font-weight="700" fill="#fff">immateriell <tspan font-weight="400">= kann man nicht anfassen</tspan></text>
+
+<!-- Know-how: Glühbirne -->
+<circle cx="76" cy="412" r="16" fill="#FDE7A8" stroke="#D9690B" stroke-width="2"/>
+<rect x="69" y="428" width="14" height="10" rx="2" fill="#9CA3AF"/>
+<path d="M70,416 L74,406 L78,416 L82,406" fill="none" stroke="#D9690B" stroke-width="1.5"/>
+<text x="76" y="462" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">Know-how</text>
+<text x="76" y="480" text-anchor="middle" font-size="13" fill="#4B5563">Server-Wissen</text>
+
+<!-- Qualifikationen: Urkunde -->
+<rect x="176" y="396" width="48" height="36" fill="#FFF4EA" stroke="#D9690B" stroke-width="2"/>
+<path d="M184,406 H216 M184,414 H210" stroke="#D9690B" stroke-width="2"/>
+<circle cx="212" cy="428" r="7" fill="#D9690B"/>
+<path d="M208,434 L206,442 L212,438 L218,442 L216,434" fill="#D9690B"/>
+<text x="200" y="462" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">Qualifikationen</text>
+<text x="200" y="480" text-anchor="middle" font-size="13" fill="#4B5563">Zertifikate</text>
+
+<!-- Marken-Image: Stern -->
+<path d="M322,394 L328,408 L343,409 L331,418 L335,433 L322,425 L309,433 L313,418 L301,409 L316,408 Z" fill="#F5B841" stroke="#D9690B" stroke-width="2"/>
+<text x="322" y="462" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">Marken-Image</text>
+<text x="322" y="480" text-anchor="middle" font-size="13" fill="#4B5563">guter Ruf</text>
+</svg>

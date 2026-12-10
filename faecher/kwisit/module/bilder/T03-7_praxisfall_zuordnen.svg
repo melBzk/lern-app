@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 476" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Praxisfall: Lena ordnet zu. Bei der ByteWerk GmbH liegen vier nummerierte Notizzettel. 1: Wir haben 5.000 Euro für Werbung – möglichst viele neue Kunden. 2: 300 PCs bis Freitag – mit möglichst wenig Überstunden. 3: Geringste Kosten je PC? Monteur-Zahl und Budget sind offen. 4: Möglichst viele PCs mit möglichst wenig Personal! Lena sitzt am Schreibtisch. Darunter leere Körbe zum Zuordnen: Maximal, Minimal, Optimum und ein gestrichelter Korb für keins davon. Unten ein fünfter Zettel: Neue Montagehalle, mit zwei kleinen Körben Boden und Kapital.</title>
+<defs>
+<g id="korb">
+<path d="M0,0 H88 L79,46 H9 Z" fill="#FBE9D9" stroke="#D9690B" stroke-width="2"/>
+<path d="M3,15 H85 M6,30 H82" stroke="#D9690B" stroke-width="1.5" stroke-dasharray="5 4"/>
+</g>
+</defs>
+<rect width="400" height="476" fill="#fff"/>
+<text x="200" y="24" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Lena ordnet zu</text>
+
+<!-- Zettel 1–4 -->
+<g fill="#FFF3B0" stroke="#C9A227" stroke-width="1.2">
+<rect x="6" y="38" width="190" height="72" rx="2"/><rect x="204" y="38" width="190" height="72" rx="2"/>
+<rect x="6" y="118" width="190" height="72" rx="2"/><rect x="204" y="118" width="190" height="72" rx="2"/>
+</g>
+<g fill="#102E69"><circle cx="22" cy="54" r="11"/><circle cx="220" cy="54" r="11"/><circle cx="22" cy="134" r="11"/><circle cx="220" cy="134" r="11"/></g>
+<g font-size="13" font-weight="700" fill="#fff" text-anchor="middle"><text x="22" y="59">1</text><text x="220" y="59">2</text><text x="22" y="139">3</text><text x="220" y="139">4</text></g>
+<g font-size="13">
+<text x="38" y="59">5.000 € für Werbung –</text>
+<text x="38" y="78">möglichst viele neue</text>
+<text x="38" y="97">Kunden.</text>
+<text x="236" y="59">300 PCs bis Freitag –</text>
+<text x="236" y="78">mit möglichst wenig</text>
+<text x="236" y="97">Überstunden.</text>
+<text x="38" y="139">Geringste Kosten je PC?</text>
+<text x="38" y="158">Monteur-Zahl und</text>
+<text x="38" y="177">Budget sind offen.</text>
+<text x="236" y="139">Möglichst viele PCs</text>
+<text x="236" y="158">mit möglichst wenig</text>
+<text x="236" y="177">Personal!</text>
+</g>
+
+<!-- Lena am Schreibtisch -->
+<g transform="translate(150,262)">
+<path d="M-15,0 L-12,-32 Q0,-37 12,-32 L15,0 Z" fill="#2F7A22"/>
+<circle cx="0" cy="-45" r="10" fill="#F2C9A0"/>
+<path d="M-10,-46 Q-11,-58 0,-57 Q11,-58 10,-46 Q9,-39 13,-35 Q6,-39 6,-49 Q0,-51 -6,-49 Q-5,-51 -10,-46 Z" fill="#5A3A22"/>
+</g>
+<rect x="96" y="256" width="110" height="10" rx="2" fill="#8B5A2B"/>
+<rect x="104" y="266" width="6" height="22" fill="#8B5A2B"/><rect x="192" y="266" width="6" height="22" fill="#8B5A2B"/>
+<rect x="170" y="249" width="16" height="7" fill="#FFF3B0" stroke="#C9A227"/>
+<text x="128" y="236" text-anchor="end" font-size="14" font-weight="700" fill="#2F7A22">Lena</text>
+<g fill="#D9690B"><rect x="228" y="232" width="12" height="20"/><path d="M220,250 L234,268 L248,250 Z"/></g>
+<text x="258" y="256" font-size="14" font-weight="700" fill="#B35A00">Ordne zu!</text>
+
+<!-- Körbe Prinzipien -->
+<g font-size="14" font-weight="700" text-anchor="middle">
+<text x="50" y="310" fill="#102E69">Maximal</text>
+<text x="148" y="310" fill="#102E69">Minimal</text>
+<text x="246" y="310" fill="#1F5A16">Optimum</text>
+<text x="344" y="310" fill="#6B7280">keins davon</text>
+</g>
+<use href="#korb" x="6" y="318"/><use href="#korb" x="104" y="318"/><use href="#korb" x="202" y="318"/>
+<path d="M300,318 H388 L379,364 H309 Z" fill="#fff" stroke="#6B7280" stroke-width="2" stroke-dasharray="6 4"/>
+
+<line x1="6" y1="384" x2="394" y2="384" stroke="#D1D5DB"/>
+
+<!-- Zettel 5 -->
+<rect x="6" y="404" width="172" height="50" rx="2" fill="#FFF3B0" stroke="#C9A227" stroke-width="1.2"/>
+<circle cx="22" cy="420" r="11" fill="#102E69"/>
+<text x="22" y="425" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">5</text>
+<text x="38" y="425" font-size="14" font-weight="700">Neue</text>
+<text x="38" y="444" font-size="14" font-weight="700">Montagehalle</text>
+<path d="M184,425 H194 V419 L204,429 L194,439 V433 H184 Z" fill="#6B7280"/>
+<g font-size="14" font-weight="700" text-anchor="middle">
+<text x="256" y="404" fill="#6B3E14">Boden</text>
+<text x="350" y="404" fill="#102E69">Kapital</text>
+</g>
+<g transform="translate(214,412) scale(0.95,0.85)"><use href="#korb"/></g>
+<g transform="translate(308,412) scale(0.95,0.85)"><use href="#korb"/></g>
+</svg>

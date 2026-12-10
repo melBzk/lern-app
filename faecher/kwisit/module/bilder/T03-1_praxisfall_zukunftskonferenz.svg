@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 470" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Praxisfall Zukunftskonferenz bei ByteWerk. Am Flipchart hängen drei nummerierte Haftzettel. 1: Die Zufriedenheit unserer Kunden steht im Mittelpunkt. 2: Bis 31.12.2027 haben 30 % unserer Kunden einen Wartungsvertrag (heute 20 %). 3: Wir wollen weniger Strom verbrauchen. Lena steht mit Stift daneben. Darunter zwei leere Körbe zum Zuordnen: Leitbild-Satz und Unternehmensziel.</title>
+<defs>
+<g id="korb">
+<path d="M0,0 H112 L100,56 H12 Z" fill="#FBE9D9" stroke="#D9690B" stroke-width="2"/>
+<path d="M4,18 H108 M8,36 H104" stroke="#D9690B" stroke-width="1.5" stroke-dasharray="5 4"/>
+</g>
+</defs>
+<rect width="400" height="470" fill="#fff"/>
+<text x="200" y="24" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Leitbild-Satz oder Ziel?</text>
+
+<!-- Flipchart -->
+<g stroke="#6B7280" stroke-width="4" stroke-linecap="round"><path d="M60,300 L40,340 M262,300 L282,340 M161,300 V340"/></g>
+<rect x="10" y="38" width="302" height="264" rx="4" fill="#fff" stroke="#6B7280" stroke-width="2.5"/>
+<rect x="10" y="38" width="302" height="34" rx="4" fill="#102E69"/>
+<text x="161" y="61" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Zukunftskonferenz ByteWerk</text>
+
+<!-- Haftzettel -->
+<g fill="#FFF3B0" stroke="#C9A227" stroke-width="1.2">
+<rect x="22" y="82" width="278" height="56" rx="2"/>
+<rect x="22" y="148" width="278" height="74" rx="2"/>
+<rect x="22" y="232" width="278" height="56" rx="2"/>
+</g>
+<g fill="#102E69"><circle cx="38" cy="98" r="11"/><circle cx="38" cy="164" r="11"/><circle cx="38" cy="248" r="11"/></g>
+<g font-size="13" font-weight="700" fill="#fff" text-anchor="middle"><text x="38" y="103">1</text><text x="38" y="169">2</text><text x="38" y="253">3</text></g>
+<g font-size="14">
+<text x="56" y="103">Die Zufriedenheit unserer</text>
+<text x="56" y="124">Kunden steht im Mittelpunkt.</text>
+<text x="56" y="169">Bis 31.12.2027 haben 30 %</text>
+<text x="56" y="190">unserer Kunden einen</text>
+<text x="56" y="211">Wartungsvertrag (heute 20 %).</text>
+<text x="56" y="253">Wir wollen weniger</text>
+<text x="56" y="274">Strom verbrauchen.</text>
+</g>
+
+<!-- Lena mit Stift -->
+<line x1="326" y1="340" x2="396" y2="340" stroke="#9CA3AF" stroke-width="1.5"/>
+<g transform="translate(360,340)">
+<rect x="-7" y="-26" width="5" height="26" fill="#102E69"/><rect x="2" y="-26" width="5" height="26" fill="#102E69"/>
+<path d="M-13,-26 L-10,-56 Q0,-60 10,-56 L13,-26 Z" fill="#2F7A22"/>
+<circle cx="0" cy="-68" r="10" fill="#F2C9A0"/>
+<path d="M-10,-69 Q-11,-81 0,-80 Q11,-81 10,-69 Q9,-62 13,-58 Q6,-62 6,-72 Q0,-74 -6,-72 Q-5,-74 -10,-69 Z" fill="#5A3A22"/>
+<path d="M-10,-54 L-24,-66" stroke="#2F7A22" stroke-width="5" stroke-linecap="round"/>
+<line x1="-24" y1="-66" x2="-30" y2="-80" stroke="#D9690B" stroke-width="3" stroke-linecap="round"/>
+</g>
+<text x="360" y="252" text-anchor="middle" font-size="13" font-weight="700" fill="#2F7A22">Lena</text>
+
+<!-- Pfeil nach unten -->
+<g fill="#D9690B"><rect x="155" y="350" width="12" height="14"/><path d="M147,362 L161,378 L175,362 Z"/></g>
+<text x="184" y="370" font-size="13" font-weight="700" fill="#B35A00">Ordne zu!</text>
+
+<!-- Körbe -->
+<g font-size="15" font-weight="700" text-anchor="middle">
+<text x="100" y="400" fill="#102E69">Leitbild-Satz</text>
+<text x="300" y="400" fill="#1F5A16">Unternehmensziel</text>
+</g>
+<use href="#korb" x="44" y="408"/><use href="#korb" x="244" y="408"/>
+</svg>

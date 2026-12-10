@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Lena sortiert um 9:30 Uhr vier Aufgaben in die Eisenhower-Matrix, WICHTIG oben, DRINGEND links. Feld A, wichtig und dringend: Haftzettel Server Buchhaltung ausgefallen, sofort selbst. Feld B, wichtig und nicht dringend: Schulung WLAN vorbereiten, Termin Do 10 Uhr. Feld C, nicht wichtig und dringend: Anruf, Wie ändere ich mein Passwort?, delegieren an Azubi Tim. Feld D, nicht wichtig und nicht dringend: Werbemail Mauspads, Papierkorb. Lena steht darunter und zeigt auf Feld A. Ihr Plan passt jetzt: 6 h minus 1,5 h = 4,5 h, das ist höchstens 4,8 h.</title>
+<rect width="400" height="520" fill="#fff"/>
+<text x="200" y="28" text-anchor="middle" font-size="18" font-weight="700" fill="#102E69">Lena sortiert ihre Aufgaben</text>
+
+<!-- Achsen -->
+<g font-size="14" font-weight="700" fill="#102E69" text-anchor="middle">
+<text transform="rotate(-90 26 126)" x="26" y="126">WICHTIG</text>
+<text transform="rotate(-90 26 290)" x="26" y="290">NICHT WICHTIG</text>
+<text x="134" y="392">DRINGEND</text>
+<text x="310" y="392">NICHT DRINGEND</text>
+</g>
+
+<!-- Felder -->
+<rect x="48" y="46" width="172" height="160" rx="6" fill="#D7EDD2" stroke="#2F7A22" stroke-width="3"/>
+<rect x="224" y="46" width="172" height="160" rx="6" fill="#FCE3C4" stroke="#E07B00" stroke-width="2"/>
+<rect x="48" y="210" width="172" height="160" rx="6" fill="#FFF3B0" stroke="#C9A227" stroke-width="2"/>
+<rect x="224" y="210" width="172" height="160" rx="6" fill="#F8D0CC" stroke="#B42318" stroke-width="2"/>
+
+<!-- Haftzettel -->
+<g fill="#FFFDF2" stroke="#9CA3AF" stroke-width="1">
+<rect x="58" y="58" width="152" height="90" rx="2" transform="rotate(-2 134 103)"/>
+<rect x="234" y="58" width="152" height="90" rx="2" transform="rotate(2 310 103)"/>
+<rect x="58" y="222" width="152" height="90" rx="2" transform="rotate(1.5 134 267)"/>
+<rect x="234" y="222" width="152" height="90" rx="2" transform="rotate(-2 310 267)"/>
+</g>
+<g fill="#D9C9F0" opacity="0.8"><rect x="114" y="52" width="40" height="11"/><rect x="290" y="52" width="40" height="11"/><rect x="114" y="216" width="40" height="11"/><rect x="290" y="216" width="40" height="11"/></g>
+
+<g font-size="14" fill="#1E2A44" font-style="italic">
+<text x="68" y="88">Server Buchhaltung</text><text x="68" y="107">ausgefallen</text>
+<text x="244" y="84">Schulung WLAN</text><text x="244" y="103">vorbereiten</text><text x="244" y="128" font-weight="700" fill="#8A4500">→ Do 10 Uhr</text>
+<text x="66" y="248">Anruf: „Wie ändere</text><text x="66" y="267">ich mein Passwort?“</text><text x="66" y="292" font-weight="700" fill="#5C4708">→ Azubi Tim</text>
+<text x="244" y="252">Werbemail</text><text x="244" y="271">Mauspads</text>
+</g>
+
+<!-- Buchstabe + Handlung -->
+<g font-size="15" font-weight="700">
+<circle cx="66" cy="182" r="12" fill="#2F7A22"/><text x="66" y="187" fill="#fff" text-anchor="middle">A</text>
+<text x="84" y="187" fill="#1F5A16">sofort selbst</text>
+<circle cx="242" cy="182" r="12" fill="#E07B00"/><text x="242" y="187" fill="#fff" text-anchor="middle">B</text>
+<text x="260" y="187" fill="#8A4500">Termin festlegen</text>
+<circle cx="66" cy="346" r="12" fill="#A88413"/><text x="66" y="351" fill="#fff" text-anchor="middle">C</text>
+<text x="84" y="351" fill="#5C4708">delegieren</text>
+<circle cx="242" cy="346" r="12" fill="#B42318"/><text x="242" y="351" fill="#fff" text-anchor="middle">D</text>
+<text x="260" y="351" fill="#7A1810">Papierkorb</text>
+</g>
+
+<!-- Lena zeigt auf A -->
+<g stroke="#102E69" stroke-width="2.5" fill="none" stroke-linecap="round">
+<circle cx="34" cy="436" r="11" fill="#F3D9B1"/>
+<path d="M34,447 v34 M34,481 l-9,24 M34,481 l9,24 M34,456 l-12,16"/>
+<path d="M34,455 L54,424"/>
+</g>
+<text x="34" y="420" text-anchor="middle" font-size="13" fill="#444">Lena</text>
+<path d="M64,410 h128 a6,6 0 0 1 6,6 v34 a6,6 0 0 1 -6,6 h-110 l-16,12 l2,-12 h-4 a6,6 0 0 1 -6,-6 v-34 a6,6 0 0 1 6,-6 z" fill="#D7EDD2" stroke="#2F7A22" stroke-width="2"/>
+<text x="130" y="429" text-anchor="middle" font-size="14" font-weight="700" fill="#1F5A16">Zuerst A:</text>
+<text x="130" y="447" text-anchor="middle" font-size="14" font-weight="700" fill="#1F5A16">Server! ↑</text>
+
+<!-- Ergebnis -->
+<rect x="210" y="410" width="180" height="96" rx="8" fill="#F5F7FB" stroke="#102E69" stroke-width="1.5"/>
+<text x="222" y="432" font-size="14" font-weight="700" fill="#102E69">Schulung verschoben:</text>
+<text x="222" y="460" font-size="15">6 h − 1,5 h = <tspan font-weight="700" fill="#2F7A22">4,5 h</tspan></text>
+<text x="222" y="486" font-size="15" font-weight="700" fill="#2F7A22">4,5 h ≤ 4,8 h ✓</text>
+</svg>

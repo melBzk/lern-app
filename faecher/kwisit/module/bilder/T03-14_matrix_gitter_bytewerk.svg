@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 420" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Matrixorganisation der ByteWerk GmbH als Gitter. Oben die Geschäftsführung. Darunter drei blaue Spalten nach Funktion, Dimension 1, Was tue ich: Leitung Technik, Leitung Vertrieb, Leitung Buchhaltung. Links zwei orange Zeilen nach Produkt oder Projekt, Dimension 2, Wofür: Produkt Netzwerk-Service und Produkt Büro-PCs. In den sechs Kreuzungsfeldern sitzen Arbeitsgruppen. Im Feld Team Technik mal Netzwerk-Service sitzt Tom. Ein blauer Pfeil führt von ihm nach oben zur Leitung Technik, ein oranger Pfeil nach links zum Produkt Netzwerk-Service. Tom hat also 2 Chefs.</title>
+<rect width="400" height="420" fill="#fff"/>
+
+<!-- Geschäftsführung und Verbindungen -->
+<g stroke="#102E69" stroke-width="2.5" fill="none">
+<path d="M79,40 V60 M4,60 H353 M155,60 V70 M253,60 V70 M351,60 V70"/>
+<path d="M4,60 V250 M4,174 H12 M4,250 H12"/>
+</g>
+<rect x="8" y="8" width="142" height="32" rx="8" fill="#102E69"/>
+<text x="79" y="29" text-anchor="middle" font-weight="700" fill="#fff">Geschäftsführung</text>
+
+<!-- Dimension 1 Schild -->
+<rect x="162" y="4" width="232" height="46" rx="8" fill="#E8EEFC" stroke="#1D4ED8" stroke-width="2"/>
+<text x="278" y="23" text-anchor="middle" font-size="14" font-weight="700" fill="#1D4ED8">Dimension 1: Funktion</text>
+<text x="278" y="42" text-anchor="middle" font-size="13" fill="#1D4ED8">Was tue ich? ↓</text>
+
+<!-- Gitterlinien -->
+<g stroke="#9DB7EE" stroke-width="2.5">
+<line x1="155" y1="110" x2="155" y2="286"/><line x1="253" y1="110" x2="253" y2="286"/><line x1="351" y1="110" x2="351" y2="286"/>
+</g>
+<g stroke="#F2B58E" stroke-width="2.5">
+<line x1="86" y1="174" x2="396" y2="174"/><line x1="86" y1="250" x2="396" y2="250"/>
+</g>
+
+<!-- Spaltenköpfe (Funktion) -->
+<g fill="#1D4ED8">
+<rect x="112" y="70" width="86" height="40" rx="8"/><rect x="210" y="70" width="86" height="40" rx="8"/><rect x="308" y="70" width="86" height="40" rx="8"/>
+</g>
+<g font-size="13" font-weight="700" text-anchor="middle" fill="#fff">
+<text x="155" y="86">Leitung</text><text x="155" y="102">Technik</text>
+<text x="253" y="86">Leitung</text><text x="253" y="102">Vertrieb</text>
+<text x="351" y="86">Leitung</text><text x="351" y="102">Buchhaltung</text>
+</g>
+
+<!-- Zeilenköpfe (Produkt) -->
+<g fill="#C2410C">
+<rect x="12" y="146" width="74" height="56" rx="8"/><rect x="12" y="222" width="74" height="56" rx="8"/>
+</g>
+<g font-size="13" font-weight="700" text-anchor="middle" fill="#fff">
+<text x="49" y="164">Produkt</text><text x="49" y="180">Netzwerk-</text><text x="49" y="196">Service</text>
+<text x="49" y="246">Produkt</text><text x="49" y="262">Büro-PCs</text>
+</g>
+
+<!-- Kreuzungsfelder -->
+<g fill="#F5F6F8" stroke="#6B7280" stroke-width="1.5">
+<rect x="213" y="146" width="80" height="56" rx="6"/><rect x="311" y="146" width="80" height="56" rx="6"/>
+<rect x="115" y="222" width="80" height="56" rx="6"/><rect x="213" y="222" width="80" height="56" rx="6"/><rect x="311" y="222" width="80" height="56" rx="6"/>
+</g>
+<g font-size="13" text-anchor="middle" fill="#222">
+<text x="253" y="170">Team</text><text x="253" y="187">Vertrieb</text>
+<text x="351" y="170">Team</text><text x="351" y="187">Buchhaltung</text>
+<text x="155" y="246">Team</text><text x="155" y="263">Technik</text>
+<text x="253" y="246">Team</text><text x="253" y="263">Vertrieb</text>
+<text x="351" y="246">Team</text><text x="351" y="263">Buchhaltung</text>
+</g>
+
+<!-- Toms Feld hervorgehoben -->
+<rect x="115" y="146" width="80" height="56" rx="6" fill="#FEF3C7" stroke="#102E69" stroke-width="3"/>
+<circle cx="136" cy="161" r="7" fill="#102E69"/>
+<path d="M126,180 v-5 a10,8 0 0 1 20,0 v5 z" fill="#102E69"/>
+<text x="168" y="176" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">Tom</text>
+<text x="155" y="196" text-anchor="middle" font-size="13" font-weight="700" fill="#B91C1C">2 Chefs</text>
+
+<!-- zwei Pfeile -->
+<line x1="155" y1="146" x2="155" y2="124" stroke="#1D4ED8" stroke-width="4"/>
+<polygon points="155,112 148,125 162,125" fill="#1D4ED8"/>
+<line x1="115" y1="174" x2="100" y2="174" stroke="#C2410C" stroke-width="4"/>
+<polygon points="88,174 101,167 101,181" fill="#C2410C"/>
+
+<!-- Dimension 2 Schild -->
+<rect x="8" y="294" width="386" height="30" rx="8" fill="#FDEEE5" stroke="#C2410C" stroke-width="2"/>
+<text x="16" y="314" font-size="14" font-weight="700" fill="#C2410C">← Dimension 2: Produkt (oder Projekt) – Wofür?</text>
+
+<!-- Ergebnis -->
+<rect x="8" y="336" width="386" height="76" rx="10" fill="#FEF3C7" stroke="#102E69" stroke-width="2"/>
+<text x="201" y="358" text-anchor="middle" font-size="14" fill="#102E69">Tom = Team Technik · Netzwerk-Service</text>
+<text x="201" y="380" text-anchor="middle" font-size="15" font-weight="700" fill="#B91C1C">2 Chefs:</text>
+<text x="22" y="401" font-size="13" font-weight="700" fill="#1D4ED8">↑ Leitung Technik</text>
+<text x="152" y="401" font-size="13" font-weight="700" fill="#222">+</text>
+<text x="168" y="401" font-size="13" font-weight="700" fill="#C2410C">← Produkt Netzwerk-Service</text>
+</svg>

@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Produktionsfaktoren sind der Input. Ablauf von links nach rechts: Links drei Kästen – Boden (Grundstück, Standort), Arbeit (Mitarbeiter, Stunden) und Kapital (Gebäude, Maschinen, Geld) – zusammen INPUT = Produktionsfaktoren. Pfeil in die Box: Unternehmen kombiniert. Pfeil heraus zu einem Stapel PCs: OUTPUT = Güter und Leistungen. Unten verbindet eine gestrichelte Klammer Output und Input: ökonomisches Prinzip – gutes Verhältnis von Output zu Input.</title>
+<defs>
+<g id="pfeil"><path d="M0,-4 H10 V-10 L20,0 L10,10 V4 H0 Z" fill="#6B7280"/></g>
+</defs>
+<rect width="400" height="440" fill="#fff"/>
+<text x="200" y="24" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Produktionsfaktoren sind der Input</text>
+
+<!-- INPUT-Rahmen -->
+<rect x="4" y="38" width="138" height="306" rx="10" fill="none" stroke="#102E69" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="73" y="57" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">INPUT =</text>
+<text x="73" y="73" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">Produktionsfaktoren</text>
+
+<g fill="#DCE6F7" stroke="#102E69" stroke-width="1.5">
+<rect x="10" y="82" width="126" height="80" rx="6"/>
+<rect x="10" y="170" width="126" height="80" rx="6"/>
+<rect x="10" y="258" width="126" height="80" rx="6"/>
+</g>
+
+<!-- Boden-Icon -->
+<rect x="14" y="128" width="40" height="14" fill="#C69C6D"/>
+<rect x="14" y="125" width="40" height="4" fill="#5E9C3F"/>
+<rect x="25" y="108" width="4" height="18" fill="#8B5A2B"/>
+<circle cx="27" cy="104" r="9" fill="#5E9C3F"/>
+<g fill="#7A6A5A"><ellipse cx="22" cy="136" rx="4" ry="3"/><ellipse cx="38" cy="138" rx="5" ry="3"/><ellipse cx="46" cy="133" rx="3" ry="2"/></g>
+<text x="58" y="106" font-size="15" font-weight="700" fill="#102E69">Boden</text>
+<text x="58" y="124" font-size="13">Grundstück,</text>
+<text x="58" y="140" font-size="13">Standort</text>
+
+<!-- Arbeit-Icon -->
+<circle cx="30" cy="186" r="7" fill="#F2C9A0"/>
+<path d="M19,218 L21,197 Q30,193 39,197 L41,218 Z" fill="#2F7A22"/>
+<rect x="22" y="218" width="6" height="14" fill="#102E69"/><rect x="32" y="218" width="6" height="14" fill="#102E69"/>
+<rect x="38" y="214" width="16" height="12" rx="2" fill="#D9690B"/>
+<path d="M42,214 V211 H50 V214" fill="none" stroke="#D9690B" stroke-width="2"/>
+<text x="58" y="194" font-size="15" font-weight="700" fill="#102E69">Arbeit</text>
+<text x="58" y="212" font-size="13">Mitarbeiter,</text>
+<text x="58" y="228" font-size="13">Stunden</text>
+
+<!-- Kapital-Icon -->
+<path d="M14,300 L32,288 L50,300 V318 H14 Z" fill="#fff" stroke="#102E69" stroke-width="1.5"/>
+<rect x="27" y="306" width="10" height="12" fill="#102E69"/>
+<rect x="16" y="320" width="20" height="10" rx="1" fill="#6B7280"/>
+<g fill="#E9B949" stroke="#A67C00" stroke-width="1"><circle cx="44" cy="326" r="5"/><circle cx="50" cy="331" r="4"/></g>
+<text x="58" y="280" font-size="15" font-weight="700" fill="#102E69">Kapital</text>
+<text x="58" y="298" font-size="13">Gebäude,</text>
+<text x="58" y="314" font-size="13">Maschinen,</text>
+<text x="58" y="330" font-size="13">Geld</text>
+
+<!-- Pfeil 1 -->
+<use href="#pfeil" x="143" y="208"/>
+
+<!-- Unternehmen -->
+<rect x="164" y="150" width="92" height="116" rx="8" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<g fill="none" stroke="#102E69">
+<circle cx="198" cy="184" r="11" stroke-width="6" stroke-dasharray="4 3.2"/>
+<circle cx="198" cy="184" r="7" stroke-width="3"/>
+<circle cx="220" cy="198" r="8" stroke-width="5" stroke-dasharray="3 2.5"/>
+<circle cx="220" cy="198" r="4.5" stroke-width="2.5"/>
+</g>
+<text x="210" y="234" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">Unternehmen</text>
+<text x="210" y="252" text-anchor="middle" font-size="13" fill="#102E69">kombiniert</text>
+
+<!-- Pfeil 2 -->
+<use href="#pfeil" x="258" y="208"/>
+
+<!-- OUTPUT -->
+<rect x="281" y="140" width="113" height="136" rx="10" fill="#E3F1DF" stroke="#2F7A22" stroke-width="2"/>
+<g fill="#102E69">
+<rect x="300" y="152" width="30" height="20" rx="2"/><rect x="336" y="152" width="30" height="20" rx="2"/>
+<rect x="318" y="178" width="30" height="20" rx="2"/>
+</g>
+<g fill="#DCE6F7"><rect x="303" y="155" width="24" height="14"/><rect x="339" y="155" width="24" height="14"/><rect x="321" y="181" width="24" height="14"/></g>
+<text x="337" y="222" text-anchor="middle" font-size="14" font-weight="700" fill="#1F5A16">OUTPUT =</text>
+<text x="337" y="240" text-anchor="middle" font-size="13" fill="#1F5A16">Güter und</text>
+<text x="337" y="256" text-anchor="middle" font-size="13" fill="#1F5A16">Leistungen</text>
+
+<!-- Verbindung Output – Input -->
+<path d="M73,346 V368 H337 V278" fill="none" stroke="#D9690B" stroke-width="2.5" stroke-dasharray="7 5"/>
+<g transform="translate(205,368)">
+<rect x="-26" y="-14" width="52" height="28" rx="6" fill="#fff" stroke="#D9690B" stroke-width="2"/>
+<line x1="-16" y1="-6" x2="16" y2="-6" stroke="#B35A00" stroke-width="3" stroke-linecap="round"/>
+<line x1="0" y1="-6" x2="0" y2="10" stroke="#B35A00" stroke-width="2"/>
+<path d="M-16,-6 L-21,3 M-16,-6 L-11,3 M16,-6 L11,3 M16,-6 L21,3" stroke="#B35A00" stroke-width="1.2"/>
+<path d="M-23,3 H-9 Q-16,10 -23,3 Z M9,3 H23 Q16,10 9,3 Z" fill="#B35A00"/>
+</g>
+<text x="200" y="406" text-anchor="middle" font-size="15" font-weight="700" fill="#B35A00">ökonomisches Prinzip:</text>
+<text x="200" y="427" text-anchor="middle" font-size="14" fill="#B35A00">gutes Verhältnis von Output zu Input</text>
+</svg>

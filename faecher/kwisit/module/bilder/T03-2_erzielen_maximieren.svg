@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Gewinn erzielen oder maximieren? Zwei grüne Gewinn-Balken auf einer gemeinsamen Null-Linie bei 0 Euro, darunter beginnt der Verlust. Links ein Balken nur knapp über null: Gewinnerzielung – Hauptsache über null. Rechts ein sehr hoher Balken mit Pfeil nach oben: Gewinnmaximierung – so viel wie möglich, meist langfristig gedacht.</title>
+<rect width="400" height="400" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Gewinn erzielen oder maximieren?</text>
+
+<!-- Verlustbereich -->
+<rect x="50" y="290" width="342" height="24" fill="#FDECEC"/>
+<text x="221" y="307" text-anchor="middle" font-size="13" fill="#B42318">darunter: Verlust</text>
+
+<!-- Balken -->
+<rect x="70" y="274" width="90" height="16" fill="#2F7A22"/>
+<rect x="250" y="100" width="90" height="190" fill="#2F7A22"/>
+<text x="295" y="200" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Gewinn</text>
+<text x="115" y="266" text-anchor="middle" font-size="15" font-weight="700" fill="#1F5A16">Gewinn</text>
+
+<!-- Pfeil nach oben -->
+<g fill="#D9690B"><rect x="289" y="62" width="12" height="30"/><path d="M279,66 L295,46 L311,66 Z"/></g>
+
+<!-- Null-Linie -->
+<line x1="50" y1="290" x2="392" y2="290" stroke="#222" stroke-width="2.5"/>
+<text x="44" y="295" text-anchor="end" font-size="15" font-weight="700">0 €</text>
+
+<!-- Beschriftungen -->
+<g text-anchor="middle">
+<text x="115" y="342" font-size="15" font-weight="700" fill="#102E69">Gewinnerzielung:</text>
+<text x="115" y="362">Hauptsache</text>
+<text x="115" y="380">über null</text>
+<text x="295" y="342" font-size="15" font-weight="700" fill="#102E69">Gewinnmaximierung:</text>
+<text x="295" y="362">so viel wie möglich</text>
+<text x="295" y="384" font-size="13" fill="#6B7280">meist langfristig gedacht</text>
+</g>
+</svg>

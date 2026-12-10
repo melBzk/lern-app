@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Bedarfsdeckung: alle ausreichend versorgen. Eine kleine Stadt. Oben in der Mitte das Gebäude der Stadtwerke. Von dort führen drei Leitungen – blau Wasser, gelb Strom, orange Gas – zu allen acht Häusern. Eine lange Leitung führt auch zu einem einzelnen Haus am Ortsrand, beschriftet: auch hierhin.</title>
+<defs>
+<g id="haus">
+<path d="M-20,0 V-28 L0,-46 L20,-28 V0 Z" fill="#fff" stroke="#102E69" stroke-width="2" stroke-linejoin="round"/>
+<rect x="-6" y="-16" width="12" height="16" fill="#102E69"/>
+</g>
+<g id="netz" fill="none" stroke-width="3.5" stroke-linejoin="round">
+<path d="M200,140 V450 H345"/>
+<path d="M200,230 H50 V200 M120,230 V200"/>
+<path d="M200,230 H350 V200 M280,230 V200"/>
+<path d="M200,340 H50 V310 M120,340 V310"/>
+<path d="M200,340 H350 V310 M280,340 V310"/>
+</g>
+</defs>
+<rect width="400" height="500" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Bedarfsdeckung:</text>
+<text x="200" y="48" text-anchor="middle" font-size="16" font-weight="700" fill="#B35A00">alle ausreichend versorgen</text>
+
+<!-- Leitungen: je Weg drei parallele Linien -->
+<use href="#netz" transform="translate(-7,-7)" stroke="#1F6FD1"/>
+<use href="#netz" stroke="#E0B000"/>
+<use href="#netz" transform="translate(7,7)" stroke="#D9690B"/>
+
+<!-- Stadtwerke -->
+<rect x="140" y="66" width="120" height="74" rx="4" fill="#102E69"/>
+<rect x="232" y="54" width="14" height="16" fill="#102E69"/>
+<text x="200" y="110" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Stadtwerke</text>
+
+<!-- Beschriftung der drei Leitungen -->
+<g font-size="13" font-weight="700">
+<text x="216" y="162" fill="#1F6FD1">Wasser</text>
+<text x="216" y="180" fill="#8A6A00">Strom</text>
+<text x="216" y="198" fill="#D9690B">Gas</text>
+</g>
+<!-- Symbole links der Leitung -->
+<path d="M174,150 q-7,10 0,14 q7,-4 0,-14 z" fill="#1F6FD1"/>
+<circle cx="174" cy="180" r="8" fill="#fff" stroke="#8A6A00" stroke-width="2"/>
+<circle cx="171" cy="180" r="1.6" fill="#8A6A00"/><circle cx="177" cy="180" r="1.6" fill="#8A6A00"/>
+<path d="M174,192 C167,200 167,206 174,209 C181,206 181,200 174,192 Z" fill="#D9690B"/>
+
+<!-- Häuser -->
+<use href="#haus" transform="translate(50,216)"/>
+<use href="#haus" transform="translate(120,216)"/>
+<use href="#haus" transform="translate(280,216)"/>
+<use href="#haus" transform="translate(350,216)"/>
+<use href="#haus" transform="translate(50,326)"/>
+<use href="#haus" transform="translate(120,326)"/>
+<use href="#haus" transform="translate(280,326)"/>
+<use href="#haus" transform="translate(350,326)"/>
+
+<!-- Haus am Ortsrand -->
+<use href="#haus" transform="translate(358,466)"/>
+<text x="266" y="430" text-anchor="middle" font-size="15" font-weight="700" fill="#B35A00">auch hierhin</text>
+<text x="358" y="488" text-anchor="middle" font-size="13" fill="#4B5563">Ortsrand</text>
+</svg>

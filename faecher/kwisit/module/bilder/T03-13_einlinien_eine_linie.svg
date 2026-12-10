@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 492" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Einliniensystem am Ausschnitt aus dem ByteWerk-Organigramm. Lena sitzt mit Headset in der Stelle IT-Support. Ein dicker grüner Pfeil führt von ihr nach oben zur Leitung Technik und von dort ein grüner Pfeil zur Geschäftsführung. Ein roter, durchgestrichener Pfeil von Lena zur Leitung Kaufmännisch bedeutet: nicht meine Linie. Unter der Leitung Technik hängen drei Stellen: PC-Montage, Azubi FISI und IT-Support – eine Chefin für mehrere Stellen ist erlaubt. Merksatz unten: Jede Stelle hat genau einen Chef.</title>
+<rect width="400" height="492" fill="#fff"/>
+<text x="200" y="24" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Einliniensystem: eine Linie nach oben</text>
+<line x1="308" y1="140" x2="238" y2="86" stroke="#102E69" stroke-width="2.5"/>
+<line x1="60" y1="300" x2="72" y2="184" stroke="#102E69" stroke-width="2.5"/>
+<line x1="174" y1="300" x2="108" y2="184" stroke="#102E69" stroke-width="2.5"/>
+<line x1="92" y1="140" x2="150.6" y2="94.8" stroke="#2F7A22" stroke-width="6" stroke-linecap="round"/><path d="M162.0,86.0 L141.7,89.2 L153.8,104.8 Z" fill="#2F7A22"/>
+<line x1="282" y1="300" x2="151.2" y2="193.1" stroke="#2F7A22" stroke-width="6" stroke-linecap="round"/><path d="M140.0,184.0 L147.7,203.1 L160.2,187.7 Z" fill="#2F7A22"/>
+<line x1="362" y1="300" x2="362.0" y2="197.2" stroke="#B91C1C" stroke-width="3" stroke-dasharray="7 5" stroke-linecap="round"/><path d="M362.0,186.0 L354.3,200.0 L369.7,200.0 Z" fill="#B91C1C"/>
+<circle cx="362" cy="244" r="12" fill="#fff" stroke="#B91C1C" stroke-width="2.5"/><path d="M357.05,239.05 L366.95,248.95 M366.95,239.05 L357.05,248.95" stroke="#B91C1C" stroke-width="3" stroke-linecap="round"/>
+<text x="344" y="238" text-anchor="end" font-size="14" font-weight="700" fill="#B91C1C">nicht meine</text>
+<text x="344" y="256" text-anchor="end" font-size="14" font-weight="700" fill="#B91C1C">Linie</text>
+<rect x="120" y="44" width="160" height="40" rx="8" fill="#102E69"/><path d="M126.0,49.0 L126.0,38.0 L131.0,43.0 L136.0,35.0 L141.0,43.0 L146.0,38.0 L146.0,49.0 Z" fill="#D9690B" stroke="#fff" stroke-width="1"/>
+<text x="200" y="69" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Geschäftsführung</text>
+<rect x="12" y="140" width="176" height="42" rx="8" fill="#102E69"/><path d="M18.0,145.0 L18.0,134.0 L23.0,139.0 L28.0,131.0 L33.0,139.0 L38.0,134.0 L38.0,145.0 Z" fill="#D9690B" stroke="#fff" stroke-width="1"/>
+<text x="100" y="166" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Leitung Technik</text>
+<rect x="212" y="140" width="176" height="42" rx="8" fill="#102E69"/><path d="M218.0,145.0 L218.0,134.0 L223.0,139.0 L228.0,131.0 L233.0,139.0 L238.0,134.0 L238.0,145.0 Z" fill="#D9690B" stroke="#fff" stroke-width="1"/>
+<text x="300" y="166" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Leitung Kaufmännisch</text>
+<rect x="8" y="300" width="104" height="48" rx="8" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+<text x="60.0" y="329" text-anchor="middle" font-size="13" fill="#102E69">PC-Montage</text>
+<rect x="122" y="300" width="104" height="48" rx="8" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+<text x="174.0" y="329" text-anchor="middle" font-size="13" fill="#102E69">Azubi FISI</text>
+<rect x="236" y="300" width="156" height="66" rx="8" fill="#EAF5E6" stroke="#2F7A22" stroke-width="3"/>
+<path d="M250.35,353.5 Q250.35,334.6 264,334.6 Q277.65,334.6 277.65,353.5 Z" fill="#2F7A22"/><circle cx="264" cy="322" r="8.4" fill="#F2C9A0"/><path d="M254.55,320.95 Q254.55,310.45 264,311.5 Q273.45,310.45 273.45,326.2 L270.3,318.85 Q264,315.7 257.7,319.9 L256.65,328.3 Z" fill="#5A3A22"/><path d="M253.5,323.05 Q253.5,308.35 264,308.35 Q274.5,308.35 274.5,323.05" stroke="#102E69" stroke-width="2.3100000000000005" fill="none"/><rect x="251.4" y="318.85" width="4.2" height="8.4" rx="1.5" fill="#102E69"/><rect x="272.4" y="318.85" width="4.2" height="8.4" rx="1.5" fill="#102E69"/><path d="M253.5,327.25 Q254.55,332.5 260.85,331.45" stroke="#102E69" stroke-width="1.8900000000000001" fill="none"/>
+<text x="338" y="330" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">IT-Support</text>
+<text x="338" y="350" text-anchor="middle" font-size="14" fill="#222">Lena</text>
+<path d="M8,378 V386 H392 V378" stroke="#4B5563" stroke-width="2" fill="none"/>
+<circle cx="28" cy="408" r="11" fill="#2F7A22"/><path d="M23,408 l3.5,3.5 l6.5,-7" stroke="#fff" stroke-width="2.5" fill="none"/>
+<text x="46" y="413" text-anchor="start" font-size="15" font-weight="700" fill="#2F7A22">1 Chefin – mehrere Stellen: erlaubt</text>
+<rect x="8" y="430" width="384" height="52" rx="10" fill="#FFF4EA" stroke="#D9690B" stroke-width="2.5"/>
+<text x="200" y="463" text-anchor="middle" font-size="19" font-weight="700" fill="#102E69">Jede Stelle: genau EIN Chef</text>
+</svg>

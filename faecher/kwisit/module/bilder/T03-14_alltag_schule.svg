@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 470" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Alltagsvergleich Schule. Oben drei Lehrkräfte mit den Fach-Schildern Mathe, Deutsch und Englisch. Jede sagt: Hausaufgabe bis morgen! Von jeder Lehrkraft führt ein Pfeil direkt zur Schülerin am Tisch mit einem Heftstapel. Grüne Beschriftung am Pfeil: Jede Lehrkraft ist ein Fach-Chef und spricht direkt mit dir. Rote Beschriftung an der Schülerin: Alle wollen es morgen, das macht Stress.</title>
+<rect width="400" height="470" fill="#fff"/>
+
+<!-- Sprechblasen -->
+<g fill="#fff" stroke="#102E69" stroke-width="1.8">
+<path d="M10,8 h116 a8,8 0 0 1 8,8 v28 a8,8 0 0 1 -8,8 h-50 l-8,10 l-2,-10 h-56 a8,8 0 0 1 -8,-8 v-28 a8,8 0 0 1 8,-8 z"/>
+<path d="M142,8 h116 a8,8 0 0 1 8,8 v28 a8,8 0 0 1 -8,8 h-50 l-8,10 l-2,-10 h-56 a8,8 0 0 1 -8,-8 v-28 a8,8 0 0 1 8,-8 z"/>
+<path d="M274,8 h116 a8,8 0 0 1 8,8 v28 a8,8 0 0 1 -8,8 h-50 l-8,10 l-2,-10 h-56 a8,8 0 0 1 -8,-8 v-28 a8,8 0 0 1 8,-8 z"/>
+</g>
+<g font-size="13" text-anchor="middle" fill="#222">
+<text x="68" y="27">Hausaufgabe</text><text x="68" y="44">bis morgen!</text>
+<text x="200" y="27">Hausaufgabe</text><text x="200" y="44">bis morgen!</text>
+<text x="332" y="27">Hausaufgabe</text><text x="332" y="44">bis morgen!</text>
+</g>
+
+<!-- Lehrkräfte -->
+<g fill="#102E69">
+<circle cx="68" cy="82" r="13"/><path d="M46,126 v-14 a22,18 0 0 1 44,0 v14 z"/>
+<circle cx="200" cy="82" r="13"/><path d="M178,126 v-14 a22,18 0 0 1 44,0 v14 z"/>
+<circle cx="332" cy="82" r="13"/><path d="M310,126 v-14 a22,18 0 0 1 44,0 v14 z"/>
+</g>
+<g fill="#EEF2F9" stroke="#102E69" stroke-width="2">
+<rect x="23" y="128" width="90" height="26" rx="6"/><rect x="155" y="128" width="90" height="26" rx="6"/><rect x="287" y="128" width="90" height="26" rx="6"/>
+</g>
+<g font-size="14" font-weight="700" text-anchor="middle" fill="#102E69">
+<text x="68" y="146">Mathe</text><text x="200" y="146">Deutsch</text><text x="332" y="146">Englisch</text>
+</g>
+
+<!-- Pfeile direkt zur Schülerin -->
+<g stroke="#2F7A22" stroke-width="3" fill="none">
+<line x1="68" y1="160" x2="106.5" y2="284.5"/>
+<line x1="200" y1="160" x2="200" y2="284"/>
+<line x1="332" y1="160" x2="293.5" y2="284.5"/>
+</g>
+<g fill="#2F7A22">
+<polygon points="110,296 100.8,286.3 112.2,282.7"/>
+<polygon points="200,296 194,284 206,284"/>
+<polygon points="290,296 299.2,286.3 287.8,282.7"/>
+</g>
+<rect x="102" y="196" width="196" height="46" rx="8" fill="#fff" stroke="#2F7A22" stroke-width="2"/>
+<g font-size="13" font-weight="700" text-anchor="middle" fill="#2F7A22">
+<text x="200" y="215">jede Lehrkraft = Fach-Chef,</text>
+<text x="200" y="233">spricht direkt mit dir</text>
+</g>
+
+<!-- Schülerin am Tisch -->
+<circle cx="180" cy="326" r="15" fill="#C2410C"/>
+<path d="M156,380 v-18 a24,20 0 0 1 48,0 v18 z" fill="#C2410C"/>
+<g fill="#fff" stroke="#102E69" stroke-width="1.8">
+<rect x="226" y="364" width="46" height="9" rx="2"/>
+<rect x="223" y="355" width="46" height="9" rx="2"/>
+<rect x="228" y="346" width="46" height="9" rx="2"/>
+<rect x="225" y="337" width="46" height="9" rx="2"/>
+</g>
+<rect x="100" y="373" width="200" height="12" rx="3" fill="#6B7280"/>
+<line x1="116" y1="385" x2="116" y2="408" stroke="#6B7280" stroke-width="5"/>
+<line x1="284" y1="385" x2="284" y2="408" stroke="#6B7280" stroke-width="5"/>
+<text x="280" y="331" font-size="13" fill="#4B5563">Hefte</text>
+<text x="150" y="350" font-size="14" font-weight="700" text-anchor="end" fill="#C2410C">Schülerin</text>
+
+<rect x="40" y="420" width="320" height="38" rx="8" fill="#FDECEC" stroke="#B91C1C" stroke-width="2"/>
+<text x="200" y="445" text-anchor="middle" font-size="15" font-weight="700" fill="#B91C1C">Alle wollen es morgen → Stress</text>
+</svg>

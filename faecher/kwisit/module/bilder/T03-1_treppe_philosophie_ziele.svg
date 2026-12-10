@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 412" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Treppe von der Idee zur Aufgabe bei der ByteWerk GmbH. Vier Stufen von oben links nach unten rechts. Stufe 1, Glühbirne: Unternehmensphilosophie – Warum gibt es uns? Stufe 2, Blatt mit Stift: Unternehmensleitbild – aufgeschrieben. Stufe 3, Zielscheibe: Unternehmensziele – konkret, SMART. Stufe 4, Laptop mit Häkchen: Aufgaben der Mitarbeitenden; dort steht Lena mit Headset. Ein Pfeil an der Seite zeigt nach unten: wird immer konkreter.</title>
+<rect width="400" height="412" fill="#fff"/>
+<text x="16" y="28" font-size="17" font-weight="700" fill="#102E69">Von der Idee zur Aufgabe</text>
+
+<!-- Firmenschild -->
+<rect x="288" y="48" width="104" height="52" rx="6" fill="#102E69"/>
+<text x="340" y="70" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">ByteWerk</text>
+<text x="340" y="88" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">GmbH</text>
+
+<!-- Stufen -->
+<g fill="#EEF2F9" stroke="#102E69" stroke-width="2">
+<rect x="12" y="48" width="260" height="74" rx="8"/>
+<rect x="52" y="140" width="260" height="74" rx="8"/>
+<rect x="92" y="232" width="260" height="74" rx="8"/>
+<rect x="132" y="324" width="260" height="74" rx="8"/>
+</g>
+<!-- kleine Pfeile zwischen den Stufen -->
+<g fill="#102E69">
+<path d="M176,124 L192,124 L184,138 Z"/>
+<path d="M216,216 L232,216 L224,230 Z"/>
+<path d="M256,308 L272,308 L264,322 Z"/>
+</g>
+<!-- Nummern -->
+<g fill="#102E69"><circle cx="14" cy="50" r="11"/><circle cx="54" cy="142" r="11"/><circle cx="94" cy="234" r="11"/><circle cx="134" cy="326" r="11"/></g>
+<g font-size="13" font-weight="700" fill="#fff" text-anchor="middle"><text x="14" y="55">1</text><text x="54" y="147">2</text><text x="94" y="239">3</text><text x="134" y="331">4</text></g>
+<!-- Symbolkreise -->
+<g fill="#fff" stroke="#102E69" stroke-width="1.5"><circle cx="48" cy="86" r="21"/><circle cx="88" cy="178" r="21"/><circle cx="128" cy="270" r="21"/><circle cx="168" cy="362" r="21"/></g>
+<!-- 1 Glühbirne -->
+<circle cx="48" cy="81" r="9" fill="#D9690B"/>
+<rect x="44" y="90" width="8" height="7" rx="1" fill="#6B7280"/>
+<!-- 2 Blatt mit Stift -->
+<rect x="78" y="166" width="16" height="22" fill="#fff" stroke="#102E69" stroke-width="1.5"/>
+<path d="M81,172 H91 M81,177 H91 M81,182 H88" stroke="#102E69" stroke-width="1.2"/>
+<line x1="100" y1="166" x2="92" y2="186" stroke="#D9690B" stroke-width="3.5" stroke-linecap="round"/>
+<!-- 3 Zielscheibe -->
+<circle cx="128" cy="270" r="13" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<circle cx="128" cy="270" r="8" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<circle cx="128" cy="270" r="3" fill="#D9690B"/>
+<!-- 4 Laptop mit Häkchen -->
+<rect x="157" y="352" width="22" height="15" rx="1.5" fill="#102E69"/>
+<rect x="153" y="367" width="30" height="4" rx="1" fill="#102E69"/>
+<polyline points="162,359 166,363 174,355" fill="none" stroke="#fff" stroke-width="2.2"/>
+
+<!-- Texte -->
+<g font-size="14" font-weight="700" fill="#102E69">
+<text x="76" y="81">Unternehmensphilosophie</text>
+<text x="116" y="173">Unternehmensleitbild</text>
+<text x="156" y="265">Unternehmensziele</text>
+<text x="196" y="357">Aufgaben</text>
+</g>
+<g font-size="13">
+<text x="76" y="101">Warum gibt es uns?</text>
+<text x="116" y="193">aufgeschrieben</text>
+<text x="156" y="285" font-weight="700" fill="#B35A00">konkret, SMART</text>
+<text x="196" y="377">der Mitarbeitenden</text>
+</g>
+
+<!-- Seitenpfeil -->
+<g fill="#D9690B"><rect x="38" y="136" width="8" height="244"/><path d="M30,378 L42,398 L54,378 Z"/></g>
+<text transform="rotate(90 18 268)" x="18" y="268" text-anchor="middle" font-size="13" font-weight="700" fill="#B35A00">wird immer konkreter</text>
+
+<!-- Lena mit Headset auf Stufe 4 -->
+<g transform="translate(372,324)">
+<rect x="-7" y="-22" width="5" height="22" fill="#102E69"/><rect x="2" y="-22" width="5" height="22" fill="#102E69"/>
+<path d="M-12,-22 L-9,-48 Q0,-52 9,-48 L12,-22 Z" fill="#2F7A22"/>
+<circle cx="0" cy="-59" r="9" fill="#F2C9A0"/>
+<path d="M-9,-60 Q-10,-71 0,-70 Q10,-71 9,-60 Q5,-66 0,-65 Q-5,-66 -9,-60 Z" fill="#5A3A22"/>
+<path d="M-10,-60 Q-10,-73 0,-73 Q10,-73 10,-60" fill="none" stroke="#222" stroke-width="2"/>
+<rect x="-12" y="-63" width="4" height="8" rx="1" fill="#222"/>
+<path d="M-10,-56 Q-8,-51 -3,-52" fill="none" stroke="#222" stroke-width="1.5"/>
+</g>
+<text x="372" y="244" text-anchor="middle" font-size="13" font-weight="700" fill="#2F7A22">Lena</text>
+</svg>

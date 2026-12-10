@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Amortisation eines Servers. Zeitstrahl mit Jahr 1 bis 4. Jedes Jahr kommt ein grüner Block mit 2 500 Euro gesparter Miete dazu, die Blöcke stapeln sich. Eine gestrichelte Linie zeigt den Server-Preis 10 000 Euro. In Jahr 4 erreicht der Stapel die Linie, ein Fähnchen sagt: amortisiert nach 4 Jahren. Unten: 10 000 Euro geteilt durch 2 500 Euro pro Jahr gleich 4 Jahre – je kürzer, desto besser.</title>
+<rect width="400" height="500" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Wann ist das Geld zurück?</text>
+<text x="200" y="50" text-anchor="middle" font-size="14" fill="#4B5563">Der Server spart jedes Jahr 2 500 € Miete.</text>
+
+<!-- Ältere Blöcke (hell) -->
+<g fill="#A9D69C" stroke="#fff" stroke-width="2">
+<rect x="96" y="330" width="62" height="60"/>
+<rect x="166" y="330" width="62" height="60"/>
+<rect x="166" y="270" width="62" height="60"/>
+<rect x="236" y="330" width="62" height="60"/>
+<rect x="236" y="270" width="62" height="60"/>
+<rect x="236" y="210" width="62" height="60"/>
+</g>
+<!-- Neuer Block je Jahr (dunkel) -->
+<g fill="#2F7A22" stroke="#fff" stroke-width="2">
+<rect x="26" y="330" width="62" height="60"/>
+<rect x="96" y="270" width="62" height="60"/>
+<rect x="166" y="210" width="62" height="60"/>
+<rect x="236" y="150" width="62" height="60"/>
+</g>
+<g font-size="13" font-weight="700" fill="#fff" text-anchor="middle">
+<text x="57" y="365">2 500 €</text>
+<text x="127" y="305">2 500 €</text>
+<text x="197" y="245">2 500 €</text>
+<text x="267" y="185">2 500 €</text>
+</g>
+
+<!-- Server-Preis-Linie -->
+<path d="M16,150 H312" stroke="#D9690B" stroke-width="2.5" stroke-dasharray="7 5"/>
+<text x="20" y="140" font-size="14" font-weight="700" fill="#B35A00">Server-Preis 10 000 €</text>
+
+<!-- Fähnchen -->
+<path d="M298,150 V80" stroke="#102E69" stroke-width="2.5"/>
+<path d="M298,80 H392 V128 H298 Z" fill="#FBE9D9" stroke="#D9690B" stroke-width="2"/>
+<text x="345" y="100" text-anchor="middle" font-size="14" font-weight="700" fill="#B35A00">amortisiert</text>
+<text x="345" y="119" text-anchor="middle" font-size="13" fill="#B35A00">nach 4 Jahren</text>
+
+<!-- Zeitachse -->
+<path d="M16,390 H312" stroke="#222" stroke-width="2"/>
+<g font-size="14" font-weight="700" fill="#102E69" text-anchor="middle">
+<text x="57" y="410">Jahr 1</text>
+<text x="127" y="410">Jahr 2</text>
+<text x="197" y="410">Jahr 3</text>
+<text x="267" y="410">Jahr 4</text>
+</g>
+
+<!-- Rechnung -->
+<rect x="8" y="428" width="384" height="62" rx="12" fill="#F3F6FC" stroke="#102E69" stroke-width="2"/>
+<text x="200" y="453" text-anchor="middle" font-size="15" font-weight="700">10 000 € ÷ 2 500 € pro Jahr = 4 Jahre</text>
+<text x="200" y="477" text-anchor="middle" font-size="14" font-weight="700" fill="#1F5A16">je kürzer, desto besser</text>
+</svg>

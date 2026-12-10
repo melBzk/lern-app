@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 414" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Zielkonflikt, konkurrierend: Seilziehen. Links zieht eine Figur mit Euro-Zeichen, Schild Kosten senken, ökonomisch. Rechts zieht eine Figur mit Personen-Zeichen, Schild Arbeitsplätze sichern, sozial. Darunter, warum: 1 Der Betrieb kauft eine neue Kosten sparende Maschine. Pfeil zu 2: Es werden weniger Arbeitskräfte gebraucht, eine Person verlässt mit einem Karton den Betrieb.</title>
+<rect width="400" height="414" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">Kosten oder Arbeitsplätze?</text>
+<rect x="10" y="38" width="380" height="36" rx="8" fill="#B91C1C"/>
+<text x="200" y="62" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Zielkonflikt (konkurrierend)</text>
+
+<!-- Schilder -->
+<rect x="10" y="86" width="176" height="50" rx="8" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<text x="98" y="107" text-anchor="middle" font-size="15" font-weight="700">Kosten senken</text>
+<text x="98" y="127" text-anchor="middle" font-size="13" fill="#374151">(ökonomisch)</text>
+<rect x="214" y="86" width="176" height="50" rx="8" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<text x="302" y="107" text-anchor="middle" font-size="14" font-weight="700">Arbeitsplätze sichern</text>
+<text x="302" y="127" text-anchor="middle" font-size="13" fill="#374151">(sozial)</text>
+
+<!-- Seil -->
+<line x1="112" y1="202" x2="288" y2="202" stroke="#4B5563" stroke-width="4" stroke-linecap="round"/>
+<rect x="197" y="192" width="6" height="20" fill="#B91C1C"/>
+<!-- Figur links -->
+<g stroke="#102E69" stroke-linecap="round" fill="none">
+<path d="M90,214 L76,244 M90,214 L104,244 M82,190 L114,202" stroke-width="5"/>
+<path d="M78,182 L90,212" stroke-width="20"/>
+<path d="M322,182 L310,212" stroke-width="20"/>
+<path d="M310,214 L324,244 M310,214 L296,244 M318,190 L286,202" stroke-width="5"/>
+</g>
+<circle cx="72" cy="166" r="11" fill="#102E69"/>
+<circle cx="328" cy="166" r="11" fill="#102E69"/>
+<text x="84" y="203" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">€</text>
+<g fill="#fff"><circle cx="312" cy="194" r="2.5"/><circle cx="320" cy="194" r="2.5"/><circle cx="316" cy="201" r="2.5"/></g>
+<!-- Zugrichtung -->
+<polygon points="18,214 34,202 34,226" fill="#B91C1C"/>
+<polygon points="382,214 366,202 366,226" fill="#B91C1C"/>
+<line x1="10" y1="246" x2="390" y2="246" stroke="#9CA3AF" stroke-width="2"/>
+
+<!-- Warum -->
+<text x="200" y="274" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">Warum? Beispiel aus dem Buch</text>
+<rect x="10" y="286" width="166" height="118" rx="10" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<rect x="224" y="286" width="166" height="118" rx="10" fill="#FBE4E4" stroke="#B91C1C" stroke-width="2"/>
+<g font-size="13" font-weight="700" text-anchor="middle">
+<circle cx="26" cy="302" r="11" fill="#102E69"/><text x="26" y="307" fill="#fff">1</text>
+<circle cx="240" cy="302" r="11" fill="#102E69"/><text x="240" y="307" fill="#fff">2</text>
+</g>
+<!-- Maschine -->
+<rect x="66" y="298" width="58" height="42" rx="4" fill="#102E69"/>
+<rect x="60" y="340" width="70" height="6" rx="2" fill="#4B5563"/>
+<circle cx="95" cy="319" r="10" fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="3.93 3.93"/>
+<circle cx="95" cy="319" r="5" fill="#fff"/>
+<text x="93" y="372" text-anchor="middle" font-size="14" font-weight="700">neue Kosten</text>
+<text x="93" y="392" text-anchor="middle" font-size="14" font-weight="700">sparende Maschine</text>
+<!-- Pfeil -->
+<rect x="180" y="337" width="22" height="12" fill="#102E69"/>
+<path d="M200,329 L220,343 L200,357 Z" fill="#102E69"/>
+<!-- Person mit Karton geht zur Tür -->
+<rect x="336" y="294" width="36" height="52" fill="#fff" stroke="#4B5563" stroke-width="2"/>
+<circle cx="365" cy="322" r="2.5" fill="#4B5563"/>
+<circle cx="296" cy="302" r="8" fill="#102E69"/>
+<path d="M284,346 L290,330 V316 A8,6 0 0 1 304,316 V330 L310,346" stroke="#102E69" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="302" y="314" width="22" height="18" fill="#D9690B" stroke="#7A3A00" stroke-width="1.5"/>
+<text x="307" y="372" text-anchor="middle" font-size="14" font-weight="700" fill="#8B1414">weniger Arbeitskräfte</text>
+<text x="307" y="392" text-anchor="middle" font-size="14" font-weight="700" fill="#8B1414">gebraucht</text>
+</svg>

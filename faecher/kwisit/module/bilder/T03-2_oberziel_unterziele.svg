@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 470" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Ein Oberziel, viele Unterziele. Oben ein großer Kasten: Oberziel Gewinnerzielung – bei einem privaten Unternehmen. Darunter acht kleine Kästen mit Symbol: Produktivität steigern (Zahnrad mit Pfeil nach oben), Qualität verbessern (Stern), Image verbessern (Daumen hoch), Zielgruppe erweitern (Personengruppe mit Plus), Arbeitsbedingungen verbessern (Bürostuhl), Ausgaben senken (Euro-Zeichen mit Pfeil nach unten), internationale Märkte erschließen (Globus), mehr Mitarbeiter oder Standorte (Haus mit Plus). Alle Kästen sind mit einer Linie verbunden, die als Pfeil nach oben zum Oberziel führt: Sie dienen dem Oberziel. Unten steht: Unterziele – je nach Unternehmen verschieden.</title>
+<rect width="400" height="470" fill="#fff"/>
+
+<!-- Oberziel -->
+<rect x="30" y="12" width="340" height="72" rx="10" fill="#102E69" stroke="#D9690B" stroke-width="4"/>
+<text x="200" y="45" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">Oberziel: Gewinnerzielung</text>
+<text x="200" y="69" text-anchor="middle" font-size="14" fill="#fff">privates Unternehmen</text>
+
+<!-- Sammelpfeil nach oben -->
+<g stroke="#D9690B" stroke-width="3" fill="none">
+<path d="M200,395 V100"/>
+<path d="M184,161 H200 M216,161 H200 M184,239 H200 M216,239 H200 M184,317 H200 M216,317 H200 M184,395 H200 M216,395 H200"/>
+</g>
+<path d="M190,102 L200,86 L210,102 Z" fill="#D9690B"/>
+<text x="212" y="112" font-size="13" font-weight="700" fill="#B35A00">dient dem</text>
+
+<!-- Kästen -->
+<g fill="#EEF2F9" stroke="#102E69" stroke-width="1.5">
+<rect x="8" y="128" width="176" height="66" rx="8"/><rect x="216" y="128" width="176" height="66" rx="8"/>
+<rect x="8" y="206" width="176" height="66" rx="8"/><rect x="216" y="206" width="176" height="66" rx="8"/>
+<rect x="8" y="284" width="176" height="66" rx="8"/><rect x="216" y="284" width="176" height="66" rx="8"/>
+<rect x="8" y="362" width="176" height="66" rx="8"/><rect x="216" y="362" width="176" height="66" rx="8"/>
+</g>
+<g fill="#fff" stroke="#102E69" stroke-width="1.2">
+<circle cx="32" cy="161" r="18"/><circle cx="240" cy="161" r="18"/>
+<circle cx="32" cy="239" r="18"/><circle cx="240" cy="239" r="18"/>
+<circle cx="32" cy="317" r="18"/><circle cx="240" cy="317" r="18"/>
+<circle cx="32" cy="395" r="18"/><circle cx="240" cy="395" r="18"/>
+</g>
+
+<!-- 1 Zahnrad mit Pfeil nach oben -->
+<g transform="translate(29,165) scale(0.85)">
+<path d="M-3,-12 H3 L4,-8 L8,-10 L10,-6 L7,-3 L12,-1 V3 L7,4 L9,8 L6,11 L3,8 L2,12 H-2 L-3,8 L-7,11 L-10,8 L-7,4 L-12,3 V-1 L-7,-3 L-10,-7 L-7,-10 L-3,-8 Z" fill="#102E69"/>
+<circle cx="0" cy="0" r="4" fill="#fff"/>
+</g>
+<path d="M40,148 L46,155 H43 V161 H37 V155 H34 Z" fill="#2F7A22"/>
+<!-- 2 Stern -->
+<polygon transform="translate(240,162)" points="0,-13 3.23,-4.45 12.36,-4.02 5.23,1.7 7.64,10.52 0,5.5 -7.64,10.52 -5.23,1.7 -12.36,-4.02 -3.23,-4.45" fill="#D9690B"/>
+<!-- 3 Daumen hoch -->
+<g transform="translate(33,240)">
+<rect x="-12" y="-3" width="6" height="14" rx="1" fill="#6B7280"/>
+<path d="M-4,11 H7 Q10,11 10,8 L11,-1 Q11,-4 8,-4 H2 L3,-9 Q3,-13 0,-13 L-4,-3 Z" fill="#102E69"/>
+</g>
+<!-- 4 Personengruppe mit Plus -->
+<g transform="translate(238,241)">
+<circle cx="3" cy="-7" r="4" fill="#6B7280"/>
+<path d="M-4,8 Q-4,-2 3,-2 Q10,-2 10,8 Z" fill="#6B7280"/>
+<circle cx="-5" cy="-5" r="4.5" fill="#102E69"/>
+<path d="M-13,10 Q-13,0 -5,0 Q3,0 3,10 Z" fill="#102E69"/>
+<path d="M12,-12 V-2 M7,-7 H17" stroke="#2F7A22" stroke-width="3" stroke-linecap="round"/>
+</g>
+<!-- 5 Bürostuhl -->
+<g transform="translate(32,317)" fill="#102E69">
+<rect x="-6" y="-13" width="12" height="11" rx="3"/>
+<rect x="-9" y="-1" width="18" height="4" rx="2"/>
+<rect x="-1.5" y="3" width="3" height="6"/>
+<path d="M-9,10 H9" stroke="#102E69" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="-9" cy="12.5" r="2"/><circle cx="9" cy="12.5" r="2"/><circle cx="0" cy="12.5" r="2"/>
+</g>
+<!-- 6 Euro mit Pfeil nach unten -->
+<text x="236" y="325" text-anchor="middle" font-size="22" font-weight="700" fill="#102E69">€</text>
+<path d="M246,305 H250 V314 H254 L248,322 L242,314 H246 Z" fill="#D9690B"/>
+<!-- 7 Globus -->
+<g transform="translate(32,395)" fill="none" stroke="#102E69" stroke-width="1.5">
+<circle r="12" fill="#DCE6F7"/>
+<ellipse rx="5" ry="12"/>
+<path d="M-12,0 H12 M-10.9,-5 H10.9 M-10.9,5 H10.9"/>
+</g>
+<!-- 8 Haus mit Plus -->
+<g transform="translate(238,397)">
+<path d="M-11,0 V11 H5 V0" fill="#102E69"/>
+<path d="M-14,1 L-3,-10 L8,1" fill="none" stroke="#102E69" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="-5" y="4" width="4" height="7" fill="#fff"/>
+<path d="M13,-12 V-2 M8,-7 H18" stroke="#2F7A22" stroke-width="3" stroke-linecap="round"/>
+</g>
+
+<!-- Texte -->
+<g font-size="14" font-weight="700" fill="#102E69">
+<text x="56" y="157">Produktivität</text><text x="56" y="175" font-weight="400" fill="#222">steigern</text>
+<text x="264" y="157">Qualität</text><text x="264" y="175" font-weight="400" fill="#222">verbessern</text>
+<text x="56" y="235">Image</text><text x="56" y="253" font-weight="400" fill="#222">verbessern</text>
+<text x="264" y="235">Zielgruppe</text><text x="264" y="253" font-weight="400" fill="#222">erweitern</text>
+<text x="56" y="304">Arbeits-</text><text x="56" y="321">bedingungen</text><text x="56" y="338" font-weight="400" fill="#222">verbessern</text>
+<text x="264" y="313">Ausgaben</text><text x="264" y="331" font-weight="400" fill="#222">senken</text>
+<text x="56" y="382">internationale</text><text x="56" y="399">Märkte</text><text x="56" y="416" font-weight="400" fill="#222">erschließen</text>
+<text x="264" y="382" font-weight="400" fill="#222">mehr</text><text x="264" y="399">Mitarbeiter</text><text x="264" y="416" font-weight="400" fill="#222">oder Standorte</text>
+</g>
+
+<!-- Fußzeile -->
+<path d="M8,438 V444 H392 V438" fill="none" stroke="#6B7280" stroke-width="1.5"/>
+<text x="200" y="462" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">Unterziele – je nach Unternehmen verschieden</text>
+</svg>

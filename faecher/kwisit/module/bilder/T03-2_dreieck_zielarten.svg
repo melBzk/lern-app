@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 510" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Das Dreieck der Zielarten. In der Mitte: Unternehmen – Zielsystem. Linke obere Ecke blau, Euro-Münze: ökonomisch – Erfolg? – Gewinn, Umsatz, Marktmacht. Rechte obere Ecke grün, Blatt: ökologisch – Umwelt? – Abfall vermeiden, Recycling, erneuerbare Energie. Untere Ecke orange, Personengruppe: sozial – Mitarbeiter? – gerechte Entlohnung, Arbeitsplätze sichern, gute Arbeitsbedingungen.</title>
+<rect width="400" height="510" fill="#fff"/>
+
+<!-- Dreieck -->
+<path d="M100,190 L300,190 L200,368 Z" fill="#F5F7FB" stroke="#6B7280" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="200" y="244" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">Unternehmen</text>
+<text x="200" y="264" text-anchor="middle" font-size="13" fill="#4B5563">Zielsystem</text>
+
+<!-- Ecke ökonomisch -->
+<g text-anchor="middle">
+<text x="100" y="30" font-size="18" font-weight="700" fill="#102E69">ökonomisch</text>
+<text x="100" y="50" font-size="14" font-style="italic" fill="#102E69">Erfolg?</text>
+<text x="100" y="78">Gewinn</text>
+<text x="100" y="96">Umsatz</text>
+<text x="100" y="114">Marktmacht</text>
+</g>
+<circle cx="100" cy="170" r="24" fill="#102E69"/>
+<circle cx="100" cy="170" r="15" fill="#DCE6F7" stroke="#fff" stroke-width="1.5"/>
+<text x="100" y="177" text-anchor="middle" font-size="19" font-weight="700" fill="#102E69">€</text>
+
+<!-- Ecke ökologisch -->
+<g text-anchor="middle">
+<text x="300" y="30" font-size="18" font-weight="700" fill="#1F5A16">ökologisch</text>
+<text x="300" y="50" font-size="14" font-style="italic" fill="#1F5A16">Umwelt?</text>
+<text x="300" y="78">Abfall vermeiden</text>
+<text x="300" y="96">Recycling</text>
+<text x="300" y="114">erneuerbare Energie</text>
+</g>
+<circle cx="300" cy="170" r="24" fill="#2F7A22"/>
+<path d="M289,182 Q286,160 311,156 Q314,180 289,182 Z" fill="#fff"/>
+<path d="M289,182 L304,165" stroke="#2F7A22" stroke-width="1.5"/>
+
+<!-- Ecke sozial -->
+<circle cx="200" cy="378" r="24" fill="#D9690B"/>
+<g transform="translate(200,380)">
+<circle cx="-7" cy="-8" r="4" fill="#FBE9D9"/><circle cx="7" cy="-8" r="4" fill="#FBE9D9"/>
+<path d="M-14,8 Q-14,-2 -7,-2 Q0,-2 0,8 Z M0,8 Q0,-2 7,-2 Q14,-2 14,8 Z" fill="#FBE9D9"/>
+<circle cx="0" cy="-4" r="5" fill="#fff"/>
+<path d="M-8,12 Q-8,2 0,2 Q8,2 8,12 Z" fill="#fff"/>
+</g>
+<g text-anchor="middle">
+<text x="200" y="428" font-size="18" font-weight="700" fill="#B35A00">sozial</text>
+<text x="200" y="448" font-size="14" font-style="italic" fill="#B35A00">Mitarbeiter?</text>
+<text x="200" y="472">gerechte Entlohnung · Arbeitsplätze sichern</text>
+<text x="200" y="490">gute Arbeitsbedingungen</text>
+</g>
+</svg>

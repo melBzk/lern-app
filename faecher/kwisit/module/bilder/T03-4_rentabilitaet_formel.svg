@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 470" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Rentabilität ausrechnen. Oben die Formel: Rentabilität gleich Gewinn geteilt durch eingesetztes Kapital mal 100. Schritt 1: Gewinn 80 000 Euro geteilt durch eingesetztes Kapital 1 000 000 Euro (hier das Eigenkapital der Eigentümer) gleich 0,08. Schritt 2: 0,08 mal 100 ergibt das Ergebnis 8 Prozent. Ein Pfeil nach oben sagt: je höher, desto besser.</title>
+<defs>
+<marker id="pf" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#6B7280"/></marker>
+<marker id="pg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#2F7A22"/></marker>
+</defs>
+<rect width="400" height="470" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Wie gut arbeitet das Geld?</text>
+
+<!-- Formel -->
+<rect x="8" y="42" width="384" height="84" rx="12" fill="#F3F6FC" stroke="#102E69" stroke-width="2"/>
+<text x="20" y="90" font-size="16" font-weight="700" fill="#102E69">Rentabilität =</text>
+<text x="226" y="74" text-anchor="middle" font-size="15" font-weight="700">Gewinn</text>
+<path d="M150,84 H302" stroke="#222" stroke-width="2"/>
+<text x="226" y="106" text-anchor="middle" font-size="15" font-weight="700">eingesetztes Kapital</text>
+<text x="314" y="90" font-size="16" font-weight="700">× 100</text>
+
+<!-- Schritt 1 -->
+<circle cx="22" cy="156" r="13" fill="#102E69"/>
+<text x="22" y="161" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">1</text>
+<rect x="8" y="176" width="164" height="62" rx="10" fill="#D7EDD2" stroke="#2F7A22" stroke-width="2"/>
+<text x="90" y="200" text-anchor="middle" font-size="14" fill="#1F5A16">Gewinn</text>
+<text x="90" y="225" text-anchor="middle" font-size="17" font-weight="700" fill="#1F5A16">80 000 €</text>
+<text x="196" y="217" text-anchor="middle" font-size="26" font-weight="700">÷</text>
+<rect x="220" y="176" width="172" height="62" rx="10" fill="#DCE6F7" stroke="#102E69" stroke-width="2"/>
+<text x="306" y="200" text-anchor="middle" font-size="14" fill="#102E69">eingesetztes Kapital</text>
+<text x="306" y="225" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">1 000 000 €</text>
+<text x="306" y="256" text-anchor="middle" font-size="13" fill="#4B5563">hier: Eigenkapital</text>
+<path d="M200,242 V270" stroke="#6B7280" stroke-width="2.5" marker-end="url(#pf)"/>
+<rect x="140" y="276" width="120" height="44" rx="10" fill="#fff" stroke="#4B5563" stroke-width="2"/>
+<text x="200" y="305" text-anchor="middle" font-size="19" font-weight="700">= 0,08</text>
+
+<!-- Schritt 2 -->
+<circle cx="22" cy="346" r="13" fill="#102E69"/>
+<text x="22" y="351" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">2</text>
+<path d="M200,324 V360" stroke="#6B7280" stroke-width="2.5" marker-end="url(#pf)"/>
+<text x="212" y="347" font-size="16" font-weight="700">× 100</text>
+<rect x="120" y="366" width="160" height="88" rx="14" fill="#FBE9D9" stroke="#D9690B" stroke-width="3"/>
+<text x="200" y="426" text-anchor="middle" font-size="46" font-weight="800" fill="#B35A00">8 %</text>
+
+<!-- je höher -->
+<path d="M310,452 V376" stroke="#2F7A22" stroke-width="3" marker-end="url(#pg)"/>
+<text x="322" y="406" font-size="14" font-weight="700" fill="#1F5A16">je höher,</text>
+<text x="322" y="424" font-size="14" font-weight="700" fill="#1F5A16">desto</text>
+<text x="322" y="442" font-size="14" font-weight="700" fill="#1F5A16">besser</text>
+</svg>

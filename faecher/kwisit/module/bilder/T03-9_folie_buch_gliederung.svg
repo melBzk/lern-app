@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 739" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" fill="#222">
+<title>Gliederung des Businessplans: Folie aus dem Unterricht und Checkliste aus dem Buch nebeneinander. Passende Bausteine sind mit gleichfarbigen Linien verbunden: Produktidee – Geschäftsidee, Produkt, Dienstleistung. Unternehmensteam – Gründerperson. Markt und Wettbewerb – Markt, Wettbewerb. Strategie und Marketing – Marketing. Geschäftssystem, Personal, Organisation und Rechtsform – Organisation, Mitarbeiter, Rechtsform. Risiken – Risiken, Chancen. Ergebnis- und Finanzierungsplanung, Finanzierung – Finanzplanung und Ertragsvorschau (im Buch: Ertragsvorschuss) für 3 Jahre. Grau mit Sternchen, kein Gegenstück auf der anderen Seite: auf der Folie Kurzzusammenfassung und Realisierungsplan (kein Gegenstück im Buch), im Buch Standort (kein Gegenstück auf der Folie). Für die Klausur die Folien-Gliederung lernen; die Buch-Namen sind genauso richtig.</title>
+<rect width="400" height="739" fill="#fff"/>
+<text x="200" y="24" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Bausteine: Folie und Buch</text>
+<!-- Ordner -->
+<rect x="4" y="66" width="168" height="603" rx="8" fill="#F9FAFB" stroke="#102E69" stroke-width="1.5"/>
+<rect x="228" y="66" width="168" height="603" rx="8" fill="#F9FAFB" stroke="#102E69" stroke-width="1.5"/>
+<rect x="4" y="40" width="150" height="30" rx="6" fill="#102E69"/>
+<rect x="228" y="40" width="150" height="30" rx="6" fill="#102E69"/>
+<text x="79" y="60" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Folie (Unterricht)</text>
+<text x="303" y="60" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Buch-Checkliste</text>
+<!-- Reiter -->
+<rect x="10" y="84" width="156" height="48" rx="6" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="2" stroke-dasharray="5 3"/>
+<text x="20" y="104" fill="#6B7280">Kurzzusammen-</text>
+<text x="20" y="122" fill="#6B7280">fassung *</text>
+<rect x="10" y="140" width="156" height="65" rx="6" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+<text x="20" y="178" fill="#222">Produktidee</text>
+<rect x="234" y="140" width="156" height="65" rx="6" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+<text x="244" y="160" fill="#222">Geschäftsidee /</text>
+<text x="244" y="178" fill="#222">Produkt /</text>
+<text x="244" y="194" fill="#222">Dienstleistung</text>
+<line x1="166" y1="172" x2="234" y2="172" stroke="#102E69" stroke-width="3"/>
+<circle cx="168" cy="172" r="4" fill="#102E69"/><circle cx="232" cy="172" r="4" fill="#102E69"/>
+<rect x="10" y="213" width="156" height="31" rx="6" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2"/>
+<text x="20" y="234" fill="#222">Unternehmensteam</text>
+<rect x="234" y="213" width="156" height="31" rx="6" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2"/>
+<text x="244" y="234" fill="#222">Gründerperson</text>
+<line x1="166" y1="228" x2="234" y2="228" stroke="#2F7A22" stroke-width="3"/>
+<circle cx="168" cy="228" r="4" fill="#2F7A22"/><circle cx="232" cy="228" r="4" fill="#2F7A22"/>
+<rect x="10" y="252" width="156" height="48" rx="6" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+<text x="20" y="272" fill="#222">Markt und</text>
+<text x="20" y="290" fill="#222">Wettbewerb</text>
+<rect x="234" y="252" width="156" height="48" rx="6" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+<text x="244" y="281" fill="#222">Markt / Wettbewerb</text>
+<line x1="166" y1="276" x2="234" y2="276" stroke="#102E69" stroke-width="3"/>
+<circle cx="168" cy="276" r="4" fill="#102E69"/><circle cx="232" cy="276" r="4" fill="#102E69"/>
+<rect x="10" y="308" width="156" height="48" rx="6" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2"/>
+<text x="20" y="328" fill="#222">Strategie und</text>
+<text x="20" y="346" fill="#222">Marketing</text>
+<rect x="234" y="308" width="156" height="48" rx="6" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2"/>
+<text x="244" y="337" fill="#222">Marketing</text>
+<line x1="166" y1="332" x2="234" y2="332" stroke="#2F7A22" stroke-width="3"/>
+<circle cx="168" cy="332" r="4" fill="#2F7A22"/><circle cx="232" cy="332" r="4" fill="#2F7A22"/>
+<rect x="10" y="364" width="156" height="82" rx="6" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+<text x="20" y="384" fill="#222">Geschäftssystem,</text>
+<text x="20" y="402" fill="#222">Personal,</text>
+<text x="20" y="418" fill="#222">Organisation und</text>
+<text x="20" y="436" fill="#222">Rechtsform</text>
+<rect x="234" y="364" width="156" height="82" rx="6" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+<text x="244" y="393" fill="#222">Organisation /</text>
+<text x="244" y="410" fill="#222">Mitarbeiter /</text>
+<text x="244" y="427" fill="#222">Rechtsform</text>
+<line x1="166" y1="405" x2="234" y2="405" stroke="#102E69" stroke-width="3"/>
+<circle cx="168" cy="405" r="4" fill="#102E69"/><circle cx="232" cy="405" r="4" fill="#102E69"/>
+<rect x="10" y="454" width="156" height="31" rx="6" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="2" stroke-dasharray="5 3"/>
+<text x="20" y="474" fill="#6B7280">Realisierungsplan *</text>
+<rect x="10" y="493" width="156" height="31" rx="6" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2"/>
+<text x="20" y="514" fill="#222">Risiken</text>
+<rect x="234" y="493" width="156" height="31" rx="6" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2"/>
+<text x="244" y="514" fill="#222">Risiken / Chancen</text>
+<line x1="166" y1="508" x2="234" y2="508" stroke="#2F7A22" stroke-width="3"/>
+<circle cx="168" cy="508" r="4" fill="#2F7A22"/><circle cx="232" cy="508" r="4" fill="#2F7A22"/>
+<rect x="10" y="532" width="156" height="82" rx="6" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+<text x="20" y="552" fill="#222">Ergebnis- und</text>
+<text x="20" y="570" fill="#222">Finanzierungs-</text>
+<text x="20" y="586" fill="#222">planung,</text>
+<text x="20" y="604" fill="#222">Finanzierung</text>
+<rect x="234" y="532" width="156" height="82" rx="6" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+<text x="244" y="553" fill="#222">Finanzplanung +</text>
+<text x="244" y="570" fill="#222">Ertragsvorschau</text>
+<text x="244" y="587" fill="#222">für 3 Jahre</text>
+<text x="244" y="605" font-size="10.5" fill="#6B7280">(Buch: Ertragsvorschuss)</text>
+<line x1="166" y1="573" x2="234" y2="573" stroke="#102E69" stroke-width="3"/>
+<circle cx="168" cy="573" r="4" fill="#102E69"/><circle cx="232" cy="573" r="4" fill="#102E69"/>
+<rect x="234" y="622" width="156" height="31" rx="6" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="2" stroke-dasharray="5 3"/>
+<text x="244" y="642" fill="#6B7280">Standort *</text>
+<!-- Hinweise -->
+<text x="10" y="685" font-size="13" fill="#6B7280">* grau: kein Gegenstück auf der anderen Seite</text>
+<text x="10" y="709" font-size="14" font-weight="700" fill="#B35A00">Klausur: Folien-Namen lernen –</text>
+<text x="10" y="727" font-size="14" font-weight="700" fill="#B35A00">die Buch-Namen sind genauso richtig.</text>
+</svg>

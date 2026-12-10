@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 470" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Lena ordnet drei Pläne ein. Frage oben: Was passiert mit Ziel B, wenn ich Ziel A stärker verfolge? Zeile 1: Recyclingpappe, teurer, und Gewinn, dazwischen ein rotes Seilziehen: Konflikt. Zeile 2: Schulung Kundenberatung und Kundenzufriedenheit, dazwischen grüne Zahnräder, die ineinandergreifen: Harmonie. Zeile 3: neues Licht im Lager und Kundenzufriedenheit, dazwischen graue Zahnräder ohne Kontakt: neutral.</title>
+<defs>
+<g id="kzG"><circle r="16" fill="none" stroke="#2F7A22" stroke-width="6" stroke-dasharray="6.2832 6.2832"/><circle r="13" fill="#2F7A22"/><circle r="4" fill="#fff"/></g>
+<g id="kzH"><circle r="16" fill="none" stroke="#6B7280" stroke-width="6" stroke-dasharray="6.2832 6.2832"/><circle r="13" fill="#6B7280"/><circle r="4" fill="#fff"/></g>
+<g id="smiley"><circle r="18" fill="#F6C944" stroke="#9A6A00" stroke-width="1.5"/><circle cx="-6" cy="-5" r="2.5" fill="#222"/><circle cx="6" cy="-5" r="2.5" fill="#222"/><path d="M-9,4 Q0,13 9,4" stroke="#222" stroke-width="2.5" fill="none" stroke-linecap="round"/></g>
+</defs>
+<rect width="400" height="470" fill="#fff"/>
+<text x="200" y="24" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">Was passiert mit Ziel B,</text>
+<text x="200" y="44" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">wenn ich Ziel A stärker verfolge?</text>
+<text x="73" y="70" text-anchor="middle" font-weight="700" fill="#102E69">Ziel A</text>
+<text x="327" y="70" text-anchor="middle" font-weight="700" fill="#102E69">Ziel B</text>
+
+<!-- Kästchen -->
+<g fill="#fff" stroke="#102E69" stroke-width="2">
+<rect x="8" y="80" width="130" height="114" rx="10"/><rect x="262" y="80" width="130" height="114" rx="10"/>
+<rect x="8" y="210" width="130" height="114" rx="10"/><rect x="262" y="210" width="130" height="114" rx="10"/>
+<rect x="8" y="340" width="130" height="114" rx="10"/><rect x="262" y="340" width="130" height="114" rx="10"/>
+</g>
+
+<!-- Zeile 1 -->
+<rect x="50" y="96" width="46" height="38" rx="2" fill="#C9A26B" stroke="#7A5A2E" stroke-width="1.5"/>
+<line x1="50" y1="106" x2="96" y2="106" stroke="#7A5A2E" stroke-width="1.5"/>
+<path d="M66,122 A8,8 0 1 1 80,122" stroke="#2F7A22" stroke-width="3" fill="none"/>
+<path d="M76,118 L83,124 L74,127 Z" fill="#2F7A22"/>
+<text x="73" y="160" text-anchor="middle" font-weight="700">Recyclingpappe</text>
+<text x="73" y="178" text-anchor="middle" font-size="13">(teurer)</text>
+<g fill="#E8A317" stroke="#9A6A00" stroke-width="1.5">
+<ellipse cx="327" cy="130" rx="16" ry="6"/><ellipse cx="327" cy="121" rx="16" ry="6"/><ellipse cx="327" cy="112" rx="16" ry="6"/><ellipse cx="327" cy="103" rx="16" ry="6"/>
+</g>
+<text x="327" y="160" text-anchor="middle" font-weight="700">Gewinn</text>
+<line x1="164" y1="124" x2="236" y2="124" stroke="#4B5563" stroke-width="4" stroke-linecap="round"/>
+<rect x="197" y="114" width="6" height="20" fill="#B91C1C"/>
+<polygon points="146,124 162,112 162,136" fill="#B91C1C"/>
+<polygon points="254,124 238,112 238,136" fill="#B91C1C"/>
+<text x="200" y="166" text-anchor="middle" font-size="15" font-weight="700" fill="#8B1414">Konflikt</text>
+
+<!-- Zeile 2 -->
+<rect x="46" y="222" width="54" height="36" rx="2" fill="#fff" stroke="#102E69" stroke-width="2.5"/>
+<path d="M54,232 H88 M54,242 H80" stroke="#2F7A22" stroke-width="2.5"/>
+<path d="M58,258 L52,272 M88,258 L94,272" stroke="#102E69" stroke-width="2.5"/>
+<text x="73" y="292" text-anchor="middle" font-weight="700">Schulung</text>
+<text x="73" y="310" text-anchor="middle" font-size="13" font-weight="700">Kundenberatung</text>
+<use href="#smiley" x="327" y="248"/>
+<text x="327" y="292" text-anchor="middle" font-weight="700">Kunden-</text>
+<text x="327" y="310" text-anchor="middle" font-weight="700">zufriedenheit</text>
+<use href="#kzG" transform="translate(183,252) rotate(-11.25)"/>
+<use href="#kzG" transform="translate(217,252) rotate(11.25)"/>
+<text x="200" y="296" text-anchor="middle" font-size="15" font-weight="700" fill="#1F5A16">Harmonie</text>
+
+<!-- Zeile 3 -->
+<circle cx="73" cy="372" r="14" fill="#E8A317"/>
+<rect x="66" y="385" width="14" height="10" rx="2" fill="#6B7280"/>
+<text x="73" y="422" text-anchor="middle" font-weight="700">neues Licht</text>
+<text x="73" y="440" text-anchor="middle" font-weight="700">im Lager</text>
+<use href="#smiley" x="327" y="378"/>
+<text x="327" y="422" text-anchor="middle" font-weight="700">Kunden-</text>
+<text x="327" y="440" text-anchor="middle" font-weight="700">zufriedenheit</text>
+<use href="#kzH" transform="translate(166,382)"/>
+<use href="#kzH" transform="translate(234,382)"/>
+<text x="200" y="430" text-anchor="middle" font-size="15" font-weight="700" fill="#374151">neutral</text>
+</svg>

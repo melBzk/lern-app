@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Praxisfall: Zettel sortieren bei ByteWerk. Flipchart Planungstreffen ByteWerk GmbH mit sechs nummerierten Haftzetteln: 1 Gewinn erzielen, 2 Marktanteil erhöhen, 3 recycelbare PC-Gehäuse, 4 Arbeitsplätze sichern, 5 Kosten senken, 6 gerechte Entlohnung. Lena steht mit Stift daneben. Darunter ein leerer Kasten mit Stern: Oberziel? Und drei leere Körbe: ökonomisch (blau), ökologisch (grün), sozial (orange).</title>
+<rect width="400" height="500" fill="#fff"/>
+<text x="200" y="24" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Wohin gehört welcher Zettel?</text>
+
+<!-- Flipchart -->
+<g stroke="#6B7280" stroke-width="4" stroke-linecap="round"><path d="M60,292 L40,330 M252,292 L272,330 M156,292 V330"/></g>
+<rect x="10" y="38" width="292" height="256" rx="4" fill="#fff" stroke="#6B7280" stroke-width="2.5"/>
+<rect x="10" y="38" width="292" height="34" rx="4" fill="#102E69"/>
+<text x="156" y="61" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Planungstreffen ByteWerk GmbH</text>
+
+<!-- Haftzettel -->
+<g fill="#FFF3B0" stroke="#C9A227" stroke-width="1.2">
+<rect x="26" y="86" width="126" height="58" rx="2"/><rect x="164" y="86" width="126" height="58" rx="2"/>
+<rect x="26" y="156" width="126" height="58" rx="2"/><rect x="164" y="156" width="126" height="58" rx="2"/>
+<rect x="26" y="226" width="126" height="58" rx="2"/><rect x="164" y="226" width="126" height="58" rx="2"/>
+</g>
+<g fill="#102E69">
+<circle cx="28" cy="88" r="11"/><circle cx="166" cy="88" r="11"/>
+<circle cx="28" cy="158" r="11"/><circle cx="166" cy="158" r="11"/>
+<circle cx="28" cy="228" r="11"/><circle cx="166" cy="228" r="11"/>
+</g>
+<g font-size="13" font-weight="700" fill="#fff" text-anchor="middle">
+<text x="28" y="93">1</text><text x="166" y="93">2</text>
+<text x="28" y="163">3</text><text x="166" y="163">4</text>
+<text x="28" y="233">5</text><text x="166" y="233">6</text>
+</g>
+<g font-size="14" text-anchor="middle">
+<text x="93" y="112">Gewinn</text><text x="93" y="130">erzielen</text>
+<text x="231" y="112">Marktanteil</text><text x="231" y="130">erhöhen</text>
+<text x="93" y="182">recycelbare</text><text x="93" y="200">PC-Gehäuse</text>
+<text x="231" y="182">Arbeitsplätze</text><text x="231" y="200">sichern</text>
+<text x="93" y="252">Kosten</text><text x="93" y="270">senken</text>
+<text x="231" y="252">gerechte</text><text x="231" y="270">Entlohnung</text>
+</g>
+
+<!-- Lena mit Stift -->
+<line x1="316" y1="330" x2="396" y2="330" stroke="#9CA3AF" stroke-width="1.5"/>
+<g transform="translate(356,330)">
+<rect x="-7" y="-26" width="5" height="26" fill="#102E69"/><rect x="2" y="-26" width="5" height="26" fill="#102E69"/>
+<path d="M-13,-26 L-10,-56 Q0,-60 10,-56 L13,-26 Z" fill="#2F7A22"/>
+<circle cx="0" cy="-68" r="10" fill="#F2C9A0"/>
+<path d="M-10,-69 Q-11,-81 0,-80 Q11,-81 10,-69 Q9,-62 13,-58 Q6,-62 6,-72 Q0,-74 -6,-72 Q-5,-74 -10,-69 Z" fill="#5A3A22"/>
+<path d="M-10,-54 L-24,-66" stroke="#2F7A22" stroke-width="5" stroke-linecap="round"/>
+<line x1="-24" y1="-66" x2="-30" y2="-80" stroke="#D9690B" stroke-width="3" stroke-linecap="round"/>
+</g>
+<text x="356" y="238" text-anchor="middle" font-size="13" font-weight="700" fill="#2F7A22">Lena</text>
+
+<!-- Oberziel-Kasten -->
+<rect x="110" y="346" width="180" height="46" rx="8" fill="#FBE9D9" stroke="#D9690B" stroke-width="2" stroke-dasharray="6 4"/>
+<polygon transform="translate(142,369)" points="0,-13 3.23,-4.45 12.36,-4.02 5.23,1.7 7.64,10.52 0,5.5 -7.64,10.52 -5.23,1.7 -12.36,-4.02 -3.23,-4.45" fill="#D9690B"/>
+<text x="164" y="375" font-size="17" font-weight="700" fill="#B35A00">Oberziel?</text>
+
+<!-- Körbe -->
+<g font-size="15" font-weight="700" text-anchor="middle">
+<text x="70" y="424" fill="#102E69">ökonomisch</text>
+<text x="200" y="424" fill="#1F5A16">ökologisch</text>
+<text x="330" y="424" fill="#B35A00">sozial</text>
+</g>
+<g stroke-width="2">
+<path d="M14,432 H126 L114,488 H26 Z" fill="#DCE6F7" stroke="#102E69"/>
+<path d="M144,432 H256 L244,488 H156 Z" fill="#E3F1DF" stroke="#2F7A22"/>
+<path d="M274,432 H386 L374,488 H286 Z" fill="#FBE9D9" stroke="#D9690B"/>
+</g>
+<g stroke-width="1.5" stroke-dasharray="5 4">
+<path d="M18,450 H122 M22,468 H118" stroke="#102E69"/>
+<path d="M148,450 H252 M152,468 H248" stroke="#2F7A22"/>
+<path d="M278,450 H382 M282,468 H378" stroke="#D9690B"/>
+</g>
+</svg>

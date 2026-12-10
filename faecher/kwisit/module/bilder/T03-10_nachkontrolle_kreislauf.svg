@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Kreislauf der Nachkontrolle mit vier Schritten im Uhrzeigersinn: 1 Planen (A, L, P, E), 2 Erledigen, 3 Nachkontrolle: Was war geplant, was ist fertig?, 4 Besser planen, dann wieder zu 1. In der Mitte die Fragen: Lief es gut? Fehlt etwas? Prüfen können ich selbst, das Team oder der Kunde. Von der Nachkontrolle geht ein Pfeil nach unten: Unerledigtes kommt auf morgen.</title>
+<rect width="400" height="500" fill="#fff"/>
+<text x="200" y="28" text-anchor="middle" font-size="18" font-weight="700" fill="#102E69">Nachkontrolle im Kreislauf</text>
+
+<!-- Pfeile im Uhrzeigersinn -->
+<g stroke="#102E69" stroke-width="3" fill="none">
+<path d="M186,83 H206"/><path d="M360,120 V318"/><path d="M214,375 H196"/><path d="M40,338 V130"/>
+</g>
+<g fill="#102E69">
+<polygon points="214,83 204,77 204,89"/>
+<polygon points="360,326 354,316 366,316"/>
+<polygon points="188,375 198,369 198,381"/>
+<polygon points="40,122 34,132 46,132"/>
+</g>
+
+<!-- Kaesten -->
+<rect x="14" y="48" width="172" height="70" rx="10" fill="#E8EDF6" stroke="#102E69" stroke-width="2"/>
+<rect x="214" y="48" width="172" height="70" rx="10" fill="#E8EDF6" stroke="#102E69" stroke-width="2"/>
+<rect x="214" y="326" width="172" height="98" rx="10" fill="#FCE3C4" stroke="#E07B00" stroke-width="3"/>
+<rect x="14" y="340" width="172" height="70" rx="10" fill="#D7EDD2" stroke="#2F7A22" stroke-width="2"/>
+
+<g fill="#102E69"><circle cx="38" cy="83" r="14"/><circle cx="238" cy="83" r="14"/><circle cx="38" cy="375" r="14" fill="#2F7A22"/></g>
+<circle cx="238" cy="352" r="14" fill="#E07B00"/>
+<g fill="#fff" font-size="16" font-weight="700" text-anchor="middle">
+<text x="38" y="89">1</text><text x="238" y="89">2</text><text x="238" y="358">3</text><text x="38" y="381">4</text>
+</g>
+<g font-size="16" font-weight="700" fill="#102E69">
+<text x="60" y="78">Planen</text>
+<text x="260" y="89">Erledigen</text>
+<text x="260" y="358" fill="#8A4500">Nachkontrolle:</text>
+<text x="60" y="381" fill="#1F5A16">Besser planen</text>
+</g>
+<text x="60" y="100" font-size="14" fill="#444">(A – L – P – E)</text>
+<text x="228" y="384" font-size="14" fill="#5A2E00">Was war geplant,</text>
+<text x="228" y="404" font-size="14" fill="#5A2E00">was ist fertig?</text>
+
+<!-- Mitte: Fragen + wer prueft -->
+<rect x="122" y="140" width="156" height="58" rx="8" fill="#fff" stroke="#E07B00" stroke-width="2"/>
+<text x="200" y="164" text-anchor="middle" font-size="15" font-weight="700">Lief es gut?</text>
+<text x="200" y="186" text-anchor="middle" font-size="15" font-weight="700">Fehlt etwas?</text>
+
+<g stroke="#102E69" stroke-width="1.5"><path d="M112,256 L160,200 M200,256 V200 M288,256 L240,200"/></g>
+<g fill="#F5F7FB" stroke="#102E69" stroke-width="1.5">
+<rect x="70" y="256" width="84" height="34" rx="8"/>
+<rect x="162" y="256" width="76" height="34" rx="8"/>
+<rect x="246" y="256" width="84" height="34" rx="8"/>
+</g>
+<g font-size="14" text-anchor="middle" fill="#102E69" font-weight="700">
+<text x="112" y="278">ich selbst</text>
+<text x="200" y="278">Team</text>
+<text x="288" y="278">Kunde</text>
+</g>
+
+<!-- Unerledigtes -> morgen -->
+<path d="M301,426 V444" stroke="#9CA3AF" stroke-width="2.5"/>
+<polygon points="301,452 295,442 307,442" fill="#9CA3AF"/>
+<rect x="214" y="454" width="172" height="34" rx="8" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="1.5"/>
+<text x="300" y="476" text-anchor="middle" font-size="14" fill="#333">Unerledigtes → morgen</text>
+</svg>

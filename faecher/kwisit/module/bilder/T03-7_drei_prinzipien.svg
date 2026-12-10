@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Ökonomisches Prinzip = Wirtschaftlichkeitsprinzip, drei Formen als Karten mit je zwei Schiebereglern: Input (Einsatz) und Output (Ergebnis). Karte 1 Maximalprinzip: Der Input-Regler hat ein Schloss, fest sind 10.000 Euro; der Output-Regler geht nach oben, möglichst viele Laptops. Karte 2 Minimalprinzip: Der Output-Regler hat ein Schloss, fest sind 1.000 Laptops; der Input-Regler geht nach unten, möglichst geringe Kosten. Karte 3 Optimumprinzip, auch Extremumprinzip: kein Schloss, beide Regler sind frei beweglich; gesucht ist das beste Verhältnis, dargestellt als Waage.</title>
+<defs>
+<g id="schloss">
+<path d="M4,10 V6 A6,6 0 0 1 16,6 V10" fill="none" stroke="#D9690B" stroke-width="3"/>
+<rect x="0" y="10" width="20" height="16" rx="3" fill="#D9690B"/>
+<circle cx="10" cy="17" r="2.5" fill="#fff"/>
+</g>
+<g id="hoch"><path d="M0,0 L-9,12 H-3 V34 H3 V12 H9 Z" fill="#2F7A22"/></g>
+<g id="runter"><path d="M0,0 L-9,-12 H-3 V-34 H3 V-12 H9 Z" fill="#2F7A22"/></g>
+<g id="doppel"><path d="M0,-24 L-9,-12 H-3 V12 H-9 L0,24 L9,12 H3 V-12 H9 Z" fill="#2F7A22"/></g>
+<g id="spur"><rect x="-3" y="0" width="6" height="76" rx="3" fill="#D1D5DB"/></g>
+</defs>
+<rect width="400" height="600" fill="#fff"/>
+<text x="200" y="24" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Ökonomisches Prinzip</text>
+<text x="200" y="45" text-anchor="middle" font-size="15" fill="#102E69">= Wirtschaftlichkeitsprinzip</text>
+
+<!-- Karte 1 Maximal -->
+<rect x="6" y="60" width="388" height="150" rx="10" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<path d="M6,70 Q6,60 16,60 H384 Q394,60 394,70 V90 H6 Z" fill="#102E69"/>
+<text x="18" y="81" font-size="16" font-weight="700" fill="#fff">1  Maximalprinzip</text>
+<text x="20" y="110" font-size="13" font-weight="700" fill="#374151">Input (Einsatz)</text>
+<text x="210" y="110" font-size="13" font-weight="700" fill="#374151">Output (Ergebnis)</text>
+<use href="#spur" x="40" y="120"/>
+<rect x="26" y="152" width="28" height="12" rx="3" fill="#102E69"/>
+<use href="#schloss" x="64" y="144"/>
+<text x="92" y="156" font-size="14" font-weight="700" fill="#B35A00">fest:</text>
+<text x="92" y="174" font-size="14" font-weight="700" fill="#B35A00">10.000 €</text>
+<use href="#spur" x="230" y="120"/>
+<rect x="216" y="122" width="28" height="12" rx="3" fill="#102E69"/>
+<use href="#hoch" x="264" y="128"/>
+<text x="282" y="150" font-size="14" font-weight="700" fill="#1F5A16">möglichst</text>
+<text x="282" y="168" font-size="14" font-weight="700" fill="#1F5A16">viele Laptops</text>
+
+<!-- Karte 2 Minimal -->
+<rect x="6" y="220" width="388" height="150" rx="10" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<path d="M6,230 Q6,220 16,220 H384 Q394,220 394,230 V250 H6 Z" fill="#102E69"/>
+<text x="18" y="241" font-size="16" font-weight="700" fill="#fff">2  Minimalprinzip</text>
+<text x="20" y="270" font-size="13" font-weight="700" fill="#374151">Input (Einsatz)</text>
+<text x="210" y="270" font-size="13" font-weight="700" fill="#374151">Output (Ergebnis)</text>
+<use href="#spur" x="40" y="280"/>
+<rect x="26" y="342" width="28" height="12" rx="3" fill="#102E69"/>
+<use href="#runter" x="74" y="358"/>
+<text x="92" y="314" font-size="14" font-weight="700" fill="#1F5A16">möglichst</text>
+<text x="92" y="332" font-size="14" font-weight="700" fill="#1F5A16">geringe Kosten</text>
+<use href="#spur" x="230" y="280"/>
+<rect x="216" y="312" width="28" height="12" rx="3" fill="#102E69"/>
+<use href="#schloss" x="254" y="304"/>
+<text x="282" y="316" font-size="14" font-weight="700" fill="#B35A00">fest:</text>
+<text x="282" y="334" font-size="14" font-weight="700" fill="#B35A00">1.000 Laptops</text>
+
+<!-- Karte 3 Optimum -->
+<rect x="6" y="380" width="388" height="212" rx="10" fill="#fff" stroke="#2F7A22" stroke-width="2"/>
+<path d="M6,390 Q6,380 16,380 H384 Q394,380 394,390 V410 H6 Z" fill="#2F7A22"/>
+<text x="18" y="401" font-size="16" font-weight="700" fill="#fff">3  Optimumprinzip <tspan font-size="13" font-weight="400">(= Extremumprinzip)</tspan></text>
+<text x="20" y="430" font-size="13" font-weight="700" fill="#374151">Input (Einsatz)</text>
+<text x="210" y="430" font-size="13" font-weight="700" fill="#374151">Output (Ergebnis)</text>
+<use href="#spur" x="40" y="440"/>
+<rect x="26" y="472" width="28" height="12" rx="3" fill="#102E69"/>
+<use href="#doppel" x="74" y="478"/>
+<text x="92" y="483" font-size="14" font-weight="700" fill="#1F5A16">frei</text>
+<use href="#spur" x="230" y="440"/>
+<rect x="216" y="472" width="28" height="12" rx="3" fill="#102E69"/>
+<use href="#doppel" x="264" y="478"/>
+<text x="282" y="483" font-size="14" font-weight="700" fill="#1F5A16">frei</text>
+<!-- Waage -->
+<g stroke="#374151" stroke-width="2" fill="none">
+<line x1="64" y1="540" x2="136" y2="540" stroke-width="4" stroke-linecap="round"/>
+<line x1="100" y1="540" x2="100" y2="580"/><line x1="86" y1="580" x2="114" y2="580" stroke-width="3"/>
+<path d="M64,540 L54,562 M64,540 L74,562 M136,540 L126,562 M136,540 L146,562"/>
+</g>
+<path d="M50,562 H78 Q72,572 64,572 Q56,572 50,562 Z M122,562 H150 Q144,572 136,572 Q128,572 122,562 Z" fill="#9CA3AF"/>
+<circle cx="100" cy="540" r="4" fill="#2F7A22"/>
+<text x="166" y="556" font-size="15" font-weight="700" fill="#1F5A16">gesucht: bestes</text>
+<text x="166" y="576" font-size="15" font-weight="700" fill="#1F5A16">Verhältnis</text>
+</svg>

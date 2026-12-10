@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 24 400 612" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Praxisfall: Die ByteWerk GmbH will eine neue Werkstatt bauen, ein Bauschild steht am Gebäude. Vier nummerierte Gruppen mit Sprechblasen: 1 Bank: Rechnet sich das? 2 Stammkunde (Steuerbüro): Super! 3 Techniker-Team: Endlich mehr Platz! 4 Nachbarbetrieb: Mehr Lärm? Darunter eine leere Tabelle mit den Spalten Einstellung und Einfluss zum Ausfüllen.</title>
+<rect y="0" width="400" height="640" fill="#fff"/>
+<!-- Gebäude -->
+<line x1="40" y1="140" x2="392" y2="140" stroke="#9CA3AF" stroke-width="1.5"/>
+<rect x="60" y="40" width="140" height="100" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+<rect x="60" y="40" width="140" height="26" fill="#102E69"/>
+<text x="130" y="59" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">ByteWerk GmbH</text>
+<rect x="74" y="78" width="24" height="20" fill="#fff" stroke="#102E69" stroke-width="1.5"/>
+<rect x="162" y="78" width="24" height="20" fill="#fff" stroke="#102E69" stroke-width="1.5"/>
+<rect x="118" y="106" width="24" height="34" fill="#102E69"/>
+<!-- Bauschild -->
+<rect x="246" y="96" width="6" height="44" fill="#6B7280"/><rect x="346" y="96" width="6" height="44" fill="#6B7280"/>
+<rect x="226" y="56" width="148" height="48" rx="4" fill="#F5B841" stroke="#B35A00" stroke-width="2"/>
+<text x="300" y="76" text-anchor="middle" font-size="13" fill="#102E69">Bauvorhaben</text>
+<text x="300" y="95" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">Neue Werkstatt</text>
+<rect x="8" y="158" width="188" height="114" rx="10" fill="#F5F6F8" stroke="#C7CCD4" stroke-width="1.5"/>
+<circle cx="24" cy="176" r="11" fill="#D9690B"/><text x="24" y="181" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">1</text>
+<text x="42" y="181" font-size="14" font-weight="700" fill="#102E69">Bank</text>
+<circle cx="42" cy="222" r="9" fill="#F2C9A0"/><path d="M28,262 Q28,234 42,234 Q56,234 56,262 Z" fill="#102E69"/><path d="M42,234 L39,242 L42,252 L45,242 Z" fill="#B91C1C"/>
+<rect x="74" y="200" width="114" height="44" rx="10" fill="#fff" stroke="#102E69" stroke-width="1.5"/>
+<path d="M75,230 L62,242 L75,238" fill="#fff" stroke="#102E69" stroke-width="1.5"/>
+<path d="M75,231 V237" stroke="#fff" stroke-width="3"/>
+<text x="131" y="218" text-anchor="middle" font-size="14" fill="#222">Rechnet sich</text>
+<text x="131" y="236" text-anchor="middle" font-size="14" fill="#222">das?</text>
+<rect x="204" y="158" width="188" height="114" rx="10" fill="#F5F6F8" stroke="#C7CCD4" stroke-width="1.5"/>
+<circle cx="220" cy="176" r="11" fill="#D9690B"/><text x="220" y="181" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">2</text>
+<text x="238" y="181" font-size="14" font-weight="700" fill="#102E69">Stammkunde</text>
+<circle cx="238" cy="222" r="9" fill="#C9A27E"/><path d="M224,262 Q224,234 238,234 Q252,234 252,262 Z" fill="#2F7A22"/><rect x="244" y="240" width="16" height="12" fill="#F5B841" stroke="#B35A00"/>
+<rect x="270" y="200" width="114" height="26" rx="10" fill="#fff" stroke="#102E69" stroke-width="1.5"/>
+<path d="M271,212 L258,224 L271,220" fill="#fff" stroke="#102E69" stroke-width="1.5"/>
+<path d="M271,213 V219" stroke="#fff" stroke-width="3"/>
+<text x="327" y="218" text-anchor="middle" font-size="14" fill="#222">Super!</text>
+<rect x="8" y="282" width="188" height="114" rx="10" fill="#F5F6F8" stroke="#C7CCD4" stroke-width="1.5"/>
+<circle cx="24" cy="300" r="11" fill="#D9690B"/><text x="24" y="305" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">3</text>
+<text x="42" y="305" font-size="14" font-weight="700" fill="#102E69">Techniker-Team</text>
+<circle cx="34" cy="346" r="9" fill="#F2C9A0"/><path d="M20,386 Q20,358 34,358 Q48,358 48,386 Z" fill="#3B5A99"/><circle cx="52" cy="346" r="9" fill="#C9A27E"/><path d="M38,386 Q38,358 52,358 Q66,358 66,386 Z" fill="#D9690B"/>
+<rect x="74" y="324" width="114" height="44" rx="10" fill="#fff" stroke="#102E69" stroke-width="1.5"/>
+<path d="M75,354 L62,366 L75,362" fill="#fff" stroke="#102E69" stroke-width="1.5"/>
+<path d="M75,355 V361" stroke="#fff" stroke-width="3"/>
+<text x="131" y="342" text-anchor="middle" font-size="14" fill="#222">Endlich mehr</text>
+<text x="131" y="360" text-anchor="middle" font-size="14" fill="#222">Platz!</text>
+<rect x="204" y="282" width="188" height="114" rx="10" fill="#F5F6F8" stroke="#C7CCD4" stroke-width="1.5"/>
+<circle cx="220" cy="300" r="11" fill="#D9690B"/><text x="220" y="305" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">4</text>
+<text x="238" y="305" font-size="14" font-weight="700" fill="#102E69">Nachbarbetrieb</text>
+<circle cx="238" cy="346" r="9" fill="#F2C9A0"/><path d="M224,386 Q224,358 238,358 Q252,358 252,386 Z" fill="#6B7280"/>
+<rect x="270" y="324" width="114" height="26" rx="10" fill="#fff" stroke="#102E69" stroke-width="1.5"/>
+<path d="M271,336 L258,348 L271,344" fill="#fff" stroke="#102E69" stroke-width="1.5"/>
+<path d="M271,337 V343" stroke="#fff" stroke-width="3"/>
+<text x="327" y="342" text-anchor="middle" font-size="14" fill="#222">Mehr Lärm?</text>
+<text x="238" y="198" font-size="13" fill="#4B5563">(Steuerbüro)</text>
+<text x="8" y="420" font-size="15" font-weight="700" fill="#102E69">Deine Analyse:</text>
+<rect x="8" y="432" width="384" height="36" fill="#102E69"/>
+<text x="18" y="456" font-size="14" font-weight="700" fill="#fff">Gruppe</text><text x="203" y="456" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Einstellung</text><text x="329" y="456" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Einfluss</text>
+<rect x="8" y="468" width="384" height="40" fill="#fff" stroke="#C7CCD4"/>
+<text x="18" y="494" font-size="14" fill="#222">1 Bank</text>
+<text x="203" y="495" text-anchor="middle" font-size="16" font-weight="700" fill="#9CA3AF">?</text><text x="329" y="495" text-anchor="middle" font-size="16" font-weight="700" fill="#9CA3AF">?</text>
+<rect x="8" y="508" width="384" height="40" fill="#fff" stroke="#C7CCD4"/>
+<text x="18" y="534" font-size="14" fill="#222">2 Stammkunde</text>
+<text x="203" y="535" text-anchor="middle" font-size="16" font-weight="700" fill="#9CA3AF">?</text><text x="329" y="535" text-anchor="middle" font-size="16" font-weight="700" fill="#9CA3AF">?</text>
+<rect x="8" y="548" width="384" height="40" fill="#fff" stroke="#C7CCD4"/>
+<text x="18" y="574" font-size="14" fill="#222">3 Techniker</text>
+<text x="203" y="575" text-anchor="middle" font-size="16" font-weight="700" fill="#9CA3AF">?</text><text x="329" y="575" text-anchor="middle" font-size="16" font-weight="700" fill="#9CA3AF">?</text>
+<rect x="8" y="588" width="384" height="40" fill="#fff" stroke="#C7CCD4"/>
+<text x="18" y="614" font-size="14" fill="#222">4 Nachbarbetrieb</text>
+<text x="203" y="615" text-anchor="middle" font-size="16" font-weight="700" fill="#9CA3AF">?</text><text x="329" y="615" text-anchor="middle" font-size="16" font-weight="700" fill="#9CA3AF">?</text>
+<path d="M140,432 V628 M266,432 V628" stroke="#C7CCD4"/>
+</svg>

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Wozu der Businessplan der Gründerin selbst hilft. Lena sitzt am Schreibtisch und schreibt ihren Plan selbst; ein Schild zeigt: Hilfe beim Schreiben gibt es bei Beratungsstellen wie IHK und Handwerkskammer. Darunter eine Checkliste mit sieben abgehakten Aufgaben: 1 Lupe – Ist das Vorhaben machbar? 2 Geldbörse – Wie viel Geld ist da? 3 Händedruck – Partner aufzeigen. 4 Treppe – Schritte der Umsetzung. 5 Waage – Plan und Wirklichkeit vergleichen (Soll-Ist). 6 Ampel – Chancen und Risiken. 7 Pfeil nach oben – Ziele für die Weiterentwicklung.</title>
+<rect width="400" height="560" fill="#fff"/>
+<text x="200" y="24" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Wozu hilft mir der Plan?</text>
+
+<!-- Lena am Schreibtisch -->
+<g transform="translate(70,128)">
+<path d="M-14,0 L-11,-40 Q0,-45 11,-40 L14,0 Z" fill="#2F7A22"/>
+<circle cx="0" cy="-54" r="11" fill="#F2C9A0"/>
+<path d="M-11,-55 Q-12,-68 0,-67 Q12,-68 11,-55 Q10,-47 14,-43 Q7,-47 7,-58 Q0,-60 -7,-58 Q-6,-60 -11,-55 Z" fill="#5A3A22"/>
+<path d="M10,-30 L30,-6" stroke="#2F7A22" stroke-width="5" stroke-linecap="round"/>
+</g>
+<rect x="18" y="124" width="150" height="10" rx="2" fill="#8B6B4A"/>
+<rect x="30" y="134" width="8" height="18" fill="#8B6B4A"/><rect x="148" y="134" width="8" height="18" fill="#8B6B4A"/>
+<path d="M96,124 L104,108 H132 L124,124 Z" fill="#fff" stroke="#6B7280" stroke-width="1.2"/>
+<text x="110" y="70" font-size="13" font-weight="700" fill="#2F7A22">Lena schreibt</text>
+<text x="110" y="86" font-size="13" font-weight="700" fill="#2F7A22">ihn selbst.</text>
+
+<!-- Schild Beratung -->
+<line x1="290" y1="40" x2="290" y2="52" stroke="#6B7280" stroke-width="2"/>
+<rect x="204" y="52" width="182" height="74" rx="6" fill="#FBE9D9" stroke="#D9690B" stroke-width="2"/>
+<text x="295" y="74" text-anchor="middle" font-size="13" font-weight="700" fill="#B35A00">Hilfe beim Schreiben:</text>
+<text x="295" y="94" text-anchor="middle" font-size="14" fill="#222">Beratung bei IHK,</text>
+<text x="295" y="113" text-anchor="middle" font-size="14" fill="#222">Handwerkskammer</text>
+
+<!-- Klemmbrett -->
+<rect x="14" y="166" width="372" height="384" rx="8" fill="#F3F4F6" stroke="#102E69" stroke-width="2"/>
+<rect x="160" y="158" width="80" height="18" rx="4" fill="#6B7280"/>
+<text x="200" y="200" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">Mein Businessplan …</text>
+
+<!-- Häkchen-Kästchen -->
+<g fill="#2F7A22">
+<rect x="28" y="218" width="22" height="22" rx="4"/><rect x="28" y="264" width="22" height="22" rx="4"/><rect x="28" y="310" width="22" height="22" rx="4"/><rect x="28" y="356" width="22" height="22" rx="4"/><rect x="28" y="402" width="22" height="22" rx="4"/><rect x="28" y="448" width="22" height="22" rx="4"/><rect x="28" y="494" width="22" height="22" rx="4"/>
+</g>
+<g fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<polyline points="33,229 38,234 45,223"/><polyline points="33,275 38,280 45,269"/><polyline points="33,321 38,326 45,315"/><polyline points="33,367 38,372 45,361"/><polyline points="33,413 38,418 45,407"/><polyline points="33,459 38,464 45,453"/><polyline points="33,505 38,510 45,499"/>
+</g>
+<g stroke="#D1D5DB" stroke-width="1"><path d="M24,252 H376 M24,298 H376 M24,344 H376 M24,390 H376 M24,436 H376 M24,482 H376"/></g>
+
+<!-- Symbole (Mitte x=78) -->
+<!-- Lupe -->
+<circle cx="74" cy="225" r="8" fill="#fff" stroke="#102E69" stroke-width="2.5"/>
+<line x1="80" y1="231" x2="88" y2="239" stroke="#102E69" stroke-width="3.5" stroke-linecap="round"/>
+<!-- Geldbörse -->
+<rect x="64" y="266" width="28" height="18" rx="3" fill="#102E69"/>
+<rect x="80" y="271" width="12" height="8" rx="2" fill="#C9A227"/>
+<!-- Händedruck -->
+<rect x="58" y="316" width="10" height="13" rx="2" fill="#102E69"/>
+<rect x="88" y="313" width="10" height="13" rx="2" fill="#D9690B"/>
+<ellipse cx="78" cy="321" rx="12" ry="7" fill="#F2C9A0" stroke="#8B6B4A" stroke-width="1.5"/>
+<path d="M72,316 V326 M78,315 V327 M84,316 V326" stroke="#8B6B4A" stroke-width="1.2"/>
+<!-- Treppe -->
+<path d="M64,376 V370 H72 V364 H80 V358 H88 V376 Z" fill="#102E69"/>
+<!-- Waage -->
+<line x1="78" y1="404" x2="78" y2="424" stroke="#102E69" stroke-width="2.5"/>
+<line x1="64" y1="408" x2="92" y2="408" stroke="#102E69" stroke-width="2.5"/>
+<path d="M60,416 Q64,422 68,416 Z M88,416 Q92,422 96,416 Z" fill="#102E69" stroke="#102E69" stroke-width="2"/>
+<path d="M64,408 L60,416 M64,408 L68,416 M92,408 L88,416 M92,408 L96,416" stroke="#102E69" stroke-width="1.2"/>
+<rect x="70" y="423" width="16" height="3" fill="#102E69"/>
+<!-- Ampel -->
+<rect x="70" y="446" width="16" height="28" rx="4" fill="#374151"/>
+<circle cx="78" cy="453" r="3.5" fill="#E5484D"/><circle cx="78" cy="460" r="3.5" fill="#F2C94C"/><circle cx="78" cy="467" r="3.5" fill="#4CAF50"/>
+<!-- Pfeil hoch -->
+<path d="M78,494 L90,507 H83 V518 H73 V507 H66 Z" fill="#2F7A22"/>
+
+<!-- Texte -->
+<g font-size="14" fill="#222">
+<text x="104" y="234">prüft: Ist das Vorhaben <tspan font-weight="700" fill="#102E69">machbar?</tspan></text>
+<text x="104" y="280"><tspan font-weight="700" fill="#102E69">Wie viel Geld</tspan> ist da?</text>
+<text x="104" y="326">zeigt mögliche <tspan font-weight="700" fill="#102E69">Partner</tspan></text>
+<text x="104" y="372">beschreibt die <tspan font-weight="700" fill="#102E69">Schritte der Umsetzung</tspan></text>
+<text x="104" y="412"><tspan font-weight="700" fill="#102E69">Plan ↔ Wirklichkeit</tspan> vergleichen</text>
+<text x="104" y="429" font-size="13" fill="#374151">(Soll-Ist-Vergleich)</text>
+<text x="104" y="464">diskutiert <tspan font-weight="700" fill="#102E69">Chancen und Risiken</tspan></text>
+<text x="104" y="510">gibt Ziele für die <tspan font-weight="700" fill="#102E69">Weiterentwicklung</tspan></text>
+</g>
+</svg>

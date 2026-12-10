@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 530" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Praxisfall: Der Drucker in Raum 2 druckt nicht. Frage: Wer war effektiv, wer effizient? Kollege A ist nach 20 Minuten fertig, hat aber den Drucker in Raum 3 repariert – der Drucker in Raum 2 blinkt weiter rot. Kollege B braucht 3 Tage, danach druckt der Drucker in Raum 2. Kollege C braucht 1 Stunde, danach druckt der Drucker in Raum 2.</title>
+<rect width="400" height="530" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">Auftrag: Drucker in Raum 2 druckt nicht</text>
+<text x="200" y="50" text-anchor="middle" font-size="15" font-weight="700" fill="#B35A00">effektiv? effizient?</text>
+
+<!-- Karten -->
+<g fill="#F5F7FB" stroke="#102E69" stroke-width="1.5">
+<rect x="8" y="66" width="384" height="144" rx="10"/>
+<rect x="8" y="220" width="384" height="144" rx="10"/>
+<rect x="8" y="374" width="384" height="144" rx="10"/>
+</g>
+<g fill="#102E69"><circle cx="38" cy="96" r="16"/><circle cx="38" cy="250" r="16"/><circle cx="38" cy="404" r="16"/></g>
+<g fill="#fff" font-size="18" font-weight="700" text-anchor="middle"><text x="38" y="102">A</text><text x="38" y="256">B</text><text x="38" y="410">C</text></g>
+<g font-size="15" font-weight="700" fill="#102E69"><text x="62" y="102">Kollege A</text><text x="62" y="256">Kollege B</text><text x="62" y="410">Kollege C</text></g>
+
+<!-- Zeit A: Uhr -->
+<circle cx="44" cy="160" r="17" fill="#fff" stroke="#102E69" stroke-width="2.5"/>
+<path d="M44,149 V160 H52" fill="none" stroke="#102E69" stroke-width="2.5" stroke-linecap="round"/>
+<text x="72" y="150" font-size="13" fill="#4B5563">fertig nach</text>
+<text x="72" y="172" font-size="18" font-weight="700">20 Min.</text>
+<!-- Zeit B: Kalender -->
+<rect x="27" y="298" width="34" height="32" rx="3" fill="#fff" stroke="#102E69" stroke-width="2.5"/>
+<rect x="27" y="298" width="34" height="9" fill="#102E69"/>
+<g stroke="#102E69" stroke-width="2"><line x1="35" y1="293" x2="35" y2="302"/><line x1="53" y1="293" x2="53" y2="302"/></g>
+<text x="72" y="304" font-size="13" fill="#4B5563">fertig nach</text>
+<text x="72" y="326" font-size="18" font-weight="700">3 Tage</text>
+<!-- Zeit C: Uhr -->
+<circle cx="44" cy="468" r="17" fill="#fff" stroke="#102E69" stroke-width="2.5"/>
+<path d="M44,457 V468 H52" fill="none" stroke="#102E69" stroke-width="2.5" stroke-linecap="round"/>
+<text x="72" y="458" font-size="13" fill="#4B5563">fertig nach</text>
+<text x="72" y="480" font-size="18" font-weight="700">1 Std.</text>
+
+<!-- Drucker-Vorlage: px,py = linke obere Ecke -->
+<!-- A: Raum 3 (repariert) -->
+<g transform="translate(186,94)">
+<rect x="14" y="0" width="36" height="12" fill="#fff" stroke="#374151" stroke-width="1.5"/>
+<rect x="0" y="10" width="64" height="30" rx="4" fill="#D1D5DB" stroke="#374151" stroke-width="2"/>
+<circle cx="52" cy="21" r="5" fill="#2F7A22"/>
+</g>
+<text x="218" y="156" text-anchor="middle" font-size="14" font-weight="700">Raum 3</text>
+<text x="218" y="174" text-anchor="middle" font-size="13" fill="#1F5A16">repariert</text>
+<!-- A: Raum 2 (blinkt rot) -->
+<g transform="translate(296,94)">
+<rect x="14" y="0" width="36" height="12" fill="#fff" stroke="#374151" stroke-width="1.5"/>
+<rect x="0" y="10" width="64" height="30" rx="4" fill="#D1D5DB" stroke="#374151" stroke-width="2"/>
+<circle cx="52" cy="21" r="9" fill="none" stroke="#B42318" stroke-width="1.5" opacity="0.6"/>
+<circle cx="52" cy="21" r="5" fill="#B42318"/>
+</g>
+<text x="328" y="156" text-anchor="middle" font-size="14" font-weight="700">Raum 2</text>
+<text x="328" y="174" text-anchor="middle" font-size="13" font-weight="700" fill="#B42318">druckt nicht</text>
+
+<!-- B: Raum 2 druckt -->
+<g transform="translate(260,246)">
+<rect x="14" y="0" width="36" height="12" fill="#fff" stroke="#374151" stroke-width="1.5"/>
+<rect x="0" y="10" width="64" height="30" rx="4" fill="#D1D5DB" stroke="#374151" stroke-width="2"/>
+<circle cx="52" cy="21" r="5" fill="#2F7A22"/>
+<rect x="14" y="36" width="36" height="16" fill="#fff" stroke="#374151" stroke-width="1.5"/>
+<g stroke="#9CA3AF" stroke-width="1.5"><line x1="19" y1="42" x2="45" y2="42"/><line x1="19" y1="47" x2="40" y2="47"/></g>
+</g>
+<text x="292" y="318" text-anchor="middle" font-size="14" font-weight="700">Raum 2</text>
+<text x="292" y="336" text-anchor="middle" font-size="13" font-weight="700" fill="#1F5A16">druckt</text>
+
+<!-- C: Raum 2 druckt -->
+<g transform="translate(260,400)">
+<rect x="14" y="0" width="36" height="12" fill="#fff" stroke="#374151" stroke-width="1.5"/>
+<rect x="0" y="10" width="64" height="30" rx="4" fill="#D1D5DB" stroke="#374151" stroke-width="2"/>
+<circle cx="52" cy="21" r="5" fill="#2F7A22"/>
+<rect x="14" y="36" width="36" height="16" fill="#fff" stroke="#374151" stroke-width="1.5"/>
+<g stroke="#9CA3AF" stroke-width="1.5"><line x1="19" y1="42" x2="45" y2="42"/><line x1="19" y1="47" x2="40" y2="47"/></g>
+</g>
+<text x="292" y="472" text-anchor="middle" font-size="14" font-weight="700">Raum 2</text>
+<text x="292" y="490" text-anchor="middle" font-size="13" font-weight="700" fill="#1F5A16">druckt</text>
+</svg>

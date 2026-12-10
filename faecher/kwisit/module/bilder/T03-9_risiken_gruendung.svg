@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Die vier Risiken der Gründung. 1: voller Kalender – hohe Arbeitsbelastung. 2: eine Person trägt eine Gruppe – große Verantwortung, auch für Mitarbeiter. 3: leere Geldbörse – Einkommen und Vermögen können verloren gehen. 4: Schirm mit Loch – die soziale Absicherung fehlt (Kranken-, Renten-, Arbeitslosenversicherung). Darunter der Ordner Businessplan mit Pfeil nach unten: Recherchieren und Planen verringert viele Risiken.</title>
+<rect width="400" height="520" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Risiken der Gründung</text>
+
+<!-- Kacheln -->
+<g fill="#FBE9D9" stroke="#D9690B" stroke-width="1.5">
+<rect x="10" y="42" width="185" height="180" rx="8"/><rect x="205" y="42" width="185" height="180" rx="8"/>
+<rect x="10" y="232" width="185" height="180" rx="8"/><rect x="205" y="232" width="185" height="180" rx="8"/>
+</g>
+
+<!-- 1 Kalender voll -->
+<rect x="70" y="58" width="66" height="60" rx="4" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<rect x="70" y="58" width="66" height="14" rx="3" fill="#102E69"/>
+<g fill="#D9690B">
+<rect x="76" y="78" width="11" height="9"/><rect x="91" y="78" width="11" height="9"/><rect x="106" y="78" width="11" height="9"/><rect x="121" y="78" width="10" height="9"/>
+<rect x="76" y="91" width="11" height="9"/><rect x="91" y="91" width="11" height="9"/><rect x="106" y="91" width="11" height="9"/><rect x="121" y="91" width="10" height="9"/>
+<rect x="76" y="104" width="11" height="9"/><rect x="91" y="104" width="11" height="9"/><rect x="106" y="104" width="11" height="9"/><rect x="121" y="104" width="10" height="9"/>
+</g>
+<!-- 2 Person trägt Gruppe -->
+<g fill="#6B7280">
+<circle cx="276" cy="56" r="5"/><path d="M269,72 Q269,62 276,62 Q283,62 283,72 Z"/>
+<circle cx="298" cy="54" r="6"/><path d="M290,72 Q290,61 298,61 Q306,61 306,72 Z"/>
+<circle cx="320" cy="56" r="5"/><path d="M313,72 Q313,62 320,62 Q327,62 327,72 Z"/>
+</g>
+<rect x="262" y="72" width="72" height="6" rx="2" fill="#8B6B4A"/>
+<path d="M282,92 L276,78 M314,92 L320,78" stroke="#102E69" stroke-width="5" stroke-linecap="round"/>
+<circle cx="298" cy="92" r="9" fill="#F2C9A0"/>
+<path d="M286,124 L288,102 Q298,98 308,102 L310,124 Z" fill="#102E69"/>
+<!-- 3 leere Geldbörse -->
+<path d="M70,316 V290 Q70,284 76,284 H130 Q136,284 136,290 V316 Q136,322 130,322 H76 Q70,322 70,316 Z" fill="#102E69"/>
+<path d="M74,286 L82,262 H124 L132,286" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<rect x="114" y="296" width="22" height="14" rx="3" fill="#C9A227"/>
+<text x="92" y="309" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">0 €</text>
+<!-- 4 Schirm mit Loch -->
+<g fill="#4A90C2"><path d="M290,248 q3,6 0,8 q-3,-2 0,-8 Z"/><path d="M306,244 q3,6 0,8 q-3,-2 0,-8 Z"/><path d="M298,264 q3,6 0,8 q-3,-2 0,-8 Z"/><path d="M300,300 q3,6 0,8 q-3,-2 0,-8 Z"/><path d="M292,312 q3,6 0,8 q-3,-2 0,-8 Z"/></g>
+<path d="M256,292 Q258,256 298,254 Q338,256 340,292 Z" fill="#102E69"/>
+<path d="M286,292 L290,276 L298,284 L304,272 L310,292 Z" fill="#FBE9D9"/>
+<path d="M298,292 V318 Q298,326 290,324" fill="none" stroke="#374151" stroke-width="3" stroke-linecap="round"/>
+
+<!-- Texte -->
+<g font-size="15" font-weight="700" fill="#102E69" text-anchor="middle">
+<text x="102" y="152">hohe</text><text x="102" y="171">Arbeitsbelastung</text>
+<text x="298" y="152">große</text><text x="298" y="171">Verantwortung</text>
+<text x="102" y="350">Einkommen und</text><text x="102" y="369">Vermögen können</text><text x="102" y="388">verloren gehen</text>
+<text x="298" y="350">soziale Absicherung</text><text x="298" y="369">fehlt</text>
+</g>
+<g font-size="13" fill="#374151" text-anchor="middle">
+<text x="298" y="192">(auch für Mitarbeiter)</text>
+<text x="298" y="388">(Kranken-, Renten-,</text><text x="298" y="404">Arbeitslosenversicherung)</text>
+</g>
+
+<!-- Businessplan verringert Risiken -->
+<rect x="10" y="432" width="380" height="76" rx="8" fill="#E6F2E3" stroke="#2F7A22" stroke-width="2"/>
+<rect x="24" y="446" width="28" height="10" rx="2" fill="#102E69"/>
+<rect x="24" y="452" width="66" height="46" rx="4" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+<text x="57" y="471" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">Business-</text>
+<text x="57" y="488" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">plan</text>
+<text x="102" y="464" font-size="15" font-weight="700" fill="#1F5A16">Recherchieren und Planen</text>
+<text x="102" y="486" font-size="15" font-weight="700" fill="#1F5A16">verringert viele Risiken</text>
+<path d="M362,442 V496 M350,484 L362,498 L374,484" fill="none" stroke="#2F7A22" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

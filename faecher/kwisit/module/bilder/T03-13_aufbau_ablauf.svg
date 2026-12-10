@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Zwei Hälften untereinander mit demselben Grundriss: vier Zimmer mit Türen. Oben Aufbauorganisation: In jedem Zimmer steht eine Person – wer ist wo, wer gehört zu wem? Unten Ablauforganisation: Eine gestrichelte Laufspur führt in vier nummerierten Schritten durch die Zimmer: 1 annehmen, 2 prüfen, 3 lösen, 4 schließen – am Beispiel eines Störungs-Tickets. In welcher Reihenfolge wird gearbeitet?</title>
+<rect width="400" height="560" fill="#fff"/>
+<text x="200" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#102E69">Aufbauorganisation</text>
+<rect x="50" y="46" width="300" height="150" fill="#F8FAFD" stroke="#102E69" stroke-width="3.5"/>
+<path d="M200,46 V60 M200,88 V144 M200,172 V196" stroke="#102E69" stroke-width="3.5" fill="none"/>
+<path d="M50,121 H90 M120,121 H225 M255,121 H350" stroke="#102E69" stroke-width="3.5" fill="none"/>
+<circle cx="125" cy="68" r="7" fill="#102E69"/><path d="M114,90 Q114,77 125,77 Q136,77 136,90 Z" fill="#102E69"/>
+<circle cx="275" cy="68" r="7" fill="#102E69"/><path d="M264,90 Q264,77 275,77 Q286,77 286,90 Z" fill="#102E69"/>
+<circle cx="125" cy="143" r="7" fill="#102E69"/><path d="M114,165 Q114,152 125,152 Q136,152 136,165 Z" fill="#102E69"/>
+<circle cx="275" cy="143" r="7" fill="#102E69"/><path d="M264,165 Q264,152 275,152 Q286,152 286,165 Z" fill="#102E69"/>
+<text x="200" y="228" text-anchor="middle" font-size="16" font-weight="700" fill="#222">Wer ist wo, wer gehört zu wem?</text>
+<text x="200" y="250" text-anchor="middle" font-size="13" fill="#4B5563">z. B. Lena ist der Leitung Technik unterstellt.</text>
+<line x1="10" y1="272" x2="390" y2="272" stroke="#C7CCD4" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="200" y="304" text-anchor="middle" font-size="18" font-weight="700" fill="#D9690B">Ablauforganisation</text>
+<rect x="50" y="320" width="300" height="150" fill="#F8FAFD" stroke="#102E69" stroke-width="3.5"/>
+<path d="M200,320 V334 M200,362 V418 M200,446 V470" stroke="#102E69" stroke-width="3.5" fill="none"/>
+<path d="M50,395 H90 M120,395 H225 M255,395 H350" stroke="#102E69" stroke-width="3.5" fill="none"/>
+<path d="M174,348 H218" stroke="#D9690B" stroke-width="3.5" stroke-dasharray="8 6" fill="none" stroke-linecap="round"/><path d="M227.0,348.0 L215.0,341.4 L215.0,354.6 Z" fill="#D9690B"/>
+<path d="M240,362 V410" stroke="#D9690B" stroke-width="3.5" stroke-dasharray="8 6" fill="none" stroke-linecap="round"/><path d="M240.0,419.0 L246.6,407.0 L233.4,407.0 Z" fill="#D9690B"/>
+<path d="M226,432 H182" stroke="#D9690B" stroke-width="3.5" stroke-dasharray="8 6" fill="none" stroke-linecap="round"/><path d="M173.0,432.0 L185.0,438.6 L185.0,425.4 Z" fill="#D9690B"/>
+<circle cx="160" cy="348" r="13" fill="#D9690B"/><text x="160" y="353" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">1</text>
+<text x="144" y="353" text-anchor="end" font-size="15" font-weight="700" fill="#222">annehmen</text>
+<circle cx="240" cy="348" r="13" fill="#D9690B"/><text x="240" y="353" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">2</text>
+<text x="258" y="353" text-anchor="start" font-size="15" font-weight="700" fill="#222">prüfen</text>
+<circle cx="240" cy="432" r="13" fill="#D9690B"/><text x="240" y="437" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">3</text>
+<text x="258" y="437" text-anchor="start" font-size="15" font-weight="700" fill="#222">lösen</text>
+<circle cx="160" cy="432" r="13" fill="#D9690B"/><text x="160" y="437" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">4</text>
+<text x="144" y="437" text-anchor="end" font-size="15" font-weight="700" fill="#222">schließen</text>
+<text x="200" y="502" text-anchor="middle" font-size="16" font-weight="700" fill="#222">In welcher Reihenfolge wird gearbeitet?</text>
+<text x="200" y="524" text-anchor="middle" font-size="13" fill="#4B5563">z. B. ein Störungs-Ticket</text>
+</svg>

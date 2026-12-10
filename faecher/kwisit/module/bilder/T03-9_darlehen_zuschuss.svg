@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 528" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Förderprogramme: Darlehen oder Zuschuss. Links, häufig: Darlehen. Ein Geldschein geht von der Förderbank, zum Beispiel der KfW, zu Lena. Ein Pfeil zurück zeigt: Das Geld wird zurückgezahlt – aber mit günstigen Zinsen, langer Laufzeit und oft erst später tilgen (tilgen heißt zurückzahlen). Rechts, seltener: Zuschuss. Ein Geldschein geht zu Lena, der Pfeil zurück ist durchgestrichen: Das Geld muss nicht zurückgezahlt werden.</title>
+<defs>
+<g id="schein">
+<rect x="-24" y="-13" width="48" height="26" rx="3" fill="#7FB77E" stroke="#2F7A22" stroke-width="1.5"/>
+<circle cx="0" cy="0" r="8" fill="#E6F2E3"/>
+<text x="0" y="5" text-anchor="middle" font-size="13" font-weight="700" fill="#1F5A16">€</text>
+</g>
+<g id="haus">
+<path d="M-36,0 L0,-22 L36,0 Z" fill="#102E69"/>
+<g fill="#102E69"><rect x="-30" y="3" width="8" height="34"/><rect x="-12" y="3" width="8" height="34"/><rect x="4" y="3" width="8" height="34"/><rect x="22" y="3" width="8" height="34"/><rect x="-38" y="38" width="76" height="7"/></g>
+</g>
+<g id="lena">
+<rect x="-7" y="-26" width="5" height="26" fill="#102E69"/><rect x="2" y="-26" width="5" height="26" fill="#102E69"/>
+<path d="M-13,-26 L-10,-56 Q0,-60 10,-56 L13,-26 Z" fill="#2F7A22"/>
+<circle cx="0" cy="-68" r="10" fill="#F2C9A0"/>
+<path d="M-10,-69 Q-11,-81 0,-80 Q11,-81 10,-69 Q9,-62 13,-58 Q6,-62 6,-72 Q0,-74 -6,-72 Q-5,-74 -10,-69 Z" fill="#5A3A22"/>
+</g>
+</defs>
+<rect width="400" height="528" fill="#fff"/>
+<line x1="200" y1="14" x2="200" y2="506" stroke="#D1D5DB" stroke-width="1.5"/>
+
+<!-- Kopf -->
+<rect x="10" y="10" width="180" height="50" rx="6" fill="#102E69"/>
+<rect x="210" y="10" width="180" height="50" rx="6" fill="#2F7A22"/>
+<text x="100" y="32" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">Darlehen</text>
+<text x="100" y="51" text-anchor="middle" font-size="14" fill="#fff">(häufig)</text>
+<text x="300" y="32" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">Zuschuss</text>
+<text x="300" y="51" text-anchor="middle" font-size="14" fill="#fff">(seltener)</text>
+
+<!-- LINKS: Darlehen -->
+<use href="#haus" x="76" y="92"/>
+<text x="76" y="158" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">Förderbank,</text>
+<text x="76" y="174" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">z. B. KfW</text>
+<line x1="76" y1="182" x2="76" y2="236" stroke="#374151" stroke-width="3"/>
+<path d="M66,232 L76,246 L86,232 Z" fill="#374151"/>
+<use href="#schein" x="76" y="206"/>
+<use href="#lena" x="76" y="334"/>
+<text x="76" y="352" text-anchor="middle" font-size="13" font-weight="700" fill="#2F7A22">Lena</text>
+<!-- Rückpfeil -->
+<path d="M100,300 Q186,220 124,104" fill="none" stroke="#D9690B" stroke-width="3.5"/>
+<path d="M114,112 L121,96 L132,110 Z" fill="#D9690B"/>
+<text x="100" y="384" text-anchor="middle" font-size="15" font-weight="700" fill="#B35A00">wird zurückgezahlt,</text>
+<text x="100" y="402" text-anchor="middle" font-size="14" fill="#B35A00">aber günstig:</text>
+<g fill="#FBE9D9" stroke="#D9690B" stroke-width="1.5">
+<rect x="16" y="412" width="168" height="26" rx="13"/><rect x="16" y="444" width="168" height="26" rx="13"/><rect x="16" y="476" width="168" height="26" rx="13"/>
+</g>
+<g font-size="14" text-anchor="middle">
+<text x="100" y="430">günstige Zinsen</text><text x="100" y="462">lange Laufzeit</text><text x="100" y="494">oft erst später tilgen</text>
+</g>
+<text x="100" y="516" text-anchor="middle" font-size="13" fill="#6B7280">(tilgen = zurückzahlen)</text>
+
+<!-- RECHTS: Zuschuss -->
+<use href="#haus" x="276" y="92"/>
+<text x="276" y="158" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">öffentliches</text>
+<text x="276" y="174" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">Förderprogramm</text>
+<line x1="276" y1="182" x2="276" y2="236" stroke="#374151" stroke-width="3"/>
+<path d="M266,232 L276,246 L286,232 Z" fill="#374151"/>
+<use href="#schein" x="276" y="206"/>
+<use href="#lena" x="276" y="334"/>
+<text x="276" y="352" text-anchor="middle" font-size="13" font-weight="700" fill="#2F7A22">Lena</text>
+<!-- Rückpfeil durchgestrichen -->
+<path d="M300,300 Q386,220 324,104" fill="none" stroke="#9CA3AF" stroke-width="3" stroke-dasharray="7 5"/>
+<path d="M314,112 L321,96 L332,110 Z" fill="#9CA3AF"/>
+<g stroke="#C0262D" stroke-width="5" stroke-linecap="round"><path d="M340,192 L366,218 M366,192 L340,218"/></g>
+<text x="300" y="384" text-anchor="middle" font-size="15" font-weight="700" fill="#1F5A16">muss nicht</text>
+<text x="300" y="403" text-anchor="middle" font-size="15" font-weight="700" fill="#1F5A16">zurückgezahlt werden</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Eine kleine Restaurantküche als Organigramm. Oben die Küchenchefin mit Kochmütze und Krone. Darunter der Koch Vorspeisen und der Koch Hauptgerichte, ebenfalls mit Krone, weil sie ihrer Küchenhilfe Aufgaben geben, unter jedem Koch eine Küchenhilfe. Von jedem Kästchen führt genau ein Pfeil nach oben zu der Person, die ihm Aufgaben gibt. Eine Küchenhilfe sagt: Ich frage nur meinen Koch.</title>
+<rect width="400" height="440" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Wer sagt mir, was ich tun soll?</text>
+<g fill="#fff" stroke="#102E69" stroke-width="2"><circle cx="189" cy="50" r="9"/><circle cx="211" cy="50" r="9"/><circle cx="200" cy="45" r="11"/><rect x="188" y="52" width="24" height="14" rx="2"/></g><path d="M190,52 Q200,62 210,52" fill="#fff" stroke="none"/>
+<rect x="118" y="68" width="164" height="44" rx="8" fill="#102E69"/>
+<path d="M124.0,73.0 L124.0,62.0 L129.0,67.0 L134.0,59.0 L139.0,67.0 L144.0,62.0 L144.0,73.0 Z" fill="#D9690B" stroke="#fff" stroke-width="1"/>
+<text x="200" y="96" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Küchenchefin</text>
+<line x1="101" y1="186" x2="160.8" y2="123.5" stroke="#102E69" stroke-width="3" stroke-linecap="round"/><path d="M168.0,116.0 L153.8,120.4 L164.2,130.3 Z" fill="#102E69"/>
+<line x1="299" y1="186" x2="239.2" y2="123.5" stroke="#102E69" stroke-width="3" stroke-linecap="round"/><path d="M232.0,116.0 L235.8,130.3 L246.2,120.4 Z" fill="#102E69"/>
+<rect x="16" y="186" width="170" height="44" rx="8" fill="#102E69"/><path d="M22.0,191.0 L22.0,180.0 L27.0,185.0 L32.0,177.0 L37.0,185.0 L42.0,180.0 L42.0,191.0 Z" fill="#D9690B" stroke="#fff" stroke-width="1"/>
+<text x="101" y="213" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Koch Vorspeisen</text>
+<line x1="101" y1="296" x2="101.0" y2="243.4" stroke="#102E69" stroke-width="3" stroke-linecap="round"/><path d="M101.0,233.0 L93.8,246.0 L108.2,246.0 Z" fill="#102E69"/>
+<rect x="31" y="296" width="140" height="44" rx="8" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+<text x="101" y="323" text-anchor="middle" font-size="14" fill="#102E69">Küchenhilfe</text>
+<rect x="214" y="186" width="170" height="44" rx="8" fill="#102E69"/><path d="M220.0,191.0 L220.0,180.0 L225.0,185.0 L230.0,177.0 L235.0,185.0 L240.0,180.0 L240.0,191.0 Z" fill="#D9690B" stroke="#fff" stroke-width="1"/>
+<text x="299" y="213" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Koch Hauptgerichte</text>
+<line x1="299" y1="296" x2="299.0" y2="243.4" stroke="#102E69" stroke-width="3" stroke-linecap="round"/><path d="M299.0,233.0 L291.9,246.0 L306.1,246.0 Z" fill="#102E69"/>
+<rect x="229" y="296" width="140" height="44" rx="8" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+<text x="299" y="323" text-anchor="middle" font-size="14" fill="#102E69">Küchenhilfe</text>
+<text x="200" y="160" text-anchor="middle" font-size="13" fill="#4B5563">je 1 Pfeil nach oben</text>
+<path d="M73,372 L80,342 L87,372" fill="#FFF4EA" stroke="#D9690B" stroke-width="1.8" stroke-linejoin="round"/><rect x="14" y="372" width="230" height="46" rx="10" fill="#FFF4EA" stroke="#D9690B" stroke-width="1.8"/><rect x="74" y="372" width="12" height="3" fill="#FFF4EA"/><text x="129.0" y="399.9" text-anchor="middle" font-size="14" font-weight="700" fill="#222">Ich frage nur meinen Koch.</text>
+</svg>

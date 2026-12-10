@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 470" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Eisenhower-Matrix mit vier Feldern. Senkrechte Achse links: oben WICHTIG, unten NICHT WICHTIG. Waagerechte Achse unten: links DRINGEND, rechts NICHT DRINGEND. Oben links, grün, wichtig und dringend: A – sofort selbst erledigen, Symbol Werkzeugkoffer mit Blitz. Oben rechts, orange, wichtig und nicht dringend: B – Termin festlegen, selbst erledigen, Symbol Kalenderblatt. Unten links, gelb, nicht wichtig und dringend: C – delegieren, Symbol eine Person gibt einer zweiten einen Zettel. Unten rechts, rot, nicht wichtig und nicht dringend: D – Papierkorb, Symbol Mülleimer.</title>
+<rect width="400" height="470" fill="#fff"/>
+<text x="200" y="28" text-anchor="middle" font-size="18" font-weight="700" fill="#102E69">Eisenhower-Matrix</text>
+
+<!-- Achsen -->
+<g font-size="14" font-weight="700" fill="#102E69" text-anchor="middle">
+<text transform="rotate(-90 26 142)" x="26" y="142">WICHTIG</text>
+<text transform="rotate(-90 26 331)" x="26" y="331">NICHT WICHTIG</text>
+<text x="134" y="446">DRINGEND</text>
+<text x="310" y="446">NICHT DRINGEND</text>
+</g>
+
+<!-- Felder -->
+<rect x="48" y="50" width="172" height="185" rx="6" fill="#D7EDD2" stroke="#2F7A22" stroke-width="2"/>
+<rect x="224" y="50" width="172" height="185" rx="6" fill="#FCE3C4" stroke="#E07B00" stroke-width="2"/>
+<rect x="48" y="239" width="172" height="185" rx="6" fill="#FFF3B0" stroke="#C9A227" stroke-width="2"/>
+<rect x="224" y="239" width="172" height="185" rx="6" fill="#F8D0CC" stroke="#B42318" stroke-width="2"/>
+
+<!-- Buchstaben -->
+<circle cx="74" cy="78" r="19" fill="#2F7A22"/>
+<circle cx="250" cy="78" r="19" fill="#E07B00"/>
+<circle cx="74" cy="267" r="19" fill="#A88413"/>
+<circle cx="250" cy="267" r="19" fill="#B42318"/>
+<g fill="#fff" font-size="21" font-weight="700" text-anchor="middle">
+<text x="74" y="86">A</text><text x="250" y="86">B</text><text x="74" y="275">C</text><text x="250" y="275">D</text>
+</g>
+
+<!-- A: Werkzeugkoffer mit Blitz -->
+<g stroke="#1F5A16" stroke-width="2" stroke-linejoin="round">
+<path d="M122,112 v-8 h24 v8" fill="none"/>
+<rect x="108" y="112" width="52" height="38" rx="4" fill="#fff"/>
+<line x1="108" y1="126" x2="160" y2="126"/>
+</g>
+<polygon points="182,98 168,122 177,122 171,144 190,115 180,115 186,98" fill="#E07B00" stroke="#9A4F00" stroke-width="1" stroke-linejoin="round"/>
+
+<!-- B: Kalenderblatt -->
+<g stroke="#9A4F00" stroke-width="2">
+<rect x="284" y="98" width="52" height="52" rx="4" fill="#fff"/>
+<rect x="284" y="98" width="52" height="14" fill="#E07B00"/>
+<line x1="296" y1="92" x2="296" y2="104"/><line x1="324" y1="92" x2="324" y2="104"/>
+</g>
+<g fill="#9CA3AF"><rect x="291" y="118" width="8" height="7"/><rect x="306" y="118" width="8" height="7"/><rect x="321" y="118" width="8" height="7"/><rect x="291" y="131" width="8" height="7"/><rect x="321" y="131" width="8" height="7"/></g>
+<rect x="304" y="129" width="12" height="11" fill="none" stroke="#B42318" stroke-width="2"/>
+
+<!-- C: Person gibt Zettel an zweite Person -->
+<g stroke="#5C4708" stroke-width="2" fill="none" stroke-linecap="round">
+<circle cx="96" cy="298" r="8" fill="#fff"/>
+<path d="M96,306 v24 M96,330 l-7,16 M96,330 l7,16 M96,313 l20,4"/>
+<circle cx="172" cy="298" r="8" fill="#fff"/>
+<path d="M172,306 v24 M172,330 l-7,16 M172,330 l7,16 M172,313 l-18,4"/>
+</g>
+<rect x="117" y="307" width="22" height="16" rx="1" fill="#fff" stroke="#5C4708" stroke-width="1.5" transform="rotate(-8 128 315)"/>
+<path d="M121,312 h13 M121,317 h10" stroke="#5C4708" stroke-width="1.2" transform="rotate(-8 128 315)"/>
+<path d="M140,300 q8,-8 16,0" fill="none" stroke="#5C4708" stroke-width="1.8"/>
+<polygon points="157,301 152,296 151,303" fill="#5C4708"/>
+
+<!-- D: Muelleimer -->
+<g stroke="#7A1810" stroke-width="2" stroke-linejoin="round">
+<rect x="292" y="289" width="36" height="7" rx="2" fill="#fff"/>
+<path d="M304,289 v-5 h12 v5" fill="none"/>
+<path d="M295,296 h30 l-3,46 h-24 z" fill="#fff"/>
+<path d="M303,303 v32 M310,303 v32 M317,303 v32" stroke-width="1.5"/>
+</g>
+
+<!-- Handlungen -->
+<g font-size="15" font-weight="700" fill="#1F5A16" text-anchor="middle">
+<text x="134" y="187">sofort selbst</text><text x="134" y="206">erledigen</text>
+</g>
+<g font-size="15" font-weight="700" fill="#8A4500" text-anchor="middle">
+<text x="310" y="187">Termin festlegen,</text><text x="310" y="206">selbst erledigen</text>
+</g>
+<text x="134" y="384" font-size="15" font-weight="700" fill="#5C4708" text-anchor="middle">delegieren</text>
+<text x="310" y="384" font-size="15" font-weight="700" fill="#7A1810" text-anchor="middle">Papierkorb</text>
+<text x="310" y="404" font-size="13" fill="#7A1810" text-anchor="middle">nicht tun</text>
+<text x="134" y="404" font-size="13" fill="#5C4708" text-anchor="middle">abgeben</text>
+</svg>

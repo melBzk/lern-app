@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Klausurfalle. Oben ein großes rotes, durchgestrichenes Verbotsschild mit dem Satz: Mit möglichst wenig möglichst viel. Darunter: Klausurfalle – geht nicht: 0 Euro = 0 Laptops. Unten ein grünes Schild mit Häkchen: Bestes Verhältnis von Input zu Output, dazu eine kleine Waage mit Euro-Münzen links und Laptops rechts.</title>
+<rect width="400" height="520" fill="#fff"/>
+
+<!-- Verbotsschild -->
+<circle cx="200" cy="136" r="116" fill="#fff" stroke="#C62828" stroke-width="16"/>
+<line x1="118" y1="54" x2="282" y2="218" stroke="#C62828" stroke-width="16"/>
+<g font-size="20" font-weight="700" fill="#fff" text-anchor="middle" stroke="#fff" stroke-width="6" stroke-linejoin="round">
+<text x="200" y="112">Mit möglichst</text>
+<text x="200" y="142">wenig</text>
+<text x="200" y="172">möglichst viel</text>
+</g>
+<g font-size="20" font-weight="700" fill="#1F2937" text-anchor="middle">
+<text x="200" y="112">Mit möglichst</text>
+<text x="200" y="142">wenig</text>
+<text x="200" y="172">möglichst viel</text>
+</g>
+
+<text x="200" y="284" text-anchor="middle" font-size="17" font-weight="700" fill="#C62828">Klausurfalle – geht nicht:</text>
+<text x="200" y="308" text-anchor="middle" font-size="15" fill="#7F1D1D">0 € = 0 Laptops</text>
+
+<!-- grünes Schild -->
+<rect x="10" y="334" width="380" height="176" rx="12" fill="#E3F1DF" stroke="#2F7A22" stroke-width="2.5"/>
+<circle cx="44" cy="368" r="20" fill="#2F7A22"/>
+<path d="M34,368 L41,376 L55,360" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="74" y="364" font-size="17" font-weight="700" fill="#1F5A16">Bestes Verhältnis</text>
+<text x="74" y="386" font-size="15" fill="#1F5A16">von Input zu Output</text>
+
+<!-- Waage -->
+<g stroke="#374151" stroke-width="2" fill="none">
+<line x1="110" y1="420" x2="290" y2="420" stroke-width="5" stroke-linecap="round"/>
+<line x1="200" y1="420" x2="200" y2="494"/><line x1="176" y1="494" x2="224" y2="494" stroke-width="4"/>
+<path d="M110,420 L90,462 M110,420 L130,462 M290,420 L270,462 M290,420 L310,462"/>
+</g>
+<path d="M82,462 H138 Q130,476 110,476 Q90,476 82,462 Z M262,462 H318 Q310,476 290,476 Q270,476 262,462 Z" fill="#9CA3AF"/>
+<circle cx="200" cy="420" r="6" fill="#2F7A22"/>
+<!-- Münzen links -->
+<g fill="#E9B949" stroke="#A67C00" stroke-width="1.2">
+<ellipse cx="110" cy="456" rx="13" ry="5"/><ellipse cx="110" cy="450" rx="13" ry="5"/><ellipse cx="110" cy="444" rx="13" ry="5"/>
+</g>
+<text x="110" y="448" text-anchor="middle" font-size="9" font-weight="700" fill="#7A5A00">€</text>
+<text x="60" y="440" text-anchor="middle" font-size="13" font-weight="700" fill="#374151">Input</text>
+<!-- Laptops rechts -->
+<g fill="#102E69">
+<rect x="280" y="440" width="20" height="13" rx="1.5"/><rect x="276" y="453" width="28" height="4" rx="1"/>
+</g>
+<rect x="283" y="443" width="14" height="8" fill="#DCE6F7"/>
+<text x="342" y="440" text-anchor="middle" font-size="13" font-weight="700" fill="#374151">Output</text>
+</svg>

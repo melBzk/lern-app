@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 380" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Praxisfall: Lena bei der Bank. Lena sitzt einer Bankberaterin gegenüber und sagt: Ich möchte 15 000 Euro Kredit. Sie reicht nur ein einzelnes Blatt „Meine Idee“. Die Bankberaterin hält eine Checkliste mit drei leeren Kästchen hoch: Konkurrenz? Finanzplanung? Ertragsvorschau? Sie sagt: Für den Kredit brauche ich mehr.</title>
+<rect width="400" height="380" fill="#fff"/>
+
+<!-- Sprechblasen -->
+<path d="M18,14 H180 Q188,14 188,22 V66 Q188,74 180,74 H62 L44,92 L48,74 H18 Q10,74 10,66 V22 Q10,14 18,14 Z" fill="#E6F2E3" stroke="#2F7A22" stroke-width="1.5"/>
+<text x="99" y="39" text-anchor="middle" font-size="14">Ich möchte</text>
+<text x="99" y="60" text-anchor="middle" font-size="14" font-weight="700" fill="#1F5A16">15 000 € Kredit.</text>
+<path d="M220,14 H382 Q390,14 390,22 V66 Q390,74 382,74 H368 L362,92 L346,74 H220 Q212,74 212,66 V22 Q212,14 220,14 Z" fill="#EEF2F9" stroke="#102E69" stroke-width="1.5"/>
+<text x="301" y="39" text-anchor="middle" font-size="14">Für den Kredit</text>
+<text x="301" y="60" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">brauche ich mehr.</text>
+
+<!-- Lena (sitzend) -->
+<g transform="translate(44,268)">
+<path d="M-15,0 L-12,-52 Q0,-57 12,-52 L15,0 Z" fill="#2F7A22"/>
+<circle cx="0" cy="-66" r="11" fill="#F2C9A0"/>
+<path d="M-11,-67 Q-12,-80 0,-79 Q12,-80 11,-67 Q10,-59 14,-55 Q7,-59 7,-70 Q0,-72 -7,-70 Q-6,-72 -11,-67 Z" fill="#5A3A22"/>
+<path d="M10,-42 L34,-32" stroke="#2F7A22" stroke-width="5" stroke-linecap="round"/>
+</g>
+<!-- Blatt "Meine Idee" -->
+<g transform="rotate(-8 112 224)">
+<rect x="78" y="190" width="68" height="72" fill="#fff" stroke="#6B7280" stroke-width="1.5"/>
+<text x="112" y="210" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">Meine</text>
+<text x="112" y="226" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">Idee</text>
+<g stroke="#D1D5DB" stroke-width="2"><path d="M86,238 H138 M86,246 H138 M86,254 H124"/></g>
+</g>
+
+<!-- Bankberaterin (sitzend) -->
+<g transform="translate(356,268)">
+<path d="M-15,0 L-12,-52 Q0,-57 12,-52 L15,0 Z" fill="#102E69"/>
+<path d="M-4,-54 L0,-40 L4,-54 Z" fill="#fff"/>
+<circle cx="0" cy="-66" r="11" fill="#D9A77A"/>
+<path d="M-11,-67 Q-11,-79 0,-79 Q11,-79 11,-67 Q6,-74 0,-73 Q-6,-74 -11,-67 Z" fill="#9CA3AF"/>
+<circle cx="0" cy="-81" r="5" fill="#9CA3AF"/>
+<path d="M-11,-46 L-30,-80" stroke="#102E69" stroke-width="5" stroke-linecap="round"/>
+</g>
+<!-- Checkliste -->
+<rect x="160" y="104" width="172" height="140" rx="6" fill="#F3F4F6" stroke="#102E69" stroke-width="2"/>
+<rect x="222" y="98" width="48" height="12" rx="3" fill="#6B7280"/>
+<text x="246" y="132" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">Was fehlt?</text>
+<g fill="#fff" stroke="#D9690B" stroke-width="2">
+<rect x="170" y="146" width="18" height="18" rx="3"/><rect x="170" y="180" width="18" height="18" rx="3"/><rect x="170" y="214" width="18" height="18" rx="3"/>
+</g>
+<g font-size="14" fill="#222">
+<text x="196" y="160">Konkurrenz?</text><text x="196" y="194">Finanzplanung?</text><text x="196" y="228">Ertragsvorschau?</text>
+</g>
+
+<!-- Tisch -->
+<rect x="10" y="262" width="380" height="12" rx="3" fill="#8B6B4A"/>
+<rect x="30" y="274" width="10" height="56" fill="#8B6B4A"/><rect x="360" y="274" width="10" height="56" fill="#8B6B4A"/>
+<line x1="4" y1="330" x2="396" y2="330" stroke="#9CA3AF" stroke-width="1.5"/>
+
+<text x="44" y="354" text-anchor="middle" font-size="14" font-weight="700" fill="#2F7A22">Lena</text>
+<text x="340" y="354" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">Bankberaterin</text>
+</svg>

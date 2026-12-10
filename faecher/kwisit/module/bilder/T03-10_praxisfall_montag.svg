@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 570" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Lenas Schreibtisch am Montagmorgen von oben. Eine Uhr zeigt 8:15. Auf dem Notizblock steht: Montag – 7,5 h. 1 Chef: keine E-Mails. 2 Datensicherung Lager, in 2 Wochen. 3 Wo ist Druckerpapier? 4 Newsletter Computer-Shop. Daneben eine leere Eisenhower-Matrix, WICHTIG oben, DRINGEND links, mit den leeren Feldern A, B, C, D und einem Fragezeichen: Wohin gehört welche Aufgabe?</title>
+<rect width="400" height="570" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="18" font-weight="700" fill="#102E69">Praxisfall: Lenas Montag</text>
+
+<!-- Schreibtisch -->
+<rect x="6" y="40" width="388" height="524" rx="12" fill="#F4EBDD" stroke="#C8B79B" stroke-width="1.5"/>
+
+<!-- Notizblock -->
+<rect x="22" y="56" width="272" height="206" rx="4" fill="#FFFDF2" stroke="#9CA3AF" stroke-width="1.5"/>
+<g fill="#9CA3AF"><circle cx="60" cy="56" r="4"/><circle cx="100" cy="56" r="4"/><circle cx="140" cy="56" r="4"/><circle cx="180" cy="56" r="4"/><circle cx="220" cy="56" r="4"/><circle cx="260" cy="56" r="4"/></g>
+<text x="36" y="88" font-size="17" font-weight="700" fill="#102E69">Montag – 7,5 h</text>
+<line x1="36" y1="98" x2="280" y2="98" stroke="#102E69" stroke-width="1.5"/>
+<g stroke="#E5E7EB" stroke-width="1"><path d="M36,130 H280 M36,180 H280 M36,212 H280"/></g>
+<g font-size="15" font-weight="700" fill="#E07B00">
+<text x="36" y="121">1</text><text x="36" y="152">2</text><text x="36" y="203">3</text><text x="36" y="236">4</text>
+</g>
+<g font-size="15" font-style="italic" fill="#1E2A44">
+<text x="54" y="121">Chef: keine E-Mails</text>
+<text x="54" y="152">Datensicherung Lager</text>
+<text x="54" y="171">(in 2 Wochen)</text>
+<text x="54" y="203">Wo ist Druckerpapier?</text>
+<text x="54" y="236">Newsletter Computer-Shop</text>
+</g>
+
+<!-- Uhr 8:15 -->
+<circle cx="345" cy="98" r="36" fill="#fff" stroke="#102E69" stroke-width="3"/>
+<g stroke="#102E69" stroke-width="2"><path d="M345,66 v6 M345,124 v6 M313,98 h6 M371,98 h6"/></g>
+<line x1="345" y1="98" x2="328.4" y2="104.9" stroke="#102E69" stroke-width="4" stroke-linecap="round"/>
+<line x1="345" y1="98" x2="372" y2="98" stroke="#E07B00" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="345" cy="98" r="3" fill="#102E69"/>
+<text x="345" y="154" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">8:15</text>
+
+<!-- leere Matrix -->
+<g font-size="13" font-weight="700" fill="#102E69" text-anchor="middle">
+<text transform="rotate(-90 36 340)" x="36" y="340">WICHTIG</text>
+<text transform="rotate(-90 36 462)" x="36" y="462">NICHT WICHTIG</text>
+<text x="139" y="550">DRINGEND</text>
+<text x="295" y="550">NICHT DRINGEND</text>
+</g>
+<g fill="#fff" stroke-width="2">
+<rect x="58" y="282" width="152" height="118" rx="6" stroke="#2F7A22"/>
+<rect x="214" y="282" width="162" height="118" rx="6" stroke="#E07B00"/>
+<rect x="58" y="404" width="152" height="122" rx="6" stroke="#C9A227"/>
+<rect x="214" y="404" width="162" height="122" rx="6" stroke="#B42318"/>
+</g>
+<g font-size="22" font-weight="700">
+<text x="70" y="308" fill="#2F7A22">A</text>
+<text x="246" y="308" fill="#E07B00">B</text>
+<text x="70" y="436" fill="#A88413">C</text>
+<text x="246" y="436" fill="#B42318">D</text>
+</g>
+<circle cx="212" cy="402" r="23" fill="#E07B00" stroke="#fff" stroke-width="3"/>
+<text x="212" y="412" text-anchor="middle" font-size="28" font-weight="700" fill="#fff">?</text>
+</svg>

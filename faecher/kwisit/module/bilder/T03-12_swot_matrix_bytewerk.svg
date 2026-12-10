@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 452" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Eigene SWOT-Matrix für ByteWerk mit vier Feldern. Spalten: hilft uns, grün, und schadet uns, rot. Obere Zeile innen, Spiegel, können wir selbst ändern, kommt aus Schritt 2: S Strengths gleich Stärken, Beispiel Server-Wissen; W Weaknesses gleich Schwächen, Beispiel alter Webshop. Untere Zeile außen, Fernglas, können wir nicht steuern, kommt aus Schritt 1: O Opportunities gleich Chancen, Beispiel neues Gesetz: mehr Datensicherheit; T Threats gleich Risiken, Beispiel Online-Händler mit Kampfpreisen.</title>
+<rect width="400" height="452" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="18" font-weight="700" fill="#102E69">SWOT-Matrix für ByteWerk</text>
+
+<!-- Spaltenköpfe -->
+<rect x="108" y="42" width="140" height="34" rx="6" fill="#2F7A22"/>
+<text x="178" y="65" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">hilft uns</text>
+<rect x="252" y="42" width="140" height="34" rx="6" fill="#B91C1C"/>
+<text x="322" y="65" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">schadet uns</text>
+
+<!-- Zeilenkopf innen -->
+<rect x="8" y="80" width="96" height="166" rx="6" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+<rect x="16" y="88" width="80" height="24" rx="12" fill="#D9690B"/>
+<text x="50" y="105" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Schritt 2</text>
+<path d="M84,94 L92,100 L84,106 Z" fill="#fff"/>
+<ellipse cx="56" cy="140" rx="12" ry="16" fill="#DCE6F5" stroke="#102E69" stroke-width="2.5"/>
+<path d="M50,134 L57,127 M50,144 L62,132" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+<path d="M56,156 V162 M48,163 H64" stroke="#102E69" stroke-width="2.5" stroke-linecap="round"/>
+<text x="56" y="188" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">innen</text>
+<text x="56" y="208" text-anchor="middle" font-size="13" fill="#222">können wir</text>
+<text x="56" y="224" text-anchor="middle" font-size="13" fill="#222">selbst ändern</text>
+
+<!-- Zeilenkopf außen -->
+<rect x="8" y="250" width="96" height="166" rx="6" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+<rect x="16" y="258" width="80" height="24" rx="12" fill="#D9690B"/>
+<text x="50" y="275" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Schritt 1</text>
+<path d="M84,264 L92,270 L84,276 Z" fill="#fff"/>
+<rect x="38" y="296" width="14" height="22" rx="4" fill="#102E69"/>
+<rect x="60" y="296" width="14" height="22" rx="4" fill="#102E69"/>
+<rect x="48" y="302" width="16" height="8" fill="#102E69"/>
+<circle cx="45" cy="322" r="7" fill="#DCE6F5" stroke="#102E69" stroke-width="3"/>
+<circle cx="67" cy="322" r="7" fill="#DCE6F5" stroke="#102E69" stroke-width="3"/>
+<text x="56" y="356" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">außen</text>
+<text x="56" y="376" text-anchor="middle" font-size="13" fill="#222">können wir</text>
+<text x="56" y="392" text-anchor="middle" font-size="13" fill="#222">nicht steuern</text>
+
+<!-- S -->
+<rect x="108" y="80" width="140" height="166" rx="6" fill="#E7F3E3" stroke="#2F7A22" stroke-width="2"/>
+<text x="178" y="120" text-anchor="middle" font-size="34" font-weight="700" fill="#2F7A22">S</text>
+<text x="178" y="142" text-anchor="middle" font-size="13" fill="#4B5563">Strengths</text>
+<text x="178" y="164" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Stärken</text>
+<rect x="120" y="182" width="116" height="40" rx="4" fill="#fff" stroke="#2F7A22" stroke-width="1.5" stroke-dasharray="4,3"/>
+<text x="178" y="207" text-anchor="middle" font-size="14" fill="#222">Server-Wissen</text>
+
+<!-- W -->
+<rect x="252" y="80" width="140" height="166" rx="6" fill="#FBE9E9" stroke="#B91C1C" stroke-width="2"/>
+<text x="322" y="120" text-anchor="middle" font-size="34" font-weight="700" fill="#B91C1C">W</text>
+<text x="322" y="142" text-anchor="middle" font-size="13" fill="#4B5563">Weaknesses</text>
+<text x="322" y="164" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Schwächen</text>
+<rect x="264" y="182" width="116" height="40" rx="4" fill="#fff" stroke="#B91C1C" stroke-width="1.5" stroke-dasharray="4,3"/>
+<text x="322" y="207" text-anchor="middle" font-size="14" fill="#222">alter Webshop</text>
+
+<!-- O -->
+<rect x="108" y="250" width="140" height="166" rx="6" fill="#E7F3E3" stroke="#2F7A22" stroke-width="2"/>
+<text x="178" y="290" text-anchor="middle" font-size="34" font-weight="700" fill="#2F7A22">O</text>
+<text x="178" y="312" text-anchor="middle" font-size="13" fill="#4B5563">Opportunities</text>
+<text x="178" y="334" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Chancen</text>
+<rect x="116" y="346" width="124" height="58" rx="4" fill="#fff" stroke="#2F7A22" stroke-width="1.5" stroke-dasharray="4,3"/>
+<text x="178" y="368" text-anchor="middle" font-size="14" fill="#222">neues Gesetz:</text>
+<text x="178" y="386" text-anchor="middle" font-size="14" fill="#222">mehr Daten-</text>
+<text x="178" y="400" text-anchor="middle" font-size="14" fill="#222">sicherheit</text>
+
+<!-- T -->
+<rect x="252" y="250" width="140" height="166" rx="6" fill="#FBE9E9" stroke="#B91C1C" stroke-width="2"/>
+<text x="322" y="290" text-anchor="middle" font-size="34" font-weight="700" fill="#B91C1C">T</text>
+<text x="322" y="312" text-anchor="middle" font-size="13" fill="#4B5563">Threats</text>
+<text x="322" y="334" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Risiken</text>
+<rect x="260" y="346" width="124" height="58" rx="4" fill="#fff" stroke="#B91C1C" stroke-width="1.5" stroke-dasharray="4,3"/>
+<text x="322" y="368" text-anchor="middle" font-size="14" fill="#222">Online-Händler</text>
+<text x="322" y="386" text-anchor="middle" font-size="14" fill="#222">mit Kampf-</text>
+<text x="322" y="400" text-anchor="middle" font-size="14" fill="#222">preisen</text>
+
+<text x="200" y="442" text-anchor="middle" font-size="13" fill="#4B5563">Prüffrage: Können wir das selbst ändern?</text>
+</svg>

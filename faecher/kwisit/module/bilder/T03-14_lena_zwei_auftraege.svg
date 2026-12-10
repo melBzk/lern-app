@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 460" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Lena aus dem IT-Support sitzt am Schreibtisch mit Laptop. Von oben links kommt ein Auftrag der Leitung Netzwerk: Switch konfigurieren – sofort! Von oben rechts ein Auftrag der Leitung IT-Sicherheit: Firewall-Regel einrichten – sofort! Über Lena steht die Frage: Was zuerst? Unten zwei Schilder: grün der Vorteil, direkt vom Fachmann angeleitet; rot der Nachteil, die Anweisungen widersprechen sich.</title>
+<rect width="400" height="460" fill="#fff"/>
+
+<!-- zwei Chefs -->
+<rect x="10" y="10" width="170" height="36" rx="8" fill="#102E69"/>
+<text x="95" y="33" text-anchor="middle" font-weight="700" fill="#fff">Leitung Netzwerk</text>
+<rect x="210" y="10" width="180" height="36" rx="8" fill="#102E69"/>
+<text x="300" y="33" text-anchor="middle" font-weight="700" fill="#fff">Leitung IT-Sicherheit</text>
+
+<g fill="#fff" stroke="#102E69" stroke-width="1.8">
+<path d="M18,58 h70 l7,-8 l7,8 h70 a8,8 0 0 1 8,8 v34 a8,8 0 0 1 -8,8 h-154 a8,8 0 0 1 -8,-8 v-34 a8,8 0 0 1 8,-8 z"/>
+<path d="M218,58 h75 l7,-8 l7,8 h75 a8,8 0 0 1 8,8 v34 a8,8 0 0 1 -8,8 h-164 a8,8 0 0 1 -8,-8 v-34 a8,8 0 0 1 8,-8 z"/>
+</g>
+<g font-size="13" text-anchor="middle">
+<text x="95" y="78">Switch konfigurieren</text>
+<text x="95" y="97" font-weight="700" fill="#C2410C">– sofort!</text>
+<text x="300" y="78">Firewall-Regel einrichten</text>
+<text x="300" y="97" font-weight="700" fill="#C2410C">– sofort!</text>
+</g>
+
+<!-- Pfeile zu Lena -->
+<g stroke="#C2410C" stroke-width="3" fill="none">
+<line x1="95" y1="114" x2="171.3" y2="230.1"/>
+<line x1="305" y1="114" x2="228.7" y2="230.1"/>
+</g>
+<g fill="#C2410C">
+<polygon points="178,240 166.3,233.5 176.3,226.7"/>
+<polygon points="222,240 223.7,226.7 233.7,233.5"/>
+</g>
+
+<!-- Fragezeichen -->
+<circle cx="200" cy="150" r="20" fill="#B91C1C"/>
+<text x="200" y="160" text-anchor="middle" font-size="26" font-weight="700" fill="#fff">?</text>
+<text x="200" y="194" text-anchor="middle" font-size="15" font-weight="700" fill="#B91C1C">Was zuerst?</text>
+
+<!-- Lena am Schreibtisch -->
+<circle cx="200" cy="262" r="15" fill="#102E69"/>
+<path d="M186,256 a14,14 0 0 1 28,0" fill="none" stroke="#C2410C" stroke-width="3"/>
+<rect x="210" y="258" width="6" height="11" rx="2" fill="#C2410C"/>
+<path d="M176,316 v-18 a24,20 0 0 1 48,0 v18 z" fill="#102E69"/>
+<path d="M232,296 h44 v20 h-44 z" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+<path d="M226,316 h56" stroke="#102E69" stroke-width="3"/>
+<rect x="110" y="316" width="180" height="11" rx="3" fill="#6B7280"/>
+<line x1="124" y1="327" x2="124" y2="344" stroke="#6B7280" stroke-width="5"/>
+<line x1="276" y1="327" x2="276" y2="344" stroke="#6B7280" stroke-width="5"/>
+<text x="104" y="296" text-anchor="end" font-size="14" font-weight="700" fill="#102E69">Lena</text>
+<text x="104" y="313" text-anchor="end" font-size="13" fill="#4B5563">IT-Support</text>
+
+<!-- Vorteil / Nachteil -->
+<rect x="10" y="362" width="185" height="86" rx="10" fill="#EAF5E6" stroke="#2F7A22" stroke-width="2"/>
+<g font-size="14" fill="#2F7A22" text-anchor="middle">
+<text x="102" y="386" font-weight="700">Vorteil</text>
+<text x="102" y="408">direkt vom Fachmann</text>
+<text x="102" y="427">angeleitet</text>
+</g>
+<rect x="205" y="362" width="185" height="86" rx="10" fill="#FDECEC" stroke="#B91C1C" stroke-width="2"/>
+<g font-size="14" fill="#B91C1C" text-anchor="middle">
+<text x="297" y="386" font-weight="700">Nachteil</text>
+<text x="297" y="408">Anweisungen</text>
+<text x="297" y="427">widersprechen sich</text>
+</g>
+</svg>

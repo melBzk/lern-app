@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Drei Kennzahlen als Messbecher. Produktivität: Menge geteilt durch Menge, zum Beispiel Tickets durch Stunden – heraus kommt zum Beispiel 3 Tickets pro Stunde. Wirtschaftlichkeit: Ertrag geteilt durch Aufwand, beides in Euro – heraus kommt eine Zahl, zum Beispiel 1,2. Rentabilität: Gewinn geteilt durch Kapital mal 100 – heraus kommt ein Prozentwert.</title>
+<rect width="400" height="520" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Was misst was?</text>
+
+<!-- ===== 1 Produktivität ===== -->
+<rect x="8" y="44" width="384" height="148" rx="10" fill="#F5F7FB" stroke="#102E69" stroke-width="1.5"/>
+<path d="M30,102 H98 L95,170 Q95,176 89,176 H39 Q33,176 33,170 Z" fill="#DCE6F7"/>
+<path d="M26,66 H102 L95,170 Q95,176 89,176 H39 Q33,176 33,170 Z" fill="none" stroke="#102E69" stroke-width="2.5" stroke-linejoin="round"/>
+<g stroke="#102E69" stroke-width="1.5"><line x1="88" y1="86" x2="98" y2="86"/><line x1="88" y1="110" x2="97" y2="110"/><line x1="88" y1="134" x2="96" y2="134"/></g>
+<text x="64" y="140" text-anchor="middle" font-size="24" font-weight="700" fill="#102E69">3</text>
+<text x="64" y="162" text-anchor="middle" font-size="13" fill="#102E69">pro Std.</text>
+<text x="120" y="72" font-size="17" font-weight="700" fill="#102E69">Produktivität</text>
+<rect x="120" y="84" width="262" height="56" rx="6" fill="#fff" stroke="#6B7280" stroke-width="1.5"/>
+<text x="251" y="108" text-anchor="middle" font-size="16" font-weight="700">Menge ÷ Menge</text>
+<text x="251" y="129" text-anchor="middle" font-size="13" fill="#4B5563">z. B. Tickets ÷ Stunden</text>
+<text x="120" y="172" font-size="14" font-weight="700" fill="#B35A00">Heraus kommt: z. B. 3 pro Std.</text>
+
+<!-- ===== 2 Wirtschaftlichkeit ===== -->
+<rect x="8" y="204" width="384" height="148" rx="10" fill="#F5F7FB" stroke="#102E69" stroke-width="1.5"/>
+<path d="M30,262 H98 L95,330 Q95,336 89,336 H39 Q33,336 33,330 Z" fill="#DCE6F7"/>
+<path d="M26,226 H102 L95,330 Q95,336 89,336 H39 Q33,336 33,330 Z" fill="none" stroke="#102E69" stroke-width="2.5" stroke-linejoin="round"/>
+<g stroke="#102E69" stroke-width="1.5"><line x1="88" y1="246" x2="98" y2="246"/><line x1="88" y1="270" x2="97" y2="270"/><line x1="88" y1="294" x2="96" y2="294"/></g>
+<text x="64" y="310" text-anchor="middle" font-size="24" font-weight="700" fill="#102E69">1,2</text>
+<text x="120" y="232" font-size="17" font-weight="700" fill="#102E69">Wirtschaftlichkeit</text>
+<rect x="120" y="244" width="262" height="56" rx="6" fill="#fff" stroke="#6B7280" stroke-width="1.5"/>
+<text x="251" y="268" text-anchor="middle" font-size="16" font-weight="700">Ertrag ÷ Aufwand</text>
+<g fill="#F2C230" stroke="#C9A227" stroke-width="1.5"><circle cx="225" cy="284" r="8"/><circle cx="277" cy="284" r="8"/></g>
+<g font-size="13" font-weight="700" fill="#6B5200" text-anchor="middle"><text x="225" y="289">€</text><text x="277" y="289">€</text></g>
+<text x="251" y="289" text-anchor="middle" font-size="14" font-weight="700" fill="#4B5563">÷</text>
+<text x="120" y="332" font-size="14" font-weight="700" fill="#B35A00">Heraus kommt: Zahl, z. B. 1,2</text>
+
+<!-- ===== 3 Rentabilität ===== -->
+<rect x="8" y="364" width="384" height="148" rx="10" fill="#F5F7FB" stroke="#102E69" stroke-width="1.5"/>
+<path d="M30,422 H98 L95,490 Q95,496 89,496 H39 Q33,496 33,490 Z" fill="#DCE6F7"/>
+<path d="M26,386 H102 L95,490 Q95,496 89,496 H39 Q33,496 33,490 Z" fill="none" stroke="#102E69" stroke-width="2.5" stroke-linejoin="round"/>
+<g stroke="#102E69" stroke-width="1.5"><line x1="88" y1="406" x2="98" y2="406"/><line x1="88" y1="430" x2="97" y2="430"/><line x1="88" y1="454" x2="96" y2="454"/></g>
+<text x="64" y="472" text-anchor="middle" font-size="26" font-weight="700" fill="#102E69">%</text>
+<text x="120" y="392" font-size="17" font-weight="700" fill="#102E69">Rentabilität</text>
+<text x="226" y="392" font-size="13" fill="#4B5563">(aus T03-4)</text>
+<rect x="120" y="404" width="262" height="56" rx="6" fill="#fff" stroke="#6B7280" stroke-width="1.5"/>
+<text x="251" y="438" text-anchor="middle" font-size="16" font-weight="700">Gewinn ÷ Kapital × 100</text>
+<text x="120" y="492" font-size="14" font-weight="700" fill="#B35A00">Heraus kommt: Prozent</text>
+</svg>

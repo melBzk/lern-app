@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 548" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Fünf Kräfte nach Porter am Beispiel ByteWerk. In der Mitte 1 Wettbewerb in der Branche: PC-Händler im Ort. Vier Pfeile zeigen auf die Mitte: von oben 2 neue Konkurrenten, ein Online-Shop startet; von links 3 Lieferanten, der Großhändler erhöht die Preise; von rechts 4 Kunden (Abnehmer), sie vergleichen Preise am Handy; von unten 5 Ersatzprodukte, Cloud statt eigener Server.</title>
+<rect width="400" height="548" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="18" font-weight="700" fill="#102E69">Fünf Kräfte nach Porter</text>
+
+<!-- Pfeile zur Mitte -->
+<g fill="#D9690B" stroke="#D9690B">
+<path d="M200,148 V198" stroke-width="5"/><path d="M190,196 H210 L200,212 Z" stroke="none"/>
+<path d="M106,282 H118" stroke-width="5"/><path d="M116,272 V292 L130,282 Z" stroke="none"/>
+<path d="M294,282 H282" stroke-width="5"/><path d="M284,272 V292 L270,282 Z" stroke="none"/>
+<path d="M200,418 V366" stroke-width="5"/><path d="M190,368 H210 L200,352 Z" stroke="none"/>
+</g>
+
+<!-- Mitte -->
+<rect x="132" y="216" width="136" height="132" rx="10" fill="#102E69"/>
+<text x="200" y="244" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Wettbewerb</text>
+<text x="200" y="263" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">in der Branche</text>
+<rect x="170" y="284" width="24" height="22" fill="#EEF2F9"/><path d="M167,276 H197 V284 H167 Z" fill="#F5B841"/><rect x="178" y="294" width="8" height="12" fill="#102E69"/>
+<rect x="206" y="284" width="24" height="22" fill="#EEF2F9"/><path d="M203,276 H233 V284 H203 Z" fill="#D9690B"/><rect x="214" y="294" width="8" height="12" fill="#102E69"/>
+<text x="200" y="330" text-anchor="middle" font-size="13" fill="#fff">PC-Händler im Ort</text>
+
+<!-- Oben: neue Konkurrenten -->
+<rect x="70" y="42" width="260" height="104" rx="10" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+<text x="200" y="66" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">neue Konkurrenten</text>
+<rect x="88" y="80" width="56" height="44" rx="4" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<rect x="88" y="80" width="56" height="10" fill="#102E69"/>
+<path d="M100,100 H104 L108,112 H124 L128,102 H106" fill="none" stroke="#D9690B" stroke-width="2.5"/>
+<circle cx="111" cy="117" r="2.5" fill="#D9690B"/><circle cx="122" cy="117" r="2.5" fill="#D9690B"/>
+<text x="158" y="104" font-size="14" fill="#222">Online-Shop</text>
+<text x="158" y="122" font-size="14" fill="#222">startet</text>
+
+<!-- Links: Lieferanten -->
+<rect x="4" y="214" width="102" height="140" rx="10" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+<text x="55" y="236" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">Lieferanten</text>
+<rect x="28" y="256" width="34" height="30" fill="#C9A27E" stroke="#8B6B3E" stroke-width="1.5"/>
+<path d="M28,266 H62" stroke="#8B6B3E" stroke-width="1.5"/>
+<path d="M62,254 H84 L90,262 L84,270 H62 Z" fill="#fff" stroke="#B91C1C" stroke-width="2"/>
+<circle cx="67" cy="262" r="2" fill="#B91C1C"/>
+<path d="M77,267 V257 M73,261 L77,257 L81,261" fill="none" stroke="#B91C1C" stroke-width="2"/>
+<text x="55" y="314" text-anchor="middle" font-size="13" fill="#222">Großhändler</text>
+<text x="55" y="332" text-anchor="middle" font-size="13" fill="#222">erhöht Preise</text>
+
+<!-- Rechts: Kunden -->
+<rect x="294" y="214" width="102" height="140" rx="10" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+<text x="345" y="236" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">Kunden</text>
+<text x="345" y="253" text-anchor="middle" font-size="13" fill="#102E69">(Abnehmer)</text>
+<circle cx="330" cy="268" r="7" fill="#F2C9A0"/>
+<path d="M319,296 Q319,277 330,277 Q341,277 341,296 Z" fill="#3B5A99"/>
+<rect x="346" y="266" width="16" height="26" rx="3" fill="#102E69"/>
+<rect x="348" y="270" width="12" height="17" fill="#CFE3F7"/>
+<path d="M341,284 L347,280" stroke="#3B5A99" stroke-width="4" stroke-linecap="round"/>
+<text x="345" y="318" text-anchor="middle" font-size="13" fill="#222">vergleichen</text>
+<text x="345" y="336" text-anchor="middle" font-size="13" fill="#222">Preise</text>
+
+<!-- Unten: Ersatzprodukte -->
+<rect x="70" y="420" width="260" height="104" rx="10" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+<text x="200" y="444" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">Ersatzprodukte</text>
+<path d="M98,500 Q84,500 84,488 Q84,476 97,477 Q100,463 116,465 Q126,456 138,464 Q153,463 154,477 Q164,479 163,489 Q162,500 151,500 Z" fill="#CFE3F7" stroke="#3B5A99" stroke-width="2"/>
+<text x="176" y="476" font-size="14" fill="#222">Cloud statt</text>
+<text x="176" y="494" font-size="14" fill="#222">eigener Server</text>
+
+<!-- Nummern -->
+<g fill="#D9690B"><circle cx="146" cy="216" r="12"/><circle cx="74" cy="44" r="12"/><circle cx="18" cy="214" r="12"/><circle cx="382" cy="214" r="12"/><circle cx="74" cy="422" r="12"/></g>
+<g font-size="14" font-weight="700" fill="#fff" text-anchor="middle">
+<text x="146" y="221">1</text><text x="74" y="49">2</text><text x="18" y="219">3</text><text x="382" y="219">4</text><text x="74" y="427">5</text>
+</g>
+</svg>
