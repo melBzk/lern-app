@@ -1181,6 +1181,7 @@ self.MODULE_DATEIEN = [
  "faecher/kwisit/module/bilder/T01-11_stufentreppe.svg",
  "faecher/kwisit/module/bilder/T01-11_verwechslung.svg",
  "faecher/kwisit/module/bilder/T01-11_vor_nachteile.svg",
+ "faecher/kwisit/module/bilder/T01-11_wen_betrifft_es.svg",
  "faecher/kwisit/module/bilder/T01-12_alltag_sportverein.svg",
  "faecher/kwisit/module/bilder/T01-12_jav_voraussetzung.svg",
  "faecher/kwisit/module/bilder/T01-12_jav_wahlrecht.svg",

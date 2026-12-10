@@ -1,53 +1,84 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 540" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222" role="img">
-<title>Drei Verträge als Haus mit drei Stockwerken. Oben Tarifvertrag: Gewerkschaft und Arbeitgeberverband oder einzelner Arbeitgeber, gilt für die Mitglieder, zum Beispiel einer Branche. Mitte Betriebsvereinbarung: Betriebsrat und Arbeitgeber, gilt im Betrieb. Unten Arbeitsvertrag: eine Arbeitnehmerin und der Arbeitgeber, gilt für eine Person. Rote Sperre zwischen oben und Mitte: Lohn und Arbeitsbedingungen aus dem Tarifvertrag nicht per Betriebsvereinbarung, außer der Tarifvertrag erlaubt es.</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 757" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" fill="#222" role="img">
+<title>Drei Verträge im Vergleich, je eine Karte mit drei Fragen: Wer schließt ihn? Für wen gilt er? Was steht drin? Erste Karte, Ebene Branche: Tarifvertrag. Wer: Gewerkschaft und Arbeitgeberverband oder ein einzelner Arbeitgeber. Für wen: für Gewerkschaftsmitglieder, wenn ihr Arbeitgeber im Arbeitgeberverband ist oder den Tarifvertrag selbst abgeschlossen hat. Was: vor allem Lohn oder Gehalt, Wochenstunden, Urlaub. Zweite Karte, Ebene Betrieb: Betriebsvereinbarung. Wer: Betriebsrat und Arbeitgeber. Für wen: alle im Betrieb, wie eine Hausordnung. Was: zum Beispiel Arbeitsbeginn, Urlaubsplan, Regeln für PC, E-Mail und Passwörter. Dritte Karte, Ebene Person: Arbeitsvertrag. Wer: eine Person und der Arbeitgeber. Für wen: nur diese eine Person. Was: zum Beispiel ihre Stelle und ihr Gehalt. Darunter ein gelber Hinweis: Beim Lohn geht der Tarifvertrag vor. Was ein Tarifvertrag der Branche regelt oder üblicherweise regelt, vor allem Lohn, dürfen Betriebsrat und Arbeitgeber nicht anders festlegen, auch nicht, wenn der Chef nicht im Arbeitgeberverband ist. Ausnahme: Der Tarifvertrag erlaubt es ausdrücklich.</title>
 <defs>
-<g id="hand">
-<rect x="-46" y="-6" width="30" height="12" rx="4" fill="#78909c"/>
-<rect x="16" y="-6" width="30" height="12" rx="4" fill="#78909c"/>
-<ellipse cx="-8" cy="0" rx="12" ry="9" fill="#f0c8a0" stroke="#8d6e63" stroke-width="1.5"/>
-<ellipse cx="8" cy="0" rx="12" ry="9" fill="#f0c8a0" stroke="#8d6e63" stroke-width="1.5"/>
+<g id="fabrik" fill="#546E7A">
+<polygon points="0,0 0,-14 5,-19 5,-14 10,-19 10,-14 15,-19 15,0"/>
+<rect x="2" y="-8" width="4" height="4" fill="#ECEFF1"/>
+<rect x="9" y="-8" width="4" height="4" fill="#ECEFF1"/>
 </g>
 </defs>
-<rect width="400" height="540" fill="#fff"/>
-<text x="200" y="24" text-anchor="middle" font-size="18" font-weight="700" fill="#102E69">Drei Verträge, drei Ebenen</text>
-<polygon points="10,88 200,36 390,88" fill="#cfd8dc" stroke="#555" stroke-width="2"/>
+<rect width="400" height="757" fill="#fff"/>
+<text x="200" y="28" text-anchor="middle" font-size="18" font-weight="700" fill="#102E69">Drei Verträge im Vergleich</text>
+<text x="200" y="50" text-anchor="middle" font-size="13" fill="#546E7A">Wer schließt ihn? · Für wen gilt er? · Was steht drin?</text>
 
-<!-- Stockwerk 1 Tarifvertrag -->
-<rect x="10" y="88" width="380" height="122" fill="#f5f5f5" stroke="#555" stroke-width="2"/>
-<text x="200" y="112" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Tarifvertrag</text>
-<rect x="20" y="124" width="118" height="50" rx="8" fill="#fff" stroke="#102E69" stroke-width="1.5"/>
-<text x="79" y="154" text-anchor="middle" font-size="14" font-weight="700">Gewerkschaft</text>
-<rect x="246" y="120" width="138" height="58" rx="8" fill="#fff" stroke="#102E69" stroke-width="1.5"/>
-<text x="315" y="138" text-anchor="middle" font-size="13" font-weight="700">Arbeitgeberverband</text>
-<text x="315" y="155" text-anchor="middle" font-size="13">oder einzelner</text>
-<text x="315" y="171" text-anchor="middle" font-size="13">Arbeitgeber</text>
-<use xlink:href="#hand" x="192" y="149"/>
-<text x="200" y="200" text-anchor="middle" font-size="13">gilt für die Mitglieder, z. B. einer Branche</text>
+<!-- Karte 1: Tarifvertrag -->
+<rect x="10" y="62" width="66" height="191" rx="10" fill="#ECEFF1"/>
+<rect x="60" y="62" width="16" height="191" fill="#ECEFF1"/>
+<rect x="10" y="62" width="380" height="191" rx="10" fill="none" stroke="#90A4AE" stroke-width="1.5"/>
+<use href="#fabrik" x="14" y="154"/>
+<use href="#fabrik" x="35.5" y="154"/>
+<use href="#fabrik" x="57" y="154"/>
+<text x="43" y="176" text-anchor="middle" font-size="12" font-weight="700" fill="#455A64">Branche</text>
+<text x="86" y="86" font-size="16" font-weight="700" fill="#102E69">Tarifvertrag</text>
+<text x="86" y="110" font-weight="700" fill="#546E7A">Wer?</text>
+<text x="152" y="110" font-weight="700">Gewerkschaft ↔</text>
+<text x="152" y="127" font-weight="700" fill="#102E69">Arbeitgeberverband</text>
+<text x="152" y="144">(oder einzelner Arbeitgeber)</text>
+<text x="86" y="166" font-weight="700" fill="#546E7A">Für wen?</text>
+<text x="152" y="166">Gewerkschaftsmitglieder –</text>
+<text x="152" y="183">wenn ihr Chef im Verband ist</text>
+<text x="152" y="200">(oder den Vertrag selbst schloss)</text>
+<text x="86" y="222" font-weight="700" fill="#546E7A">Was?</text>
+<text x="152" y="222">v. a. Lohn/Gehalt,</text>
+<text x="152" y="239">Wochenstunden, Urlaub</text>
 
-<!-- Sperre -->
-<rect x="10" y="210" width="380" height="66" fill="#c62828"/>
-<text x="200" y="230" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Lohn und Arbeitsbedingungen aus dem</text>
-<text x="200" y="248" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Tarifvertrag: nicht per Betriebsvereinbarung</text>
-<text x="200" y="266" text-anchor="middle" font-size="13" fill="#fff">außer der Tarifvertrag erlaubt es</text>
+<!-- Karte 2: Betriebsvereinbarung -->
+<rect x="10" y="267" width="66" height="157" rx="10" fill="#ECEFF1"/>
+<rect x="60" y="267" width="16" height="157" fill="#ECEFF1"/>
+<rect x="10" y="267" width="380" height="157" rx="10" fill="none" stroke="#90A4AE" stroke-width="1.5"/>
+<g transform="translate(43,343)" fill="#546E7A">
+<polygon points="-20,0 -20,-22 -12,-30 -12,-22 -4,-30 -4,-22 4,-30 4,-22 12,-30 12,-22 20,-30 20,0"/>
+<rect x="-15" y="-15" width="6" height="6" fill="#ECEFF1"/>
+<rect x="-3" y="-15" width="6" height="6" fill="#ECEFF1"/>
+<rect x="9" y="-15" width="6" height="6" fill="#ECEFF1"/>
+</g>
+<text x="43" y="365" text-anchor="middle" font-size="12" font-weight="700" fill="#455A64">Betrieb</text>
+<text x="86" y="291" font-size="16" font-weight="700" fill="#102E69">Betriebsvereinbarung</text>
+<text x="86" y="315" font-weight="700" fill="#546E7A">Wer?</text>
+<text x="152" y="315" font-weight="700"><tspan fill="#2F7A22">Betriebsrat</tspan> ↔ <tspan fill="#102E69">Arbeitgeber</tspan></text>
+<text x="86" y="337" font-weight="700" fill="#546E7A">Für wen?</text>
+<text x="152" y="337">alle im Betrieb</text>
+<text x="152" y="354">(wie eine „Hausordnung“)</text>
+<text x="86" y="376" font-weight="700" fill="#546E7A">Was?</text>
+<text x="152" y="376">z. B. Arbeitsbeginn,</text>
+<text x="152" y="393">Urlaubsplan, Regeln für</text>
+<text x="152" y="410">PC, E-Mail, Passwörter</text>
 
-<!-- Stockwerk 2 Betriebsvereinbarung -->
-<rect x="10" y="276" width="380" height="122" fill="#eef7ea" stroke="#555" stroke-width="2"/>
-<text x="200" y="300" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Betriebsvereinbarung</text>
-<rect x="20" y="312" width="118" height="50" rx="8" fill="#A9DB97" stroke="#2F7A22" stroke-width="1.5"/>
-<text x="79" y="342" text-anchor="middle" font-size="14" font-weight="700">Betriebsrat</text>
-<rect x="246" y="312" width="138" height="50" rx="8" fill="#fff" stroke="#102E69" stroke-width="1.5"/>
-<text x="315" y="342" text-anchor="middle" font-size="14" font-weight="700">Arbeitgeber</text>
-<use xlink:href="#hand" x="192" y="337"/>
-<text x="200" y="388" text-anchor="middle" font-size="13">gilt im Betrieb</text>
+<!-- Karte 3: Arbeitsvertrag -->
+<rect x="10" y="438" width="66" height="106" rx="10" fill="#ECEFF1"/>
+<rect x="60" y="438" width="16" height="106" fill="#ECEFF1"/>
+<rect x="10" y="438" width="380" height="106" rx="10" fill="none" stroke="#90A4AE" stroke-width="1.5"/>
+<circle cx="43" cy="463" r="8" fill="#546E7A"/>
+<path d="M29,493 Q29,475 43,475 Q57,475 57,493 Z" fill="#546E7A"/>
+<text x="43" y="513" text-anchor="middle" font-size="12" font-weight="700" fill="#455A64">Person</text>
+<text x="86" y="462" font-size="16" font-weight="700" fill="#102E69">Arbeitsvertrag</text>
+<text x="86" y="486" font-weight="700" fill="#546E7A">Wer?</text>
+<text x="152" y="486" font-weight="700">eine Person ↔ <tspan fill="#102E69">Arbeitgeber</tspan></text>
+<text x="86" y="508" font-weight="700" fill="#546E7A">Für wen?</text>
+<text x="152" y="508">nur diese eine Person</text>
+<text x="86" y="530" font-weight="700" fill="#546E7A">Was?</text>
+<text x="152" y="530">z. B. ihre Stelle, ihr Gehalt</text>
 
-<!-- Stockwerk 3 Arbeitsvertrag -->
-<rect x="10" y="398" width="380" height="126" fill="#f5f5f5" stroke="#555" stroke-width="2"/>
-<text x="200" y="422" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Arbeitsvertrag</text>
-<rect x="20" y="434" width="118" height="50" rx="8" fill="#fff" stroke="#102E69" stroke-width="1.5"/>
-<text x="79" y="456" text-anchor="middle" font-size="14" font-weight="700">eine</text>
-<text x="79" y="474" text-anchor="middle" font-size="14" font-weight="700">Arbeitnehmerin</text>
-<rect x="246" y="434" width="138" height="50" rx="8" fill="#fff" stroke="#102E69" stroke-width="1.5"/>
-<text x="315" y="464" text-anchor="middle" font-size="14" font-weight="700">Arbeitgeber</text>
-<use xlink:href="#hand" x="192" y="459"/>
-<text x="200" y="510" text-anchor="middle" font-size="13">gilt für eine Person</text>
+<!-- Regel-Kasten -->
+<rect x="10" y="562" width="380" height="180" rx="10" fill="#FFF4D6" stroke="#E08A00" stroke-width="2"/>
+<circle cx="35" cy="589" r="13" fill="#E08A00"/>
+<text x="35" y="595" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">!</text>
+<text x="58" y="588" font-size="15" font-weight="700" fill="#7A4A00">Beim Lohn geht der</text>
+<text x="58" y="607" font-size="15" font-weight="700" fill="#7A4A00">Tarifvertrag vor</text>
+<text x="58" y="633">Was ein Tarifvertrag der Branche regelt</text>
+<text x="58" y="651">oder üblicherweise regelt (v. a. Lohn),</text>
+<text x="58" y="669">dürfen Betriebsrat und Arbeitgeber nicht</text>
+<text x="58" y="687">anders festlegen – auch nicht, wenn der</text>
+<text x="58" y="705">Chef nicht im Arbeitgeberverband ist.</text>
+<text x="58" y="729"><tspan font-weight="700">Ausnahme:</tspan> Der Tarifvertrag erlaubt es ausdrücklich.</text>
 </svg>
