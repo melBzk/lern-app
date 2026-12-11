@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 790" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222" role="img">
+<title>Ausbildung in 5 Stationen, ein Weg von oben nach unten. Station 1, Wer ist wer: Betrieb gleich Ausbildender, Ausbilder gleich die Person, die den Beruf beibringt, Azubi lernt den Beruf. Station 2, Wo lernst du: im Betrieb und in der Berufsschule, duales System mit 2 Lernorten. Station 3, Der Vertrag: in Textform, der Betrieb beantragt die Eintragung, die IHK trägt ihn ins Verzeichnis ein. Station 4, Rechte und Pflichten: Azubi lernt und befolgt Weisungen, Betrieb bildet aus und zahlt Vergütung; die Pflicht der einen Seite ist das Recht der anderen Seite. Station 5, Anfang und Ende: Probezeit 1 bis 4 Monate, danach Kündigungsschutz, dann Prüfung, am Ende ein schriftliches Zeugnis vom Betrieb. Unten: Geprüft in der IHK-Abschlussprüfung, Teil WiSo.</title>
+<rect width="400" height="790" fill="#fff"/>
+<text x="200" y="28" text-anchor="middle" font-size="18" font-weight="700" fill="#102E69">Ausbildung in 5 Stationen</text>
+
+<!-- Weg -->
+<line x1="36" y1="70" x2="36" y2="726" stroke="#A9DB97" stroke-width="6"/>
+<g fill="#2F7A22">
+<polygon points="29,168 43,168 36,178"/><polygon points="29,304 43,304 36,314"/><polygon points="29,440 43,440 36,450"/><polygon points="29,576 43,576 36,586"/><polygon points="29,712 43,712 36,722"/>
+</g>
+
+<!-- 1 Wer ist wer -->
+<g transform="translate(0,46)">
+<rect x="72" y="0" width="318" height="124" rx="10" fill="#f4f4f4" stroke="#bbb" stroke-width="1.5"/>
+<circle cx="36" cy="24" r="16" fill="#102E69"/><text x="36" y="30" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">1</text>
+<text x="88" y="28" font-size="16" font-weight="700" fill="#102E69">Wer ist wer?</text>
+<polygon points="128,40 106,54 150,54" fill="#102E69"/>
+<rect x="110" y="54" width="36" height="32" fill="#102E69"/>
+<g fill="#fff"><rect x="115" y="60" width="7" height="7"/><rect x="125" y="60" width="7" height="7"/><rect x="135" y="60" width="7" height="7"/><rect x="124" y="72" width="8" height="14"/></g>
+<circle cx="228" cy="50" r="9" fill="#2F7A22"/><rect x="216" y="61" width="24" height="26" rx="8" fill="#2F7A22"/>
+<line x1="238" y1="70" x2="258" y2="46" stroke="#555" stroke-width="3" stroke-linecap="round"/>
+<circle cx="328" cy="52" r="9" fill="#78909c"/><rect x="316" y="63" width="24" height="24" rx="8" fill="#78909c"/>
+<polygon points="314,44 328,37 342,44 328,50" fill="#222"/>
+<g text-anchor="middle">
+<text x="128" y="104" font-size="13" font-weight="700">Betrieb</text>
+<text x="128" y="119" font-size="11" fill="#555">= Ausbildender</text>
+<text x="228" y="104" font-size="13" font-weight="700">Ausbilder</text>
+<text x="228" y="119" font-size="11" fill="#555">= Person</text>
+<text x="328" y="104" font-size="13" font-weight="700">Azubi</text>
+<text x="328" y="119" font-size="11" fill="#555">lernt den Beruf</text>
+</g>
+</g>
+
+<!-- 2 Wo lernst du -->
+<g transform="translate(0,182)">
+<rect x="72" y="0" width="318" height="124" rx="10" fill="#f4f4f4" stroke="#bbb" stroke-width="1.5"/>
+<circle cx="36" cy="24" r="16" fill="#102E69"/><text x="36" y="30" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">2</text>
+<text x="88" y="28" font-size="16" font-weight="700" fill="#102E69">Wo lernst du?</text>
+<polygon points="114,52 126,42 126,52 138,42 138,52 150,42 150,52 162,42 162,84 114,84" fill="#102E69"/>
+<g fill="#fff"><rect x="122" y="60" width="8" height="8"/><rect x="146" y="60" width="8" height="8"/><rect x="134" y="70" width="8" height="14"/></g>
+<text x="228" y="74" text-anchor="middle" font-size="26" font-weight="700" fill="#2F7A22">+</text>
+<polygon points="310,40 284,56 336,56" fill="#2F7A22"/>
+<rect x="288" y="56" width="44" height="28" fill="#2F7A22"/>
+<g fill="#fff"><rect x="293" y="62" width="8" height="8"/><rect x="319" y="62" width="8" height="8"/><rect x="306" y="68" width="8" height="16"/></g>
+<g text-anchor="middle" font-size="13" font-weight="700">
+<text x="138" y="100">Betrieb</text>
+<text x="310" y="100">Berufsschule</text>
+</g>
+<text x="231" y="118" text-anchor="middle" font-size="13" font-weight="700" fill="#2F7A22">duales System = 2 Lernorte</text>
+</g>
+
+<!-- 3 Vertrag -->
+<g transform="translate(0,318)">
+<rect x="72" y="0" width="318" height="124" rx="10" fill="#f4f4f4" stroke="#bbb" stroke-width="1.5"/>
+<circle cx="36" cy="24" r="16" fill="#102E69"/><text x="36" y="30" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">3</text>
+<text x="88" y="28" font-size="16" font-weight="700" fill="#102E69">Der Vertrag</text>
+<rect x="118" y="38" width="38" height="46" rx="3" fill="#fff" stroke="#102E69" stroke-width="2.5"/>
+<g stroke="#A9DB97" stroke-width="3"><line x1="125" y1="50" x2="149" y2="50"/><line x1="125" y1="59" x2="149" y2="59"/><line x1="125" y1="68" x2="143" y2="68"/></g>
+<line x1="170" y1="61" x2="262" y2="61" stroke="#555" stroke-width="3"/>
+<polygon points="262,54 276,61 262,68" fill="#555"/>
+<text x="219" y="52" text-anchor="middle" font-size="11" fill="#555">Betrieb beantragt</text>
+<rect x="282" y="42" width="72" height="38" rx="6" fill="#102E69"/>
+<text x="318" y="67" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">IHK</text>
+<g text-anchor="middle" font-size="13" font-weight="700">
+<text x="137" y="102">Textform</text>
+<text x="318" y="102">trägt ein</text>
+</g>
+<g text-anchor="middle" font-size="11" fill="#555">
+<text x="137" y="117">Papier oder PDF</text>
+<text x="318" y="117">ins Verzeichnis</text>
+</g>
+</g>
+
+<!-- 4 Rechte und Pflichten -->
+<g transform="translate(0,454)">
+<rect x="72" y="0" width="318" height="124" rx="10" fill="#f4f4f4" stroke="#bbb" stroke-width="1.5"/>
+<circle cx="36" cy="24" r="16" fill="#102E69"/><text x="36" y="30" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">4</text>
+<text x="88" y="28" font-size="16" font-weight="700" fill="#102E69">Rechte und Pflichten</text>
+<circle cx="140" cy="50" r="9" fill="#78909c"/><rect x="128" y="61" width="24" height="24" rx="8" fill="#78909c"/>
+<polygon points="126,42 140,35 154,42 140,48" fill="#222"/>
+<polygon points="320,40 300,52 340,52" fill="#102E69"/>
+<rect x="304" y="52" width="32" height="32" fill="#102E69"/>
+<g fill="#fff"><rect x="309" y="58" width="7" height="7"/><rect x="324" y="58" width="7" height="7"/><rect x="316" y="70" width="8" height="14"/></g>
+<line x1="176" y1="62" x2="284" y2="62" stroke="#2F7A22" stroke-width="3"/>
+<polygon points="176,55 164,62 176,69" fill="#2F7A22"/><polygon points="284,55 296,62 284,69" fill="#2F7A22"/>
+<text x="230" y="86" text-anchor="middle" font-size="12" fill="#2F7A22" font-weight="700">Pflicht = Recht</text>
+<g text-anchor="middle" font-size="12">
+<text x="140" y="104" font-weight="700">Azubi: lernen,</text>
+<text x="140" y="119">Weisungen befolgen</text>
+<text x="320" y="104" font-weight="700">Betrieb: ausbilden,</text>
+<text x="320" y="119">Vergütung zahlen</text>
+</g>
+</g>
+
+<!-- 5 Anfang und Ende -->
+<g transform="translate(0,590)">
+<rect x="72" y="0" width="318" height="124" rx="10" fill="#f4f4f4" stroke="#bbb" stroke-width="1.5"/>
+<circle cx="36" cy="24" r="16" fill="#102E69"/><text x="36" y="30" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">5</text>
+<text x="88" y="28" font-size="16" font-weight="700" fill="#102E69">Anfang und Ende</text>
+<rect x="86" y="54" width="52" height="16" fill="#F2B100"/>
+<rect x="138" y="54" width="140" height="16" fill="#2F7A22"/>
+<rect x="250" y="38" width="14" height="11" rx="2" fill="#2F7A22"/>
+<path d="M253,38 v-4 a4,4 0 0 1 8,0 v4" fill="none" stroke="#2F7A22" stroke-width="2.5"/>
+<circle cx="298" cy="62" r="11" fill="#102E69"/>
+<path d="M293,62 l4,4 l7,-8" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="312" y1="62" x2="334" y2="62" stroke="#555" stroke-width="2.5"/>
+<polygon points="334,57 342,62 334,67" fill="#555"/>
+<rect x="346" y="42" width="30" height="38" rx="3" fill="#fff" stroke="#102E69" stroke-width="2.5"/>
+<g stroke="#A9DB97" stroke-width="3"><line x1="352" y1="52" x2="370" y2="52"/><line x1="352" y1="60" x2="370" y2="60"/></g>
+<circle cx="365" cy="71" r="4.5" fill="#c62828"/>
+<g text-anchor="middle" font-size="12" font-weight="700">
+<text x="112" y="98" fill="#8a6500">Probezeit</text>
+<text x="208" y="98" fill="#2F7A22">Kündigungsschutz</text>
+<text x="298" y="98" fill="#102E69">Prüfung</text>
+<text x="361" y="98" fill="#102E69">Zeugnis</text>
+</g>
+<g text-anchor="middle" font-size="11" fill="#555">
+<text x="112" y="113">1–4 Monate</text>
+<text x="208" y="113">nur wichtiger Grund</text>
+<text x="361" y="113">schriftlich</text>
+</g>
+</g>
+
+<!-- Band -->
+<rect x="10" y="736" width="380" height="44" rx="10" fill="#102E69"/>
+<text x="200" y="763" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Geprüft in der IHK-Abschlussprüfung, Teil WiSo</text>
+</svg>

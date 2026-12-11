@@ -116,7 +116,9 @@ function norm(s) { return s.toLowerCase().replace(/[„“"'().,!?]/g, "").repla
 // Freitext großzügig vergleichen: Bindestriche/Leerzeichen egal ("ASCII-Tabelle" = "ascii tabelle"),
 // Klammerzusatz darf fehlen oder allein stehen ("1 Byte (8 Bit)", "Kibibyte (KiB)")
 function textKey(s) {
-  return s.toLowerCase().trim().replace(/\s*(→|⇒|->|=>|;|:)\s*/g, " ").replace(/\s*[&+]\s*/g, " und ")  // Aufzählungen mit Pfeilen/Semikolon (z. B. „planen → kontrollieren“).replace(/^(der|die|das|den|dem|des|ein|eine|einen|the|a|an)\s+/, "")
+  // Aufzählungen mit Pfeilen/Semikolon/Doppelpunkt gelten wie Kommas (z. B. „planen → kontrollieren“)
+  return s.toLowerCase().trim().replace(/\s*(→|⇒|->|=>|;|:)\s*/g, " ").replace(/\s*[&+]\s*/g, " und ")
+    .replace(/^(der|die|das|den|dem|des|ein|eine|einen|the|a|an)\s+/, "")
     .replace(/[„“”"'’‘‚«».,!?()]/g, "").replace(/[-–_\/\s]+/g, "");  // ’‘ usw.: iPhone setzt typografische Zeichen
 }
 function textMatch(input, accept) {
@@ -947,9 +949,10 @@ function modulKnopf(m, id) {
 // ---------- Lernrunde ----------
 let S = null;
 
-function startQuiz(name, list) {
+// opt.ihk: IHK-Training (Lernpfad) – alle Antworten als Liste 1 … n, Hinweis „x Antworten richtig“ wie im Prüfungsbogen
+function startQuiz(name, list, opt) {
   if (!list.length) return;
-  S = { name, queue: list.slice(), total: list.length, i: 0, firstTry: new Map(), retried: new Map(), finished: false };
+  S = { name, queue: list.slice(), total: list.length, i: 0, firstTry: new Map(), retried: new Map(), finished: false, ihk: !!(opt && opt.ihk) };
   go(quizView);
 }
 
@@ -972,10 +975,12 @@ function quizView() {
         <input id="inp" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Antwort eintippen">
       </div>
       <button class="btn primary" id="check">Prüfen</button>`;
-  } else if (Q.t === "multi") {
-    Q._opts = shuffle(Q.o.map((t, k) => ({ t, ok: Q.k.includes(k) })));
-    body = `<p class="muted">Mehrere Antworten möglich, dann „Prüfen“.</p>` +
-      Q._opts.map((o, k) => `<button class="opt multi" data-k="${k}"><span class="l">${L[k] || k + 1}</span><span>${show(Q, o.t)}</span></button>`).join("") +
+  } else if (Q.t === "multi" || S.ihk) {
+    Q._opts = shuffle(Q.o.map((t, k) => ({ t, ok: Q.t === "multi" ? Q.k.includes(k) : k === 0 })));
+    const nOk = Q._opts.filter(o => o.ok).length;
+    body = (S.ihk ? `<p class="muted ihk-hinweis"><span class="kaestchen">${"☐".repeat(nOk)}</span> ${nOk === 1 ? "1 Antwort ist richtig" : nOk + " Antworten sind richtig"} – antippen, dann „Prüfen“.</p>`
+      : `<p class="muted">Mehrere Antworten möglich, dann „Prüfen“.</p>`) +
+      Q._opts.map((o, k) => `<button class="opt multi" data-k="${k}"><span class="l">${S.ihk ? k + 1 : L[k] || k + 1}</span><span>${show(Q, o.t)}</span></button>`).join("") +
       `<button class="btn primary" id="check">Prüfen</button>`;
   } else {
     Q._opts = shuffle(Q.o.map((t, k) => ({ t, ok: k === 0 })));
@@ -1023,7 +1028,7 @@ function quizView() {
     };
     on("check", check);
     inp.onkeydown = e => { if (e.key === "Enter") check(); };
-  } else if (Q.t === "multi") {
+  } else if (Q.t === "multi" || S.ihk) {
     const opts = [...app.querySelectorAll(".opt")];
     opts.forEach(b => b.onclick = () => b.classList.toggle("sel"));
     on("check", () => {

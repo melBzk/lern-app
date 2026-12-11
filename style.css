@@ -396,3 +396,27 @@ body{color:var(--text);font-family:Calibri, "Segoe UI", -apple-system, BlinkMacS
 /* Richtigstellungen (früher ⚠-Kästen): ruhig, nicht als Warnung */
 .md blockquote.richtig{background:#F1F4F9;border-left:3px solid #C5CEE0;color:#3a4458;font-size:.95em;}
 .richtig-titel{display:block;font-size:11.5px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:#646C7E;margin-bottom:3px;}
+
+/* ===================== Lernpfad (Pilot, nur mit Schalter ?lernpfad=1) ===================== */
+.ampel{display:inline-block;font-size:11.5px;font-weight:600;border-radius:20px;padding:1px 8px;margin-top:4px;background:var(--bg);color:var(--grey);}
+.ampel.gruen{background:var(--ok-soft);color:var(--ok);}
+.ampel.gelb{background:#fff4d6;color:#8a5a00;}
+.ampel.rot{background:var(--bad-soft);color:var(--bad);}
+.badge.lp-nr{font-size:20px;font-family:"Trebuchet MS", Calibri, "Segoe UI", sans-serif;}
+.lp-thema{margin:-4px 0 10px;}
+.lp-thema details{margin:6px 0;}
+.lp-thema details summary{font-size:14.5px;}
+.md details.lp-frage{border:0;border-top:1px solid var(--line);border-radius:0;margin:0;}
+.md details.lp-frage summary{color:var(--text);font-weight:600;padding:10px 0;}
+.md details.lp-frage > div{padding:0 0 10px;}
+textarea.notiz{width:100%;min-height:72px;font:inherit;font-size:16px;color:#000;line-height:1.45;padding:10px 12px;border:1.5px solid var(--line);
+  border-radius:10px;background:#fff;resize:none;overflow:hidden;}
+textarea.notiz:focus{outline:none;border-color:var(--rose);}
+.lp-zusammenhang h2, .card.md > h2{font-family:inherit;font-size:15px;margin:0 0 10px;}
+.lp-fall{padding:6px 0 4px;border-bottom:1px solid var(--line);}
+.lp-fall:last-child{border-bottom:0;}
+.lp-fall p{margin:6px 0;}
+ul.lp-wackelt li{font-size:14px;}
+.ihk-hinweis .kaestchen{font-size:18px;letter-spacing:2px;color:var(--ink);vertical-align:-2px;}
+.lp-zusammenhang figure img{max-height:320px;object-fit:contain;}
+.lp-thema details:not([open]) > summary::before{content:"▸ ";}

@@ -2,7 +2,7 @@
 // Wenn du Fragen änderst: VERSION hochzählen, damit das Handy die neue Fassung lädt.
 // Neues Fach? Dessen Dateien hier ebenfalls eintragen.
 importScripts("faecher/module-dateien.js"); // Bilder der Lernmodule (automatisch erzeugt)
-const VERSION = "v67";
+const VERSION = "v69";
 const FILES = ["./", "index.html", "style.css", "app.js", "umschulung.js", "praxis/linux.html", "daten/lernfelder.js", "daten/pruefungen.js", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png", "icon-fisi-180.png", "icon-fisi-192.png", "icon-fisi-512.png", "quiz/coa1-klausurquiz.html", "shortcuts.html", "shortcuts.webmanifest",
   "faecher/wiso/fragen.js", "faecher/wiso/wissensbasis.md",
   "faecher/ite1/fragen.js", "faecher/ite1/wissensbasis.md",
@@ -14,7 +14,7 @@ const FILES = ["./", "index.html", "style.css", "app.js", "umschulung.js", "prax
       "sicherung-a", "sicherung-b", "start-luecke", "ip-luecke", "netz-luecke"]
     .map(n => "faecher/coa1/bilder/quiz/" + n + ".svg"),
   "faecher/kare/fragen.js", "faecher/kare/wissensbasis.md",
-  "faecher/kwisit/fragen.js", "faecher/kwisit/wissensbasis.md", "faecher/kwisit/module.js",
+  "faecher/kwisit/fragen.js", "faecher/kwisit/wissensbasis.md", "faecher/kwisit/module.js", "faecher/kwisit/lernpfad.js", "faecher/kwisit/lernpfad/B01_ausbildung_5_stationen.svg",
   ...(self.MODULE_DATEIEN || [])];
 
 self.addEventListener("install", e => {

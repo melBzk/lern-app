@@ -260,7 +260,7 @@ function lfView(l) {
       ${nm ? `<button class="btn primary" data-weiter="${esc(bf.id)}:${esc(nm.nr)}">${ikonKlein(modulIkon(nm))} Weiterlesen <small>${esc(nm.titel)} · ca. ${minuten(nm)} Min.</small></button>` : ""}
       <button class="btn ${nm ? "ghost" : "dark"}" data-quiz="${esc(bf.id)}">🧠 Quiz zu ${esc(bf.name)} <small>nach Tag oder Thema wählen</small></button>
     </div>
-    ${modulGruppen(bf).map((g, i) => `<details class="card group" data-g="${bf.id}-g${i}" ${i === 0 || openGroups.has(bf.id + "-g" + i) ? "open" : ""}>
+    ${lernpfad(bf) ? lpListe(bf) : modulGruppen(bf).map((g, i) => `<details class="card group" data-g="${bf.id}-g${i}" ${i === 0 || openGroups.has(bf.id + "-g" + i) ? "open" : ""}>
       <summary>${g.ikon ? ikonHtml(g.ikon) : ""}<div class="name"><b>${esc(g.name)}</b><div class="meta">${esc(g.datum || "")} · ${g.module.length} Themen</div></div><div class="chev">›</div></summary>
       ${modulListe(g.module)}${g.extra.length ? extraBlock(g.extra).replace(/class="row lese/g, 'data-fach="' + bf.id + '" class="row lese') : ""}
     </details>`).join("")}`;
@@ -287,7 +287,119 @@ function lfView(l) {
   app.querySelectorAll("[data-weiter]").forEach(el => el.onclick = () => { const [fid, nr] = el.dataset.weiter.split(":"); go(kartenView, modulById(fid, nr)); });
   app.querySelectorAll("[data-quiz]").forEach(el => el.onclick = () => go(uebenView, fachById(el.dataset.quiz)));
   app.querySelectorAll("details.group").forEach(el => el.ontoggle = () => { el.open ? openGroups.add(el.dataset.g) : openGroups.delete(el.dataset.g); });
+  app.querySelectorAll(".row[data-lp]").forEach(el => el.onclick = () => { const [fid, nr] = el.dataset.lp.split(":"); go(lpBlockView, fachById(fid), +nr); });
+  on("lp-tage", () => { lernModus = "datum"; tab("lernen"); });
   modulKlicks();
+}
+
+// ================= LERNPFAD (Pilot, nur mit Schalter ?lernpfad=1) =================
+// Fach → Block → Thema. Daten: faecher/<fach>/lernpfad.js (LERNPFAD). Ohne Schalter bleibt alles wie bisher.
+(() => {
+  const p = new URLSearchParams(location.search).get("lernpfad");
+  try { if (p === "1") localStorage.lernpfad = "1"; else if (p === "0") localStorage.removeItem("lernpfad"); } catch { }
+})();
+const lernpfad = f => { try { return localStorage.lernpfad === "1" && typeof LERNPFAD !== "undefined" && LERNPFAD[f.id] || null; } catch { return null; } };
+const lpBlock = (f, nr) => (lernpfad(f) || []).find(b => b.nr === nr);
+const lpModule = (f, b) => b.themen.map(nr => modulById(f.id, nr)).filter(Boolean);
+const lpFragen = (f, b) => fachFragen(f).filter(Q => b.themen.includes(Q.m));
+const lpIhk = (f, b) => ALL.filter(Q => Q.fach === f.id && Q.ihk && !Q.archiv && b.themen.includes(Q.m));
+const lpNotizKey = (f, nr) => "notiz:" + f.id + ":" + nr;
+// Ampel aus dem Quiz-Stand der Block-Fragen
+function lpAmpel(list) {
+  const s = stats(list);
+  if (!s.seen) return { k: "grau", t: "noch nicht geübt" };
+  if (s.seen < 5) return { k: "gelb", t: "angefangen" }; // zu wenig Antworten für ein Urteil
+  if (s.wrongLast / s.seen > 0.3 || s.weak) return { k: "rot", t: "wackelt" };
+  if (s.seen / s.total >= 0.8 && s.wrongLast / s.seen <= 0.1) return { k: "gruen", t: "sitzt" };
+  return { k: "gelb", t: "teils" };
+}
+const ampelHtml = a => `<span class="ampel ${a.k}">● ${a.t}</span>`;
+function lpListe(f) {
+  return `<div class="card">
+    <h2>Lernpfad · ${lernpfad(f).length} Blöcke</h2>
+    ${lernpfad(f).map(b => {
+      const ms = lpModule(f, b).filter(m => !m.extra);
+      return `<div class="row" data-lp="${esc(f.id)}:${b.nr}"><div class="badge lp-nr">${b.nr}</div>
+        <div class="name"><b>${esc(b.titel)}</b>
+          <div class="meta">${esc(b.tag)} · ${ms.filter(gelesen).length}/${ms.length} Themen gelesen</div>
+          <div>${ampelHtml(lpAmpel(lpFragen(f, b)))}</div></div><div class="chev">›</div></div>`;
+    }).join("")}
+    <button class="mehr-link" id="lp-tage">Lernkarten nach Unterrichtstag ›</button>
+  </div>`;
+}
+function lpBlockView(f, nr) {
+  const b = lpBlock(f, nr);
+  setTitle(f.name + " · Block " + b.nr + " · " + b.tag, b.titel);
+  const list = lpFragen(f, b), ihk = lpIhk(f, b), wrong = list.filter(isWrongLast), ts = stats(list);
+  const lf = b.leitfragen || {}, voll = Object.keys(lf).length > 0;
+  const z = b.zusammenhang && b.zusammenhang.text && b.zusammenhang.text.length ? b.zusammenhang : null;
+  const notiz = mnr => { try { return localStorage.getItem(lpNotizKey(f, mnr)) || ""; } catch { return ""; } };
+  const auf = g => openGroups.has(g) ? "open" : "";
+  const thema = mnr => {
+    const m = modulById(f.id, mnr);
+    if (!m) return "";
+    const fr = lf[mnr] || [], g = `lp-${f.id}-${mnr}`;
+    return `${modulListe([m])}${voll ? `<div class="md lp-thema">
+      ${fr.length ? `<details data-g="${g}-lf" ${auf(g + "-lf")}><summary>Leitfragen <span class="meta">· ${fr.length}</span></summary><div>
+        ${fr.map((x, i) => `<details class="lp-frage" data-g="${g}-${i}" ${auf(g + "-" + i)}><summary>${x.f}</summary><div>${x.a}</div></details>`).join("")}
+      </div></details>` : ""}
+      <details data-g="${g}-notiz" ${auf(g + "-notiz")}><summary>Meine Notizen <span class="meta">· ${notiz(mnr).trim() ? "gespeichert" : "leer"}</span></summary><div>
+        <textarea class="notiz" data-notiz="${esc(mnr)}" rows="3" placeholder="Was du dir merken willst – wird automatisch auf diesem Gerät gespeichert.">${esc(notiz(mnr))}</textarea>
+      </div></details>
+    </div>` : ""}`;
+  };
+  app.innerHTML = `
+    <div class="card">
+      <p class="worum">${esc(b.worum)}</p>
+      <div>${ampelHtml(lpAmpel(list))}</div>
+    </div>
+    ${z ? `<div class="card md lp-zusammenhang"><h2>Zusammenhang</h2>
+      ${z.bild ? `<figure><a href="${esc(z.bild)}" target="_blank"><img src="${esc(z.bild)}" alt=""></a><figcaption>antippen zum Vergrößern</figcaption></figure>` : ""}
+      ${z.text.map(t => `<p>${t}</p>`).join("")}</div>` : ""}
+    <div class="card"><h2>Themen</h2>
+      ${voll ? `<p class="muted klein" style="margin-top:0">Thema antippen = Lernkarten lesen. Darunter: Leitfragen zum Aufklappen und deine Notizen.</p>` : ""}
+      ${b.themen.map(thema).join("")}</div>
+    ${b.praxis && b.praxis.length ? `<div class="card md"><h2>Praxis</h2>
+      ${b.praxis.map((p, i) => `<div class="lp-fall"><p><b>Fall ${i + 1}:</b> ${p.fall}</p>
+        <details data-g="lp-${f.id}-${b.nr}-fall${i}" ${auf(`lp-${f.id}-${b.nr}-fall${i}`)}><summary>Lösung</summary><div>${p.loesung}</div></details></div>`).join("")}</div>` : ""}
+    <div class="card"><h2>Üben</h2>
+      <button class="btn primary" id="lp-quiz" style="margin-top:0">🧠 Quiz zu diesem Block <small>${list.length} Fragen · Fehler und Fällige zuerst, Neue aus gelesenen Themen</small></button>
+      ${ihk.length ? `<button class="btn dark" id="lp-ihk">📝 IHK-Training <small>${ihk.length} Aufgaben wie in der Prüfung · alle Antworten zum Antippen</small></button>`
+        : `<p class="muted klein">IHK-Training: Zu diesem Block gibt es noch keine Prüfungsaufgaben.</p>`}
+    </div>
+    ${voll ? `<div class="card"><h2>Stand</h2>
+      <div class="stats">
+        <div class="stat"><div class="num">${ts.seen}/${ts.total}</div><div class="lbl">gesehen</div></div>
+        <div class="stat hl"><div class="num">${ts.mastered}</div><div class="lbl">sicher</div></div>
+        <div class="stat"><div class="num">${ts.quote === null ? "–" : pct(ts.quote * 100, 100) + "%"}</div><div class="lbl">Trefferquote</div></div>
+      </div>
+      ${wrong.length ? `<p style="margin:14px 0 4px"><b>Das wackelt noch</b> <span class="meta">· zuletzt falsch</span></p>
+        <ul class="inhalte lp-wackelt">${wrong.slice(0, 8).map(Q => `<li>${esc(plain(show(Q, Q.q)))}</li>`).join("")}</ul>
+        ${wrong.length > 8 ? `<p class="meta">… und ${wrong.length - 8} weitere</p>` : ""}
+        <button class="btn dark" id="lp-fehler">🧠 Nur diese ${wrong.length} Fragen üben</button>`
+        : `<p class="muted klein">${ts.seen ? "Gerade wackelt nichts – alle zuletzt beantworteten Fragen waren richtig." : "Noch nichts geübt. Starte oben mit dem Quiz."}</p>`}
+    </div>` : ""}`;
+  modulKlicks();
+  app.querySelectorAll("details[data-g]").forEach(el => el.ontoggle = () => { el.open ? openGroups.add(el.dataset.g) : openGroups.delete(el.dataset.g); });
+  const wachsen = t => { t.style.height = "auto"; t.style.height = t.scrollHeight + 2 + "px"; };
+  app.querySelectorAll("textarea.notiz").forEach(t => {
+    t.oninput = () => {
+      try { t.value.trim() ? localStorage.setItem(lpNotizKey(f, t.dataset.notiz), t.value) : localStorage.removeItem(lpNotizKey(f, t.dataset.notiz)); } catch { }
+      const meta = t.closest("details").querySelector("summary .meta");
+      if (meta) meta.textContent = "· " + (t.value.trim() ? "gespeichert" : "leer");
+      wachsen(t);
+    };
+    t.closest("details").addEventListener("toggle", () => wachsen(t));
+    wachsen(t);
+  });
+  on("lp-quiz", () => {
+    const rang = Q => isWrongLast(Q) ? 0 : isDue(Q) ? 1 : isNew(Q) ? (neuErlaubt(Q) ? 2 : 9) : 3;
+    const pick = [0, 1, 2, 3].flatMap(r => shuffle(list.filter(Q => rang(Q) === r))).slice(0, 20);
+    if (pick.length) startQuiz("Block " + b.nr + " · Quiz", shuffle(pick));
+    else alert("Lies zuerst die Lernkarten dieses Blocks – danach gibt es hier Fragen dazu.");
+  });
+  on("lp-ihk", () => startQuiz("Block " + b.nr + " · IHK-Training", ihk, { ihk: true }));
+  on("lp-fehler", () => startQuiz("Block " + b.nr + " · Fehler", shuffle(wrong)));
 }
 
 // ================= PRÜFUNGEN =================
