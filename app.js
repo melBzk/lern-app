@@ -866,6 +866,7 @@ function markiereExtra(root) {
 function kartenView(m) {
   const key = modulKey(m);
   const r = state.read[key] = state.read[key] || { karte: 0 };
+  if (!/^T00-/.test(m.nr)) state.zuletzt = Object.assign(state.zuletzt || {}, { [m.fach]: m.nr }); // für „Weiter bei“ (Startseite)
   let i = Math.min(r.karte || 0, m.karten.length - 1);
   if (r.fertig && i >= m.karten.length - 1) i = 0; // schon fertig gelesen → von vorn
   const alleFragen = modulFragen(m), fragen = alleFragen.filter(Q => !istVertiefung(Q)), vertiefung = alleFragen.filter(istVertiefung);
@@ -902,7 +903,11 @@ function kartenView(m) {
     on("mquiz", () => { history.pop(); startQuiz(m.titel, fragen.slice().sort((a, b) => (a.lv || 1) - (b.lv || 1))); });
     on("mvert", () => { history.pop(); startQuiz(m.titel + " · Vertiefung", vertiefung.slice().sort((a, b) => (a.lv || 1) - (b.lv || 1))); });
     on("zurueck", () => { history.pop(); render(); });
-    on("anderes", () => { history.pop(); go(lesenView, fachById(m.fach)); });
+    on("anderes", () => {
+      history.pop();
+      const f = fachById(m.fach), l = typeof lernpfad === "function" && lernpfad(f) && lfVonFach(f);
+      l ? go(lfView, l) : go(lesenView, f); // Fach mit Gliederung: zurück zur Gliederung (Bereiche → Themenbereiche)
+    });
     document.getElementById("qz").onchange = e => { state.prefs.quellen = e.target.checked; save(); zeige(); };
     // Wischen auf dem iPhone
     const k = document.getElementById("karte");

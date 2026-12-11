@@ -397,7 +397,7 @@ body{color:var(--text);font-family:Calibri, "Segoe UI", -apple-system, BlinkMacS
 .md blockquote.richtig{background:#F1F4F9;border-left:3px solid #C5CEE0;color:#3a4458;font-size:.95em;}
 .richtig-titel{display:block;font-size:11.5px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:#646C7E;margin-bottom:3px;}
 
-/* ===================== Lernpfad (Pilot, nur mit Schalter ?lernpfad=1) ===================== */
+/* ===================== Fachgliederung (Bereiche → Themenbereiche → Themen) und Themenbereich-Seite ===================== */
 .ampel{display:inline-block;font-size:11.5px;font-weight:600;border-radius:20px;padding:1px 8px;margin-top:4px;background:var(--bg);color:var(--grey);}
 .ampel.gruen{background:var(--ok-soft);color:var(--ok);}
 .ampel.gelb{background:#fff4d6;color:#8a5a00;}
@@ -420,3 +420,19 @@ ul.lp-wackelt li{font-size:14px;}
 .ihk-hinweis .kaestchen{font-size:18px;letter-spacing:2px;color:var(--ink);vertical-align:-2px;}
 .lp-zusammenhang figure img{max-height:320px;object-fit:contain;}
 .lp-thema details:not([open]) > summary::before{content:"▸ ";}
+.badge.lp-nr.bereich{background:var(--ink);color:#fff;}
+.lp-spaeter .badge.lp-nr.bereich{background:var(--bg);color:var(--grey);font-size:18px;}
+.lp-spaeter > p{margin:10px 0 4px;}
+.lp-bereich summary .bar{margin-top:6px;}
+/* Quiz: Themen mit Häkchen wählen */
+details.haken-liste{margin-top:8px;border:1.5px solid var(--line);border-radius:12px;background:var(--paper);}
+details.haken-liste > summary{padding:10px 12px;font-size:14.5px;font-weight:600;cursor:pointer;list-style:none;}
+details.haken-liste > summary::-webkit-details-marker{display:none;}
+details.haken-liste > summary::before{content:"▸ ";}
+details.haken-liste[open] > summary::before{content:"▾ ";}
+details.haken-liste > div{max-height:55vh;overflow-y:auto;padding:0 12px 6px;border-top:1px solid var(--line);}
+label.haken{display:flex;align-items:flex-start;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14.5px;line-height:1.35;cursor:pointer;}
+label.haken:last-child{border-bottom:0;}
+label.haken input{flex:none;width:20px;height:20px;margin:0;accent-color:var(--ink);}
+.haken-kopf{font-size:12.5px;font-weight:700;color:var(--grey);text-transform:uppercase;letter-spacing:.03em;padding:12px 0 2px;}
+.row .badge.lp-nr{background:#E7EBF4;color:var(--ink);width:38px;height:38px;font-size:17px;}

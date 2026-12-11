@@ -74,7 +74,9 @@ function heuteView() {
   const s = stats(AKT);
   const bs = aktuellerBaustein(), bl = bs && lfByNr(bs.lf), bf = bs && fachById(bs.kuerzel.toLowerCase());
   const letzterTag = unterrichtstage()[0];
-  const nm = naechstesUmschulung();
+  // Fach mit Gliederung (lernpfad.js): „Weiter bei: <Thema>“ + „Thema wählen“ statt „Neu: <Tag>“ und „Weiterlesen“
+  const wb = bf && lernpfad(bf) ? weiterBei(bf) : null;
+  const nm = wb ? null : naechstesUmschulung();
   app.innerHTML = `
     <div class="card">
       <div class="stats">
@@ -90,7 +92,9 @@ function heuteView() {
         <div class="name"><b>${esc(bs.name)}</b>
           <div class="meta">${esc(bs.kuerzel)} · ${esc(bl.lfName)} ${esc(bl.kurz)}</div>
           <div>${bl.pruefung.map(chip).join("")}</div></div><div class="chev">›</div></div>
-      ${letzterTag ? `<button class="btn primary" id="tag">📖 Neu: ${esc(letzterTag.b.name)} <small>${esc(letzterTag.f.name)} · ${letzterTag.b.themen.length} Themen</small></button>`
+      ${wb ? `<button class="btn primary" id="weiterbei">${ikonKlein(modulIkon(wb))} Weiter bei: ${esc(wb.titel)} <small>${esc(weiterInfo(wb))}</small></button>
+        <button class="btn ghost" id="waehlen">📚 Thema wählen <small>alle Themen von ${esc(bf.name)} nach Bereichen</small></button>`
+        : letzterTag ? `<button class="btn primary" id="tag">📖 Neu: ${esc(letzterTag.b.name)} <small>${esc(letzterTag.f.name)} · ${letzterTag.b.themen.length} Themen</small></button>`
         : `<p class="muted klein">Die Lernkarten zum Unterricht kommen hier hin, sobald das Material ausgewertet und geprüft ist.</p>`}
     </div>` : ""}
 
@@ -117,6 +121,13 @@ function heuteView() {
 
   on("baustein", () => go(lfView, bl));
   on("tag", () => go(blockView, letzterTag.f, letzterTag.i));
+  on("weiterbei", () => go(kartenView, wb));
+  on("waehlen", () => {
+    go(lfView, bl);
+    // gleich zur Gliederung (Bereiche) springen
+    const el = app.querySelector(".lp-bereich"), kopf = document.querySelector("header.top");
+    if (el) window.scrollTo(0, el.getBoundingClientRect().top + window.scrollY - (kopf ? kopf.offsetHeight : 0) - 10);
+  });
   on("neu", () => go(kartenView, nm));
   quizWahl(document.getElementById("quizwahl"), bf);
   on("zerts", () => tab("pruefung"));
@@ -129,73 +140,123 @@ function heuteView() {
   modulKlicks();
 }
 
-// ---------- Quiz frei zusammenstellen (Startseite): Was · Welche Fragen · Wie viele ----------
+// ---------- Quiz frei zusammenstellen (Startseite): Was · Welche Themen · Welche Fragen · Wie viele ----------
 const QUIZ_ARTEN = [
-  { id: "klug", name: "Klug gemischt", info: "Fehler und Fällige zuerst, dann Neue aus Gelesenem" },
+  { id: "klug", name: "Gemischt", info: "Fehler und Fällige zuerst, dann Neue aus Gelesenem" },
   { id: "fehler", name: "Nur Fehler", info: "Fragen, die du zuletzt falsch hattest" },
-  { id: "faellig", name: "Fällig", info: "Fragen, die laut Lernkartei heute wieder dran sind" },
-  { id: "neu", name: "Neue", info: "Fragen, die du noch nie beantwortet hast" },
-  { id: "zufall", name: "Alle zufällig", info: "Bunt gemischt aus allen Fragen" },
-  { id: "vertiefung", name: "Vertiefung", info: "Freiwillige Zusatzfragen zu Details und Fällen" }
+  { id: "neu", name: "Nur neue", info: "Fragen, die du noch nie beantwortet hast" }
 ];
+const QUIZ_ANZAHL = [10, 20, 30, 0]; // 0 = alle
+// Umfang in Fächern mit Gliederung (lernpfad.js): alle Themen · Bereiche · Themenbereiche · einzelne Themen
+const UMFANG = [{ id: "alle", name: "Alle Themen" }, { id: "bereiche", name: "Bereiche" }, { id: "tb", name: "Themenbereiche" }, { id: "themen", name: "Einzelne Themen" }];
 function quizQuellen(aktFach) {
   // aktueller Baustein vorne, dann alle Bausteine der Umschulung, dann Vorkurs-Fächer
   const fs = umschulungsFaecher().filter(f => f !== aktFach);
   if (aktFach) fs.unshift(aktFach);
   return [
-    { id: "alle", name: "Alles", fragen: () => ALL.filter(aktiv), vert: () => ALL.filter(istVertiefung) },
-    ...fs.map(f => ({ id: f.id, name: f.name, jetzt: f === aktFach, fragen: () => fachFragen(f), vert: () => ALL.filter(Q => Q.fach === f.id && istVertiefung(Q)), fach: f })),
-    ...FAECHER.filter(f => f.bereich === VORKURS).map(f => ({ id: f.id, name: f.name, vorkurs: true, fragen: () => fachFragen(f), vert: () => [], fach: f }))
+    // „Kommt später“-Themen (noch nicht im Unterricht) sind nicht voreingestellt
+    { id: "alle", name: "Alles", fragen: () => ALL.filter(Q => aktiv(Q) && !istSpaeter(Q)) },
+    ...fs.map(f => ({ id: f.id, name: f.name, jetzt: f === aktFach, fragen: () => fachFragen(f), fach: f })),
+    ...FAECHER.filter(f => f.bereich === VORKURS).map(f => ({ id: f.id, name: f.name, vorkurs: true, fragen: () => fachFragen(f), fach: f }))
   ];
 }
-// Vertiefung: Fehler zuerst, dann Fällige, dann Neue, dann Rest (gemischt)
-const rangV = Q => isWrongLast(Q) ? 0 : isDue(Q) ? 1 : isNew(Q) ? 2 + Math.random() : 3 + Math.random();
 function quizAuswahl(pool, art, n) {
+  const lim = n || Infinity; // 0 = alle
   const pick = {
     fehler: () => shuffle(pool.filter(isWrongLast)).sort((a, b) => isHyper(b) - isHyper(a)),
-    faellig: () => pool.filter(isDue).sort((a, b) => card(a).box - card(b).box),
     neu: () => { const neu = shuffle(pool.filter(isNew)); return neu.filter(neuErlaubt).concat(neu.filter(Q => !neuErlaubt(Q))); },
-    zufall: () => shuffle(pool.slice()),
-    vertiefung: () => { const v = pool.slice().sort((a, b) => rangV(a) - rangV(b)); return v; },
     klug: () => {
       const rang = Q => isHyper(Q) ? 0 : isWrongLast(Q) ? 1 : isDue(Q) ? 2 : isNew(Q) ? (neuErlaubt(Q) ? 3 : 9) : 4;
       const liste = [0, 1, 2, 3, 4].flatMap(r => shuffle(pool.filter(Q => rang(Q) === r)));
-      return liste.length >= n ? liste : liste.concat(shuffle(pool.filter(Q => rang(Q) === 9)));
+      return liste.length >= lim ? liste : liste.concat(shuffle(pool.filter(Q => rang(Q) === 9)));
     }
   }[art]();
-  return pick.slice(0, n);
+  return pick.slice(0, lim);
 }
+// gewählte Themen (Modulkennungen) eines Fachs mit Gliederung; u = { art, bereiche, tb, themen }
+function umfangThemen(f, u) {
+  const bs = lpBereiche(f), sp = lpSpaeter(f);
+  if (u.art === "bereiche") return bs.filter(b => u.bereiche.includes(b.id)).flatMap(b => b.themenbereiche.flatMap(t => t.themen));
+  if (u.art === "tb") return lpAlleTb(f).filter(x => u.tb.includes(x.tb.nr)).flatMap(x => x.tb.themen);
+  if (u.art === "themen") return u.themen.slice();
+  return bs.flatMap(b => b.themenbereiche.flatMap(t => t.themen)).filter(m => !sp.includes(m));
+}
+let umfangOffen = false; // Häkchen-Liste aufgeklappt lassen, während man ankreuzt
 function quizWahl(box, aktFach) {
   const quellen = quizQuellen(aktFach);
   const w = state.prefs.quiz = Object.assign({ q: "alle", art: "klug", n: 20 }, state.prefs.quiz || {});
   if (!quellen.some(q => q.id === w.q)) w.q = "alle";
+  if (!QUIZ_ARTEN.some(a => a.id === w.art)) w.art = "klug";
+  if (!QUIZ_ANZAHL.includes(w.n)) w.n = 20;
   const zeichne = () => {
-    const quelle = quellen.find(q => q.id === w.q), pool = w.art === "vertiefung" ? quelle.vert() : quelle.fragen();
-    const basis = quelle.fragen();
-    const zahl = { fehler: basis.filter(isWrongLast).length, faellig: basis.filter(isDue).length, neu: basis.filter(isNew).length, vertiefung: quelle.vert().length };
+    // Scrollstand der Häkchen-Liste merken (sie wird bei jedem Häkchen neu gezeichnet)
+    const altListe = box.querySelector("#umfang-liste > div"), listeScroll = altListe ? altListe.scrollTop : 0;
+    const quelle = quellen.find(q => q.id === w.q), lf = quelle.fach && lernpfad(quelle.fach) ? quelle.fach : null;
+    let basis = quelle.fragen(), u = null, umfangHtml = "", umfangName = "";
+    if (lf) {
+      w.u = w.u || {};
+      u = w.u[lf.id] = Object.assign({ art: "alle", bereiche: [], tb: [], themen: [] }, w.u[lf.id] || {});
+      const set = new Set(umfangThemen(lf, u));
+      basis = basis.filter(Q => set.has(Q.m));
+      const haken = (typ, wert, titel, an, meta) => `<label class="haken"><input type="checkbox" data-typ="${typ}" value="${esc(wert)}" ${an ? "checked" : ""}><span>${titel}${meta ? ` <span class="meta">${meta}</span>` : ""}</span></label>`;
+      const anzahl = { bereiche: u.bereiche.length, tb: u.tb.length, themen: u.themen.length }[u.art];
+      const liste = u.art === "bereiche" ? lpBereiche(lf).map(b => haken("bereiche", b.id, `<b>${esc(b.id)}</b> ${esc(b.titel)}`, u.bereiche.includes(b.id), esc(b.tag)))
+        : u.art === "tb" ? lpAlleTb(lf).map(({ tb }) => haken("tb", tb.nr, `<b>${tb.nr}</b> ${esc(tb.titel)}`, u.tb.includes(tb.nr), esc(tb.tag)))
+        : u.art === "themen" ? lpAlleTb(lf).map(({ tb }) => `<div class="haken-kopf">${tb.nr} ${esc(tb.titel)}</div>` +
+            tb.themen.map(nr => modulById(lf.id, nr)).filter(Boolean).map(m => haken("themen", m.nr, esc(m.titel), u.themen.includes(m.nr))).join("")).concat(
+            lpSpaeter(lf).length ? [`<div class="haken-kopf">Kommt später <span class="meta">· noch nicht im Unterricht</span></div>` +
+              lpSpaeter(lf).map(nr => modulById(lf.id, nr)).filter(Boolean).map(m => haken("themen", m.nr, esc(m.titel), u.themen.includes(m.nr))).join("")] : [])
+        : [];
+      umfangName = u.art === "alle" ? "" : ` · ${anzahl} ${UMFANG.find(x => x.id === u.art).name}`.replace(/^ · 1 Bereiche$/, " · 1 Bereich").replace(/^ · 1 Themenbereiche$/, " · 1 Themenbereich").replace(/^ · 1 Einzelne Themen$/, " · 1 Thema").replace("Einzelne Themen", "Themen");
+      umfangHtml = `<div class="wahl-titel">Welche Themen?</div>
+        ${chips(UMFANG, "umfang", x => esc(x.name), u.art)}
+        ${u.art !== "alle" ? `<details class="haken-liste" id="umfang-liste" ${umfangOffen || !anzahl ? "open" : ""}>
+          <summary>${anzahl ? `${anzahl} ausgewählt` : "Noch nichts ausgewählt"} <span class="meta">· antippen zum Ändern</span></summary>
+          <div>${liste.join("")}</div></details>` : `<p class="quiz-info umfang-hinweis" style="margin-top:6px">Alle Themen aus dem Unterricht – ohne „Kommt später“.</p>`}`;
+    }
+    const pool = basis;
+    const zahl = { fehler: basis.filter(isWrongLast).length, neu: basis.filter(isNew).length };
     const runde = pool.length ? quizAuswahl(pool, w.art, w.n) : [];
-    const chips = (liste, key, text) => `<div class="chips">${liste.map(x => `<button data-${key}="${x.id}" class="${w[key] == x.id ? "an" : ""}${x.leer ? " leer" : ""}">${text(x)}</button>`).join("")}</div>`;
+    const leerText = lf && u.art !== "alle" && !umfangThemen(lf, u).length ? "Bitte oben mindestens ein Häkchen setzen."
+      : "Hier gibt es noch keine Fragen – sie kommen mit den ersten ausgewerteten Unterrichtstagen.";
     box.innerHTML = `
       <h2>🧠 Quiz</h2>
       <div class="wahl-titel">Was möchtest du üben?</div>
-      ${chips(quellen.filter(q => !q.vorkurs).map(q => Object.assign(q, { leer: !q.fragen().length })), "q", q => esc(q.name) + (q.jetzt ? " <small>jetzt</small>" : ""))}
+      ${chips(quellen.filter(q => !q.vorkurs).map(q => Object.assign(q, { leer: !q.fragen().length })), "q", q => esc(q.name) + (q.jetzt ? " <small>jetzt</small>" : ""), w.q)}
       <div class="wahl-titel">Aus dem Vorkurs</div>
-      ${chips(quellen.filter(q => q.vorkurs), "q", q => esc(q.name))}
+      ${chips(quellen.filter(q => q.vorkurs), "q", q => esc(q.name), w.q)}
+      ${umfangHtml}
       <div class="wahl-titel">Welche Fragen?</div>
-      ${chips(QUIZ_ARTEN.filter(a => a.id !== "vertiefung" || quelle.vert().length || w.art === "vertiefung"), "art", a => esc(a.name) + (zahl[a.id] !== undefined ? ` <small>${zahl[a.id]}</small>` : ""))}
-      <div class="wahl-titel">Wie viele?</div>
-      ${chips([10, 20, 40].map(n => ({ id: n })), "n", x => x.id + " Fragen")}
-      <p class="quiz-info">${pool.length ? `${esc(QUIZ_ARTEN.find(a => a.id === w.art).info)} · ${runde.length} von ${pool.length} Fragen` : "Hier gibt es noch keine Fragen – sie kommen mit den ersten ausgewerteten Unterrichtstagen."}</p>
-      <button class="btn primary" id="quiz-start" ${runde.length ? "" : "disabled"}>Quiz starten <small>${runde.length ? runde.length + " Fragen · " + esc(quelle.name) : "keine passenden Fragen – andere Auswahl probieren"}</small></button>
-      ${quelle.fach ? `<button class="mehr-link" id="quiz-genau">Genauer wählen: nach Tag oder Thema in ${esc(quelle.name)} ›</button>` : ""}`;
+      ${chips(QUIZ_ARTEN, "art", a => esc(a.name) + (zahl[a.id] !== undefined ? ` <small>${zahl[a.id]}</small>` : ""), w.art)}
+      <div class="wahl-titel">Wie viele Fragen?</div>
+      ${chips(QUIZ_ANZAHL.map(n => ({ id: n })), "n", x => x.id ? String(x.id) : "Alle", w.n)}
+      <p class="quiz-info" id="quiz-info">${pool.length ? `${esc(QUIZ_ARTEN.find(a => a.id === w.art).info)} · ${runde.length} von ${pool.length} Fragen` : leerText}</p>
+      <button class="btn primary" id="quiz-start" ${runde.length ? "" : "disabled"}>Quiz starten <small>${runde.length ? runde.length + " Fragen · " + esc(quelle.name + umfangName) : "keine passenden Fragen – andere Auswahl probieren"}</small></button>
+      ${quelle.fach && !lf ? `<button class="mehr-link" id="quiz-genau">Genauer wählen: nach Tag oder Thema in ${esc(quelle.name)} ›</button>` : ""}`;
     box.querySelectorAll("[data-q]").forEach(b => b.onclick = () => { w.q = b.dataset.q; save(); zeichne(); });
     box.querySelectorAll("[data-art]").forEach(b => b.onclick = () => { w.art = b.dataset.art; save(); zeichne(); });
     box.querySelectorAll("[data-n]").forEach(b => b.onclick = () => { w.n = +b.dataset.n; save(); zeichne(); });
-    box.querySelector("#quiz-start").onclick = () => runde.length && startQuiz(quelle.name + " · " + QUIZ_ARTEN.find(a => a.id === w.art).name, w.art === "faellig" ? runde : shuffle(runde));
+    box.querySelectorAll("[data-umfang]").forEach(b => b.onclick = () => { u.art = b.dataset.umfang; umfangOffen = false; save(); zeichne(); });
+    box.querySelectorAll("input[data-typ]").forEach(c => c.onchange = () => {
+      const typ = c.dataset.typ, wert = typ === "tb" ? +c.value : c.value;
+      u[typ] = c.checked ? [...new Set([...u[typ], wert])] : u[typ].filter(x => x !== wert);
+      umfangOffen = true; save(); zeichne();
+    });
+    const liste = box.querySelector("#umfang-liste");
+    if (liste) { liste.ontoggle = () => { umfangOffen = liste.open; }; liste.querySelector("div").scrollTop = listeScroll; }
+    box.querySelector("#quiz-start").onclick = () => runde.length && startQuiz(quelle.name + umfangName + " · " + QUIZ_ARTEN.find(a => a.id === w.art).name, shuffle(runde));
     const genau = box.querySelector("#quiz-genau");
     if (genau) genau.onclick = () => go(uebenView, quelle.fach);
   };
   zeichne();
+}
+const chips = (liste, key, text, wert) => `<div class="chips">${liste.map(x => `<button data-${key}="${x.id}" class="${wert == x.id ? "an" : ""}${x.leer ? " leer" : ""}">${text(x)}</button>`).join("")}</div>`;
+// Quiz zusammenstellen als eigene Seite (aus Lernen → Fach), Fach vorgewählt
+function quizWahlView(f) {
+  setTitle(f.name + " · Quiz", "Quiz zusammenstellen");
+  state.prefs.quiz = Object.assign(state.prefs.quiz || {}, { q: f.id }); save();
+  app.innerHTML = `<div class="card" id="quizwahl"></div>`;
+  quizWahl(document.getElementById("quizwahl"), f);
 }
 
 // ================= LERNEN =================
@@ -253,12 +314,14 @@ function lfView(l) {
   const altNachFach = [...new Set(alt.map(m => m.fach))].map(fid => ({ f: fachById(fid), ms: alt.filter(m => m.fach === fid) }));
   // je Unterrichtsbaustein (z. B. KWISIT) ein eigener Abschnitt: Weiterlesen, Quiz, Lernkarten nach Unterrichtstag
   const baustein = bf => {
-    const nm = MODULE.filter(m => m.fach === bf.id && !m.extra).find(m => !gelesen(m));
+    const lp = lernpfad(bf), nm = lp ? weiterBei(bf) : MODULE.filter(m => m.fach === bf.id && !m.extra).find(m => !gelesen(m));
     return `<div class="card baustein-kopf">
       <div class="row" style="cursor:default"><div class="badge">${esc(bf.name.slice(0, 6))}</div>
         <div class="name"><b>${esc(bf.name)}</b><div class="meta">${esc(bf.langname || "")}</div></div></div>
-      ${nm ? `<button class="btn primary" data-weiter="${esc(bf.id)}:${esc(nm.nr)}">${ikonKlein(modulIkon(nm))} Weiterlesen <small>${esc(nm.titel)} · ca. ${minuten(nm)} Min.</small></button>` : ""}
-      <button class="btn ${nm ? "ghost" : "dark"}" data-quiz="${esc(bf.id)}">🧠 Quiz zu ${esc(bf.name)} <small>nach Tag oder Thema wählen</small></button>
+      ${nm ? (lp ? `<button class="btn primary" data-weiter="${esc(bf.id)}:${esc(nm.nr)}">${ikonKlein(modulIkon(nm))} Weiter bei: ${esc(nm.titel)} <small>${esc(weiterInfo(nm))}</small></button>`
+        : `<button class="btn primary" data-weiter="${esc(bf.id)}:${esc(nm.nr)}">${ikonKlein(modulIkon(nm))} Weiterlesen <small>${esc(nm.titel)} · ca. ${minuten(nm)} Min.</small></button>`) : ""}
+      <button class="btn ${nm ? "ghost" : "dark"}" data-quiz="${esc(bf.id)}">🧠 Quiz zu ${esc(bf.name)} <small>${lp ? "Themen, Anzahl und Art wählen" : "nach Tag oder Thema wählen"}</small></button>
+      ${lp ? `<button class="mehr-link" id="lp-tage">Ansicht nach Unterrichtstag ›</button>` : ""}
     </div>
     ${lernpfad(bf) ? lpListe(bf) : modulGruppen(bf).map((g, i) => `<details class="card group" data-g="${bf.id}-g${i}" ${i === 0 || openGroups.has(bf.id + "-g" + i) ? "open" : ""}>
       <summary>${g.ikon ? ikonHtml(g.ikon) : ""}<div class="name"><b>${esc(g.name)}</b><div class="meta">${esc(g.datum || "")} · ${g.module.length} Themen</div></div><div class="chev">›</div></summary>
@@ -285,26 +348,41 @@ function lfView(l) {
       <p class="muted klein">Quelle: KMK-Rahmenlehrplan 2019 · ${l.stunden} Unterrichtsstunden</p>
     </div>`;
   app.querySelectorAll("[data-weiter]").forEach(el => el.onclick = () => { const [fid, nr] = el.dataset.weiter.split(":"); go(kartenView, modulById(fid, nr)); });
-  app.querySelectorAll("[data-quiz]").forEach(el => el.onclick = () => go(uebenView, fachById(el.dataset.quiz)));
+  app.querySelectorAll("[data-quiz]").forEach(el => el.onclick = () => { const qf = fachById(el.dataset.quiz); go(lernpfad(qf) ? quizWahlView : uebenView, qf); });
   app.querySelectorAll("details.group").forEach(el => el.ontoggle = () => { el.open ? openGroups.add(el.dataset.g) : openGroups.delete(el.dataset.g); });
   app.querySelectorAll(".row[data-lp]").forEach(el => el.onclick = () => { const [fid, nr] = el.dataset.lp.split(":"); go(lpBlockView, fachById(fid), +nr); });
   on("lp-tage", () => { lernModus = "datum"; tab("lernen"); });
   modulKlicks();
 }
 
-// ================= LERNPFAD (Pilot, nur mit Schalter ?lernpfad=1) =================
-// Fach → Block → Thema. Daten: faecher/<fach>/lernpfad.js (LERNPFAD). Ohne Schalter bleibt alles wie bisher.
-(() => {
-  const p = new URLSearchParams(location.search).get("lernpfad");
-  try { if (p === "1") localStorage.lernpfad = "1"; else if (p === "0") localStorage.removeItem("lernpfad"); } catch { }
-})();
-const lernpfad = f => { try { return localStorage.lernpfad === "1" && typeof LERNPFAD !== "undefined" && LERNPFAD[f.id] || null; } catch { return null; } };
-const lpBlock = (f, nr) => (lernpfad(f) || []).find(b => b.nr === nr);
+// ================= FACHGLIEDERUNG: Fach → Bereiche → Themenbereiche → Themen =================
+// Daten: faecher/<fach>/lernpfad.js (LERNPFAD, erzeugt von werkzeuge/lernfragen/baue_lernpfad.py).
+// Fächer ohne lernpfad.js bleiben wie bisher (Lernkarten nach Unterrichtstag).
+try { localStorage.removeItem("lernpfad"); } catch { } // alter Pilot-Schalter (?lernpfad=1) wird nicht mehr gebraucht
+const lernpfad = f => (f && typeof LERNPFAD !== "undefined" && LERNPFAD[f.id] && LERNPFAD[f.id].bereiche) ? LERNPFAD[f.id] : null;
+const lpBereiche = f => (lernpfad(f) || {}).bereiche || [];
+const lpSpaeter = f => (lernpfad(f) || {}).spaeter || [];
+const lpAlleTb = f => lpBereiche(f).flatMap(b => b.themenbereiche.map(tb => ({ b, tb })));
+const lpBlock = (f, nr) => (lpAlleTb(f).find(x => x.tb.nr === nr) || {}).tb;
+const lpBereichVon = (f, nr) => (lpAlleTb(f).find(x => x.tb.nr === nr) || {}).b;
 const lpModule = (f, b) => b.themen.map(nr => modulById(f.id, nr)).filter(Boolean);
 const lpFragen = (f, b) => fachFragen(f).filter(Q => b.themen.includes(Q.m));
 const lpIhk = (f, b) => ALL.filter(Q => Q.fach === f.id && Q.ihk && !Q.archiv && b.themen.includes(Q.m));
 const lpNotizKey = (f, nr) => "notiz:" + f.id + ":" + nr;
-// Ampel aus dem Quiz-Stand der Block-Fragen
+// Frage zu einem Thema, das noch nicht im Unterricht war („Kommt später“)
+const istSpaeter = Q => { const f = fachById(Q.fach); return !!(Q.m && lernpfad(f) && lpSpaeter(f).includes(Q.m)); };
+// „Weiter bei“: zuletzt geöffnetes Thema, solange es nicht fertig gelesen ist – sonst das erste ungelesene in Unterrichtsreihenfolge
+function weiterBei(f) {
+  const z = (state.zuletzt || {})[f.id], zm = z && modulById(f.id, z);
+  if (zm && !gelesen(zm)) return zm;
+  const reihe = moduleNachTag(f).flatMap(t => t.module).filter(m => !m.extra && !lpSpaeter(f).includes(m.nr) && !/^T00-/.test(m.nr));
+  return reihe.find(m => !gelesen(m)) || zm || reihe[0] || null;
+}
+function weiterInfo(m) {
+  const r = state.read[modulKey(m)] || {}, tb = lpAlleTb(fachById(m.fach)).find(x => x.tb.themen.includes(m.nr));
+  return (tb ? tb.tb.titel + " · " : "") + (r.fertig ? "gelesen ✓" : r.karte ? `weiter bei Karte ${r.karte + 1} von ${m.karten.length}` : `${m.karten.length} Karten · ca. ${minuten(m)} Min.`);
+}
+// Ampel aus dem Quiz-Stand der Fragen eines Themenbereichs
 function lpAmpel(list) {
   const s = stats(list);
   if (!s.seen) return { k: "grau", t: "noch nicht geübt" };
@@ -314,22 +392,42 @@ function lpAmpel(list) {
   return { k: "gelb", t: "teils" };
 }
 const ampelHtml = a => `<span class="ampel ${a.k}">● ${a.t}</span>`;
+const lpAufgeklappt = new Set(); // Fächer, deren Gliederung schon einmal gezeigt wurde (Bereich mit „Weiter bei“ anfangs offen)
 function lpListe(f) {
-  return `<div class="card">
-    <h2>Lernpfad · ${lernpfad(f).length} Blöcke</h2>
-    ${lernpfad(f).map(b => {
-      const ms = lpModule(f, b).filter(m => !m.extra);
-      return `<div class="row" data-lp="${esc(f.id)}:${b.nr}"><div class="badge lp-nr">${b.nr}</div>
-        <div class="name"><b>${esc(b.titel)}</b>
-          <div class="meta">${esc(b.tag)} · ${ms.filter(gelesen).length}/${ms.length} Themen gelesen</div>
-          <div>${ampelHtml(lpAmpel(lpFragen(f, b)))}</div></div><div class="chev">›</div></div>`;
-    }).join("")}
-    <button class="mehr-link" id="lp-tage">Lernkarten nach Unterrichtstag ›</button>
-  </div>`;
+  const wb = weiterBei(f), auf = g => openGroups.has(g) ? "open" : "";
+  if (!lpAufgeklappt.has(f.id)) {
+    lpAufgeklappt.add(f.id);
+    const b = wb && lpAlleTb(f).find(x => x.tb.themen.includes(wb.nr));
+    if (b) openGroups.add(`lp-${f.id}-${b.b.id}`);
+  }
+  const tbZeile = tb => {
+    const ms = lpModule(f, tb).filter(m => !m.extra);
+    return `<div class="row" data-lp="${esc(f.id)}:${tb.nr}"><div class="badge lp-nr">${tb.nr}</div>
+      <div class="name"><b>${esc(tb.titel)}</b>
+        <div class="meta">${esc(tb.tag)} · ${ms.filter(gelesen).length}/${ms.length} gelesen</div>
+        <div>${ampelHtml(lpAmpel(lpFragen(f, tb)))}</div></div><div class="chev">›</div></div>`;
+  };
+  const bereich = b => {
+    const ms = b.themenbereiche.flatMap(tb => lpModule(f, tb)).filter(m => !m.extra), g = `lp-${f.id}-${b.id}`;
+    return `<details class="card group lp-bereich" data-g="${g}" ${auf(g)}>
+      <summary><div class="badge lp-nr bereich">${esc(b.id)}</div><div class="name"><b>${esc(b.titel)}</b>
+        <div class="meta">${esc(b.tag)} · ${b.themenbereiche.length} ${b.themenbereiche.length === 1 ? "Themenbereich" : "Themenbereiche"} · ${ms.filter(gelesen).length}/${ms.length} gelesen</div>
+        ${balken(ms.filter(gelesen).length, ms.length)}</div><div class="chev">›</div></summary>
+      ${b.themenbereiche.map(tbZeile).join("")}
+    </details>`;
+  };
+  const sp = lpSpaeter(f).map(nr => modulById(f.id, nr)).filter(Boolean), gs = `lp-${f.id}-spaeter`;
+  return lpBereiche(f).map(bereich).join("") + (sp.length ? `<details class="card group lp-spaeter" data-g="${gs}" ${auf(gs)}>
+      <summary><div class="badge lp-nr bereich">⏳</div><div class="name"><b>Kommt später</b>
+        <div class="meta">${sp.length} ${sp.length === 1 ? "Thema" : "Themen"} · noch nicht im Unterricht</div></div><div class="chev">›</div></summary>
+      <p class="muted klein">Noch nicht im Unterricht – erst lernen, wenn es drankommt. Im Quiz ist es nur dabei, wenn du es ausdrücklich ankreuzt.</p>
+      ${modulListe(sp)}
+    </details>` : "");
 }
 function lpBlockView(f, nr) {
   const b = lpBlock(f, nr);
-  setTitle(f.name + " · Block " + b.nr + " · " + b.tag, b.titel);
+  const be = lpBereichVon(f, nr);
+  setTitle(f.name + " · " + (be ? "Bereich " + be.id + " · " : "") + "Themenbereich " + b.nr, b.titel);
   const list = lpFragen(f, b), ihk = lpIhk(f, b), wrong = list.filter(isWrongLast), ts = stats(list);
   const lf = b.leitfragen || {}, voll = Object.keys(lf).length > 0;
   const z = b.zusammenhang && b.zusammenhang.text && b.zusammenhang.text.length ? b.zusammenhang : null;
@@ -351,6 +449,7 @@ function lpBlockView(f, nr) {
   app.innerHTML = `
     <div class="card">
       <p class="worum">${esc(b.worum)}</p>
+      <div class="meta">${esc(b.tag)}${be ? " · " + esc(be.titel) : ""}</div>
       <div>${ampelHtml(lpAmpel(list))}</div>
     </div>
     ${z ? `<div class="card md lp-zusammenhang"><h2>Zusammenhang</h2>
@@ -363,9 +462,9 @@ function lpBlockView(f, nr) {
       ${b.praxis.map((p, i) => `<div class="lp-fall"><p><b>Fall ${i + 1}:</b> ${p.fall}</p>
         <details data-g="lp-${f.id}-${b.nr}-fall${i}" ${auf(`lp-${f.id}-${b.nr}-fall${i}`)}><summary>Lösung</summary><div>${p.loesung}</div></details></div>`).join("")}</div>` : ""}
     <div class="card"><h2>Üben</h2>
-      <button class="btn primary" id="lp-quiz" style="margin-top:0">🧠 Quiz zu diesem Block <small>${list.length} Fragen · Fehler und Fällige zuerst, Neue aus gelesenen Themen</small></button>
+      <button class="btn primary" id="lp-quiz" style="margin-top:0">🧠 Quiz zu diesem Themenbereich <small>${list.length} Fragen · Fehler und Fällige zuerst, Neue aus gelesenen Themen</small></button>
       ${ihk.length ? `<button class="btn dark" id="lp-ihk">📝 IHK-Training <small>${ihk.length} Aufgaben wie in der Prüfung · alle Antworten zum Antippen</small></button>`
-        : `<p class="muted klein">IHK-Training: Zu diesem Block gibt es noch keine Prüfungsaufgaben.</p>`}
+        : `<p class="muted klein">IHK-Training: Zu diesem Themenbereich gibt es noch keine Prüfungsaufgaben.</p>`}
     </div>
     ${voll ? `<div class="card"><h2>Stand</h2>
       <div class="stats">
@@ -395,11 +494,11 @@ function lpBlockView(f, nr) {
   on("lp-quiz", () => {
     const rang = Q => isWrongLast(Q) ? 0 : isDue(Q) ? 1 : isNew(Q) ? (neuErlaubt(Q) ? 2 : 9) : 3;
     const pick = [0, 1, 2, 3].flatMap(r => shuffle(list.filter(Q => rang(Q) === r))).slice(0, 20);
-    if (pick.length) startQuiz("Block " + b.nr + " · Quiz", shuffle(pick));
-    else alert("Lies zuerst die Lernkarten dieses Blocks – danach gibt es hier Fragen dazu.");
+    if (pick.length) startQuiz("Themenbereich " + b.nr + " · Quiz", shuffle(pick));
+    else alert("Lies zuerst die Lernkarten dieses Themenbereichs – danach gibt es hier Fragen dazu.");
   });
-  on("lp-ihk", () => startQuiz("Block " + b.nr + " · IHK-Training", ihk, { ihk: true }));
-  on("lp-fehler", () => startQuiz("Block " + b.nr + " · Fehler", shuffle(wrong)));
+  on("lp-ihk", () => startQuiz("Themenbereich " + b.nr + " · IHK-Training", ihk, { ihk: true }));
+  on("lp-fehler", () => startQuiz("Themenbereich " + b.nr + " · Fehler", shuffle(wrong)));
 }
 
 // ================= PRÜFUNGEN =================

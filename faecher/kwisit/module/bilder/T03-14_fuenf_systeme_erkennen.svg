@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 672" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Die fünf Organisationssysteme als Mini-Organigramme im Raster. 1 Einliniensystem: Pyramide, jede Stelle hat genau eine Linie nach oben, Chefs je Stelle: 1. 2 Stabliniensystem: dieselbe Pyramide, zusätzlich ein grünes Kästchen Stab seitlich an der Linie unter der Spitze, nur waagerecht verbunden, ohne Linien nach unten, Chefs je Stelle: 1, die Instanz wird beraten. 3 Mehrliniensystem: jede Stelle hat zwei oder drei Linien nach oben, die Linien kreuzen sich, Chefs je Stelle: mehrere. 4 Matrixorganisation: Gitter aus blauen Spalten und orangen Zeilen, eine Stelle im Kreuzungsfeld mit einem Pfeil nach oben und einem nach links, Chefs je Stelle: 2. 5 Spartenorganisation: oben die Leitung, darunter die orangen Kästchen Produkt A und Produkt B, unter jedem die blauen Kästchen Technik und Vertrieb, die Technik-Kästchen sind rot als doppelt markiert. 2. Ebene = Produkte, darunter wiederholen sich die Funktionen. Chefs je Stelle: meist 1 – das ist hier aber kein Erkennungsmerkmal, entscheidend ist die 2. Ebene.</title>
+<rect width="400" height="672" fill="#fff"/>
+<rect x="6" y="6" width="190" height="212" rx="10" fill="#F9FAFB" stroke="#C7CCD4" stroke-width="1.5"/>
+<text x="16" y="27" font-size="15" font-weight="700" fill="#102E69" text-anchor="start">1 Einliniensystem</text>
+<line x1="16" y1="162" x2="186" y2="162" stroke="#C7CCD4" stroke-width="1"/>
+<text x="16" y="182" font-size="13" font-weight="400" fill="#4B5563" text-anchor="start">Chefs je Stelle:</text>
+<text x="16" y="206" font-size="18" font-weight="700" fill="#B91C1C" text-anchor="start">1</text>
+<line x1="101" y1="54" x2="101" y2="76" stroke="#102E69" stroke-width="2"/>
+<line x1="56" y1="76" x2="146" y2="76" stroke="#102E69" stroke-width="2"/>
+<line x1="56" y1="76" x2="56" y2="86" stroke="#102E69" stroke-width="2"/>
+<line x1="56" y1="104" x2="56" y2="114" stroke="#102E69" stroke-width="2"/>
+<line x1="36" y1="114" x2="76" y2="114" stroke="#102E69" stroke-width="2"/>
+<line x1="36" y1="114" x2="36" y2="124" stroke="#102E69" stroke-width="2"/>
+<line x1="76" y1="114" x2="76" y2="124" stroke="#102E69" stroke-width="2"/>
+<line x1="146" y1="76" x2="146" y2="86" stroke="#102E69" stroke-width="2"/>
+<line x1="146" y1="104" x2="146" y2="114" stroke="#102E69" stroke-width="2"/>
+<line x1="126" y1="114" x2="166" y2="114" stroke="#102E69" stroke-width="2"/>
+<line x1="126" y1="114" x2="126" y2="124" stroke="#102E69" stroke-width="2"/>
+<line x1="166" y1="114" x2="166" y2="124" stroke="#102E69" stroke-width="2"/>
+<rect x="76" y="36" width="50" height="18" rx="4" fill="#102E69"/>
+<rect x="34" y="86" width="44" height="18" rx="4" fill="#102E69"/>
+<rect x="20" y="124" width="32" height="18" rx="4" fill="#EEF2F9" stroke="#102E69" stroke-width="1.5"/>
+<rect x="60" y="124" width="32" height="18" rx="4" fill="#EEF2F9" stroke="#102E69" stroke-width="1.5"/>
+<rect x="124" y="86" width="44" height="18" rx="4" fill="#102E69"/>
+<rect x="110" y="124" width="32" height="18" rx="4" fill="#EEF2F9" stroke="#102E69" stroke-width="1.5"/>
+<rect x="150" y="124" width="32" height="18" rx="4" fill="#EEF2F9" stroke="#102E69" stroke-width="1.5"/>
+<rect x="204" y="6" width="190" height="212" rx="10" fill="#F9FAFB" stroke="#C7CCD4" stroke-width="1.5"/>
+<text x="214" y="27" font-size="15" font-weight="700" fill="#102E69" text-anchor="start">2 Stabliniensystem</text>
+<line x1="214" y1="162" x2="384" y2="162" stroke="#C7CCD4" stroke-width="1"/>
+<text x="214" y="182" font-size="13" font-weight="400" fill="#4B5563" text-anchor="start">Chefs je Stelle:</text>
+<text x="214" y="206" font-size="18" font-weight="700" fill="#B91C1C" text-anchor="start">1</text>
+<text x="230" y="205" font-size="11" font-weight="400" fill="#B91C1C" text-anchor="start">(die Instanz wird beraten)</text>
+<line x1="299" y1="54" x2="299" y2="76" stroke="#102E69" stroke-width="2"/>
+<line x1="254" y1="76" x2="344" y2="76" stroke="#102E69" stroke-width="2"/>
+<line x1="254" y1="76" x2="254" y2="86" stroke="#102E69" stroke-width="2"/>
+<line x1="254" y1="104" x2="254" y2="114" stroke="#102E69" stroke-width="2"/>
+<line x1="234" y1="114" x2="274" y2="114" stroke="#102E69" stroke-width="2"/>
+<line x1="234" y1="114" x2="234" y2="124" stroke="#102E69" stroke-width="2"/>
+<line x1="274" y1="114" x2="274" y2="124" stroke="#102E69" stroke-width="2"/>
+<line x1="344" y1="76" x2="344" y2="86" stroke="#102E69" stroke-width="2"/>
+<line x1="344" y1="104" x2="344" y2="114" stroke="#102E69" stroke-width="2"/>
+<line x1="324" y1="114" x2="364" y2="114" stroke="#102E69" stroke-width="2"/>
+<line x1="324" y1="114" x2="324" y2="124" stroke="#102E69" stroke-width="2"/>
+<line x1="364" y1="114" x2="364" y2="124" stroke="#102E69" stroke-width="2"/>
+<rect x="274" y="36" width="50" height="18" rx="4" fill="#102E69"/>
+<rect x="232" y="86" width="44" height="18" rx="4" fill="#102E69"/>
+<rect x="218" y="124" width="32" height="18" rx="4" fill="#EEF2F9" stroke="#102E69" stroke-width="1.5"/>
+<rect x="258" y="124" width="32" height="18" rx="4" fill="#EEF2F9" stroke="#102E69" stroke-width="1.5"/>
+<rect x="322" y="86" width="44" height="18" rx="4" fill="#102E69"/>
+<rect x="308" y="124" width="32" height="18" rx="4" fill="#EEF2F9" stroke="#102E69" stroke-width="1.5"/>
+<rect x="348" y="124" width="32" height="18" rx="4" fill="#EEF2F9" stroke="#102E69" stroke-width="1.5"/>
+<line x1="299" y1="65" x2="328" y2="65" stroke="#2F7A22" stroke-width="2"/>
+<rect x="328" y="55" width="46" height="20" rx="4" fill="#E7F3E3" stroke="#2F7A22" stroke-width="2"/>
+<text x="351" y="70" font-size="13" font-weight="700" fill="#2F7A22" text-anchor="middle">Stab</text>
+<rect x="6" y="230" width="190" height="212" rx="10" fill="#F9FAFB" stroke="#C7CCD4" stroke-width="1.5"/>
+<text x="16" y="251" font-size="15" font-weight="700" fill="#102E69" text-anchor="start">3 Mehrliniensystem</text>
+<line x1="16" y1="386" x2="186" y2="386" stroke="#C7CCD4" stroke-width="1"/>
+<text x="16" y="406" font-size="13" font-weight="400" fill="#4B5563" text-anchor="start">Chefs je Stelle:</text>
+<text x="16" y="430" font-size="18" font-weight="700" fill="#B91C1C" text-anchor="start">mehrere</text>
+<line x1="101" y1="278" x2="101" y2="290" stroke="#102E69" stroke-width="2"/>
+<line x1="41" y1="290" x2="161" y2="290" stroke="#102E69" stroke-width="2"/>
+<line x1="41" y1="290" x2="41" y2="298" stroke="#102E69" stroke-width="2"/>
+<line x1="101" y1="290" x2="101" y2="298" stroke="#102E69" stroke-width="2"/>
+<line x1="161" y1="290" x2="161" y2="298" stroke="#102E69" stroke-width="2"/>
+<line x1="31" y1="354" x2="33" y2="316" stroke="#C2410C" stroke-width="2.2"/>
+<line x1="51" y1="354" x2="153" y2="316" stroke="#C2410C" stroke-width="2.2"/>
+<line x1="91" y1="354" x2="41" y2="316" stroke="#C2410C" stroke-width="2.2"/>
+<line x1="101" y1="354" x2="101" y2="316" stroke="#C2410C" stroke-width="2.2"/>
+<line x1="111" y1="354" x2="161" y2="316" stroke="#C2410C" stroke-width="2.2"/>
+<line x1="151" y1="354" x2="49" y2="316" stroke="#C2410C" stroke-width="2.2"/>
+<line x1="171" y1="354" x2="109" y2="316" stroke="#C2410C" stroke-width="2.2"/>
+<rect x="76" y="260" width="50" height="18" rx="4" fill="#102E69"/>
+<rect x="21" y="298" width="40" height="18" rx="4" fill="#102E69"/>
+<rect x="21" y="354" width="40" height="18" rx="4" fill="#EEF2F9" stroke="#102E69" stroke-width="1.5"/>
+<rect x="81" y="298" width="40" height="18" rx="4" fill="#102E69"/>
+<rect x="81" y="354" width="40" height="18" rx="4" fill="#EEF2F9" stroke="#102E69" stroke-width="1.5"/>
+<rect x="141" y="298" width="40" height="18" rx="4" fill="#102E69"/>
+<rect x="141" y="354" width="40" height="18" rx="4" fill="#EEF2F9" stroke="#102E69" stroke-width="1.5"/>
+<rect x="204" y="230" width="190" height="212" rx="10" fill="#F9FAFB" stroke="#C7CCD4" stroke-width="1.5"/>
+<text x="214" y="251" font-size="15" font-weight="700" fill="#102E69" text-anchor="start">4 Matrixorganisation</text>
+<line x1="214" y1="386" x2="384" y2="386" stroke="#C7CCD4" stroke-width="1"/>
+<text x="214" y="406" font-size="13" font-weight="400" fill="#4B5563" text-anchor="start">Chefs je Stelle:</text>
+<text x="214" y="430" font-size="18" font-weight="700" fill="#B91C1C" text-anchor="start">2</text>
+<line x1="288" y1="280" x2="288" y2="360" stroke="#9DB7EE" stroke-width="2.2"/>
+<line x1="328" y1="280" x2="328" y2="360" stroke="#9DB7EE" stroke-width="2.2"/>
+<line x1="368" y1="280" x2="368" y2="360" stroke="#9DB7EE" stroke-width="2.2"/>
+<line x1="252" y1="310" x2="388" y2="310" stroke="#F2B58E" stroke-width="2.2"/>
+<line x1="252" y1="348" x2="388" y2="348" stroke="#F2B58E" stroke-width="2.2"/>
+<rect x="271" y="262" width="34" height="18" rx="4" fill="#1D4ED8"/>
+<rect x="311" y="262" width="34" height="18" rx="4" fill="#1D4ED8"/>
+<rect x="351" y="262" width="34" height="18" rx="4" fill="#1D4ED8"/>
+<rect x="216" y="301" width="36" height="18" rx="4" fill="#C2410C"/>
+<rect x="216" y="339" width="36" height="18" rx="4" fill="#C2410C"/>
+<rect x="275" y="339" width="26" height="18" rx="4" fill="#F5F6F8" stroke="#6B7280" stroke-width="1.2"/>
+<rect x="315" y="301" width="26" height="18" rx="4" fill="#F5F6F8" stroke="#6B7280" stroke-width="1.2"/>
+<rect x="315" y="339" width="26" height="18" rx="4" fill="#F5F6F8" stroke="#6B7280" stroke-width="1.2"/>
+<rect x="355" y="301" width="26" height="18" rx="4" fill="#F5F6F8" stroke="#6B7280" stroke-width="1.2"/>
+<rect x="355" y="339" width="26" height="18" rx="4" fill="#F5F6F8" stroke="#6B7280" stroke-width="1.2"/>
+<rect x="275" y="301" width="26" height="18" rx="4" fill="#FEF3C7" stroke="#102E69" stroke-width="2.5"/>
+<line x1="288" y1="301" x2="288" y2="290" stroke="#1D4ED8" stroke-width="3"/>
+<polygon points="288,281 283,291 293,291" fill="#1D4ED8"/>
+<line x1="275" y1="310" x2="264" y2="310" stroke="#C2410C" stroke-width="3"/>
+<polygon points="254,310 264,305 264,315" fill="#C2410C"/>
+<text x="299" y="378" font-size="13" font-weight="400" fill="#4B5563" text-anchor="middle">Gitter aus Spalten × Zeilen</text>
+<rect x="6" y="454" width="388" height="212" rx="10" fill="#F9FAFB" stroke="#C7CCD4" stroke-width="1.5"/>
+<text x="16" y="475" font-size="15" font-weight="700" fill="#102E69" text-anchor="start">5 Spartenorganisation</text>
+<line x1="16" y1="610" x2="384" y2="610" stroke="#C7CCD4" stroke-width="1"/>
+<text x="16" y="630" font-size="13" font-weight="400" fill="#4B5563" text-anchor="start">Chefs je Stelle:</text>
+<text x="16" y="654" font-size="18" font-weight="700" fill="#B91C1C" text-anchor="start">meist 1</text>
+<text x="88" y="653" font-size="11" font-weight="400" fill="#B91C1C" text-anchor="start">(kein Erkennungsmerkmal – entscheidend: 2. Ebene)</text>
+<path d="M128,504 V514 M66,514 H190 M66,514 V522 M190,514 V522 M66,542 V552 M40,552 H96 M40,552 V560 M96,552 V560 M190,542 V552 M164,552 H220 M164,552 V560 M220,552 V560" stroke="#102E69" stroke-width="2" fill="none"/>
+<rect x="103" y="486" width="50" height="18" rx="4" fill="#102E69"/>
+<rect x="26" y="522" width="80" height="20" rx="4" fill="#C2410C"/>
+<rect x="150" y="522" width="80" height="20" rx="4" fill="#C2410C"/>
+<text x="66" y="537" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">Produkt A</text>
+<text x="190" y="537" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">Produkt B</text>
+<rect x="14" y="560" width="52" height="20" rx="4" fill="#FDECEC" stroke="#B91C1C" stroke-width="2.2"/>
+<rect x="72" y="560" width="48" height="20" rx="4" fill="#E8EEFC" stroke="#1D4ED8" stroke-width="1.5"/>
+<rect x="138" y="560" width="52" height="20" rx="4" fill="#FDECEC" stroke="#B91C1C" stroke-width="2.2"/>
+<rect x="196" y="560" width="48" height="20" rx="4" fill="#E8EEFC" stroke="#1D4ED8" stroke-width="1.5"/>
+<g font-size="12" text-anchor="middle">
+<text x="40" y="574" fill="#B91C1C" font-weight="700">Technik</text><text x="96" y="574" fill="#1D4ED8">Vertrieb</text><text x="164" y="574" fill="#B91C1C" font-weight="700">Technik</text><text x="220" y="574" fill="#1D4ED8">Vertrieb</text>
+</g>
+<path d="M40,580 V588 H164 V580" stroke="#B91C1C" stroke-width="2" fill="none"/>
+<text x="102" y="603" font-size="13" font-weight="700" fill="#B91C1C" text-anchor="middle">doppelt!</text>
+<text x="256" y="500" font-size="13" fill="#4B5563">2. Ebene =</text>
+<text x="256" y="519" font-size="15" font-weight="700" fill="#C2410C">Produkte</text>
+<text x="256" y="536" font-size="13" fill="#4B5563">(oder Regionen)</text>
+<text x="256" y="562" font-size="13" fill="#4B5563">darunter je</text>
+<text x="256" y="579" font-size="13" fill="#4B5563">Funktionen –</text>
+<text x="256" y="597" font-size="13" font-weight="700" fill="#B91C1C">doppelt</text>
+</svg>
