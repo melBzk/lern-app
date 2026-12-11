@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 420" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222" role="img">
+<title>Zusatzwissen, nicht die Antwort auf IHK-Aufgabe 3 (dort gilt 06:00): Die 08:00-Falle bei einem 17-jährigen Azubi. Zeitstrahl von Donnerstag bis Freitag: Dienst endet donnerstags um 20:00. Danach 12 Stunden Freizeit bis Freitag 08:00. Freitag 06:00 ist rot durchgestrichen: noch nicht, erst 10 Stunden frei. Freitag 08:00 ist grün mit Häkchen: frühestens 08:00. Kasten unten: IHK-Aufgabe 3 und allgemein frühestens 06:00; nur nach Dienst bis 20:00 frühestens 08:00.</title>
+<defs>
+<g id="ok"><circle r="11" fill="#2F7A22"/><path d="M-5,0 L-1,4 L5,-4" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g id="x"><circle r="11" fill="#B91C1C"/><path d="M-5,-5 L5,5 M5,-5 L-5,5" stroke="#fff" stroke-width="3" stroke-linecap="round"/></g>
+</defs>
+<rect width="400" height="420" fill="#fff"/>
+<text x="200" y="28" text-anchor="middle" font-size="18" font-weight="700" fill="#102E69">Zusatzwissen: Die 08:00-Falle</text>
+<text x="200" y="50" text-anchor="middle" font-size="13" fill="#4B5563">Azubi, 17 Jahre · donnerstags Dienst bis 20:00</text>
+
+<!-- Tage -->
+<text x="105" y="88" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">Donnerstag</text>
+<text x="276" y="88" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">Freitag</text>
+<line x1="181" y1="70" x2="181" y2="104" stroke="#6B7280" stroke-width="1.5" stroke-dasharray="4 3"/>
+<line x1="181" y1="152" x2="181" y2="166" stroke="#6B7280" stroke-width="1.5" stroke-dasharray="4 3"/>
+
+<!-- Balken -->
+<rect x="20" y="106" width="86" height="44" rx="6" fill="#102E69"/>
+<text x="63" y="133" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Dienst</text>
+<rect x="106" y="106" width="226" height="44" fill="#D7EDD2" stroke="#2F7A22" stroke-width="2"/>
+<text x="219" y="134" text-anchor="middle" font-size="16" font-weight="700" fill="#1F5A16">12 h Freizeit</text>
+<rect x="332" y="106" width="48" height="44" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="1.5"/>
+
+<!-- Zeitmarken -->
+<g font-size="13" fill="#4B5563" text-anchor="middle">
+<text x="106" y="182" font-weight="700" fill="#102E69">20:00</text>
+<text x="181" y="182">0:00</text>
+</g>
+
+<!-- 06:00 -->
+<line x1="294" y1="100" x2="294" y2="204" stroke="#B91C1C" stroke-width="2.5"/>
+<use href="#x" transform="translate(294,216)"/>
+<text x="278" y="214" text-anchor="end" font-size="15" font-weight="700" fill="#B91C1C">06:00? Noch nicht</text>
+<text x="278" y="233" text-anchor="end" font-size="13" fill="#B91C1C">erst 10 h frei</text>
+
+<!-- 08:00 -->
+<line x1="332" y1="100" x2="332" y2="264" stroke="#2F7A22" stroke-width="2.5"/>
+<use href="#ok" transform="translate(332,276)"/>
+<text x="316" y="274" text-anchor="end" font-size="15" font-weight="700" fill="#1F5A16">frühestens 08:00</text>
+<text x="316" y="293" text-anchor="end" font-size="13" fill="#1F5A16">20:00 + 12 h = 08:00</text>
+
+<!-- Merke -->
+<rect x="20" y="320" width="360" height="84" rx="8" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+<text x="34" y="343" font-size="13" fill="#4B5563">IHK-Aufg. 3 / allgemein:</text>
+<text x="366" y="343" text-anchor="end" font-size="14" font-weight="700" fill="#102E69">frühestens 06:00</text>
+<line x1="34" y1="358" x2="366" y2="358" stroke="#9DB7EE" stroke-width="1"/>
+<text x="34" y="381" font-size="13" fill="#4B5563">Nach Dienst bis 20:00:</text>
+<text x="366" y="381" text-anchor="end" font-size="14" font-weight="700" fill="#2F7A22">frühestens 08:00</text>
+</svg>

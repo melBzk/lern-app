@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 424" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222" role="img">
+<title>Welcher Sektor ist das? Oben ein Weg von links nach rechts: Rohstoff, Laptop, Kunde. Darunter drei Säulen. Primär laut Kursbuch: Landwirtschaft, Forstwirtschaft, Fischerei, Symbole Baum, Fisch, Traktor. Sekundär: herstellen, verarbeiten, Symbole Fabrik und Laptop auf dem Fließband. Tertiär: Dienstleistungen, Symbole Ladentheke mit Monitor für Handel, Sprechblase für Beratung, Code-Fenster für Software. Unten, außerhalb der Säulen, ein Kasten mit Bagger im Tagebau: Tagebau und Bergbau sind ungeklärt. Das Lexikon zählt sie zur Urproduktion, also primär; die amtliche Statistik zählt sie zum sekundären Sektor. Bei der Lehrkraft nachfragen und in der Klausur kurz begründen.</title>
+<defs>
+<marker id="mS" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker>
+</defs>
+<rect width="400" height="424" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Welcher Sektor ist das?</text>
+
+<!-- Weg oben -->
+<g font-size="14" font-weight="700" fill="#2F7A22" text-anchor="middle">
+<text x="71" y="62">Rohstoff</text><text x="200" y="62">Laptop</text><text x="329" y="62">Kunde</text>
+</g>
+<g stroke="#555" stroke-width="3" marker-end="url(#mS)">
+<line x1="108" y1="57" x2="164" y2="57"/><line x1="236" y1="57" x2="296" y2="57"/>
+</g>
+
+<!-- Saeulen -->
+<g fill="#EEF2F9" stroke="#102E69" stroke-width="1.5">
+<rect x="10" y="76" width="122" height="250" rx="8"/>
+<rect x="139" y="76" width="122" height="250" rx="8"/>
+<rect x="268" y="76" width="122" height="250" rx="8"/>
+</g>
+<g font-size="16" font-weight="700" fill="#102E69" text-anchor="middle">
+<text x="71" y="102">primär</text><text x="200" y="102">sekundär</text><text x="329" y="102">tertiär</text>
+</g>
+<g font-size="13" fill="#222" text-anchor="middle">
+<text x="71" y="124">Landwirtschaft,</text><text x="71" y="140">Forstwirtschaft,</text><text x="71" y="156">Fischerei</text>
+<text x="200" y="124">herstellen,</text><text x="200" y="141">verarbeiten</text>
+<text x="329" y="124">Dienst-</text><text x="329" y="141">leistungen</text>
+</g>
+
+<!-- Primaer: Baum, Fisch -->
+<rect x="38" y="200" width="7" height="18" fill="#7a5230"/>
+<circle cx="41.5" cy="190" r="14" fill="#2F7A22"/>
+<ellipse cx="94" cy="200" rx="17" ry="9" fill="#102E69"/>
+<polygon points="110,200 122,191 122,209" fill="#102E69"/>
+<circle cx="85" cy="198" r="2.2" fill="#fff"/>
+<!-- Traktor -->
+<g transform="translate(25,0)">
+<rect x="22" y="258" width="34" height="14" rx="2" fill="#102E69"/>
+<rect x="40" y="242" width="16" height="16" fill="none" stroke="#102E69" stroke-width="3"/>
+<circle cx="48" cy="278" r="10" fill="#fff" stroke="#102E69" stroke-width="4"/>
+<circle cx="27" cy="280" r="6" fill="#fff" stroke="#102E69" stroke-width="3.5"/>
+</g>
+
+<!-- Sekundaer: Fabrik -->
+<path d="M164,226 V198 L178,190 V198 L192,190 V198 L206,190 V226 Z" fill="#102E69"/>
+<rect x="210" y="174" width="10" height="52" fill="#102E69"/>
+<g fill="#fff"><rect x="170" y="206" width="8" height="8"/><rect x="184" y="206" width="8" height="8"/><rect x="196" y="206" width="6" height="8"/></g>
+<!-- Laptop auf Fliessband -->
+<rect x="185" y="250" width="30" height="20" rx="2" fill="#fff" stroke="#102E69" stroke-width="2.5"/>
+<path d="M180,270 H220 L216,275 H184 Z" fill="#102E69"/>
+<rect x="152" y="278" width="96" height="10" rx="5" fill="#78909c"/>
+<g fill="#fff"><circle cx="160" cy="283" r="2.5"/><circle cx="180" cy="283" r="2.5"/><circle cx="200" cy="283" r="2.5"/><circle cx="220" cy="283" r="2.5"/><circle cx="240" cy="283" r="2.5"/></g>
+<text x="200" y="308" text-anchor="middle" font-size="12" fill="#555">Laptops bauen</text>
+
+<!-- Tertiaer: Handel -->
+<rect x="286" y="168" width="24" height="16" rx="2" fill="#fff" stroke="#102E69" stroke-width="2.5"/>
+<rect x="296" y="184" width="4" height="6" fill="#102E69"/>
+<rect x="278" y="190" width="40" height="16" rx="2" fill="#102E69"/>
+<text x="326" y="194" font-size="13" font-weight="700" fill="#102E69">Handel</text>
+<!-- Beratung -->
+<path d="M282,226 H316 A6,6 0 0 1 322,232 V246 A6,6 0 0 1 316,252 H294 L286,260 V252 H282 A6,6 0 0 1 276,246 V232 A6,6 0 0 1 282,226 Z" fill="#fff" stroke="#102E69" stroke-width="2.5"/>
+<g fill="#102E69"><circle cx="289" cy="239" r="2.5"/><circle cx="299" cy="239" r="2.5"/><circle cx="309" cy="239" r="2.5"/></g>
+<text x="326" y="244" font-size="13" font-weight="700" fill="#102E69">Beratung</text>
+<!-- Software -->
+<rect x="278" y="276" width="42" height="32" rx="3" fill="#fff" stroke="#102E69" stroke-width="2.5"/>
+<rect x="278" y="276" width="42" height="8" fill="#102E69"/>
+<text x="299" y="302" text-anchor="middle" font-size="12" font-weight="700" fill="#2F7A22">&lt;/&gt;</text>
+<text x="326" y="296" font-size="13" font-weight="700" fill="#102E69">Software</text>
+
+<!-- Hinweis unten, ausserhalb der Saeulen: Bergbau ungeklaert -->
+<rect x="10" y="336" width="380" height="80" rx="8" fill="#FFF4E5" stroke="#B35A00" stroke-width="1.5"/>
+<!-- Bagger im Tagebau -->
+<g transform="translate(-50,100)">
+<path d="M72,290 L82,276 H122 L128,290" fill="#d7c3a3"/>
+<rect x="80" y="266" width="32" height="9" rx="4.5" fill="#102E69"/>
+<rect x="84" y="250" width="20" height="16" fill="#102E69"/>
+<polyline points="104,256 116,240 126,256" fill="none" stroke="#102E69" stroke-width="3.5" stroke-linejoin="round"/>
+<polygon points="122,256 130,256 128,266 120,264" fill="#102E69"/>
+</g>
+<text x="50" y="406" text-anchor="middle" font-size="12" font-weight="700" fill="#B35A00">Tagebau ?</text>
+<g font-size="12" fill="#B35A00">
+<text x="94" y="355" font-weight="700">⚠ Tagebau/Bergbau: ungeklärt</text>
+<text x="94" y="373">Lexikon (Urproduktion) → primär</text>
+<text x="94" y="391">Amtliche Statistik → sekundär</text>
+<text x="94" y="409">Nachfragen, in der Klausur begründen</text>
+</g>
+</svg>

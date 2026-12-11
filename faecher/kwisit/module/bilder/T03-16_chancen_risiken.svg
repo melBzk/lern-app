@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 424" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222" role="img">
+<title>Waage der Globalisierung im Gleichgewicht, darüber eine Weltkugel. Linke Schale grün, Chancen: günstige Einkaufspreise, Kostenvorteile anderer Länder nutzen, besserer Lebensstandard in Entwicklungsländern. Rechte Schale rot, Risiken: mehr Umweltprobleme, Arbeitslosigkeit in Hochlohnländern, sinkende Sozialstandards in den bisherigen Industrieländern.</title>
+<rect width="400" height="424" fill="#fff"/>
+<!-- Weltkugel -->
+<g transform="translate(200,32)"><circle r="24" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/><ellipse rx="10" ry="24" fill="none" stroke="#102E69" stroke-width="1.2"/><line x1="-24" y1="0" x2="24" y2="0" stroke="#102E69" stroke-width="1.2"/></g>
+<!-- Gestell -->
+<polygon points="200,60 190,76 210,76" fill="#4B5563"/>
+<rect x="196" y="76" width="8" height="330" fill="#4B5563"/>
+<rect x="160" y="404" width="80" height="12" rx="4" fill="#4B5563"/>
+<rect x="10" y="76" width="380" height="6" rx="3" fill="#4B5563"/>
+<g stroke="#4B5563" stroke-width="2"><line x1="14" y1="82" x2="14" y2="330"/><line x1="186" y1="82" x2="186" y2="330"/><line x1="214" y1="82" x2="214" y2="330"/><line x1="386" y1="82" x2="386" y2="330"/></g>
+<!-- Schalen -->
+<rect x="8" y="330" width="184" height="9" rx="4" fill="#2F7A22"/>
+<rect x="208" y="330" width="184" height="9" rx="4" fill="#B91C1C"/>
+<text x="100" y="114" text-anchor="middle" font-size="19" font-weight="700" fill="#2F7A22">Chancen</text>
+<text x="300" y="114" text-anchor="middle" font-size="19" font-weight="700" fill="#B91C1C">Risiken</text>
+<g fill="#E7F3E3" stroke="#2F7A22" stroke-width="2">
+<rect x="22" y="128" width="156" height="62" rx="8"/><rect x="22" y="196" width="156" height="62" rx="8"/><rect x="22" y="264" width="156" height="62" rx="8"/>
+</g>
+<g fill="#FEE2E2" stroke="#B91C1C" stroke-width="2">
+<rect x="222" y="128" width="156" height="62" rx="8"/><rect x="222" y="196" width="156" height="62" rx="8"/><rect x="222" y="264" width="156" height="62" rx="8"/>
+</g>
+<g font-size="13" text-anchor="middle" fill="#1F5216">
+<text x="100" y="155">günstige</text><text x="100" y="173">Einkaufspreise</text>
+<text x="100" y="223">Kostenvorteile</text><text x="100" y="241">anderer Länder nutzen</text>
+<text x="100" y="291">besserer Lebensstandard</text><text x="100" y="309">in Entwicklungsländern</text>
+</g>
+<g font-size="13" text-anchor="middle" fill="#7F1D1D">
+<text x="300" y="155">mehr</text><text x="300" y="173">Umweltprobleme</text>
+<text x="300" y="223">Arbeitslosigkeit in</text><text x="300" y="241">Hochlohnländern</text>
+<text x="300" y="284" font-size="12">sinkende</text><text x="300" y="300" font-size="12">Sozialstandards in</text><text x="300" y="316" font-size="12">Industrieländern</text>
+</g>
+</svg>

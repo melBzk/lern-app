@@ -1,8 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
-<title>Kündigen nach der Probezeit: drei Türen. Tür 1, rot: wichtiger Grund, sofort und ohne Frist; Betrieb und Azubi dürfen das; Beispiel Betrieb kündigt wegen Unterschlagung, Azubi kündigt wegen ständigem Mobbing. Tür 2, orange, nur für den Azubi: 4 Wochen Frist, um die Ausbildung aufzugeben oder den Beruf zu wechseln. Tür 3, grün, Betrieb und Azubi gemeinsam: Aufhebungsvertrag, beide sind einverstanden, keine Kündigung, sondern Einigung. Darunter ein Stempel: Kündigung schriftlich und mit Grund, keine E-Mail.</title>
-<rect width="400" height="600" fill="#fff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 690" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Kündigen nach der Probezeit: Vor allen Türen ein Schild: Unter 18? Dann müssen die Eltern vorher zustimmen – am sichersten unterschreiben sie mit. Danach drei Türen. Tür 1, rot: wichtiger Grund, sofort und ohne Frist; Betrieb und Azubi dürfen das; Beispiel Betrieb kündigt wegen Unterschlagung, Azubi kündigt wegen ständigem Mobbing. Tür 2, orange, nur für den Azubi: 4 Wochen Frist, um die Ausbildung aufzugeben oder den Beruf zu wechseln. Tür 3, grün, Betrieb und Azubi gemeinsam: Aufhebungsvertrag, beide sind einverstanden, keine Kündigung, sondern Einigung. Darunter ein Stempel: Kündigung schriftlich und mit Grund, keine E-Mail.</title>
+<rect width="400" height="690" fill="#fff"/>
 <text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Kündigen nach der Probezeit</text>
 
+<!-- Schild unter 18 -->
+<rect x="10" y="40" width="380" height="80" rx="10" fill="#e8eef8" stroke="#102E69" stroke-width="2"/>
+<g fill="#102E69">
+<circle cx="36" cy="64" r="9"/><path d="M22,102 v-18 a14,14 0 0 1 28,0 v18 Z"/>
+<circle cx="64" cy="66" r="8"/><path d="M52,102 v-16 a12,12 0 0 1 24,0 v16 Z"/>
+</g>
+<g transform="translate(92,100) rotate(-45)"><rect x="0" y="-4" width="30" height="8" rx="1" fill="#E07B00"/><path d="M30,-4 L40,0 L30,4 Z" fill="#222"/></g>
+<text x="128" y="66" font-size="16" font-weight="700" fill="#102E69">Unter 18?</text>
+<text x="128" y="88" font-size="14">Eltern müssen <tspan font-weight="700">vorher zustimmen</tspan></text>
+<text x="128" y="108" font-size="13">am sichersten: <tspan font-weight="700">mit unterschreiben</tspan></text>
+<g transform="translate(0,88)">
 <!-- Tuer 1 -->
 <rect x="10" y="42" width="380" height="150" rx="10" fill="#fdecea" stroke="#c62828" stroke-width="2"/>
 <path d="M22,180 v-90 a32,32 0 0 1 64,0 v90 Z" fill="#c62828"/>
@@ -41,4 +52,5 @@
 <rect x="30" y="508" width="340" height="80" rx="8" fill="#fff" stroke="#c62828" stroke-width="3" stroke-dasharray="8 5"/>
 <text x="200" y="538" text-anchor="middle" font-size="16" font-weight="700" fill="#c62828">Kündigung: schriftlich + mit Grund</text>
 <text x="200" y="564" text-anchor="middle" font-size="14" fill="#c62828">keine E-Mail, keine Messenger-Nachricht</text>
+</g>
 </svg>

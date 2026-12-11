@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Urlaub: Gesetz oder Tarifvertrag? Oben zwei Wochenstreifen. Werktage nach dem Gesetz: Montag bis Samstag, 6 Tage, Sonntag nicht. Arbeitstage nach dem Tarif: Montag bis Freitag, 5 Tage, Samstag und Sonntag nicht. Darunter eine Waage: links Gesetz 25 Werktage, umgerechnet etwa 20,8 Arbeitstage, mit Schild Gesetz gleich mindestens; rechts Tarif 30 Arbeitstage. Die rechte Seite hängt tiefer. Ergebnis: es gilt 30 Tage.</title>
+<rect width="400" height="560" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700">Urlaub: Gesetz oder Tarif?</text>
+
+<!-- Streifen 1 Werktage -->
+<text x="14" y="58" font-size="15" font-weight="700" fill="#102E69">Werktage (Gesetz) = 6 pro Woche</text>
+<g font-size="13" font-weight="700" text-anchor="middle">
+<rect x="14" y="68" width="48" height="34" rx="5" fill="#102E69"/><text x="38" y="90" fill="#fff">Mo</text>
+<rect x="68" y="68" width="48" height="34" rx="5" fill="#102E69"/><text x="92" y="90" fill="#fff">Di</text>
+<rect x="122" y="68" width="48" height="34" rx="5" fill="#102E69"/><text x="146" y="90" fill="#fff">Mi</text>
+<rect x="176" y="68" width="48" height="34" rx="5" fill="#102E69"/><text x="200" y="90" fill="#fff">Do</text>
+<rect x="230" y="68" width="48" height="34" rx="5" fill="#102E69"/><text x="254" y="90" fill="#fff">Fr</text>
+<rect x="284" y="68" width="48" height="34" rx="5" fill="#102E69"/><text x="308" y="90" fill="#fff">Sa</text>
+<rect x="338" y="68" width="48" height="34" rx="5" fill="#ddd"/><text x="362" y="90" fill="#777">So</text>
+</g>
+
+<!-- Streifen 2 Arbeitstage -->
+<text x="14" y="134" font-size="15" font-weight="700" fill="#2F7A22">Arbeitstage (Tarif) = 5 pro Woche</text>
+<g font-size="13" font-weight="700" text-anchor="middle">
+<rect x="14" y="144" width="48" height="34" rx="5" fill="#2F7A22"/><text x="38" y="166" fill="#fff">Mo</text>
+<rect x="68" y="144" width="48" height="34" rx="5" fill="#2F7A22"/><text x="92" y="166" fill="#fff">Di</text>
+<rect x="122" y="144" width="48" height="34" rx="5" fill="#2F7A22"/><text x="146" y="166" fill="#fff">Mi</text>
+<rect x="176" y="144" width="48" height="34" rx="5" fill="#2F7A22"/><text x="200" y="166" fill="#fff">Do</text>
+<rect x="230" y="144" width="48" height="34" rx="5" fill="#2F7A22"/><text x="254" y="166" fill="#fff">Fr</text>
+<rect x="284" y="144" width="48" height="34" rx="5" fill="#ddd"/><text x="308" y="166" fill="#777">Sa</text>
+<rect x="338" y="144" width="48" height="34" rx="5" fill="#ddd"/><text x="362" y="166" fill="#777">So</text>
+</g>
+
+<!-- Waage -->
+<path d="M200,232 L180,470 L220,470 Z" fill="#555"/>
+<rect x="150" y="466" width="100" height="10" rx="4" fill="#555"/>
+<line x1="60" y1="240" x2="340" y2="290" stroke="#555" stroke-width="6" stroke-linecap="round"/>
+<circle cx="200" cy="265" r="8" fill="#555"/>
+<!-- linke Schale (oben) -->
+<line x1="60" y1="240" x2="22" y2="300" stroke="#555" stroke-width="2"/>
+<line x1="60" y1="240" x2="148" y2="300" stroke="#555" stroke-width="2"/>
+<rect x="12" y="300" width="146" height="76" rx="8" fill="#e8eef8" stroke="#102E69" stroke-width="2"/>
+<text x="85" y="322" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">Gesetz</text>
+<text x="85" y="344" text-anchor="middle" font-size="14" font-weight="700">25 Werktage</text>
+<text x="85" y="366" text-anchor="middle" font-size="13">≈ 20,8 Arbeitstage</text>
+<!-- Schild mindestens -->
+<line x1="50" y1="376" x2="50" y2="396" stroke="#102E69" stroke-width="2"/>
+<rect x="12" y="396" width="146" height="30" rx="6" fill="#102E69"/>
+<text x="85" y="416" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Gesetz = mindestens</text>
+<!-- rechte Schale (tiefer) -->
+<line x1="340" y1="290" x2="252" y2="350" stroke="#555" stroke-width="2"/>
+<line x1="340" y1="290" x2="378" y2="350" stroke="#555" stroke-width="2"/>
+<rect x="242" y="350" width="146" height="70" rx="8" fill="#f1f9ed" stroke="#2F7A22" stroke-width="3"/>
+<text x="315" y="374" text-anchor="middle" font-size="14" font-weight="700" fill="#2F7A22">Tarif</text>
+<text x="315" y="398" text-anchor="middle" font-size="14" font-weight="700">30 Arbeitstage</text>
+
+<!-- Ergebnis -->
+<rect x="242" y="430" width="146" height="44" rx="22" fill="#2F7A22"/>
+<path d="M258,452 l8,8 l14,-16" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="334" y="458" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">gilt: 30 Tage</text>
+
+<text x="200" y="510" text-anchor="middle" font-size="14">Erst in <tspan font-weight="700">gleiche Einheit</tspan> umrechnen:</text>
+<text x="200" y="532" text-anchor="middle" font-size="14">25 ÷ 6 × 5 ≈ 20,8 – dann vergleichen</text>
+</svg>

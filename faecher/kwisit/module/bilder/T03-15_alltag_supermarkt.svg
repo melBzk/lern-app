@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 494" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222" role="img">
+<title>Supermarkt-Kette als Pyramide. Top: Geschäftsführerin in der Zentrale sagt: Wir eröffnen 5 neue Filialen. Middle: je Filiale ein Filialleiter, er fragt: Wer arbeitet am Samstag? Lower: Gruppenleiterin Kasse sagt: Kasse 3 aufmachen! Ausführung: Kassiererin, Regal-Auffüller, Aushilfe; die Kassiererin sagt: Das macht 12,50 Euro.</title>
+<rect width="400" height="494" fill="#fff"/>
+<text x="200.0" y="26.0" font-size="18" font-weight="700" fill="#102E69" text-anchor="middle">Die Supermarkt-Kette</text>
+<rect x="6" y="75" width="86" height="26" rx="13" fill="#102E69"/>
+<text x="49.0" y="93.0" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">Top</text>
+<rect x="104" y="58" width="44" height="58" fill="#102E69"/>
+<rect x="112" y="64" width="10" height="10" fill="#fff"/>
+<rect x="130" y="64" width="10" height="10" fill="#fff"/>
+<rect x="112" y="80" width="10" height="10" fill="#fff"/>
+<rect x="130" y="80" width="10" height="10" fill="#fff"/>
+<rect x="112" y="96" width="10" height="10" fill="#fff"/>
+<rect x="130" y="96" width="10" height="10" fill="#fff"/>
+<text x="126.0" y="132.0" font-size="12" font-weight="400" fill="#4B5563" text-anchor="middle">Zentrale</text>
+<circle cx="218.0" cy="90.0" r="7.0" fill="#102E69"/>
+<path d="M206.0,116.0 Q206.0,99.0 218.0,99.0 Q230.0,99.0 230.0,116.0 Z" fill="#102E69"/>
+<text x="218.0" y="132.0" font-size="12" font-weight="700" fill="#222" text-anchor="middle">Geschäftsführerin</text>
+<rect x="272" y="50" width="122" height="46" rx="10" fill="#FFFFFF" stroke="#102E69" stroke-width="1.5"/>
+<polygon points="272.0,78.0 272.0,88.0 234.0,88.0" fill="#FFFFFF" stroke="#102E69" stroke-width="1.5" stroke-linejoin="round"/>
+<line x1="272.0" y1="79.5" x2="272.0" y2="86.5" stroke="#FFFFFF" stroke-width="2.5"/>
+<text x="333.0" y="69.0" font-size="13" font-weight="400" fill="#222" text-anchor="middle">Wir eröffnen</text>
+<text x="333.0" y="86.0" font-size="13" font-weight="400" fill="#222" text-anchor="middle">5 neue Filialen.</text>
+<line x1="6" y1="144" x2="394" y2="144" stroke="#E5E7EB" stroke-width="1.5"/>
+<rect x="6" y="183" width="86" height="26" rx="13" fill="#2B4C8C"/>
+<text x="49.0" y="201.0" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">Middle</text>
+<rect x="106" y="166" width="50" height="34" fill="#EEF2F9" stroke="#102E69" stroke-width="1.5"/>
+<rect x="103" y="158" width="56" height="10" fill="#2F7A22"/>
+<rect x="124.0" y="182" width="14" height="18" fill="#102E69"/>
+<circle cx="131.0" cy="217.7" r="3.9" fill="#2B4C8C"/>
+<path d="M124.4,232.0 Q124.4,222.6 131.0,222.6 Q137.6,222.6 137.6,232.0 Z" fill="#2B4C8C"/>
+<rect x="166" y="166" width="50" height="34" fill="#EEF2F9" stroke="#102E69" stroke-width="1.5"/>
+<rect x="163" y="158" width="56" height="10" fill="#2F7A22"/>
+<rect x="184.0" y="182" width="14" height="18" fill="#102E69"/>
+<circle cx="191.0" cy="217.7" r="3.9" fill="#2B4C8C"/>
+<path d="M184.4,232.0 Q184.4,222.6 191.0,222.6 Q197.6,222.6 197.6,232.0 Z" fill="#2B4C8C"/>
+<rect x="226" y="166" width="50" height="34" fill="#EEF2F9" stroke="#102E69" stroke-width="1.5"/>
+<rect x="223" y="158" width="56" height="10" fill="#2F7A22"/>
+<rect x="244.0" y="182" width="14" height="18" fill="#102E69"/>
+<circle cx="251.0" cy="217.7" r="3.9" fill="#2B4C8C"/>
+<path d="M244.4,232.0 Q244.4,222.6 251.0,222.6 Q257.6,222.6 257.6,232.0 Z" fill="#2B4C8C"/>
+<text x="186.0" y="250.0" font-size="12" font-weight="700" fill="#222" text-anchor="middle">je Filiale ein Filialleiter</text>
+<rect x="286" y="158" width="108" height="46" rx="10" fill="#FFFFFF" stroke="#102E69" stroke-width="1.5"/>
+<polygon points="300.0,204.0 310.0,204.0 260.0,222.0" fill="#FFFFFF" stroke="#102E69" stroke-width="1.5" stroke-linejoin="round"/>
+<line x1="301.5" y1="204.0" x2="308.5" y2="204.0" stroke="#FFFFFF" stroke-width="2.5"/>
+<text x="340.0" y="177.1" font-size="13" font-weight="400" fill="#222" text-anchor="middle">Wer arbeitet</text>
+<text x="340.0" y="194.1" font-size="13" font-weight="400" fill="#222" text-anchor="middle">am Samstag?</text>
+<line x1="6" y1="262" x2="394" y2="262" stroke="#E5E7EB" stroke-width="1.5"/>
+<rect x="6" y="293" width="86" height="26" rx="13" fill="#5A78B5"/>
+<text x="49.0" y="311.0" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">Lower</text>
+<circle cx="150.0" cy="296.0" r="7.0" fill="#5A78B5"/>
+<path d="M138.0,322.0 Q138.0,305.0 150.0,305.0 Q162.0,305.0 162.0,322.0 Z" fill="#5A78B5"/>
+<text x="150.0" y="340.0" font-size="12" font-weight="700" fill="#222" text-anchor="middle">Gruppenleiterin Kasse</text>
+<rect x="230" y="280" width="164" height="34" rx="10" fill="#FFFFFF" stroke="#102E69" stroke-width="1.5"/>
+<polygon points="230.0,296.0 230.0,306.0 168.0,304.0" fill="#FFFFFF" stroke="#102E69" stroke-width="1.5" stroke-linejoin="round"/>
+<line x1="230.0" y1="297.5" x2="230.0" y2="304.5" stroke="#FFFFFF" stroke-width="2.5"/>
+<text x="312.0" y="301.6" font-size="13" font-weight="400" fill="#222" text-anchor="middle">Kasse 3 aufmachen!</text>
+<line x1="6" y1="354" x2="394" y2="354" stroke="#E5E7EB" stroke-width="1.5"/>
+<rect x="6" y="387" width="86" height="26" rx="13" fill="#E5E7EB"/>
+<text x="49.0" y="405.0" font-size="13" font-weight="700" fill="#222" text-anchor="middle">Ausführung</text>
+<circle cx="130.0" cy="386.6" r="6.3" fill="#6B7280"/>
+<path d="M119.2,410.0 Q119.2,394.7 130.0,394.7 Q140.8,394.7 140.8,410.0 Z" fill="#6B7280"/>
+<text x="130.0" y="428.0" font-size="12" font-weight="700" fill="#222" text-anchor="middle">Kassiererin</text>
+<circle cx="222.0" cy="386.6" r="6.3" fill="#6B7280"/>
+<path d="M211.2,410.0 Q211.2,394.7 222.0,394.7 Q232.8,394.7 232.8,410.0 Z" fill="#6B7280"/>
+<text x="222.0" y="428.0" font-size="12" font-weight="700" fill="#222" text-anchor="middle">Regal-Auffüller</text>
+<circle cx="318.0" cy="386.6" r="6.3" fill="#6B7280"/>
+<path d="M307.2,410.0 Q307.2,394.7 318.0,394.7 Q328.8,394.7 328.8,410.0 Z" fill="#6B7280"/>
+<text x="318.0" y="428.0" font-size="12" font-weight="700" fill="#222" text-anchor="middle">Aushilfe</text>
+<rect x="96" y="448" width="150" height="34" rx="10" fill="#FFFFFF" stroke="#102E69" stroke-width="1.5"/>
+<polygon points="124.0,448.0 134.0,448.0 124.0,432.0" fill="#FFFFFF" stroke="#102E69" stroke-width="1.5" stroke-linejoin="round"/>
+<line x1="125.5" y1="448.0" x2="132.5" y2="448.0" stroke="#FFFFFF" stroke-width="2.5"/>
+<text x="171.0" y="469.6" font-size="13" font-weight="400" fill="#222" text-anchor="middle">Das macht 12,50 €.</text>
+</svg>

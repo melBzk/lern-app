@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 408" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222" role="img">
+<title>Stellenpyramide mit vier Stockwerken. Oben schmal Top-Management, Beispiele Vorstand und Geschäftsführer. Darunter Middle Management, Beispiele Abteilungsleiter und Filialleiter. Darunter Lower Management, Beispiel Gruppenleiter. Unten breit und grau die Ausführungsebene, kein Management, Beispiele Sachbearbeiter, Arbeiter, Hilfskräfte. Rechts zwei Keile: Führungsaufgaben oben breit, nach unten spitz; Sachaufgaben unten breit, nach oben spitz. Keil breit heißt viel davon: oben viel Führung, unten viel Sacharbeit.</title>
+<rect width="400" height="408" fill="#fff"/>
+<text x="200.0" y="28.0" font-size="18" font-weight="700" fill="#102E69" text-anchor="middle">Die Stellenpyramide</text>
+<polygon points="181.8,53.0 282.2,53.0 294.8,126.0 169.2,126.0" fill="#102E69" stroke="none" stroke-width="1.5"/>
+<text x="232.0" y="81.5" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">Top-</text>
+<text x="232.0" y="97.5" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">Management</text>
+<text x="232.0" y="113.5" font-size="11" font-weight="400" fill="#fff" text-anchor="middle">(oben)</text>
+<circle cx="16.0" cy="75.9" r="4.2" fill="#4B5563"/>
+<path d="M8.8,91.5 Q8.8,81.3 16.0,81.3 Q23.2,81.3 23.2,91.5 Z" fill="#4B5563"/>
+<text x="30.0" y="85.5" font-size="12" font-weight="400" fill="#222" text-anchor="start">Vorstand ·</text>
+<text x="30.0" y="101.5" font-size="12" font-weight="400" fill="#222" text-anchor="start">Geschäftsführer</text>
+<polygon points="168.8,128.0 295.2,128.0 307.8,201.0 156.2,201.0" fill="#2B4C8C" stroke="none" stroke-width="1.5"/>
+<text x="232.0" y="156.5" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">Middle</text>
+<text x="232.0" y="172.5" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">Management</text>
+<text x="232.0" y="188.5" font-size="11" font-weight="400" fill="#fff" text-anchor="middle">(mittel)</text>
+<circle cx="16.0" cy="150.9" r="4.2" fill="#4B5563"/>
+<path d="M8.8,166.5 Q8.8,156.3 16.0,156.3 Q23.2,156.3 23.2,166.5 Z" fill="#4B5563"/>
+<text x="30.0" y="160.5" font-size="12" font-weight="400" fill="#222" text-anchor="start">Abteilungsleiter ·</text>
+<text x="30.0" y="176.5" font-size="12" font-weight="400" fill="#222" text-anchor="start">Filialleiter</text>
+<polygon points="155.8,203.0 308.2,203.0 320.8,276.0 143.2,276.0" fill="#5A78B5" stroke="none" stroke-width="1.5"/>
+<text x="232.0" y="231.5" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">Lower</text>
+<text x="232.0" y="247.5" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">Management</text>
+<text x="232.0" y="263.5" font-size="11" font-weight="400" fill="#fff" text-anchor="middle">(unten)</text>
+<circle cx="16.0" cy="225.9" r="4.2" fill="#4B5563"/>
+<path d="M8.8,241.5 Q8.8,231.3 16.0,231.3 Q23.2,231.3 23.2,241.5 Z" fill="#4B5563"/>
+<text x="30.0" y="243.5" font-size="12" font-weight="400" fill="#222" text-anchor="start">Gruppenleiter</text>
+<polygon points="142.8,278.0 321.2,278.0 333.8,351.0 130.2,351.0" fill="#E5E7EB" stroke="#9CA3AF" stroke-width="1.5"/>
+<text x="232.0" y="306.5" font-size="14" font-weight="700" fill="#222" text-anchor="middle">Ausführungs-</text>
+<text x="232.0" y="322.5" font-size="14" font-weight="700" fill="#222" text-anchor="middle">ebene</text>
+<text x="232.0" y="338.5" font-size="11" font-weight="400" fill="#222" text-anchor="middle">(kein Management)</text>
+<circle cx="16.0" cy="300.9" r="4.2" fill="#4B5563"/>
+<path d="M8.8,316.5 Q8.8,306.3 16.0,306.3 Q23.2,306.3 23.2,316.5 Z" fill="#4B5563"/>
+<text x="30.0" y="302.5" font-size="12" font-weight="400" fill="#222" text-anchor="start">Sachbearbeiter ·</text>
+<text x="30.0" y="318.5" font-size="12" font-weight="400" fill="#222" text-anchor="start">Arbeiter ·</text>
+<text x="30.0" y="334.5" font-size="12" font-weight="400" fill="#222" text-anchor="start">Hilfskräfte</text>
+<polygon points="340,52 368,52 354,352" fill="#2F7A22"/>
+<text x="354.0" y="60.0" font-size="12" font-weight="700" fill="#fff" text-anchor="end" transform="rotate(-90 354 60)" dy="4">Führungsaufgaben</text>
+<polygon points="384,52 370,352 398,352" fill="#C2410C"/>
+<text x="384.0" y="344.0" font-size="12" font-weight="700" fill="#fff" text-anchor="start" transform="rotate(-90 384 344)" dy="4">Sachaufgaben</text>
+<text x="200.0" y="376.0" font-size="13" font-weight="400" fill="#4B5563" text-anchor="middle">Keil breit = viel davon:</text>
+<text x="200.0" y="394.0" font-size="13" font-weight="400" fill="#222" text-anchor="middle">oben viel <tspan fill="#2F7A22" font-weight="700">Führung</tspan>, unten viel <tspan fill="#C2410C" font-weight="700">Sacharbeit</tspan></text>
+</svg>

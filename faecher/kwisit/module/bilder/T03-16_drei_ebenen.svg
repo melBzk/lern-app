@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222" role="img">
+<title>Drei Ebenen der Arbeitsteilung, von klein nach groß. 1 betrieblich, im Betrieb: ein Haus mit drei Türen Einkauf, Lager, Verkauf; Beispiel: Einkauf bestellt, Lager prüft die Ware. 2 überbetrieblich, zwischen Betrieben: Chip-Hersteller, dann PC-Bau, dann Fachhandel; Beispiel: Chip-Hersteller, PC-Hersteller, Fachhandel. 3 international, zwischen Ländern: Weltkugel mit drei Orten Chips, Montage, Verkauf; Beispiel: Chips aus Asien, Verkauf in Deutschland.</title>
+<defs>
+<marker id="pf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#102E69"/></marker>
+<g id="fab"><rect x="-26" y="-14" width="52" height="34" fill="#102E69"/><polygon points="-26,-14 -26,-28 -10,-14 -10,-28 6,-14 6,-28 22,-14 26,-14" fill="#102E69"/><rect x="14" y="-38" width="8" height="24" fill="#102E69"/><rect x="-6" y="4" width="12" height="16" fill="#fff"/></g>
+</defs>
+<rect width="400" height="560" fill="#fff"/>
+
+<!-- Ebene 1 -->
+<rect x="6" y="6" width="388" height="170" rx="10" fill="#F9FAFB" stroke="#C7CCD4" stroke-width="1.5"/>
+<circle cx="28" cy="29" r="13" fill="#102E69"/><text x="28" y="34" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">1</text>
+<text x="50" y="35" font-size="17" font-weight="700" fill="#102E69">betrieblich</text>
+<text x="152" y="35" font-size="14" fill="#4B5563">– im Betrieb</text>
+<polygon points="200,52 90,84 310,84" fill="#102E69"/>
+<rect x="100" y="84" width="200" height="56" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+<g fill="#fff" stroke="#102E69" stroke-width="1.5"><rect x="108" y="96" width="56" height="44" rx="3"/><rect x="172" y="96" width="56" height="44" rx="3"/><rect x="236" y="96" width="56" height="44" rx="3"/></g>
+<g font-size="12" font-weight="700" text-anchor="middle" fill="#102E69"><text x="136" y="122">Einkauf</text><text x="200" y="122">Lager</text><text x="264" y="122">Verkauf</text></g>
+<text x="200" y="164" text-anchor="middle" font-size="13" fill="#4B5563">IT: Einkauf bestellt, Lager prüft die Ware</text>
+
+<!-- Ebene 2 -->
+<rect x="6" y="190" width="388" height="170" rx="10" fill="#F9FAFB" stroke="#C7CCD4" stroke-width="1.5"/>
+<circle cx="28" cy="213" r="13" fill="#102E69"/><text x="28" y="218" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">2</text>
+<text x="50" y="219" font-size="17" font-weight="700" fill="#102E69">überbetrieblich</text>
+<text x="190" y="219" font-size="14" fill="#4B5563">– zwischen Betrieben</text>
+<use href="#fab" transform="translate(76,282)"/>
+<use href="#fab" transform="translate(200,282)"/>
+<!-- Laden -->
+<rect x="298" y="262" width="52" height="40" fill="#102E69"/>
+<path d="M292,262 L356,262 L350,250 L298,250 Z" fill="#2F7A22"/>
+<rect x="306" y="272" width="16" height="12" fill="#fff"/><rect x="328" y="282" width="12" height="20" fill="#fff"/>
+<g stroke="#102E69" stroke-width="2.5" marker-end="url(#pf)"><line x1="110" y1="282" x2="164" y2="282"/><line x1="234" y1="282" x2="288" y2="282"/></g>
+<g font-size="13" font-weight="700" text-anchor="middle" fill="#102E69"><text x="76" y="322">Chips</text><text x="200" y="322">PC-Bau</text><text x="324" y="322">Fachhandel</text></g>
+<text x="200" y="348" text-anchor="middle" font-size="13" fill="#4B5563">IT: Chip-Hersteller beliefert PC-Hersteller</text>
+
+<!-- Ebene 3 -->
+<rect x="6" y="374" width="388" height="180" rx="10" fill="#F9FAFB" stroke="#C7CCD4" stroke-width="1.5"/>
+<circle cx="28" cy="397" r="13" fill="#102E69"/><text x="28" y="402" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">3</text>
+<text x="50" y="403" font-size="17" font-weight="700" fill="#102E69">international</text>
+<text x="170" y="403" font-size="14" fill="#4B5563">– zwischen Ländern</text>
+<circle cx="200" cy="472" r="40" fill="#EEF2F9" stroke="#102E69" stroke-width="2"/>
+<ellipse cx="200" cy="472" rx="16" ry="40" fill="none" stroke="#102E69" stroke-width="1.2"/>
+<line x1="160" y1="472" x2="240" y2="472" stroke="#102E69" stroke-width="1.2"/>
+<path d="M166,452 Q200,446 234,452 M166,492 Q200,498 234,492" fill="none" stroke="#102E69" stroke-width="1.2"/>
+<!-- Orte -->
+<g fill="#2F7A22"><circle cx="76" cy="472" r="8"/><circle cx="200" cy="432" r="8"/><circle cx="324" cy="472" r="8"/></g>
+<g stroke="#2F7A22" stroke-width="2.5" fill="none" marker-end="url(#pf)">
+<path d="M84,466 Q130,432 188,432"/><path d="M212,432 Q270,432 316,466"/>
+</g>
+<g font-size="13" font-weight="700" text-anchor="middle" fill="#102E69"><text x="76" y="496">Chips</text><text x="324" y="496">Verkauf</text><text x="250" y="426" text-anchor="start">Montage</text></g>
+<text x="200" y="540" text-anchor="middle" font-size="13" fill="#4B5563">IT: Chips aus Asien, Verkauf in Deutschland</text>
+</svg>

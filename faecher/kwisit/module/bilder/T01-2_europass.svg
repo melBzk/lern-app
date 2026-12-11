@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 624" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222" role="img">
+<title>Ausland und Europass. Oben: Eine Auszubildende mit Koffer geht vom Betrieb zu einem Betrieb im Ausland; Schild: höchstens ein Viertel der Ausbildungsdauer; die EU fördert das mit Erasmus+. Mitte: Mappe Europass, kostenlos, 0 Euro, mit fünf Teilen: Profil, Lebenslauf, Mobilität – dokumentiert, was du im Ausland gelernt hast, erstellt von der entsendenden Einrichtung mit der Gastorganisation –, Zeugniserläuterung, Diploma Supplement für die Hochschule. Unten drei rote Kreuze: keine Pflicht, beglaubigt nichts, Sprachen nur Selbsteinschätzung.</title>
+<defs>
+<g id="p"><circle cx="0" cy="-15" r="8"/><path d="M-12,12 Q-12,-5 0,-5 Q12,-5 12,12 Z"/></g>
+<g id="haus"><polygon points="0,-30 -30,-8 30,-8" fill="#102E69"/><rect x="-24" y="-8" width="48" height="36" fill="#102E69"/><rect x="-16" y="0" width="10" height="10" fill="#fff"/><rect x="6" y="0" width="10" height="10" fill="#fff"/><rect x="-5" y="14" width="10" height="14" fill="#fff"/></g>
+<g id="x"><circle r="11" fill="#B91C1C"/><path d="M-5,-5 L5,5 M5,-5 L-5,5" stroke="#fff" stroke-width="3" stroke-linecap="round"/></g>
+<marker id="pf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#102E69"/></marker>
+</defs>
+<rect width="400" height="624" fill="#fff"/>
+
+<!-- Ausland -->
+<rect x="6" y="6" width="388" height="196" rx="10" fill="#F9FAFB" stroke="#C7CCD4" stroke-width="1.5"/>
+<text x="20" y="30" font-size="16" font-weight="700" fill="#102E69">Ausbildung teilweise im Ausland</text>
+<use href="#haus" transform="translate(54,98)"/>
+<use href="#haus" transform="translate(346,98)"/>
+<text x="54" y="146" text-anchor="middle" font-size="13" fill="#4B5563">Betrieb</text>
+<text x="346" y="146" text-anchor="middle" font-size="13" fill="#4B5563">Betrieb im</text>
+<text x="346" y="162" text-anchor="middle" font-size="13" fill="#4B5563">Ausland</text>
+<rect x="104" y="44" width="192" height="44" rx="8" fill="#FFF7ED" stroke="#C2410C" stroke-width="2"/>
+<circle cx="126" cy="66" r="13" fill="#fff" stroke="#C2410C" stroke-width="1.5"/>
+<path d="M126,66 L126,53 A13,13 0 0 1 139,66 Z" fill="#C2410C"/>
+<text x="148" y="62" font-size="14" font-weight="700" fill="#C2410C">höchstens 1/4</text>
+<text x="148" y="80" font-size="12.5" fill="#222">der Ausbildungsdauer</text>
+<line x1="92" y1="104" x2="306" y2="104" stroke="#102E69" stroke-width="3" marker-end="url(#pf)"/>
+<use href="#p" transform="translate(190,140)" fill="#102E69"/>
+<g transform="translate(212,146)"><rect x="-9" y="-10" width="18" height="20" rx="3" fill="#C2410C"/><path d="M-4,-10 L-4,-15 L4,-15 L4,-10" fill="none" stroke="#C2410C" stroke-width="2.5"/></g>
+<text x="200" y="188" text-anchor="middle" font-size="13" fill="#4B5563">Die EU fördert das: <tspan font-weight="700" fill="#102E69">Erasmus+</tspan></text>
+
+<!-- Mappe -->
+<path d="M20,240 L20,228 Q20,220 28,220 L130,220 Q138,220 142,228 L146,240 Z" fill="#102E69"/>
+<text x="30" y="236" font-size="15" font-weight="700" fill="#fff">Europass</text>
+<rect x="20" y="240" width="360" height="262" rx="8" fill="#EEF2F9" stroke="#102E69" stroke-width="2.5"/>
+<!-- Preisschild -->
+<g transform="translate(318,226) rotate(-8)"><path d="M-40,-14 L28,-14 L42,0 L28,14 L-40,14 Z" fill="#2F7A22"/><circle cx="28" cy="0" r="3" fill="#fff"/><text x="-8" y="5" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">0 €</text></g>
+<text x="318" y="258" text-anchor="middle" font-size="12" font-weight="700" fill="#2F7A22">kostenlos</text>
+<g fill="#fff" stroke="#9DB7EE" stroke-width="1.5">
+<rect x="34" y="268" width="332" height="32" rx="6"/><rect x="34" y="306" width="332" height="32" rx="6"/>
+<rect x="34" y="418" width="332" height="32" rx="6"/><rect x="34" y="456" width="332" height="32" rx="6"/>
+</g>
+<rect x="34" y="344" width="332" height="68" rx="6" fill="#FFF7ED" stroke="#C2410C" stroke-width="2.5"/>
+<g font-size="14" font-weight="700" fill="#102E69">
+<text x="48" y="289">Profil</text><text x="48" y="327">Lebenslauf</text>
+<text x="48" y="439">Zeugniserläuterung</text><text x="48" y="477">Diploma Supplement</text>
+</g>
+<text x="194" y="477" font-size="13" fill="#4B5563">(Hochschule)</text>
+<text x="48" y="360" font-size="15" font-weight="700" fill="#C2410C">Mobilität</text>
+<text x="48" y="377" font-size="13" fill="#222">= dokumentiert, was du im Ausland gelernt hast</text>
+<text x="48" y="392" font-size="12" fill="#4B5563">erstellt die entsendende Einrichtung</text>
+<text x="48" y="406" font-size="12" fill="#4B5563">mit der Gastorganisation</text>
+
+<!-- Kreuze -->
+<use href="#x" transform="translate(36,530)"/><text x="56" y="535" font-size="15" font-weight="700" fill="#B91C1C">keine Pflicht</text>
+<use href="#x" transform="translate(36,562)"/><text x="56" y="567" font-size="15" font-weight="700" fill="#B91C1C">beglaubigt nichts</text>
+<use href="#x" transform="translate(36,594)"/><text x="56" y="599" font-size="15" font-weight="700" fill="#B91C1C">Sprachen: nur Selbsteinschätzung</text>
+</svg>

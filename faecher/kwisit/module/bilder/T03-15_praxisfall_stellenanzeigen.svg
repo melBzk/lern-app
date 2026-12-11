@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 512" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222" role="img">
+<title>Pinnwand mit vier Stellenanzeigen Wir suchen: A Leiter oder Leiterin der IT-Abteilung, führt 3 Gruppen. B Systemintegrator oder Systemintegratorin im Support. C Gruppenleiter oder Gruppenleiterin Hotline, führt 4 Personen. D Geschäftsführer oder Geschäftsführerin für die neue Tochterfirma ByteWerk Service GmbH. Darunter eine leere Mini-Pyramide mit den Stockwerken Top, Middle, Lower, Ausführung und je einem Fragezeichen-Feld zum Zuordnen.</title>
+<rect width="400" height="512" fill="#fff"/>
+<text x="200.0" y="26.0" font-size="17" font-weight="700" fill="#102E69" text-anchor="middle">Wir suchen … – welche Ebene?</text>
+<rect x="4" y="38" width="392" height="266" rx="8" fill="#E8D9C0" stroke="#A8865A" stroke-width="2"/>
+<rect x="14" y="48" width="182" height="118" rx="3" fill="#FFFBEB" stroke="#D6B98A" stroke-width="1"/>
+<circle cx="105" cy="53" r="4.5" fill="#B91C1C"/>
+<circle cx="32.0" cy="72.0" r="12" fill="#102E69"/>
+<text x="32.0" y="76.5" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">A</text>
+<text x="52.0" y="77.0" font-size="12" font-weight="400" fill="#4B5563" text-anchor="start">Wir suchen …</text>
+<text x="105.0" y="102.0" font-size="13" font-weight="700" fill="#222" text-anchor="middle">Leiter/in der</text>
+<text x="105.0" y="119.0" font-size="13" font-weight="400" fill="#222" text-anchor="middle">IT-Abteilung</text>
+<text x="105.0" y="136.0" font-size="13" font-weight="400" fill="#222" text-anchor="middle">(führt 3 Gruppen)</text>
+<rect x="204" y="48" width="182" height="118" rx="3" fill="#FFFBEB" stroke="#D6B98A" stroke-width="1"/>
+<circle cx="295" cy="53" r="4.5" fill="#B91C1C"/>
+<circle cx="222.0" cy="72.0" r="12" fill="#102E69"/>
+<text x="222.0" y="76.5" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">B</text>
+<text x="242.0" y="77.0" font-size="12" font-weight="400" fill="#4B5563" text-anchor="start">Wir suchen …</text>
+<text x="295.0" y="102.0" font-size="13" font-weight="700" fill="#222" text-anchor="middle">Systemintegrator/in</text>
+<text x="295.0" y="119.0" font-size="13" font-weight="400" fill="#222" text-anchor="middle">im Support</text>
+<rect x="14" y="176" width="182" height="118" rx="3" fill="#FFFBEB" stroke="#D6B98A" stroke-width="1"/>
+<circle cx="105" cy="181" r="4.5" fill="#B91C1C"/>
+<circle cx="32.0" cy="200.0" r="12" fill="#102E69"/>
+<text x="32.0" y="204.5" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">C</text>
+<text x="52.0" y="205.0" font-size="12" font-weight="400" fill="#4B5563" text-anchor="start">Wir suchen …</text>
+<text x="105.0" y="230.0" font-size="13" font-weight="700" fill="#222" text-anchor="middle">Gruppenleiter/in</text>
+<text x="105.0" y="247.0" font-size="13" font-weight="400" fill="#222" text-anchor="middle">Hotline</text>
+<text x="105.0" y="264.0" font-size="13" font-weight="400" fill="#222" text-anchor="middle">(führt 4 Personen)</text>
+<rect x="204" y="176" width="182" height="118" rx="3" fill="#FFFBEB" stroke="#D6B98A" stroke-width="1"/>
+<circle cx="295" cy="181" r="4.5" fill="#B91C1C"/>
+<circle cx="222.0" cy="200.0" r="12" fill="#102E69"/>
+<text x="222.0" y="204.5" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">D</text>
+<text x="242.0" y="205.0" font-size="12" font-weight="400" fill="#4B5563" text-anchor="start">Wir suchen …</text>
+<text x="295.0" y="230.0" font-size="13" font-weight="700" fill="#222" text-anchor="middle">Geschäftsführer/in</text>
+<text x="295.0" y="247.0" font-size="13" font-weight="400" fill="#222" text-anchor="middle">für die neue Tochter-</text>
+<text x="295.0" y="264.0" font-size="13" font-weight="400" fill="#222" text-anchor="middle">firma ByteWerk</text>
+<text x="295.0" y="281.0" font-size="13" font-weight="400" fill="#222" text-anchor="middle">Service GmbH</text>
+<text x="200.0" y="330.0" font-size="13" font-weight="700" fill="#102E69" text-anchor="middle">Ordne zu: Welcher Buchstabe gehört wohin?</text>
+<polygon points="130.0,345.0 270.0,345.0 300.0,383.0 100.0,383.0" fill="#102E69" stroke="none" stroke-width="1.5"/>
+<text x="178.0" y="370.0" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">Top</text>
+<rect x="230" y="352" width="26" height="24" rx="4" fill="#fff" stroke="#4B5563" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="243.0" y="369.0" font-size="14" font-weight="700" fill="#4B5563" text-anchor="middle">?</text>
+<polygon points="100.0,385.0 300.0,385.0 330.0,423.0 70.0,423.0" fill="#2B4C8C" stroke="none" stroke-width="1.5"/>
+<text x="178.0" y="410.0" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">Middle</text>
+<rect x="230" y="392" width="26" height="24" rx="4" fill="#fff" stroke="#4B5563" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="243.0" y="409.0" font-size="14" font-weight="700" fill="#4B5563" text-anchor="middle">?</text>
+<polygon points="70.0,425.0 330.0,425.0 360.0,463.0 40.0,463.0" fill="#5A78B5" stroke="none" stroke-width="1.5"/>
+<text x="178.0" y="450.0" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">Lower</text>
+<rect x="230" y="432" width="26" height="24" rx="4" fill="#fff" stroke="#4B5563" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="243.0" y="449.0" font-size="14" font-weight="700" fill="#4B5563" text-anchor="middle">?</text>
+<polygon points="40.0,465.0 360.0,465.0 390.0,503.0 10.0,503.0" fill="#E5E7EB" stroke="#9CA3AF" stroke-width="1.5"/>
+<text x="178.0" y="490.0" font-size="14" font-weight="700" fill="#222" text-anchor="middle">Ausführung</text>
+<rect x="230" y="472" width="26" height="24" rx="4" fill="#fff" stroke="#4B5563" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="243.0" y="489.0" font-size="14" font-weight="700" fill="#4B5563" text-anchor="middle">?</text>
+</svg>

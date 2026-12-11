@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 668" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222" role="img">
+<title>Nummerierte Pfeile im Kreislauf. Vier Kästen: oben Staat, rechts Haushalte, unten Ausland, links Unternehmen. Acht graue Pfeile mit je einem Beispiel: 1 Staat an Haushalte, z. B. Kindergeld, Schule, Ausbildungsvergütung. 5 Haushalte an Staat, z. B. Steuern, Azubi arbeitet in einer Behörde. 4 Unternehmen an Staat, z. B. Gewerbesteuer. 8 Staat an Unternehmen, z. B. Staatsauftrag, Subvention. 3 Unternehmen an Ausland, Export-Leistung oder Geld für einen Import. 7 Ausland an Unternehmen, Geld für einen Export oder Import-Ware. 2 Haushalte an Ausland, z. B. ein in Italien gekauftes Auto bezahlen. 6 Ausland an Haushalte, z. B. Gehalt aus Luxemburg. In der Mitte: Pfeil 3 kann eine Leistung oder Geld sein. Merke: Pfeil gleich Richtung, wer gibt, wer bekommt. Lösung der Übungsklausur: Azubi in einer Behörde gleich 5, Vergütung gleich 1.</title>
+<defs>
+<marker id="mG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#666"/></marker>
+</defs>
+<rect width="400" height="668" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Wer gibt an wen?</text>
+
+<!-- Pfeile -->
+<g stroke="#666" stroke-width="3" fill="none" marker-end="url(#mG)">
+<line x1="262" y1="90" x2="352" y2="198"/>
+<line x1="306" y1="198" x2="230" y2="104"/>
+<line x1="138" y1="90" x2="48" y2="198"/>
+<line x1="94" y1="198" x2="170" y2="104"/>
+<line x1="262" y1="360" x2="352" y2="252"/>
+<line x1="306" y1="252" x2="230" y2="346"/>
+<line x1="138" y1="360" x2="48" y2="252"/>
+<line x1="94" y1="252" x2="170" y2="346"/>
+</g>
+
+<!-- Kästen -->
+<rect x="140" y="50" width="120" height="50" rx="10" fill="#FBE9D9" stroke="#D9690B" stroke-width="2.5"/>
+<text x="200" y="81" text-anchor="middle" font-size="16" font-weight="700" fill="#B35A00">Staat</text>
+<rect x="270" y="200" width="120" height="50" rx="10" fill="#EEF2F9" stroke="#102E69" stroke-width="2.5"/>
+<text x="330" y="231" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">Haushalte</text>
+<rect x="140" y="350" width="120" height="50" rx="10" fill="#E6F2E1" stroke="#2F7A22" stroke-width="2.5"/>
+<text x="200" y="381" text-anchor="middle" font-size="16" font-weight="700" fill="#2F7A22">Ausland</text>
+<rect x="10" y="200" width="120" height="50" rx="10" fill="#FBE3EC" stroke="#AD1457" stroke-width="2.5"/>
+<text x="70" y="231" text-anchor="middle" font-size="15" font-weight="700" fill="#AD1457">Unternehmen</text>
+
+<!-- Nummern -->
+<g fill="#fff" stroke="#444" stroke-width="2">
+<circle cx="307" cy="144" r="13"/><circle cx="268" cy="151" r="13"/>
+<circle cx="93" cy="144" r="13"/><circle cx="132" cy="151" r="13"/>
+<circle cx="307" cy="306" r="13"/><circle cx="268" cy="299" r="13"/>
+<circle cx="93" cy="306" r="13"/><circle cx="132" cy="299" r="13"/>
+</g>
+<g font-size="15" font-weight="700" fill="#222" text-anchor="middle">
+<text x="307" y="149">1</text><text x="268" y="156">5</text>
+<text x="93" y="149">8</text><text x="132" y="156">4</text>
+<text x="307" y="311">6</text><text x="268" y="304">2</text>
+<text x="93" y="311">7</text><text x="132" y="304">3</text>
+</g>
+
+<!-- Mitte: Pfeil 3 kann beides sein -->
+<text x="200" y="196" text-anchor="middle" font-size="12" fill="#555">z. B. Pfeil 3 kann sein:</text>
+<!-- Schraubenschluessel -->
+<g stroke="#102E69" stroke-width="4" stroke-linecap="round"><line x1="166" y1="236" x2="178" y2="212"/></g>
+<circle cx="180" cy="209" r="6" fill="none" stroke="#102E69" stroke-width="3"/>
+<rect x="177.5" y="200" width="5" height="7" fill="#fff"/>
+<text x="172" y="256" text-anchor="middle" font-size="12" font-weight="700" fill="#102E69">Leistung</text>
+<text x="200" y="230" text-anchor="middle" font-size="12" fill="#555">oder</text>
+<!-- Muenze -->
+<circle cx="228" cy="222" r="12" fill="#FBE9D9" stroke="#D9690B" stroke-width="2.5"/>
+<text x="228" y="227" text-anchor="middle" font-size="13" font-weight="700" fill="#B35A00">€</text>
+<text x="228" y="256" text-anchor="middle" font-size="12" font-weight="700" fill="#B35A00">Geld</text>
+
+<!-- Legende: je Pfeil ein Beispiel -->
+<rect x="10" y="412" width="380" height="172" rx="10" fill="#F7F7F7" stroke="#bbb" stroke-width="1.5"/>
+<g fill="#fff" stroke="#444" stroke-width="1.5">
+<circle cx="28" cy="428" r="8"/><circle cx="28" cy="447" r="8"/><circle cx="28" cy="466" r="8"/><circle cx="28" cy="485" r="8"/>
+<circle cx="28" cy="504" r="8"/><circle cx="28" cy="523" r="8"/><circle cx="28" cy="542" r="8"/><circle cx="28" cy="561" r="8"/>
+</g>
+<g font-size="11" font-weight="700" fill="#222" text-anchor="middle">
+<text x="28" y="432">1</text><text x="28" y="451">5</text><text x="28" y="470">4</text><text x="28" y="489">8</text>
+<text x="28" y="508">3</text><text x="28" y="527">7</text><text x="28" y="546">2</text><text x="28" y="565">6</text>
+</g>
+<g font-size="11.5" fill="#222">
+<text x="42" y="432"><tspan font-weight="700">Staat → Haushalte:</tspan> Kindergeld, Schule, Vergütung</text>
+<text x="42" y="451"><tspan font-weight="700">Haushalte → Staat:</tspan> Steuern, Arbeit als Azubi</text>
+<text x="42" y="470"><tspan font-weight="700">Unternehmen → Staat:</tspan> Gewerbesteuer</text>
+<text x="42" y="489"><tspan font-weight="700">Staat → Unternehmen:</tspan> Staatsauftrag, Subvention</text>
+<text x="42" y="508"><tspan font-weight="700">Unternehmen → Ausland:</tspan> Export-Leistung, Import-Geld</text>
+<text x="42" y="527"><tspan font-weight="700">Ausland → Unternehmen:</tspan> Export-Geld, Import-Ware</text>
+<text x="42" y="546"><tspan font-weight="700">Haushalte → Ausland:</tspan> Auto aus Italien bezahlen</text>
+<text x="42" y="565"><tspan font-weight="700">Ausland → Haushalte:</tspan> Gehalt aus Luxemburg</text>
+</g>
+
+<!-- Merkzettel -->
+<rect x="10" y="594" width="380" height="66" rx="10" fill="#fff7e0" stroke="#f0b400" stroke-width="2"/>
+<text x="200" y="618" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">Pfeil = Richtung: Wer gibt? → Wer bekommt?</text>
+<text x="200" y="645" text-anchor="middle" font-size="12" fill="#222">Lösung Übungsklausur: <tspan font-weight="700" fill="#B35A00">Azubi in Behörde = 5</tspan> · Vergütung = 1</text>
+</svg>

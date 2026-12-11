@@ -116,7 +116,7 @@ function norm(s) { return s.toLowerCase().replace(/[„“"'().,!?]/g, "").repla
 // Freitext großzügig vergleichen: Bindestriche/Leerzeichen egal ("ASCII-Tabelle" = "ascii tabelle"),
 // Klammerzusatz darf fehlen oder allein stehen ("1 Byte (8 Bit)", "Kibibyte (KiB)")
 function textKey(s) {
-  return s.toLowerCase().trim().replace(/\s*[&+]\s*/g, " und ").replace(/^(der|die|das|den|dem|des|ein|eine|einen|the|a|an)\s+/, "")
+  return s.toLowerCase().trim().replace(/\s*(→|⇒|->|=>|;|:)\s*/g, " ").replace(/\s*[&+]\s*/g, " und ")  // Aufzählungen mit Pfeilen/Semikolon (z. B. „planen → kontrollieren“).replace(/^(der|die|das|den|dem|des|ein|eine|einen|the|a|an)\s+/, "")
     .replace(/[„“”"'’‘‚«».,!?()]/g, "").replace(/[-–_\/\s]+/g, "");  // ’‘ usw.: iPhone setzt typografische Zeichen
 }
 function textMatch(input, accept) {

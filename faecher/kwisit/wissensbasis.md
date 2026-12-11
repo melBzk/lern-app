@@ -8,10 +8,11 @@
 | Di 08.12. | Ausbildung und Umschulung, Arbeits-, Gesundheits- und Umweltschutz, Betriebsrat, Tarifverträge | Kap. 1–4 (S. 13–53) | 1–17 |
 | Mi 09.12. | Soziale Sicherung: Sozialversicherung (5 Zweige, Beiträge), Generationenvertrag, Dreischichtenmodell · Wirtschaft (Kreislauf, BIP, Inflation, Unternehmen) · Rechtsformen | Kap. 5 (S. 54–74) · Wirtschaft: S. 75–96, 175–208, 250–287 | 18–43 |
 | Do 10.12. | Unternehmensziele: Leitbild und SMART, Umsatz/Gewinn/Rentabilität/Rendite/Amortisation, effektiv/effizient, Gewinn als Oberziel und Zielarten, Ziele öffentlicher Unternehmen (Dataport), Zielharmonie/Zielkonflikt · ökonomisches Prinzip, Produktionsfaktoren · Markt: Angebot, Nachfrage, Gleichgewichtspreis · Businessplan · Zeitmanagement (ALPEN, Eisenhower) · Umfeld analysieren (Umwelt-, Stakeholder-Analyse) · Unternehmensanalyse und SWOT · Organisationssysteme (Aufbauorganisation, Einlinien-, Stablinien-, Mehrliniensystem, Matrix) | S. 284–293 · S. 115–124 · S. 238–243 · Buch 2: S. 12–15, 25, 30–38, 62, 127–136, 183–189, 437, 446, 479, 493–497 · Folie Unternehmen S. 36–38 · Folien F-W, F-K, F-B, F-O · Grafiken F-A, F-E, SMART | 44–57 |
+| Fr 11.12. | Übungsaufgaben (Übungsklausur „Aufgabe A“, IHK-Prüfungsfragen): neu Arbeitsteilung und Globalisierung, Managementebenen und Managementkreislauf · Nachträge zu früheren Themen | Buch S. 219–228 · Buch 2 S. 31, 33–35, 74–75, 139 | Kapitel 158–159 + Nachträge |
 
 Alle Tage sind Prüfungsstoff für den Teil Wirtschafts- und Sozialkunde (WiSo) der IHK-Abschlussprüfung – Berufsbildung, Arbeitsrecht und Mitbestimmung (Tag 1) ebenso wie Sozialversicherung, Wirtschaft (Kreislauf, BIP, Inflation, Unternehmen) und Rechtsformen (Tag 2) sowie Unternehmensziele, Markt, Businessplan, Umfeld- und Unternehmensanalyse und Organisationssysteme (Tag 3), für Azubis und Umschüler gleich. Die Zahlen im Buch zu Tag 2 sind Stand 2022; hier stehen die Werte **Stand 2026**.
 
-Kürzel: **Buch S.** = gedruckte Buchseite · **Buch 2 S.** = Buchseite in Gratzke, *Wirtschafts- und Geschäftsprozesse für IT-Berufe*, westermann 2022 (zweites Lehrbuch, ab Tag 3) · **F-O S. …** = Unterrichtsfolien „Organisationssysteme“ (10.12.) · **BWL-Lexikon** = BWL-Lexikon.de · **Art. 38 DSGVO** = Datenschutz-Grundverordnung · **IHK Region Stuttgart** = IHK-Seite „Der betriebliche Datenschutzbeauftragte“ · **u-form Prüfungstrainer** = Prüfungstrainer Abschlussprüfung Teil 1 (Leseprobe) · **§ …** = Gesetz · **R** = FISI-Rahmen · **BAG** = Bundesarbeitsgericht · **Stand 2026** = amtlicher Wert, am 09.12.2026 am Gesetz geprüft · **KV, PV, RV, ALV, UV** = Kranken-, Pflege-, Renten-, Arbeitslosen-, Unfallversicherung · **Folie BIP S. …** = Unterrichtsfolien „Bruttoinlandsprodukt“ · **Folie Unternehmen S. …** = Unterrichtsfolien „Unternehmen & Betrieb“ (auch die Rechtsformen) · **F-W S. …** = Unterrichtsfolien „Wirtschaftlichkeitsprinzipien – Das ökonomische Prinzip“ (10.12.) · **F-K S. …** = Unterrichtsfolien „Einfacher-Vollständiger Wirtschaftskreislauf“ (10.12.) · **MBS** = Munich Business School, BWL-Lexikon · **F-B S. …** = Unterrichtsfolien „Businessplan“ (10.12., auch SWOT/Umweltanalyse) · **F-A** = Grafik „Die ALPEN-Methode“ · **F-E** = Grafik „Eisenhower-Matrix“ · **Grafiken SMART** = SMART-Grafiken aus dem Unterricht (10.12.) · **Fachquellen ALPEN** = Hochschul-Handreichungen (TU Darmstadt, Hochschule Darmstadt, Hochschule Mainz) · **Fachquellen Eisenhower** = Haufe, Uni Marburg, Uni Frankfurt, Uni Paderborn · **Haufe** = Haufe-Fachbeitrag „SWOT-Analyse“ · **Kotler** = Armstrong/Kotler, *Marketing: An Introduction*, Kap. 4 · **IHK Limburg / Schleswig-Holstein / Nordschwarzwald** = Gründungs- bzw. SWOT-Seiten der IHK · **Existenzgründungsportal** = Portal des Bundeswirtschaftsministeriums · **Vorkurs ITE1** = Vorkurs-Skript „Management-Arbeitsmethoden“ (Kursmaterial) · **Unterricht** = Aussage aus dem Unterricht (Mitschrift, gegen Buch/Gesetz geprüft) · **Lernhilfe** = eigene Merk- oder Praxishilfe, keine Quellenaussage · **(eigenes Beispiel)** = zur Veranschaulichung ausgedacht, nicht aus der Quelle · **Vorkurs WISO §…** = Wissensbasis des Vorkurses WISO · **Gabler** = Gabler Wirtschaftslexikon · **Destatis** = Statistisches Bundesamt · **EZB** = Europäische Zentralbank (geldpolitische Strategie) · **bpb** = Bundeszentrale für politische Bildung (bei Tag 3: Lexikon der Wirtschaft, Stichwort in „…“) · **Gabler „…“** = Stichwort im Gabler Wirtschaftslexikon · **Gabler Banklexikon** = Gabler Banklexikon · **GO NRW** = Gemeindeordnung Nordrhein-Westfalen (Fassung ab 01.01.2026) · **Dataport** = Unternehmensseite der Dataport AöR · **Staatsvertrag Dataport** = Gesetz zum Staatsvertrag über Dataport (Brem. GBl. 2013 Nr. 86) · Lexika und Webseiten zu Tag 3 abgerufen am 10.12.2026 · **HGB, BGB, GmbHG, AktG, GenG, AO, EStG, GewStG, DrittelbG, MitbestG, GBO** = Gesetze, geprüft am 09.12.2026.
+Kürzel: **Buch S.** = gedruckte Buchseite · **Buch 2 S.** = Buchseite in Gratzke, *Wirtschafts- und Geschäftsprozesse für IT-Berufe*, westermann 2022 (zweites Lehrbuch, ab Tag 3) · **F-O S. …** = Unterrichtsfolien „Organisationssysteme“ (10.12.) · **BWL-Lexikon** = BWL-Lexikon.de · **Art. 38 DSGVO** = Datenschutz-Grundverordnung · **IHK Region Stuttgart** = IHK-Seite „Der betriebliche Datenschutzbeauftragte“ · **u-form Prüfungstrainer** = Prüfungstrainer Abschlussprüfung Teil 1 (Leseprobe) · **§ …** = Gesetz · **R** = FISI-Rahmen · **BAG** = Bundesarbeitsgericht · **Stand 2026** = amtlicher Wert, am 09.12.2026 am Gesetz geprüft · **KV, PV, RV, ALV, UV** = Kranken-, Pflege-, Renten-, Arbeitslosen-, Unfallversicherung · **Folie BIP S. …** = Unterrichtsfolien „Bruttoinlandsprodukt“ · **Folie Unternehmen S. …** = Unterrichtsfolien „Unternehmen & Betrieb“ (auch die Rechtsformen) · **F-W S. …** = Unterrichtsfolien „Wirtschaftlichkeitsprinzipien – Das ökonomische Prinzip“ (10.12.) · **F-K S. …** = Unterrichtsfolien „Einfacher-Vollständiger Wirtschaftskreislauf“ (10.12.) · **MBS** = Munich Business School, BWL-Lexikon · **F-B S. …** = Unterrichtsfolien „Businessplan“ (10.12., auch SWOT/Umweltanalyse) · **F-A** = Grafik „Die ALPEN-Methode“ · **F-E** = Grafik „Eisenhower-Matrix“ · **Grafiken SMART** = SMART-Grafiken aus dem Unterricht (10.12.) · **Fachquellen ALPEN** = Hochschul-Handreichungen (TU Darmstadt, Hochschule Darmstadt, Hochschule Mainz) · **Fachquellen Eisenhower** = Haufe, Uni Marburg, Uni Frankfurt, Uni Paderborn · **Haufe** = Haufe-Fachbeitrag „SWOT-Analyse“ · **Kotler** = Armstrong/Kotler, *Marketing: An Introduction*, Kap. 4 · **IHK Limburg / Schleswig-Holstein / Nordschwarzwald** = Gründungs- bzw. SWOT-Seiten der IHK · **Existenzgründungsportal** = Portal des Bundeswirtschaftsministeriums · **Vorkurs ITE1** = Vorkurs-Skript „Management-Arbeitsmethoden“ (Kursmaterial) · **Ü-A** = Übungsklausur „Aufgabe A KWISIT“ der Lehrkraft (11.12.) · **Ü-IHK** = Übungsblatt „IHK Prüfungsfragen“ der Lehrkraft (11.12.) · **Europass-Info** = europass-info.de (Nationales Europass Center beim BIBB), abgerufen 11.12.2026 · **Unterricht** = Aussage aus dem Unterricht (Mitschrift, gegen Buch/Gesetz geprüft) · **Lernhilfe** = eigene Merk- oder Praxishilfe, keine Quellenaussage · **(eigenes Beispiel)** = zur Veranschaulichung ausgedacht, nicht aus der Quelle · **Vorkurs WISO §…** = Wissensbasis des Vorkurses WISO · **Gabler** = Gabler Wirtschaftslexikon · **Destatis** = Statistisches Bundesamt · **EZB** = Europäische Zentralbank (geldpolitische Strategie) · **bpb** = Bundeszentrale für politische Bildung (bei Tag 3: Lexikon der Wirtschaft, Stichwort in „…“) · **Gabler „…“** = Stichwort im Gabler Wirtschaftslexikon · **Gabler Banklexikon** = Gabler Banklexikon · **GO NRW** = Gemeindeordnung Nordrhein-Westfalen (Fassung ab 01.01.2026) · **Dataport** = Unternehmensseite der Dataport AöR · **Staatsvertrag Dataport** = Gesetz zum Staatsvertrag über Dataport (Brem. GBl. 2013 Nr. 86) · Lexika und Webseiten zu Tag 3 abgerufen am 10.12.2026 · **HGB, BGB, GmbHG, AktG, GenG, AO, EStG, GewStG, DrittelbG, MitbestG, GBO** = Gesetze, geprüft am 09.12.2026.
 
 ## 100. Prüfungsfallen & Zahlen, die man kennen muss
 
@@ -343,6 +344,7 @@ Fundstellen: F-O S. 2–5 · Buch 2 S. 134–136 · Gabler · BWL-Lexikon · Unt
 - **Duales System** = Ausbildung an zwei Lernorten, **Betrieb** und **Berufsschule**; die Pläne beider Lernorte sind abgestimmt. – Buch S. 17
 - Länder mit hoher Jugendarbeitslosigkeit beneiden Deutschland um das Modell. – Buch S. 14
 - Das BBiG kennt auch Lernorte außerhalb von Betrieb und Schule (z. B. Bildungsträger). – § 2 Abs. 1 Nr. 3 BBiG
+- 🎯 **Klausurhinweis:** Übungsklausur Aufg. 1 und 13 (wortgleich): Lernorte und gesetzliche Vorlage → Lernorte **Ausbildungsbetrieb** und **Berufsschule** · Betrieb: **BBiG** und **Ausbildungsordnung** des Berufs (Verordnung eines Bundesministeriums, FISI: FIAusbV) · Berufsschule: **Schulgesetze der Länder**, Unterricht nach dem **Rahmenlehrplan der KMK**. – Ü-A Aufg. 1, 13 · Buch S. 16–17 · §§ 3 Abs. 1, 4 Abs. 1, 3 BBiG · R §2
 
 **Ausbildungsordnung** – Buch S. 16 · §§ 4, 5 BBiG
 - staatliche Verordnung für **einen** Beruf, Grundlage für geordnete und einheitliche Ausbildung,
@@ -364,6 +366,11 @@ FISI: **FIAusbV** vom 28.02.2020; Dauer 3 Jahre; Prüfung Teil 1 und Teil 2 mit 
 
 - Das BBiG gilt nicht für Berufsschulen (Schulgesetze der Länder). – § 3 Abs. 1 BBiG
 - Für Umschüler gelten Berufsbild, Ausbildungsrahmenplan und Prüfungsanforderungen ebenso. – § 60 BBiG
+
+**Ausland und Europass**
+- Teile der Ausbildung dürfen ins **Ausland**, wenn es dem Ausbildungsziel dient – im Regelfall **höchstens ein Viertel** der Ausbildungsdauer; Förderung über das EU-Programm **Erasmus+**. – § 2 Abs. 3 BBiG · Buch 2 S. 74
+- **Europass** = **kostenloser**, **freiwilliger** Service der EU, um Kenntnisse und Fähigkeiten (Kompetenzen) bei Bewerbungen **europaweit verständlich darzustellen** und zu dokumentieren; **kein** Zeugnis, beglaubigt nichts. **Europass Mobilität** hält fest, was man im Ausland gelernt hat (ausgefüllt von der entsendenden Stelle mit der Gastorganisation); Sprachkenntnisse nur **Selbsteinschätzung**. – Buch 2 S. 75 · Europass-Info · Lernhilfe (kein Zeugnis)
+- 🎯 IHK-Übungsaufgabe 16: richtige Aussage – der Europass hilft, Qualifikationen bei Bewerbungen europaweit verständlich darzustellen. – Ü-IHK Aufg. 16
 
 **Interessen Azubi und Betrieb** – Buch S. 18, 20, 22
 - gemeinsam: Prüfung bestehen (Lernpflicht / Ausbildungspflicht), Übernahme bzw. eigene Fachkräfte (Fachkräftemangel),
@@ -448,6 +455,7 @@ FISI: **FIAusbV** vom 28.02.2020; Dauer 3 Jahre; Prüfung Teil 1 und Teil 2 mit 
 - gezählt in **Werktagen** (Mo–Sa ohne Feiertage); Staffel 30/27/25/24 nach Alter am 1. Januar,
 - Wünsche berücksichtigen; bei Berufsschülern in den Berufsschulferien (Gesetz: unter 18),
 - grundsätzlich am Stück; teilen nur aus dringenden Gründen, dann ein Teil mind. **12 Werktage**.
+- **Werktag ↔ Arbeitstag** (Grundbegriffe: Abschnitt 100): Das **Gesetz** zählt Urlaub in Werktagen (6 pro Woche), ein **Tarifvertrag** kann in **Arbeitstagen** zählen (5 pro Woche, Mo–Fr, „Fünftagewoche“). Vor dem Vergleichen umrechnen: Werktage ÷ 6 × 5 (24 Werktage = **20 Arbeitstage**); Fall mit Tarifvertrag: Kapitel 109. – § 3 BUrlG · Ü-IHK S. 5
 
 - Unfallversichert sind Azubis automatisch per Gesetz. – § 2 Abs. 1 SGB VII
 - Für Umschüler gelten §§ 10–26 BBiG nicht, sondern der Umschulungsvertrag; geprüft wird das Ausbildungsrecht. – BAG 3 AZR 120/11 · R §4.4
@@ -459,6 +467,17 @@ FISI: **FIAusbV** vom 28.02.2020; Dauer 3 Jahre; Prüfung Teil 1 und Teil 2 mit 
 - Ende berechnen: Beginn zählt mit, Ende am Tag **vor** dem gleichen Datum. – §§ 187 Abs. 2, 188 Abs. 2 BGB
   - 1. April + 4 Monate → 1. August → Ende **31. Juli** · 15. August + 3 Monate → **14. November** · 1. September + 4 Monate → **31. Dezember**.
 
+**Probezeit Ausbildung ↔ Job (Arbeitsvertrag)** – §§ 20, 22 BBiG · § 622 Abs. 1, 3 BGB · Buch 2 S. 94, 108
+
+| | Ausbildung | Job mit Arbeitsvertrag |
+|---|---|---|
+| Pflicht? | **ja** | **nein** – nur wenn vereinbart |
+| Dauer | **1 bis 4 Monate** | **höchstens 6 Monate**, keine Mindestdauer |
+| Frist in der Probezeit | **keine** | **2 Wochen** |
+| Frist danach | Azubi 4 Wochen (nur bei Aufgabe/Berufswechsel), Ende an **jedem** Tag | 4 Wochen **zum 15. oder zum Monatsende** |
+
+- „Mindestens 1 Monat“ gilt nur für die Ausbildung; „bis zu 2 Jahre Probezeit“ gibt es nirgends. – § 20 BBiG · § 622 Abs. 3 BGB
+
 **Kündigung nach der Probezeit** (Kündigungsschutz) – Buch S. 19–20 · § 22 BBiG
 
 | Wer? | Wie? |
@@ -469,6 +488,8 @@ FISI: **FIAusbV** vom 28.02.2020; Dauer 3 Jahre; Prüfung Teil 1 und Teil 2 mit 
 
 - Immer **schriftlich** (elektronisch reicht nicht), nach der Probezeit **mit Grund**. – § 22 Abs. 3 BBiG
 - Wichtiger Grund: spätestens **2 Wochen** nach Kenntnis. – § 22 Abs. 4 BBiG
+- **Kündigung durch Minderjährige:** Azubi **unter 18** darf nicht allein kündigen – die **Eltern** (gesetzliche Vertreter) müssen **vorher zustimmen** (Einwilligung), sonst **unwirksam**; nachträglich genehmigen geht bei einer Kündigung nicht (anders als beim Vertrag). Kündigt der Betrieb einem Minderjährigen, richtet er die Kündigung an die Eltern. – §§ 106, 107, 111 Satz 1 BGB · Buch 2 S. 44 · BAG (minderjährige Azubis)
+- 🎯 IHK-Aufgabe: 17-Jährige kündigt schriftlich wegen Berufswechsels mit ausreichender Frist, unterschreibt aber allein → **nicht wirksam** (Unterschrift/Zustimmung der gesetzlichen Vertreter fehlt). – Ü-IHK S. 7–8 · §§ 107, 111 BGB · § 22 BBiG
 - Kündigungsfrist: Zugangstag zählt **nicht**, 4 Wochen = 28 Tage ab Folgetag (Zugang 1. Februar → frühestens 1. März). – §§ 187 Abs. 1, 188 Abs. 2 BGB · Buch S. 22
 
 **Anlaufstellen** – Buch S. 20: Gewerbeaufsichtsamt, Berufsgenossenschaft, Betriebsrat/JAV, Kammer (IHK), Gewerkschaft; ohne Einigung das **Arbeitsgericht**.
@@ -612,12 +633,16 @@ Rechenbeispiel (§§ 3–5 ArbZG): anwesend 11:45–22:00 = 10 h 15 min → 45 m
 
 Fundstellen: Buch S. 31 · §§ 8, 11, 13–16 JArbSchG · §§ 3–6 ArbZG
 - Samstag frei; Ausnahme z. B. Einzelhandel mit freiem Ausgleichstag in derselben Woche. – § 16 JArbSchG
+- Die zwei freien Tage der Woche **sollen** möglichst aufeinander folgen (kein Muss). – § 15 JArbSchG
+- **Feiertage** frei, ebenso **24. und 31.12. ab 14 Uhr**; Ausnahmen möglich – nie aber am 25.12., 1.1., Ostersonntag und 1.5. – § 18 JArbSchG
+- 🎯 IHK-Aufgabe frühester Dienstbeginn (17-Jähriger, Feierabend 18:00): **06:00** – Jugendliche erst ab 6 Uhr (§ 14), 12 h Freizeit erfüllt (§ 13). Zusatzwissen: nach Dienstende **20:00** frühestens **08:00** (12 h Freizeit). – Ü-IHK S. 3 · §§ 13, 14 JArbSchG
 
 **Berufsschule** – Buch S. 31 · § 9 JArbSchG
 - > 5 Unterrichtsstunden à mind. 45 min → an **einem** solchen Tag pro Woche danach freigestellt; Unterricht vor 9 Uhr → vorher keine Arbeit (für alle Azubis auch nach § 15 BBiG).
 
 **Urlaub** nach Alter am **1. Januar**: noch nicht 16 → 30 · noch nicht 17 → 27 · noch nicht 18 → 25 Werktage; in den Berufsschulferien. – § 19 JArbSchG · Buch S. 19
 - Beispiel: wird am 1. März 2027 17 → am 1. Januar 16 → **27 Werktage**.
+- **Gesetz ↔ Tarif:** Das Gesetz nennt **Mindest**urlaub in **Werktagen**; gibt der Tarifvertrag mehr, gilt der Tarif. Vorher gleiche Einheit herstellen: Werktage ÷ 6 × 5 = Arbeitstage (Kapitel 104). IHK-Beispiel: Azubi wird am 4. April 2022 18 → am 1. Januar 17 → Gesetz 25 Werktage ≈ 20,8 Arbeitstage < Tarif **30 Arbeitstage** → es gelten **30**; keine Kürzung, weil er das ganze Jahr beschäftigt ist (Zwölftelung laut diesem Tarif nur bei Beginn/Ende mitten im Jahr). – Ü-IHK S. 5 · § 19 Abs. 2 JArbSchG · § 3 BUrlG · Buch 2 S. 93
 - Beispiel Arbeitstag: 16-Jährige 7–16 Uhr → 60 min Pause → 8 h Arbeit; nächster Beginn frühestens **6:00 Uhr** (12 h Freizeit wären 4 Uhr). – §§ 8, 11, 13, 14 JArbSchG
 
 **Verbote** – Buch S. 31–32 · §§ 25, 31 JArbSchG · §§ 9, 10 JuSchG
@@ -631,10 +656,19 @@ Fundstellen: Buch S. 31 · §§ 8, 11, 13–16 JArbSchG · §§ 3–6 ArbZG
 - **Nachuntersuchung** nach 1 Jahr; fehlt die Bescheinigung nach 14 Monaten Beschäftigung → nicht weiter beschäftigen,
 - Kosten trägt das **Bundesland**.
 
-## 110. 10. Der Betriebsrat – wer wählt, wer wird gewählt, wie groß
+## 110. 10. Der Betriebsrat – was er tut, wer wählt, wer wird gewählt, wie groß
 
 - Mitbestimmung, weil Arbeit und Kapital zusammenwirken; zwei Ebenen: **Unternehmensverfassung** (Aufsichtsrat/Vorstand, z. B. AG, GmbH) und **Betriebsverfassung** (Betriebsrat, BetrVG). – Buch S. 36
 - **Betriebsrat** = gewählte Vertretung der Arbeitnehmer gegenüber dem Arbeitgeber. – Buch S. 37
+
+**Aufgaben** (allgemeine Aufgaben) – § 80 Abs. 1 BetrVG · Buch 2 S. 80–81
+- **aufpassen**, dass Gesetze, Unfallverhütungsvorschriften, Tarifverträge und Betriebsvereinbarungen (Kapitel 113) zugunsten der Beschäftigten eingehalten werden (Nr. 1),
+- **Maßnahmen beantragen**, die Betrieb und Belegschaft dienen (Nr. 2),
+- **Anregungen** der Beschäftigten entgegennehmen und mit dem Arbeitgeber darüber verhandeln (Nr. 3),
+- **JAV-Wahl vorbereiten** und eng mit der JAV zusammenarbeiten (Nr. 5, Kapitel 112),
+- **fördern:** Gleichstellung, Familie und Beruf, Schwerbehinderte, Ältere, Integration, Beschäftigung sichern, Arbeits- und Umweltschutz.
+- Er verhandelt z. B. über Arbeitszeit, Lohn und Gehalt, Urlaub, Arbeitsbedingungen, Ausbildung; der Arbeitgeber muss ihn **rechtzeitig und umfassend informieren**. – Buch 2 S. 80 · § 80 Abs. 2 BetrVG
+- 🎯 **Klausurhinweis:** Übungsklausur Aufg. 2 und 8 (wortgleich): „Was ist und welche Aufgaben hat der Betriebsrat? Nennen Sie mindestens drei!“ → Definition (gewählte Interessenvertretung der Arbeitnehmer gegenüber dem Arbeitgeber) + mindestens drei Aufgaben aus der Liste. Mitbestimmungsrechte: Kapitel 111. – Ü-A Aufg. 2, 8 · Buch S. 37 · § 80 Abs. 1 BetrVG
 
 **Voraussetzungen** – Buch S. 37 · §§ 1, 5, 20 BetrVG
 - in der Regel mind. **5 ständige wahlberechtigte** Arbeitnehmer, davon **3 wählbar**; Azubis zählen als Arbeitnehmer,
@@ -944,6 +978,7 @@ Fundstellen: Buch S. 50–51
 **Wer zahlt?** – Buch S. 66
 - KV, PV, RV, ALV: **Arbeitgeber** (= der Betrieb, zahlt den Lohn) und **Arbeitnehmer** (= die Beschäftigten) je **50 %**,
 - UV: der **Arbeitgeber (Betrieb) allein**, 100 % – darum steht sie nicht bei den Abzügen auf dem Gehaltszettel,
+- **Lebensversicherung** ist **keiner** der fünf Zweige, sondern eine private Versicherung (private Absicherung, Kapitel 127). 🎯 IHK-Frage „Welche zwei Versicherungen sind **nicht** im Arbeitnehmer-Beitrag?“ → **Lebens- und Unfallversicherung**. – Buch S. 56, 66 · Ü-IHK S. 9
 - Beitrag = fester Prozentsatz vom **Bruttolohn**; zusammen **rund 40 %** (Stand 2026, Zahlen in Kapitel 125).
 - **Zweig** = WAS (z. B. Rentenversicherung) ≠ **Träger** = WER (z. B. **Deutsche** Rentenversicherung). – Buch S. 56
 - Im Unterricht hießen die 5 Zweige „5 Säulen“; das Buch sagt „Zweige“ – nicht mit den 3 Schichten (Kapitel 127) verwechseln. – Buch S. 56, 68
@@ -1195,6 +1230,7 @@ Fundstellen: Buch S. 66–67
 Fundstellen: Buch S. 76 · Buch 2 S. 31 · bpb „Boden“, „Kapital“, „Faktoreinkommen“ · F-K S. 12 · Vorkurs WISO §1
 
 - Im Unterricht (10.12.): die Produktionsfaktoren Boden, Arbeit, Kapital **und ihre Verbindung zum Wirtschaftskreislauf** sind **prüfungsrelevant**. – Unterricht · F-K S. 9 · Buch S. 76–77
+- **Ursprünglich** (von Anfang an da): **Boden** und **Arbeit** · **abgeleitet** (derivativ): **Kapital** – es entsteht erst durch das **Zusammenwirken von Boden und Arbeit** (z. B. Menschen bauen aus Rohstoffen eine Maschine). 🎯 Übungsklausur „Wodurch entsteht Kapital?“ → durch die Kombination von Boden und Arbeit, **nicht** „durch vorhandenes Kapital“. – Buch 2 S. 31 · bpb „Kapital“, „Produktionsfaktor“ · Ü-A Aufg. 10
 - **Faktoreinkommen** = Geld der Haushalte für ihre Produktionsfaktoren (Lohn, Miete/Pacht, Zinsen/Gewinn). – Buch S. 76 · bpb „Faktoreinkommen“ · F-K S. 12
 - **Boden oder Kapital?** Boden ist von Natur aus da, Kapital haben Menschen geschaffen (gebaut, hergestellt, angespart). Eine **Lagerhalle** ist ein Gebäude → **Kapital**; nur das Grundstück darunter ist Boden. (Folie F-W ordnet Hallen und Lager anders zu – siehe Kapitel 150.) – Buch S. 76 · Buch 2 S. 31 · bpb „Kapital“
 
@@ -1232,6 +1268,8 @@ Fundstellen: Buch S. 76 · Buch 2 S. 31 · bpb „Boden“, „Kapital“, „Fa
 **Ausland** – Buch S. 78–79
 - **Export:** Ware geht **hinaus**, Geld kommt **herein** (Exporterlöse) ≠ **Import:** Ware kommt **herein**, Geld geht **hinaus**.
 - **Geschlossene Wirtschaft** = kein Handel mit dem Ausland ≠ **offene Wirtschaft** = mit Außenhandel.
+
+- **Nummerierte Pfeile** (Schaubild Übungsklausur): Ein Pfeil steht nur für eine **Richtung** und kann **Geld oder Leistung** sein – immer fragen: **Wer gibt? Wer bekommt?** Unternehmen → Ausland = Export-Leistung **oder** Geld für einen Import; Ausland → Unternehmen = Geld für einen Export **oder** Import-Ware. Steht ausdrücklich „Geldströme“, zählt nur das Geld. Lösung der Übungsklausur: „ist Auszubildender in einer Behörde“ = Haushalte → Staat (Arbeit); „erhält Ausbildungsvergütung“ wäre Staat → Haushalte (Geld) → in der Antwort sagen, ob Arbeit oder Geld gemeint ist. – Ü-A Aufg. 11 · Buch S. 79–80 · Buch 2 S. 29 · Lernhilfe
 
 **Ausgeglichen:** bei jedem Sektor Zuflüsse = Abflüsse (± 0); das Buch sagt dafür auch „der Geldkreislauf ist **geschlossen**“ – nicht mit geschlossener Wirtschaft verwechseln. – Buch S. 81 · Vorkurs WISO §2 · Unterricht
 
@@ -1316,6 +1354,8 @@ Fundstellen: Folie BIP S. 6 · Buch S. 85
 Fundstellen: Buch S. 87–89
 
 - **Entstehung:** je Bereich Produktionswert − Vorleistungen → zusammen **Bruttowertschöpfung** → **+ Gütersteuern − Gütersubventionen = BIP**. Größter Anteil: Dienstleistungen (2021 rund 70 %, nicht lernen). – Buch S. 87–88
+- **Wirtschaftsbereiche (Sektoren) zuordnen:** **primär** = Land-, Forstwirtschaft, Fischerei (Urproduktion: Güter direkt aus der Natur) · **sekundär** = produzierendes Gewerbe (herstellen, z. B. Laptops bauen) · **tertiär** = Dienstleistungen (Handel/Weiterverkauf, Beratung, **Software** – gehört zu „Information und Kommunikation“). – Buch S. 88 mit Fn. 3 · bpb „Urproduktion“, „produzierendes Gewerbe“, „Dienstleistungssektor“ · Ü-IHK Aufg. 17
+- ⚠ **Ungeklärt – Bergbau/Tagebau:** Das Kursbuch nennt Bergbau beim primären Sektor **nicht**; die amtliche Statistik zählt ihn zum produzierenden Gewerbe = **sekundär**; manche Lösungen zählen Rohstoffförderung als Urproduktion zum **primären** Sektor (bpb). → Bei der Lehrkraft nachfragen; in der Klausur kurz begründen. – Buch S. 88 · bpb „produzierendes Gewerbe“, „Urproduktion“ · Ü-IHK Aufg. 17
 - ⚠ Die **Folie** zählt bei der Entstehung Lohn, Gewinn, Abschreibungen, Steuern auf – das sind Stufen der **Verteilung**. Richtig: Bruttowertschöpfung der Wirtschaftsbereiche + Gütersteuern − Gütersubventionen. – Folie BIP S. 10 · Buch S. 87–90
 - **Verwendung: BIP = C + I + G + (X − M)** – C Konsum der privaten Haushalte · I Investitionen (Maschinen, Geräte, Bauten) · G Staatsausgaben (Buch: Konsumausgaben des Staates) · X − M = **Außenbeitrag**. – Folie BIP S. 7 · Buch S. 89
 - **Importe werden abgezogen** (im Ausland hergestellt, stecken aber schon in C), Exporte addiert. ⚠ Die Folie S. 11 nennt „Exporte und Importe“ in einer Zeile – richtig ist **(X − M)**. – Folie BIP S. 7, 11 · Buch S. 89
@@ -1588,7 +1628,7 @@ Fundstellen: Folie Unternehmen S. 10, 12, 14–21 · Buch S. 257–279 · § 709
 - **Wirtschaftszweig** (Branche, z. B. Handel, Bau, IT) ≠ **Wirtschaftsbereich/Sektor** (nur drei Gruppen: primär, sekundär, tertiär; Kapitel 132). – Folie Unternehmen S. 35 · Buch S. 88
 - **§ 241a HGB** (wann Einzelkaufleute keine Bücher führen müssen: seit 2024 **800 000 € Umsatz / 80 000 € Gewinn**; Buch noch 600 000 € / 60 000 €) ≠ **§ 267 HGB** (Größe von Kapitalgesellschaften). – Buch S. 250 · §§ 241a, 267 HGB
 
-## 144. 27. Leitbild und Unternehmensziele – Philosophie, Leitbild, SMART
+## 144. 1. Leitbild und Unternehmensziele – Philosophie, Leitbild, SMART
 
 - **Unternehmensphilosophie** = wofür das Unternehmen steht; drei Bausteine: **Grundwerte und Überzeugungen** (fragen nach dem Warum, geben Orientierung) · **Verhaltensregeln** (alle richten sich nach den Grundwerten) · **Standards und Symbole** (Erkennungszeichen in Verhalten, Kommunikation, Erscheinungsbild). – Buch S. 288
 - **Unternehmensleitbild** = die Philosophie, **aufgeschrieben**, meist von der **Unternehmensleitung**; spricht viele **Anspruchsgruppen** (Stakeholder, Kapitel 137) an: Kunden, Mitarbeiter, Lieferanten. Buch 2: die „obersten ausformulierten Zielvorstellungen“. – Buch S. 288–289 · Buch 2 S. 62
@@ -1611,7 +1651,7 @@ Fundstellen: Buch S. 290 · Buch 2 S. 497 · Unterricht · MBS „SMART-Ziele“
 - Lernfeld 1 nennt **ökonomische** (Geld), **ökologische** (Umwelt) und **soziale** (Menschen) Unternehmensziele (Leitbild); geprüft in WiSo (AP2). – R §2 LF 1 · Buch S. 290
 - **Unternehmensziele** (setzt sich **ein Betrieb**) ≠ **Ziele der Wirtschaftspolitik** (magisches Sechseck, verfolgt der **Staat**; Kapitel 131). – Buch S. 289 · Vorkurs WISO §3–§4
 
-## 145. 28. Umsatz, Gewinn, Rentabilität, Rendite, Amortisation – „Erfolg“ in Zahlen
+## 145. 2. Umsatz, Gewinn, Rentabilität, Rendite, Amortisation – „Erfolg“ in Zahlen
 
 - Folie: ökonomische Ziele **Gewinnmaximierung** und **Rentabilität**. Die Begriffe stehen nicht im Merkur-Buch → Definitionen aus Gesetz und Fachlexika, Umsatz und Rentabilität zusätzlich aus Buch 2. Umsatz = Menge × Preis kennst du aus Kapitel 136. – Folie Unternehmen S. 37 · Buch 2 S. 15, 437
 
@@ -1635,7 +1675,7 @@ Fundstellen: § 277 Abs. 1 HGB · bpb „Umsatz“, „Kosten“, „Gewinn“, 
 - ⚠ Mitschrift bei Rentabilität: „wie schnell bekomme ich meine Investitionen zurück“ – das ist die **Amortisation**. **Für die Klausur:** Rentabilität = wie viel **Prozent** pro Jahr · Amortisation = wie viele **Jahre** bis zurück. – Unterricht · Gabler „Amortisationsrechnung“, „Rentabilität“
 - AP1 (Projektmanagement): „Rentabilitäts- und Amortisationsrechnung“; Amortisation ist eine typische Rechenaufgabe. – R §3.1, §3.3
 
-## 146. 29. Effektiv oder effizient? – Wirksamkeit, Produktivität, Wirtschaftlichkeit
+## 146. 3. Effektiv oder effizient? – Wirksamkeit, Produktivität, Wirtschaftlichkeit
 
 - Folie: bei den Zielen für die **Prozesse** „effektiv“ und „effizient“; Unterziel „**Steigerung der Produktivität**“. Im Unterricht gefragt: Unterschied effizient ↔ effektiv. – Folie Unternehmen S. 37 · Unterricht
 
@@ -1661,11 +1701,12 @@ Fundstellen: Gabler „Produktivität“, „Wirtschaftlichkeit“, „Rentabili
 
 - **Arbeitsproduktivität** = Produktivität bezogen auf die **Arbeit**: z. B. Stück pro Stunde, Stück pro Mitarbeiter, manchmal auch **Umsatz je Mitarbeiter** (dann in €). – bpb „Produktivität“ · Buch 2 S. 34
 - Produktivität ist **nicht** dasselbe wie Wirtschaftlichkeit oder Rentabilität – mehr Tickets pro Stunde heißt nicht automatisch wirtschaftlicher. – bpb, Gabler „Produktivität“
+- 🎯 **Aufträge vergleichen** (IHK-Aufgabe 19): je Auftrag **Ertrag ÷ Aufwand**, die **größte** Zahl ist am wirtschaftlichsten. Aufwand 150 000 / 40 000 / 40 000 / 50 000 €, Ertrag 180 000 / 50 000 / 52 000 / 62 000 € → 1,2 · 1,25 · **1,3** · 1,24 → **Auftrag 3**. Falle: Auftrag 1 hat den **größten Gewinn** (30 000 €), gefragt ist aber das **Verhältnis**. Übungsklausur Aufg. 16 gleiche Aufgabe mit anderen Zahlen (Ergebnis wieder Auftrag 3). – Ü-IHK S. 13 · Ü-A Aufg. 16
 - Die **Wirtschaftlichkeit** misst die Effizienz **in Euro**. – Gabler „Effizienz“, „Wirtschaftlichkeit“
 - **Ergebnis** (Menge) ≠ **Ertrag** (€) · **Aufwand** (Zeit, Geld, Material, Energie) ≠ **Kosten** (immer €). – Gabler „Drei-Ebenen-Konzept“ · bpb „Kosten“, „Wirtschaftlichkeit“
 - Prüfung: AP1 „Wirtschaftlichkeit von IT-Systemen bestimmen und beurteilen“ · LF 12b: Projektergebnis nach **Zielerreichung** (effektiv?) und **Wirtschaftlichkeit** bewerten. – R §3.2 · R §2 LF 12b
 
-## 147. 30. Gewinn als Oberziel – das Zielsystem: ökonomisch, ökologisch, sozial
+## 147. 4. Gewinn als Oberziel – das Zielsystem: ökonomisch, ökologisch, sozial
 
 - **Oberziel** jedes **privatwirtschaftlichen** Unternehmens = **Gewinnerzielung** – warum es Gewinn machen muss: Kapitel 138. Die Ziel-Folie sagt es noch deutlicher: ohne Gewinn **langfristig nicht überlebensfähig**. **Unterziele** sind von Unternehmen zu Unternehmen verschieden und sollen dem Gewinn dienen. – Folie Unternehmen S. 9, 37 · bpb „Unternehmensziele“
 - ⚠ Folie: „Ohne eine **positive Bilanz** …“ – eine Bilanz ist immer ausgeglichen. **Für die Klausur:** gemeint ist der **Gewinn**. – Folie Unternehmen S. 37 · bpb „Bilanz“ · § 242 Abs. 2 HGB
@@ -1688,7 +1729,7 @@ Fundstellen: Buch S. 290 · Buch 2 S. 62 · Folie Unternehmen S. 37 · R §2 LF 
 - ⚠ **Noch offen:** Eine anerkannte Grenze zwischen **ethischen** und **sozialen** Zielen gibt es in Buch und Fachlexika nicht. **Für die Klausur:** drei Zielarten; „gerechte Entlohnung“ = **sozial**. – Buch S. 290 · Folie Unternehmen S. 37
 - **Bilanz** (Vermögen und Kapital an einem **Stichtag**, beide Seiten immer gleich groß – nie „positiv“) ≠ **Gewinn- und Verlustrechnung** (Erträge und Aufwendungen eines **Geschäftsjahres**; Plus = Gewinn, Minus = Verlust); zusammen = **Jahresabschluss**. – § 242 Abs. 1–3, § 247 Abs. 1 HGB · bpb „Bilanz“, „Gewinn“
 
-## 148. 31. Ziele öffentlicher Unternehmen – Bedarf statt Gewinn (Beispiel Dataport)
+## 148. 5. Ziele öffentlicher Unternehmen – Bedarf statt Gewinn (Beispiel Dataport)
 
 - Was ein **öffentliches Unternehmen** ist: Kapitel 138. Es erzielt **nicht zwangsläufig Gewinn**, häufig geht es um **Bedarfsdeckung**. **Träger** = die öffentliche Stelle (Stadt, Land), der es ganz oder mehrheitlich gehört. – Folie Unternehmen S. 9, 36 · Unterricht · Gabler „öffentliche Unternehmen“
 
@@ -1709,7 +1750,7 @@ Fundstellen: Folie Unternehmen S. 36 · Vorkurs WISO §1 (Kollektivbedürfnisse)
 - **Dataport** = **IT-Dienstleister für die öffentliche Verwaltung** · Rechtsform **Anstalt des öffentlichen Rechts (AöR**; eigenständige, **rechtsfähige** Einrichtung des Staates für eine öffentliche Aufgabe) · **Träger:** sechs Bundesländer (Hamburg, Bremen, Schleswig-Holstein, Niedersachsen, Mecklenburg-Vorpommern, Sachsen-Anhalt) und die Kommunen in Schleswig-Holstein über den **IT-Verbund Schleswig-Holstein** · eigene Aussage: „nicht um große Gewinne“ → **öffentliches Unternehmen**. – Unterricht · Dataport · Staatsvertrag Dataport
 - Lernfeld 1: das eigene Ausbildungsunternehmen und seine Ziele beschreiben – bei einem öffentlichen passen die vier Ziele, nicht die Gewinnmaximierung. – R §2 LF 1 · Folie Unternehmen S. 36
 
-## 149. 32. Zielharmonie und Zielkonflikt bei Unternehmenszielen
+## 149. 6. Zielharmonie und Zielkonflikt bei Unternehmenszielen
 
 - Ein Unternehmen verfolgt immer **mehrere Ziele zugleich**. Prüffrage: Ziel A wird stärker verfolgt – was passiert mit Ziel B? Gilt zwischen allen Zielarten und auch innerhalb einer Zielart. – Buch S. 290–292
 
@@ -1725,9 +1766,10 @@ Fundstellen: Buch S. 291–292 · Vorkurs WISO §4 · Das Buch nennt nur Harmoni
 - **Ökonomisch ↔ sozial:** **häufig Konflikt** – Kosten sparende Maschinen → weniger Arbeitskräfte → Entlassungen. – Buch S. 292
 - Gegenbeispiel **Harmonie ökonomisch ↔ sozial: Kurzarbeit** (Arbeitszeit vorübergehend verkürzt, ganzer Betrieb oder einzelne Abteilungen, Kurzarbeitergeld, Kapitel 121) statt Stellenabbau → Arbeitsplätze bleiben (sozial), im Aufschwung sind die Fachkräfte schon da (ökonomisch). – Buch S. 292 mit Fußnote
 - Dieselbe Kombination kann je nach **Lage und Zeit** Konflikt oder Harmonie sein: teurere Recyclingverpackung ↔ Gewinn = **kurzfristig Konflikt**, langfristig Harmonie möglich (Image) → immer begründen, welche Wirkung gemeint ist. Buchaufgabe „Betriebserhaltung“ (ökonomisch) ↔ „Umweltbewusstsein“ (ökologisch) → meist Harmonie, gelungener Umweltschutz sichert die Existenz. – Buch S. 291–293 · Vorkurs WISO §4
+- 🎯 Übungsklausur Aufg. 7: **Gewinn erzielen + Kosten senken = Zielharmonie** (Gewinn = Umsatz − Kosten; **bei gleichem Umsatz**: Kosten runter → Gewinn rauf) · **neue Arbeitsplätze schaffen + Kosten senken = Zielkonflikt** (neue Stellen kosten Löhne). Beim Umweltschutz entstehen Stellen erst über mehr Umsatz (siehe oben). – Ü-A Aufg. 7 · Gabler „Gewinnmaximierung“ · Buch S. 291–292 · Lernhilfe
 - **Harmonie** (Ziele helfen sich) ≠ **Neutralität** (nichts miteinander zu tun) – „kein Streit“ reicht nicht für Harmonie · **ko**mplementär (Harmonie) ≠ **ko**nkurrierend (Konflikt) · dieselben Wörter beim **magischen Sechseck** (Ziele des **Staates**) ≠ hier Ziele **eines Unternehmens**. – Vorkurs WISO §4 · Buch S. 291
 
-## 150. 33. Das ökonomische Prinzip – Maximal-, Minimal-, Optimumprinzip; Produktionsfaktoren als Input
+## 150. 7. Das ökonomische Prinzip – Maximal-, Minimal-, Optimumprinzip; Produktionsfaktoren als Input
 
 - **Knappheit:** Bedürfnisse sind unbegrenzt, Güter und Einkommen **knapp** → dieser Konflikt **zwingt zum Wirtschaften** (planvoll mit knappen Mitteln umgehen). **Bedürfnis** = Gefühl eines Mangels mit dem Wunsch, ihn zu beseitigen. – F-W S. 2 · bpb „ökonomisches Prinzip“ · Vorkurs WISO §1
 - **Ökonomisches Prinzip** = **Wirtschaftlichkeitsprinzip** = ein **Grundsatz** (Handlungsregel), wie man vernünftig wirtschaftet; **drei Formen**. Schlüsselfrage: **Was steht fest?** – Unterricht · F-W S. 1–2 · Gabler „Wirtschaftlichkeitsprinzip“ · bpb
@@ -1749,7 +1791,39 @@ Fundstellen: F-W S. 4–7 · Unterricht · bpb „ökonomisches Prinzip“ · Ga
 - **Brücke zum Kreislauf:** Der Input kommt von den privaten Haushalten; sie bekommen dafür Faktoreinkommen und kaufen damit Konsumgüter (Kapitel 128). Klausurhinweis: Produktionsfaktoren + Kreislauf **prüfungsrelevant** (Kapitel 128). – Buch S. 76–77 · F-K S. 9, 12 · Unterricht
 - ⚠ Folie: Lager und Produktionshallen beim **Boden**, Kapital nur „finanzielle Faktoren“ – richtig: **Hallen und Lager sind Gebäude → Kapital**, Boden ist nur das Grundstück darunter; Kapital ist mehr als Geld (beide Lehrbücher). **Für die Klausur gilt:** Hallen und Lager = Kapital. Fragt eine Aufgabe ausdrücklich nach der Folie: „Kapital (Gebäude) – auf der Folie steht es beim Boden.“ – F-W S. 4 · Buch S. 76 · Buch 2 S. 31 · bpb „Kapital“
 
-## 151. 34. Markt – Angebot, Nachfrage, Gleichgewichtspreis
+## 158. 8. Weltweite Arbeitsteilung und Globalisierung
+
+- **Arbeitsteilung** = die Herstellung eines Guts wird in **Teilarbeiten** zerlegt, die verschiedene Personen, Betriebe oder Länder erledigen; damit verbunden ist **Spezialisierung** (sich auf eine Aufgabe oder ein Produkt beschränken). – bpb „Arbeitsteilung“ · Buch 2 S. 34
+
+| Ebene | was wird geteilt? | Beispiel |
+|---|---|---|
+| **betrieblich** | Arbeit **im** Betrieb (Abteilungen, Arbeitsschritte) | Einkauf bestellt, Lager prüft die Ware |
+| **überbetrieblich** | Arbeit **zwischen** Betrieben und Berufen | Chip-Hersteller → PC-Hersteller → Fachhandel |
+| **international** (weltweit) | Arbeit **zwischen Ländern** | Jeans: Garn aus der Türkei, genäht auf den Philippinen |
+
+Fundstellen: Buch 2 S. 34 · bpb „Arbeitsteilung“ · Buch S. 228
+
+- Überbetriebliche Spezialisierung **vertikal** (Stufen nacheinander: Chips → PC bauen → verkaufen → schulen) oder **horizontal** (nebeneinander auf einer Stufe: nur Tastaturen, nur Mainboards, nur Monitore); auch **Berufe** sind Spezialisierung. – Buch 2 S. 34
+- **Vorteile:** höhere **Produktivität** (Kapitel 146), bessere Produkte, Spezialmaschinen lohnen sich, Arbeit nach Können und Neigung · **Nachteile:** einseitige Belastung, mehr Stress, Arbeitsplätze fallen durch Maschinen weg, **Abhängigkeit** (jeder braucht die anderen). – Buch 2 S. 34–35 · bpb „Arbeitsteilung“
+- **Globalisierung** = die Volkswirtschaften der Erde werden immer enger **miteinander verflochten**; weltweite Märkte für Waren, Kapital und Dienstleistungen. Möglich durch **offene Märkte**; Unternehmen nutzen die **Standortvorteile** der Länder (günstigste Produktions- und Lieferorte), verlagern Produktion oft in **Billiglohnländer** (z. B. China, Indien, Osteuropa). – Buch S. 221–222 · bpb „Globalisierung“ · Buch 2 S. 30
+- Produziert wird oft in Ländern mit **niedrigen Löhnen**, **wenig Umweltauflagen** und **schwachem sozialem Schutz**; in vielen Ländern fehlen Arbeitnehmerschutzgesetze oder ein Verbot von Kinderarbeit → **keine weltweit gleichen** Umwelt- und Sozialstandards. Trotz Transportkosten sind die Produkte billiger als in Deutschland hergestellte. – Buch S. 223
+- Buchbeispiel Jeans: **7 Stationen** in verschiedenen Ländern (Baumwolle → Garn → Färben → Weben → Nähen → Endverarbeitung → Verkauf in Deutschland); zwischen jeder Station wird transportiert → weltweite Arbeitsteilung = **mehr Warentransporte**. – Buch S. 228 · Ü-IHK Aufg. 22 · Lernhilfe (Transporte abgeleitet aus Buch S. 228)
+- **Arbeitnehmerfreizügigkeit:** In der **EU** darf jeder EU-Bürger in jedem EU-Land leben und arbeiten (Buch: Personenverkehrsfreiheit); eine **weltweite** Arbeitnehmerfreizügigkeit gibt es **nicht**. – Buch S. 219 · Lernhilfe
+
+| Chancen | Risiken |
+|---|---|
+| günstige Einkaufspreise durch weltweite Konkurrenz | mehr Umweltprobleme durch mehr Wirtschaft und Konsum |
+| Kostenvorteile anderer Länder nutzen | Arbeitslosigkeit in Hochlohnländern wie Deutschland |
+| besserer Lebensstandard in Entwicklungsländern durch Know-how-Transfer | sinkende Sozialstandards in den Industrieländern durch Kostendruck |
+
+Fundstellen: Buch S. 225
+
+- 🎯 **IHK-Aufgabe** (Ü-IHK Aufg. 22, „Auswirkung der weltweiten Arbeitsteilung“): richtig ist **„günstigste Bedingungen genutzt → mehr Warentransporte“**; falsch sind „Produktion dort mit den besten Umweltstandards“, „überall gleich hohe Sozial- und Umweltstandards“, „Länder spezialisieren sich nicht“, „weltweite Arbeitnehmerfreizügigkeit“. Auf Signalwörter achten („jeweils die besten“, „alle gleich“, „nicht“, „weltweit“). – Ü-IHK S. 14 · Buch S. 219, 222–223 · bpb
+- **Arbeitsteilung** gibt es schon im kleinen Betrieb (ohne Ausland) ≠ erst die **weltweite** Arbeitsteilung ist Teil der **Globalisierung** · **betrieblich** (im Betrieb) ≠ **über**betrieblich (von Firma zu Firma). – bpb „Arbeitsteilung“, „Globalisierung“ · Buch 2 S. 34
+- Export/Import und Ausland im Kreislauf: Kapitel 129 · Produktionsfaktoren: Kapitel 128.
+- Prüfung: AP2 WiSo, gebundene Aufgaben (Formen nennen, Auswirkungen erkennen). – R §6.3 · Ü-IHK S. 14
+
+## 151. 9. Markt: Angebot, Nachfrage, Gleichgewichtspreis
 
 - **Markt** = Ort, an dem **Angebot und Nachfrage** aufeinandertreffen (Wochenmarkt, Supermarkt, Arbeitsmarkt …). Anbieter und Nachfrager kennst du aus dem Kreislauf (Kapitel 128). Anbieter wollen möglichst viel **Gewinn**, Nachfrager möglichst viel **Nutzen**; über den **Preis** finden sie zusammen. – Buch S. 115
 - Im Unterricht nur als Grafik (Angebots- und Nachfrage**funktion** = Kurve), nicht weiter erklärt; Inhalt nach Buch. – F-W S. 3 · Buch S. 115–124
@@ -1772,7 +1846,7 @@ Fundstellen: Buch S. 123–124 · bpb „Angebotslücke“, „Nachfragelücke�
 - ⚠ **Angebotslücke = Nachfrageüberhang** – Angebots**lücke** und Angebots**überhang** sind **Gegenteile**. Merkhilfe: Das Wort vor „-lücke“ sagt, **was fehlt**. – bpb · Buch S. 123–124
 - Prüfung: LF 1 Marktstruktur der Branche · AP1 Marktbeobachtung (Wettbewerberpreise) · AP2 WiSo Marktformen. – R §2 LF 1, §3.1, §4.4
 
-## 152. 35. Der Businessplan – vom Einfall zum Plan für Bank und Investoren
+## 152. 10. Der Businessplan
 
 - Im Unterricht: **Inhalt** des Businessplans prüfungsrelevant, die Schritte grob. – Unterricht
 - **Businessplan** = schriftliches Konzept für eine Gründung; **Grundlage, um die Erfolgschancen** einer Geschäftsidee zu beurteilen; beschreibt **Ziele, Strategien** (Wege) und **Maßnahmen** (Schritte) für meist **3–5 Jahre**. – Buch S. 240 · IHK Schleswig-Holstein
@@ -1802,7 +1876,7 @@ Fundstellen: F-B S. 3 · Unterricht · Buch S. 240–242 · Existenzgründungspo
 - **Risiken der Selbstständigkeit:** hohe Arbeitsbelastung · große Verantwortung (auch für Mitarbeiter) · Einkommen und Vermögen können verloren gehen · soziale Absicherung fehlt (nicht automatisch rentenversichert) → durch **Recherchieren und Planen** verringern. – Buch S. 238
 - **Leitbild** (Richtung, keine Zahlen) ≠ **Unternehmensziel** (SMART: Kennzahl, Termin) ≠ **Businessplan** (ganzes Konzept mit Zahlenteil, 3–5 Jahre). Die **SWOT-Analyse** (Kapitel 154 und 155) liefert Empfehlungen für den Businessplan. – Buch S. 240 · F-B S. 4
 
-## 153. 36. Zeitmanagement – ALPEN-Methode und Eisenhower-Matrix
+## 153. 11. Zeitmanagement: ALPEN und Eisenhower
 
 - **ALPEN-Methode** = Tagesplan (auch für kleine Projekte) in **5 Schritten**, meist morgens. Schon bekannt aus dem Vorkurs-Skript „Arbeitsmethoden“. – F-A · Unterricht · Fachquellen ALPEN · Vorkurs ITE1
 
@@ -1832,7 +1906,7 @@ Fundstellen: F-E · Fachquellen Eisenhower · Buch 2 S. 479 (dort Feld B: „in 
 - **Eisenhower-Matrix** (zwei Fragen, 4 Felder A–D mit Handlung) ≠ **ABC-Analyse** (eine Frage: Wert; 3 Klassen A–C, A = größter Wert) · ALPEN-A = Aufgaben aufschreiben ≠ Matrix-A = sofort selbst ≠ ABC-A = größter Wert. – F-E · bpb „ABC-Analyse“ · Vorkurs ITE1
 - Prüfung: AP1 „Arbeitsplanung: … Zeitplan, Terminüberwachung“. – R §3.1
 
-## 154. 37. Das Umfeld analysieren – Umweltanalyse und Stakeholder-Analyse
+## 154. 12. Das Umfeld analysieren: Umweltanalyse und Stakeholder-Analyse
 
 - Im Unterricht: die **Stakeholder-Analyse** ist **prüfungsrelevant** (SWOT als Ganzes weniger). – Unterricht
 - **SWOT-Analyse** (Bestandsaufnahme vor dem Businessplan) in 3 Schritten: **1. Umweltanalyse** (außen: Chancen und Risiken) → 2. Unternehmensanalyse (innen: Stärken und Schwächen) → 3. SWOT-Matrix (Schritt 2 und 3: Kapitel 155). – F-B S. 4–5 · Gabler „SWOT-Analyse“ · IHK Nordschwarzwald
@@ -1872,7 +1946,7 @@ Fundstellen: F-B S. 10–11 · Buch S. 286 · Buch 2 S. 12 (Wettbewerber), S. 15
 Fundstellen: Folie Unternehmen S. 7 · F-B S. 6 · Haufe · Kotler · **Für die Klausur:** Die Namen hängen vom Modell ab – nimm das Modell aus der Aufgabe; ist keins genannt, nenne beide Namen (Lernhilfe, keine Quellenregel).
 - Prüfung: LF 1 Unternehmen mit Markt- und Kundenbeziehungen einordnen, Marktstruktur der Branche · AP1: SWOT als Beispiel. – R §2 LF 1, §3.1
 
-## 155. 38. Das eigene Unternehmen prüfen – Unternehmensanalyse und SWOT im Überblick
+## 155. 13. Das eigene Unternehmen prüfen (+ SWOT)
 
 - **SWOT-Analyse** in drei Schritten: 1 Umweltanalyse (außen, Kapitel 154) → **2 Unternehmensanalyse** (innen) → **3 SWOT-Matrix** (beides zusammen). Laut Unterricht wichtig: die **ersten beiden Schritte**; die SWOT-Matrix selbst ist für die Prüfung **nicht so wichtig**. – F-B S. 4, 13 · Unterricht
 - **Unternehmensanalyse** = Blick nach **innen**: Wie leistungsfähig ist die eigene Firma, was können wir gut, was schlecht? Drei Teile: **Ressourcenprofil** (Was haben wir?) → **Konkurrenzanalyse** (Was haben die anderen?) → **Stärken-Schwächen-Profil** (Wo sind wir besser oder schlechter?). – F-B S. 13 · Gabler „SWOT-Analyse“
@@ -1912,7 +1986,7 @@ Fundstellen: F-B S. 17 · Buch 2 S. 189
 - **Primär-/Sekundärforschung** (woher die Infos kommen) ≠ **Primär-/Sekundärsektor** (Wirtschaftsbereiche, Kapitel 132) · Stärke/Schwäche ≠ Chance/Risiko: Tabelle und Prüffrage oben. – bpb
 - Prüfung: AP1 nennt **SWOT** und **Primär- und Sekundärforschung** als Beispiele; LF 1 Marktstruktur der Branche analysieren. Auch der Businessplan fragt nach Stärken und Schwächen gegenüber der Konkurrenz (Kapitel 152). – R §2 LF 1, §3.1 · Buch S. 241
 
-## 156. 39. Aufbauorganisation – Stelle, Instanz, Einliniensystem und Stabliniensystem
+## 156. 14. Aufbauorganisation: Einlinien- und Stabliniensystem
 
 - **Aufbauorganisation** = das feste Gerüst der Firma: **wer macht was, wer ist wem unterstellt?** · **Organigramm** = Schaubild dazu aus Kästchen und Linien (Stabsstellen manchmal als Ovale). – Buch 2 S. 127 · Gabler „Aufbauorganisation“, „Organigramm“
 - **Aufbauorganisation** (das Gerüst, siehe oben) ≠ **Ablauforganisation** (in welcher Reihenfolge, wann und wo wird gearbeitet? z. B. Ticket annehmen → prüfen → lösen → schließen). – Buch 2 S. 127 · Gabler · u-form Prüfungstrainer
@@ -1944,7 +2018,7 @@ Fundstellen: Buch 2 S. 134 · Gabler „Einliniensystem“, „Stab-Linienorgani
 - 🎯 **Klausurhinweis:** In der IHK-Prüfung kommt eine Frage zu den Organisationssystemen, z. B. ein **Organigramm erkennen und das System benennen** (Vergleich aller vier: Abschnitt 100 und Kapitel 157). – Unterricht · R §4.4 · Buch 2 S. 136
 - Prüfung: LF 1 „Aufbauorganisation“ · AP2 WiSo „Aufbau und Organisation des Betriebs“, gebundene Aufgaben (ankreuzen, zuordnen; typisch „Aufbau oder Ablauf?“). – R §2 LF 1, §4.4 · u-form Prüfungstrainer
 
-## 157. 40. Mehrliniensystem und Matrixorganisation – mehrere Chefs
+## 157. 15. Mehrliniensystem und Matrixorganisation
 
 - **Mehrliniensystem** (Buch 2: Mehrlinienorganisation; anderer Name **Funktionsmeistersystem**) = eine Stelle bekommt Anweisungen von **mehreren** Instanzen, jede für **ihr Fachgebiet**. Zwei Grundsätze: **Mehrfachunterstellung** (mehrere Chefs) · **Prinzip der kürzesten Wege** (Fach-Chef spricht direkt mit der Stelle, kein Dienstweg). Im Organigramm **kreuzen** sich die Linien. Gehört wie das Einliniensystem zu den **Liniensystemen**. – F-O S. 4 · Buch 2 S. 135 · Gabler „Mehrliniensystem“, „Funktionsmeistersystem“, „Liniensystem“ · BWL-Lexikon
 - ⚠ Folie (Unterricht): Das Mehrliniensystem diene dazu, den Aufbau des Betriebs „überschaubar darzustellen“. Richtig: **Darstellen** tut das **Organigramm** (Kapitel 156); das Mehrliniensystem regelt, **wer wem Anweisungen gibt**. – F-O S. 4 · Buch 2 S. 127, 135 · Gabler
@@ -1973,6 +2047,41 @@ Fundstellen: Buch 2 S. 135, 493–494 · Gabler „Matrixorganisation“, „Pro
 - Die **vier Systeme erkennen** (Organigramm): Tabelle in Abschnitt 100 („Organisationssysteme im Vergleich“). 🎯 Klausurhinweis wie Kapitel 156: Organigramm erkennen, System benennen; typisch auch Vor-/Nachteile einem System zuordnen. – Unterricht · R §4.4 · Buch 2 S. 136
 - Im IT-Alltag: Wer zwei Chefs mit widersprüchlichen Aufträgen hat, sollte **nachfragen**, welcher Vorrang hat. – Lernhilfe
 
+## 159. 16. Managementebenen und Managementkreislauf
+
+- **Management** = alle Personen mit **Führungsaufgaben** in der Firma: wichtige Entscheidungen treffen, Maßnahmen planen, anweisen, die Ausführung kontrollieren. Übungsklausur: „übergeordnete Leitungsinstanz“. Im Buch „leitende Arbeit“ der Unternehmensführung (Kapitel 136), Buch 2: Geschäftsleitung = **dispositiver Faktor**. – bpb „Management“ · Ü-A Aufg. 14 · Buch S. 286 · Buch 2 S. 31
+- Jede Stelle im Management ist eine **Instanz** (darf anweisen); die Ausführungsebene besteht aus **ausführenden Stellen** (Stelle, Instanz: Kapitel 156). – Buch 2 S. 129
+
+**Stellenpyramide (Managementebenen)** – Buch 2 S. 139
+
+| Ebene | Beispiele |
+|---|---|
+| **Top-Management** (oben) | Vorstand (AG), Geschäftsführer (GmbH) |
+| **Middle Management** (Mitte) | Abteilungsleiter, Filialleiter |
+| **Lower Management** (unten) | Gruppenleiter |
+| *Ausführungsebene* (**kein** Management) | Sachbearbeiter, Arbeiter, Hilfskräfte |
+
+Fundstellen: Buch 2 S. 139 · Buch S. 275, 279 (Vorstand, Geschäftsführer; Kapitel 141, 142)
+
+- 🎯 **Klausurhinweis:** Übungsklausur Aufg. 14: „Nennen Sie die 3 Managementebenen mit den jeweiligen passenden **Beispielen**!“ – Beispiele gehören zur Antwort. – Ü-A Aufg. 14
+- **Führungsaufgaben** nehmen nach **oben** zu, **Sachaufgaben** (eigentliche Facharbeit) nach **unten**. – Buch 2 S. 139
+- ⚠ **Lower Management** (unterste **Führungs**ebene, Gruppenleiter führt noch Menschen) ≠ **Ausführungsebene** (darunter, niemand führt) · leitet eine **Abteilung**/Filiale → **Middle**, eine kleine **Gruppe** → **Lower**. – Buch 2 S. 139
+- ⚠ Abteilungsleiter: Kursbuch = **Middle** Management, bpb-Lexikon = Lower. **Für die Klausur gilt:** Middle (Kursbuch). – Buch 2 S. 139 · bpb „Management“
+- Je größer das Unternehmen, desto mehr Führungsebenen. – bpb „Führung“
+
+**Managementkreislauf** – ständiger Kreislauf auf **allen** Leitungsebenen (Ü-A Aufg. 15)
+1. **Ziele setzen** – vorgeben oder vereinbaren (gute Ziele: SMART, Kapitel 144)
+2. **Planen** – Wege und Maßnahmen festlegen
+3. **Entscheiden** – einen Plan auswählen
+4. **Durchführen / Organisieren** – wer macht was wann, umsetzen
+5. **Kontrollieren** – Ergebnis mit dem Ziel vergleichen → daraus neue Ziele, **wieder von vorn**
+
+Fundstellen: Ü-A Aufg. 14 (Einleitung: Zielvorgabe/Zielvereinbarung, Planung, Organisation der Durchführung, Kontrolle), Aufg. 15 · bpb „Führung“, „Management“ · Buch 2 S. 31 („Leitung, Planung, Organisation, Kontrolle“)
+
+- Die Übungsklausur nennt **vier** Teile; **Entscheiden** ergänzt das bpb-Lexikon. Für die Klausur am sichersten alle **fünf** in dieser Reihenfolge nennen. – Ü-A Aufg. 14 · bpb „Führung“ · Lernhilfe
+- Ziele **gemeinsam vereinbaren** = **Management by Objectives** (Führen durch Zielvereinbarung; nur kennen). – Buch 2 S. 140
+- Prüfung: LF 1 „Aufbauorganisation“ · AP2 WiSo „Aufbau und Organisation des Betriebs“ (Ebenen und Teilprozesse nennen, Stellen zuordnen). – R §2 LF 1, §6.3
+
 ---
 
-Stand 10.12.2026 · geprüft (Fach-, Verständlichkeits-, Vollständigkeitsprüfung) · Kapitel 155–157 und tagesübergreifende Zusammenführung Tag 1–3 nach den geprüften Modulen nachgetragen (10.12.2026)
+Stand 10.12.2026 · geprüft (Fach-, Verständlichkeits-, Vollständigkeitsprüfung) · Kapitel 155–157 und tagesübergreifende Zusammenführung Tag 1–3 nach den geprüften Modulen nachgetragen (10.12.2026) · 11.12.2026: Kapitel 158–159 neu, Nachträge aus den Übungsaufgaben in Kapitel 102, 104, 105, 109, 110, 118, 128, 129, 132, 146, 149; Kapitelnummern 144–157 an die App (Lernnummern 1–16) angeglichen

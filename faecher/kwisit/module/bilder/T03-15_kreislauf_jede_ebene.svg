@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 360" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222" role="img">
+<title>Pyramide mit drei Management-Stockwerken, in jedem ein Managementkreislauf-Rad. Oben großes Rad: Top-Management, Ziel für die ganze Firma, z. B. je Jahr. Mitte mittleres Rad: Middle Management, Ziel für die Abteilung, z. B. je Quartal. Unten kleines Rad: Lower Management, Ziel für die Gruppe, z. B. je Woche. Grüne Pfeile nach unten: Ziele gehen nach unten weiter. Ausführungsebene grau ohne Rad: führt aus. Je höher, desto größer und langfristiger ist meist der Kreislauf.</title>
+<rect width="400" height="360" fill="#fff"/>
+<text x="200.0" y="26.0" font-size="17" font-weight="700" fill="#102E69" text-anchor="middle">Der Kreislauf läuft auf jeder Ebene</text>
+<polygon points="86.0,49.0 178.0,49.0 198.0,107.0 66.0,107.0" fill="#102E69" stroke="none" stroke-width="1.5"/>
+<polygon points="66.0,109.0 198.0,109.0 220.0,185.0 44.0,185.0" fill="#2B4C8C" stroke="none" stroke-width="1.5"/>
+<polygon points="44.0,187.0 220.0,187.0 240.0,253.0 24.0,253.0" fill="#5A78B5" stroke="none" stroke-width="1.5"/>
+<polygon points="24.0,255.0 240.0,255.0 254.0,303.0 10.0,303.0" fill="#E5E7EB" stroke="#9CA3AF" stroke-width="1.5"/>
+<circle cx="132" cy="78" r="27" fill="#fff"/>
+<path d="M141.7,61.2 A19.4,19.4 0 1 1 125.4,59.7" fill="none" stroke="#102E69" stroke-width="4.3"/>
+<polygon points="131.8,57.4 123.0,53.2 127.7,66.2" fill="#102E69"/>
+<circle cx="143.4" cy="62.3" r="3.2" fill="#2F7A22"/>
+<circle cx="150.5" cy="84.0" r="3.2" fill="#2F7A22"/>
+<circle cx="132.0" cy="97.4" r="3.2" fill="#2F7A22"/>
+<circle cx="113.5" cy="84.0" r="3.2" fill="#2F7A22"/>
+<circle cx="120.6" cy="62.3" r="3.2" fill="#2F7A22"/>
+<circle cx="132" cy="147" r="23" fill="#fff"/>
+<path d="M140.3,132.7 A16.6,16.6 0 1 1 126.3,131.4" fill="none" stroke="#102E69" stroke-width="3.7"/>
+<polygon points="131.9,129.4 124.3,125.9 128.3,137.0" fill="#102E69"/>
+<circle cx="141.7" cy="133.6" r="2.8" fill="#2F7A22"/>
+<circle cx="147.7" cy="152.1" r="2.8" fill="#2F7A22"/>
+<circle cx="132.0" cy="163.6" r="2.8" fill="#2F7A22"/>
+<circle cx="116.3" cy="152.1" r="2.8" fill="#2F7A22"/>
+<circle cx="122.3" cy="133.6" r="2.8" fill="#2F7A22"/>
+<circle cx="132" cy="220" r="17" fill="#fff"/>
+<path d="M138.1,209.4 A12.2,12.2 0 1 1 127.8,208.5" fill="none" stroke="#102E69" stroke-width="3.0"/>
+<polygon points="132.3,206.9 126.2,204.0 129.5,213.0" fill="#102E69"/>
+<circle cx="139.2" cy="210.1" r="2.2" fill="#2F7A22"/>
+<circle cx="143.6" cy="223.8" r="2.2" fill="#2F7A22"/>
+<circle cx="132.0" cy="232.2" r="2.2" fill="#2F7A22"/>
+<circle cx="120.4" cy="223.8" r="2.2" fill="#2F7A22"/>
+<circle cx="124.8" cy="210.1" r="2.2" fill="#2F7A22"/>
+<line x1="98.0" y1="96.0" x2="98.0" y2="123.0" stroke="#2F7A22" stroke-width="2"/>
+<polygon points="98.0,130.0 93.8,123.0 102.2,123.0" fill="#2F7A22"/>
+<line x1="98.0" y1="166.0" x2="98.0" y2="197.0" stroke="#2F7A22" stroke-width="2"/>
+<polygon points="98.0,204.0 93.8,197.0 102.2,197.0" fill="#2F7A22"/>
+<text x="14.0" y="56.0" font-size="12" font-weight="700" fill="#2F7A22" text-anchor="start">Ziele gehen</text>
+<text x="14.0" y="71.0" font-size="12" font-weight="700" fill="#2F7A22" text-anchor="start">nach unten</text>
+<text x="14.0" y="86.0" font-size="12" font-weight="700" fill="#2F7A22" text-anchor="start">weiter</text>
+<text x="132.0" y="286.0" font-size="13" font-weight="700" fill="#222" text-anchor="middle">führt aus – kein Rad</text>
+<text x="260.0" y="68.0" font-size="13" font-weight="700" fill="#102E69" text-anchor="start">Top-Management</text>
+<text x="260.0" y="85.0" font-size="12" font-weight="400" fill="#222" text-anchor="start">Ziel: ganze Firma,</text>
+<text x="260.0" y="101.0" font-size="12" font-weight="400" fill="#222" text-anchor="start">z. B. je Jahr</text>
+<text x="260.0" y="137.0" font-size="13" font-weight="700" fill="#102E69" text-anchor="start">Middle Management</text>
+<text x="260.0" y="154.0" font-size="12" font-weight="400" fill="#222" text-anchor="start">Ziel: Abteilung,</text>
+<text x="260.0" y="170.0" font-size="12" font-weight="400" fill="#222" text-anchor="start">z. B. je Quartal</text>
+<text x="260.0" y="210.0" font-size="13" font-weight="700" fill="#102E69" text-anchor="start">Lower Management</text>
+<text x="260.0" y="227.0" font-size="12" font-weight="400" fill="#222" text-anchor="start">Ziel: Gruppe,</text>
+<text x="260.0" y="243.0" font-size="12" font-weight="400" fill="#222" text-anchor="start">z. B. je Woche</text>
+<text x="260.0" y="269.0" font-size="13" font-weight="700" fill="#4B5563" text-anchor="start">Ausführungsebene</text>
+<text x="260.0" y="286.0" font-size="12" font-weight="400" fill="#222" text-anchor="start">kein Kreislauf</text>
+<text x="200.0" y="330.0" font-size="13" font-weight="400" fill="#4B5563" text-anchor="middle">Je höher, desto größer und langfristiger</text>
+<text x="200.0" y="347.0" font-size="13" font-weight="400" fill="#4B5563" text-anchor="middle">ist meist der Kreislauf.</text>
+</svg>

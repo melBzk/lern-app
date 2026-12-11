@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 508" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222" role="img">
+<title>Prüfkette: Eine 17-jährige Azubine kündigt – ist das wirksam? Fünf Stationen von oben nach unten. 1 Schriftlich und von ihr unterschrieben: ja. 2 Grund genannt, Berufswechsel: ja. 3 Probezeit vorbei, Start 01.01.2021, also 4 Wochen Frist: ja. 4 Frist: Zugang Samstag 12.03., Ende frühestens Samstag 09.04., gewünscht 15.04.: ja. 5 Unter 18, haben die Eltern vorher zugestimmt: nein – auf dem Kündigungsschreiben fehlen die Unterschriften der Eltern. Ergebnis: nicht wirksam, Antwort 4.</title>
+<defs>
+<g id="ok"><circle r="12" fill="#2F7A22"/><path d="M-5,0 L-1,4 L5,-4" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g id="x"><circle r="12" fill="#B91C1C"/><path d="M-5,-5 L5,5 M5,-5 L-5,5" stroke="#fff" stroke-width="3" stroke-linecap="round"/></g>
+<marker id="pf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#102E69"/></marker>
+</defs>
+<rect width="400" height="508" fill="#fff"/>
+<text x="200" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">17-Jährige kündigt – wirksam?</text>
+
+<!-- Stationen -->
+<g fill="#F9FAFB" stroke="#C7CCD4" stroke-width="1.5">
+<rect x="20" y="44" width="360" height="46" rx="8"/>
+<rect x="20" y="100" width="360" height="54" rx="8"/>
+<rect x="20" y="164" width="360" height="54" rx="8"/>
+<rect x="20" y="228" width="360" height="72" rx="8"/>
+</g>
+<rect x="20" y="310" width="360" height="104" rx="8" fill="#FEF2F2" stroke="#B91C1C" stroke-width="2.5"/>
+
+<g fill="#102E69"><circle cx="42" cy="67" r="12"/><circle cx="42" cy="127" r="12"/><circle cx="42" cy="191" r="12"/><circle cx="42" cy="264" r="12"/></g>
+<circle cx="42" cy="340" r="12" fill="#B91C1C"/>
+<g font-size="14" font-weight="700" fill="#fff" text-anchor="middle">
+<text x="42" y="72">1</text><text x="42" y="132">2</text><text x="42" y="196">3</text><text x="42" y="269">4</text><text x="42" y="345">5</text>
+</g>
+
+<g font-size="15" font-weight="700" fill="#102E69">
+<text x="64" y="64">Schriftlich + von ihr</text>
+<text x="64" y="82">unterschrieben?</text>
+<text x="64" y="122">Grund genannt?</text>
+<text x="64" y="186">Probezeit vorbei?</text>
+<text x="64" y="252">Frist eingehalten?</text>
+</g>
+<g font-size="13" fill="#4B5563">
+<text x="64" y="141">Berufswechsel</text>
+<text x="64" y="205">Start 01.01.2021 → <tspan font-weight="700" fill="#102E69">4 Wochen Frist</tspan></text>
+<text x="64" y="271">Zugang Sa 12.03. → frühestens Sa 09.04.</text>
+<text x="64" y="289">gewünscht: 15.04. – später, passt</text>
+</g>
+<use href="#ok" transform="translate(356,67)"/>
+<use href="#ok" transform="translate(356,127)"/>
+<use href="#ok" transform="translate(356,191)"/>
+<use href="#ok" transform="translate(356,264)"/>
+
+<!-- Station 5 -->
+<text x="64" y="336" font-size="15" font-weight="700" fill="#B91C1C">Unter 18:</text>
+<text x="64" y="355" font-size="15" font-weight="700" fill="#B91C1C">Eltern vorher</text>
+<text x="64" y="374" font-size="15" font-weight="700" fill="#B91C1C">zugestimmt?</text>
+<text x="64" y="400" font-size="13" fill="#B91C1C">fehlt → unwirksam</text>
+<!-- Formular -->
+<rect x="214" y="320" width="112" height="86" rx="3" fill="#fff" stroke="#6B7280" stroke-width="1.5"/>
+<text x="224" y="336" font-size="11" font-weight="700" fill="#102E69">Kündigung</text>
+<path d="M262,356 q6,-10 10,0 q4,8 9,-2 q5,-8 9,1 q4,6 10,-3" fill="none" stroke="#102E69" stroke-width="1.5"/>
+<line x1="258" y1="360" x2="318" y2="360" stroke="#6B7280" stroke-width="1"/>
+<text x="222" y="359" font-size="11" fill="#4B5563">Azubi</text>
+<line x1="258" y1="379" x2="318" y2="379" stroke="#B91C1C" stroke-width="1.5" stroke-dasharray="3 2"/>
+<text x="222" y="378" font-size="11" fill="#B91C1C">Eltern</text>
+<line x1="258" y1="398" x2="318" y2="398" stroke="#B91C1C" stroke-width="1.5" stroke-dasharray="3 2"/>
+<text x="222" y="397" font-size="11" fill="#B91C1C">Eltern</text>
+<use href="#x" transform="translate(356,340)"/>
+
+<!-- Ergebnis -->
+<line x1="200" y1="416" x2="200" y2="436" stroke="#102E69" stroke-width="3" marker-end="url(#pf)"/>
+<rect x="40" y="442" width="320" height="52" rx="10" fill="#B91C1C"/>
+<text x="200" y="474" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">Nicht wirksam → Antwort [4]</text>
+</svg>
