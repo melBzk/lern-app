@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 446" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Vier Arten, eine Firma zu bilden, als Ladenschilder. Kai Müller e. K.: Personenfirma, Name des Inhabers. Sporti Vereinssoftware e. K.: Sachfirma, was das Unternehmen macht. Sysygy e. K.: Fantasiefirma, frei erfunden. Müller Sysygy EDV e. K.: Mischfirma, gemischt aus Name, Fantasiename und Tätigkeit. Die Teile sind farbig: Name blau, Tätigkeit grün, Fantasiename orange. Unter einer gestrichelten Linie, nicht im Handelsregister: graues Schild Boutique XARA: Kleingewerbe, keine Firma, nur Geschäftsbezeichnung.</title>
+<rect width="400" height="446" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Vier Arten, eine Firma zu bilden</text>
+<path d="M44,42 V52 M160,42 V52" stroke="#4B5563" stroke-width="2"/>
+<rect x="14" y="52" width="176" height="60" rx="6" fill="#fff" stroke="#102E69" stroke-width="2.5"/>
+<text x="102.0" y="78" text-anchor="middle" font-size="15" font-weight="700"><tspan fill="#1D4ED8">Kai Müller</tspan></text>
+<text x="102.0" y="99" text-anchor="middle" font-size="15" font-weight="700"><tspan fill="#102E69">e. K.</tspan></text>
+<text x="102" y="136" text-anchor="middle" font-size="15" font-weight="700" fill="#1D4ED8">Personenfirma</text>
+<text x="102" y="155" text-anchor="middle" font-size="13" fill="#4B5563">Name des Inhabers</text>
+<path d="M240,42 V52 M356,42 V52" stroke="#4B5563" stroke-width="2"/>
+<rect x="210" y="52" width="176" height="60" rx="6" fill="#fff" stroke="#102E69" stroke-width="2.5"/>
+<text x="298.0" y="78" text-anchor="middle" font-size="15" font-weight="700"><tspan fill="#2F7A22">Sporti</tspan></text>
+<text x="298.0" y="99" text-anchor="middle" font-size="15" font-weight="700"><tspan fill="#2F7A22">Vereinssoftware</tspan><tspan fill="#102E69"> e. K.</tspan></text>
+<text x="298" y="136" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">Sachfirma</text>
+<text x="298" y="155" text-anchor="middle" font-size="13" fill="#4B5563">was das Unternehmen macht</text>
+<path d="M44,180 V190 M160,180 V190" stroke="#4B5563" stroke-width="2"/>
+<rect x="14" y="190" width="176" height="60" rx="6" fill="#fff" stroke="#102E69" stroke-width="2.5"/>
+<text x="102.0" y="216" text-anchor="middle" font-size="15" font-weight="700"><tspan fill="#C2410C">Sysygy</tspan></text>
+<text x="102.0" y="237" text-anchor="middle" font-size="15" font-weight="700"><tspan fill="#102E69">e. K.</tspan></text>
+<text x="102" y="274" text-anchor="middle" font-size="15" font-weight="700" fill="#C2410C">Fantasiefirma</text>
+<text x="102" y="293" text-anchor="middle" font-size="13" fill="#4B5563">frei erfunden</text>
+<path d="M240,180 V190 M356,180 V190" stroke="#4B5563" stroke-width="2"/>
+<rect x="210" y="190" width="176" height="60" rx="6" fill="#fff" stroke="#102E69" stroke-width="2.5"/>
+<text x="298.0" y="216" text-anchor="middle" font-size="15" font-weight="700"><tspan fill="#1D4ED8">Müller</tspan><tspan fill="#C2410C"> Sysygy</tspan></text>
+<text x="298.0" y="237" text-anchor="middle" font-size="15" font-weight="700"><tspan fill="#2F7A22">EDV</tspan><tspan fill="#102E69"> e. K.</tspan></text>
+<text x="298" y="274" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">Mischfirma</text>
+<text x="298" y="293" text-anchor="middle" font-size="13" fill="#4B5563">gemischt</text>
+<line x1="8" y1="320" x2="392" y2="320" stroke="#4B5563" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="200" y="342" text-anchor="middle" font-size="13" fill="#4B5563">Nicht im Handelsregister:</text>
+<path d="M44,354 V364 M148,354 V364" stroke="#4B5563" stroke-width="2"/>
+<rect x="14" y="364" width="164" height="60" rx="6" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="2.5"/>
+<text x="96.0" y="390" text-anchor="middle" font-size="15" font-weight="700"><tspan fill="#4B5563">Boutique</tspan></text>
+<text x="96.0" y="411" text-anchor="middle" font-size="15" font-weight="700"><tspan fill="#4B5563">XARA</tspan></text>
+<text x="194" y="386" font-size="15" font-weight="700" fill="#4B5563">Kleingewerbe</text>
+<text x="194" y="406" font-size="13" fill="#222">keine Firma, nur</text>
+<text x="194" y="423" font-size="13" fill="#222">Geschäftsbezeichnung</text>
+</svg>

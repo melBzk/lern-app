@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 470" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222" role="img">
+<title>Lena ist krank – wann muss die ärztliche Bescheinigung da sein? Regel: länger als 3 Kalendertage krank, dann spätestens am darauffolgenden Arbeitstag. Am ersten Tag sofort melden. Fall A, krank ab Montag: Montag, Dienstag, Mittwoch sind 3 Kalendertage, die Bescheinigung muss spätestens am Donnerstag da sein. Fall B, krank ab Freitag: Freitag, Samstag, Sonntag sind 3 Kalendertage, das Wochenende zählt mit, die Bescheinigung muss spätestens am Montag da sein, dem nächsten Arbeitstag. Der Betrieb darf die Bescheinigung früher verlangen.</title>
+<rect width="400" height="470" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="18" font-weight="700" fill="#102E69">Wann muss die Bescheinigung da sein?</text>
+<text x="200" y="48" text-anchor="middle" font-size="13" fill="#444">krank <tspan font-weight="700">länger als 3 Kalendertage</tspan> → spätestens</text>
+<text x="200" y="65" text-anchor="middle" font-size="13" fill="#444">am <tspan font-weight="700">darauffolgenden Arbeitstag</tspan></text>
+
+<!-- Streifen A -->
+<text x="10" y="100" font-size="16" font-weight="700" fill="#102E69">A  krank ab Montag</text>
+<!-- Telefon ueber Mo -->
+<g transform="translate(36,112)">
+<path d="M-8,-6 q-2,10 8,18 q8,6 14,4 l2,-5 l-6,-4 l-3,3 q-6,-3 -9,-9 l3,-3 l-4,-6 z" fill="#C62828"/>
+</g>
+<text x="56" y="122" font-size="13" font-weight="700" fill="#C62828">sofort melden</text>
+<g font-size="14" text-anchor="middle">
+<rect x="12" y="134" width="48" height="50" rx="6" fill="#ffcdd2" stroke="#C62828" stroke-width="1.5"/><text x="36" y="154">Mo</text><text x="36" y="175" font-weight="800" fill="#C62828">1</text>
+<rect x="66" y="134" width="48" height="50" rx="6" fill="#ffcdd2" stroke="#C62828" stroke-width="1.5"/><text x="90" y="154">Di</text><text x="90" y="175" font-weight="800" fill="#C62828">2</text>
+<rect x="120" y="134" width="48" height="50" rx="6" fill="#ffcdd2" stroke="#C62828" stroke-width="1.5"/><text x="144" y="154">Mi</text><text x="144" y="175" font-weight="800" fill="#C62828">3</text>
+<rect x="174" y="134" width="48" height="50" rx="6" fill="#a8db93" stroke="#2F7A22" stroke-width="3"/><text x="198" y="154" font-weight="700">Do</text>
+<rect x="187" y="160" width="22" height="18" rx="2" fill="#fff" stroke="#2F7A22" stroke-width="1.5"/><path d="M198,163 v12 M192,169 h12" stroke="#C62828" stroke-width="2.5"/>
+<rect x="228" y="134" width="48" height="50" rx="6" fill="#f4f4f4" stroke="#bbb"/><text x="252" y="164" fill="#777">Fr</text>
+<rect x="282" y="134" width="48" height="50" rx="6" fill="#f4f4f4" stroke="#bbb"/><text x="306" y="164" fill="#777">Sa</text>
+<rect x="336" y="134" width="48" height="50" rx="6" fill="#f4f4f4" stroke="#bbb"/><text x="360" y="164" fill="#777">So</text>
+</g>
+<path d="M14,192 v8 h152 v-8" fill="none" stroke="#C62828" stroke-width="2"/>
+<text x="90" y="218" text-anchor="middle" font-size="13" font-weight="700" fill="#C62828">3 Kalendertage</text>
+<path d="M198,190 v12" stroke="#2F7A22" stroke-width="2"/>
+<text x="198" y="218" font-size="13" font-weight="700" fill="#2F7A22" text-anchor="start" dx="-12">spätestens hier</text>
+
+<!-- Streifen B -->
+<text x="10" y="264" font-size="16" font-weight="700" fill="#102E69">B  krank ab Freitag</text>
+<g transform="translate(144,276)">
+<path d="M-8,-6 q-2,10 8,18 q8,6 14,4 l2,-5 l-6,-4 l-3,3 q-6,-3 -9,-9 l3,-3 l-4,-6 z" fill="#C62828"/>
+</g>
+<text x="164" y="286" font-size="13" font-weight="700" fill="#C62828">sofort melden</text>
+<g font-size="14" text-anchor="middle">
+<rect x="12" y="298" width="48" height="50" rx="6" fill="#f4f4f4" stroke="#bbb"/><text x="36" y="328" fill="#777">Mi</text>
+<rect x="66" y="298" width="48" height="50" rx="6" fill="#f4f4f4" stroke="#bbb"/><text x="90" y="328" fill="#777">Do</text>
+<rect x="120" y="298" width="48" height="50" rx="6" fill="#ffcdd2" stroke="#C62828" stroke-width="1.5"/><text x="144" y="318">Fr</text><text x="144" y="339" font-weight="800" fill="#C62828">1</text>
+<rect x="174" y="298" width="48" height="50" rx="6" fill="#ffcdd2" stroke="#C62828" stroke-width="1.5"/><text x="198" y="318">Sa</text><text x="198" y="339" font-weight="800" fill="#C62828">2</text>
+<rect x="228" y="298" width="48" height="50" rx="6" fill="#ffcdd2" stroke="#C62828" stroke-width="1.5"/><text x="252" y="318">So</text><text x="252" y="339" font-weight="800" fill="#C62828">3</text>
+<rect x="282" y="298" width="48" height="50" rx="6" fill="#a8db93" stroke="#2F7A22" stroke-width="3"/><text x="306" y="318" font-weight="700">Mo</text>
+<rect x="295" y="324" width="22" height="18" rx="2" fill="#fff" stroke="#2F7A22" stroke-width="1.5"/><path d="M306,327 v12 M300,333 h12" stroke="#C62828" stroke-width="2.5"/>
+<rect x="336" y="298" width="48" height="50" rx="6" fill="#f4f4f4" stroke="#bbb"/><text x="360" y="328" fill="#777">Di</text>
+</g>
+<line x1="279" y1="292" x2="279" y2="354" stroke="#102E69" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M122,356 v8 h152 v-8" fill="none" stroke="#C62828" stroke-width="2"/>
+<text x="198" y="382" text-anchor="middle" font-size="13" font-weight="700" fill="#C62828">3 Kalendertage – Wochenende zählt mit!</text>
+<text x="306" y="402" text-anchor="middle" font-size="13" font-weight="700" fill="#2F7A22">spätestens hier</text>
+<text x="306" y="418" text-anchor="middle" font-size="13" fill="#2F7A22">(nächster Arbeitstag)</text>
+
+<!-- Fusszeile -->
+<rect x="10" y="430" width="380" height="32" rx="8" fill="#fff7e0" stroke="#f0b400" stroke-width="2"/>
+<text x="200" y="451" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">Der Betrieb darf die Bescheinigung früher verlangen.</text>
+</svg>

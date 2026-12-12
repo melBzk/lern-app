@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 596" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Zwei weitere Arten, Ziele zu sortieren. Obere Tafel „Wie lange? Wer legt fest?“: links Fernglas, strategisch, langfristig, meist von der Unternehmensleitung, z. B. Marktführer werden. Rechts Checkliste, operativ, mittel- bis kurzfristig, meist von Abteilungs- oder Teamleitung, z. B. Kosten senken. Untere Tafel „Was beschreibt das Ziel?“: links Hammer, Sachziel, WAS tun wir konkret? Art, Menge, Qualität, Ort, Zeit, z. B. 5 000 PCs herstellen und verkaufen. Rechts Säulendiagramm, Formalziel, WIE erfolgreich, in Zahlen, z. B. Umsatz, Gewinn, Rentabilität steigern. Pfeil vom Formalziel zum Sachziel: Das Formalziel wird meist zuerst festgelegt, das Sachziel danach.</title>
+<defs>
+<marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#C2410C"/></marker>
+</defs>
+<rect width="400" height="596" fill="#fff"/>
+<text x="200" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Ziele anders sortiert</text>
+
+<!-- Tafel 1 -->
+<rect x="8" y="42" width="384" height="252" rx="12" fill="#F9FAFB" stroke="#C7CCD4" stroke-width="1.5"/>
+<text x="200" y="66" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">Wie lange? Wer legt fest?</text>
+<rect x="16" y="78" width="180" height="206" rx="10" fill="#E8EEFC" stroke="#102E69" stroke-width="2"/>
+<rect x="204" y="78" width="180" height="206" rx="10" fill="#E8EEFC" stroke="#1D4ED8" stroke-width="2"/>
+<!-- Fernglas -->
+<g fill="#102E69">
+<rect x="88" y="96" width="10" height="14" rx="2"/><rect x="114" y="96" width="10" height="14" rx="2"/>
+<rect x="98" y="104" width="16" height="6"/>
+<circle cx="93" cy="118" r="11"/><circle cx="119" cy="118" r="11"/>
+</g>
+<circle cx="93" cy="118" r="6" fill="#B9C8E6"/><circle cx="119" cy="118" r="6" fill="#B9C8E6"/>
+<!-- Checkliste -->
+<rect x="280" y="92" width="28" height="36" rx="3" fill="#fff" stroke="#1D4ED8" stroke-width="2"/>
+<path d="M285,102 l3,3 l5,-6 M285,113 l3,3 l5,-6 M285,124 l3,3 l5,-6" fill="none" stroke="#1D4ED8" stroke-width="1.8"/>
+<path d="M296,103 H304 M296,114 H304 M296,125 H304" stroke="#1D4ED8" stroke-width="1.8"/>
+<g text-anchor="middle">
+<text x="106" y="156" font-size="17" font-weight="700" fill="#102E69">strategisch</text>
+<text x="106" y="180" font-weight="700">langfristig</text>
+<text x="106" y="216" font-size="13">meist von der</text>
+<text x="106" y="233" font-size="13">Unternehmensleitung</text>
+<text x="106" y="258" font-size="13" fill="#4B5563">z. B. Marktführer</text>
+<text x="106" y="275" font-size="13" fill="#4B5563">werden</text>
+
+<text x="294" y="156" font-size="17" font-weight="700" fill="#1D4ED8">operativ</text>
+<text x="294" y="180" font-weight="700">mittel- bis</text>
+<text x="294" y="197" font-weight="700">kurzfristig</text>
+<text x="294" y="216" font-size="13">meist von Abteilungs-</text>
+<text x="294" y="233" font-size="13">oder Teamleitung</text>
+<text x="294" y="258" font-size="13" fill="#4B5563">z. B. Kosten senken</text>
+</g>
+
+<!-- Tafel 2 -->
+<rect x="8" y="304" width="384" height="284" rx="12" fill="#F9FAFB" stroke="#C7CCD4" stroke-width="1.5"/>
+<text x="200" y="328" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">Was beschreibt das Ziel?</text>
+<rect x="16" y="340" width="180" height="186" rx="10" fill="#EEF7EC" stroke="#2F7A22" stroke-width="2"/>
+<rect x="204" y="340" width="180" height="186" rx="10" fill="#FDEEE4" stroke="#C2410C" stroke-width="2"/>
+<!-- Hammer -->
+<rect x="103" y="362" width="7" height="28" rx="2" fill="#8A4500"/>
+<rect x="92" y="354" width="30" height="11" rx="2" fill="#2F7A22"/>
+<!-- Diagramm -->
+<path d="M280,390 H310 M280,390 V354" stroke="#C2410C" stroke-width="2"/>
+<rect x="284" y="378" width="6" height="12" fill="#C2410C"/><rect x="293" y="370" width="6" height="20" fill="#C2410C"/><rect x="302" y="360" width="6" height="30" fill="#C2410C"/>
+<!-- Pillen -->
+<rect x="142" y="348" width="48" height="20" rx="10" fill="#2F7A22"/>
+<text x="166" y="363" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">2.</text>
+<rect x="330" y="348" width="48" height="20" rx="10" fill="#C2410C"/>
+<text x="354" y="363" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">1.</text>
+<g text-anchor="middle">
+<text x="106" y="414" font-size="17" font-weight="700" fill="#2F7A22">Sachziel</text>
+<text x="106" y="436" font-size="13" font-weight="700">WAS tun wir konkret?</text>
+<text x="106" y="456" font-size="13">Art, Menge, Qualität,</text>
+<text x="106" y="473" font-size="13">Ort, Zeit</text>
+<text x="106" y="498" font-size="13" fill="#4B5563">z. B. 5 000 PCs</text>
+<text x="106" y="515" font-size="13" fill="#4B5563">herstellen und verkaufen</text>
+
+<text x="294" y="414" font-size="17" font-weight="700" fill="#C2410C">Formalziel</text>
+<text x="294" y="436" font-size="13" font-weight="700">WIE erfolgreich?</text>
+<text x="294" y="456" font-size="13">in Zahlen</text>
+<text x="294" y="498" font-size="13" fill="#4B5563">z. B. Umsatz, Gewinn,</text>
+<text x="294" y="515" font-size="13" fill="#4B5563">Rentabilität steigern</text>
+</g>
+<line x1="290" y1="544" x2="112" y2="544" stroke="#C2410C" stroke-width="3" marker-end="url(#m)"/>
+<text x="200" y="570" text-anchor="middle" font-size="13" fill="#7C2D12">Formalziel wird meist <tspan font-weight="700">zuerst</tspan> festgelegt</text>
+</svg>

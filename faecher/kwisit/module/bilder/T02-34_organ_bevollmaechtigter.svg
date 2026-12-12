@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Wer darf von Gesetzes wegen handeln, wer braucht eine Vollmacht? Oberer Kasten: Darf ohne Vollmacht. Links, durch eine Linie getrennt: Inhaber, handelt selbst. Rechts unter der Überschrift gesetzliche Vertreter: Geschäftsführer (GmbH), Vorstand (AG). Pfeil nach unten: erteilt Vollmacht. Unterer Kasten: Braucht eine Vollmacht: Prokuristin, Filialleiter, Einkäufer, Azubi mit Einzelvollmacht. Unten: Weisung, also Arbeitsanweisung im Betrieb, wirkt innen, Vollmacht wirkt nach außen gegenüber Kunden, Lieferanten und Bank.</title>
+<rect width="400" height="500" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Wer darf für das Unternehmen handeln?</text>
+
+<!-- oben: Inhaber | gesetzliche Vertreter -->
+<rect x="4" y="40" width="392" height="168" rx="10" fill="#DCE6F5" stroke="#102E69" stroke-width="2"/>
+<text x="200" y="63" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">Darf ohne Vollmacht</text>
+<line x1="134" y1="74" x2="134" y2="198" stroke="#102E69" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="265" y="84" text-anchor="middle" font-size="13" fill="#102E69">gesetzliche Vertreter:</text>
+<g fill="#102E69">
+<circle cx="70" cy="104" r="11"/><path d="M52,148 V134 A18,14 0 0 1 88,134 V148 Z"/>
+<circle cx="200" cy="104" r="11"/><path d="M182,148 V134 A18,14 0 0 1 218,134 V148 Z"/>
+<circle cx="330" cy="104" r="11"/><path d="M312,148 V134 A18,14 0 0 1 348,134 V148 Z"/>
+</g>
+<g text-anchor="middle" fill="#102E69">
+<text x="70" y="170" font-weight="700">Inhaber</text><text x="70" y="188" font-size="13">(handelt selbst)</text>
+<text x="200" y="170" font-weight="700">Geschäftsführer</text><text x="200" y="188" font-size="13">(GmbH)</text>
+<text x="330" y="170" font-weight="700">Vorstand</text><text x="330" y="188" font-size="13">(AG)</text>
+</g>
+
+<!-- Pfeil -->
+<line x1="200" y1="212" x2="200" y2="242" stroke="#C2410C" stroke-width="4"/>
+<path d="M190,238 L200,254 L210,238 Z" fill="#C2410C"/>
+<text x="218" y="238" font-size="15" font-weight="700" fill="#C2410C">erteilt Vollmacht</text>
+
+<!-- unten: Bevollmächtigte -->
+<rect x="4" y="258" width="392" height="164" rx="10" fill="#E8EEFC" stroke="#1D4ED8" stroke-width="2"/>
+<text x="200" y="282" text-anchor="middle" font-size="15" font-weight="700" fill="#1D4ED8">Braucht eine Vollmacht</text>
+<g fill="#1D4ED8">
+<circle cx="40" cy="308" r="10"/><path d="M24,348 V335 A16,12 0 0 1 56,335 V348 Z"/>
+<circle cx="226" cy="308" r="10"/><path d="M210,348 V335 A16,12 0 0 1 242,335 V348 Z"/>
+<circle cx="40" cy="368" r="10"/><path d="M24,408 V395 A16,12 0 0 1 56,395 V408 Z"/>
+<circle cx="226" cy="368" r="10"/><path d="M210,408 V395 A16,12 0 0 1 242,395 V408 Z"/>
+</g>
+<g font-weight="700" fill="#1D4ED8">
+<text x="66" y="334">Prokuristin</text>
+<text x="252" y="334">Filialleiter</text>
+<text x="66" y="394">Einkäufer</text>
+<text x="252" y="386">Azubi mit</text>
+<text x="252" y="404">Einzelvollmacht</text>
+</g>
+
+<!-- innen / außen -->
+<rect x="4" y="434" width="392" height="58" rx="10" fill="#F9FAFB" stroke="#C7CCD4" stroke-width="1.5"/>
+<text x="200" y="457" text-anchor="middle" font-size="14" fill="#4B5563"><tspan font-weight="700">Weisung</tspan> (Arbeitsanweisung) = <tspan font-weight="700">innen</tspan></text>
+<text x="200" y="479" text-anchor="middle" font-size="14" fill="#222"><tspan font-weight="700" fill="#C2410C">Vollmacht</tspan> = <tspan font-weight="700">außen</tspan>: Kunden, Lieferanten, Bank</text>
+</svg>

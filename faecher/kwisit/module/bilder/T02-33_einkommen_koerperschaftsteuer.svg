@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 410" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Wer zahlt die Steuer auf den Gewinn? Zwei Wege nebeneinander. Links, Einzelunternehmen und Personengesellschaften: der Topf Gewinn der OHG wird auf Anna und Ben verteilt, je ein Anteil. Von jeder Person geht ein Pfeil zum Finanzamt: Einkommensteuer, jede Person selbst. Rechts, Kapitalgesellschaften sind juristische Personen: vom Gebäude GmbH mit ihrem Gewinn geht ein Pfeil direkt zum Finanzamt: Körperschaftsteuer, die Gesellschaft selbst.</title>
+<rect width="400" height="410" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Wer zahlt die Steuer auf den Gewinn?</text>
+<line x1="200" y1="42" x2="200" y2="400" stroke="#C7CCD4" stroke-width="1.5" stroke-dasharray="5 4"/>
+
+<!-- Überschriften -->
+<text x="100" y="58" text-anchor="middle" font-size="14" font-weight="700" fill="#1D4ED8">Einzelunternehmen und</text>
+<text x="100" y="76" text-anchor="middle" font-size="14" font-weight="700" fill="#1D4ED8">Personengesellschaften</text>
+<text x="300" y="58" text-anchor="middle" font-size="14" font-weight="700" fill="#C2410C">Kapitalgesellschaften</text>
+<text x="300" y="76" text-anchor="middle" font-size="14" font-weight="700" fill="#C2410C">= juristische Personen</text>
+
+<!-- links: Topf -->
+<path d="M22,96 H178 L168,146 Q166,152 160,152 H40 Q34,152 32,146 Z" fill="#FEF3C7" stroke="#A16207" stroke-width="2.5"/>
+<text x="100" y="121" text-anchor="middle" font-size="14" font-weight="700" fill="#713F12">Gewinn</text>
+<text x="100" y="140" text-anchor="middle" font-size="14" font-weight="700" fill="#713F12">der OHG</text>
+<g stroke="#A16207" stroke-width="2.5"><line x1="76" y1="154" x2="52" y2="176"/><line x1="124" y1="154" x2="148" y2="176"/></g>
+<g fill="#A16207"><path d="M45,171 L44,186 L58,180 Z"/><path d="M142,180 L156,186 L155,171 Z"/></g>
+<text x="100" y="212" text-anchor="middle" font-size="13" fill="#713F12">je ein</text><text x="100" y="229" text-anchor="middle" font-size="13" fill="#713F12">Anteil</text>
+<g fill="#1D4ED8">
+<circle cx="44" cy="198" r="10"/><path d="M28,236 V224 A16,12 0 0 1 60,224 V236 Z"/>
+<circle cx="156" cy="198" r="10"/><path d="M140,236 V224 A16,12 0 0 1 172,224 V236 Z"/>
+</g>
+<text x="44" y="254" text-anchor="middle" font-weight="700" fill="#1D4ED8">Anna</text>
+<text x="156" y="254" text-anchor="middle" font-weight="700" fill="#1D4ED8">Ben</text>
+<g stroke="#1D4ED8" stroke-width="3"><line x1="44" y1="262" x2="44" y2="286"/><line x1="156" y1="262" x2="156" y2="286"/></g>
+<g fill="#1D4ED8"><path d="M37,282 L44,294 L51,282 Z"/><path d="M149,282 L156,294 L163,282 Z"/></g>
+
+<!-- rechts: GmbH-Gebäude -->
+<path d="M224,120 L300,92 L376,120 Z" fill="#C2410C"/>
+<text x="300" y="116" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">GmbH</text>
+<rect x="232" y="122" width="136" height="64" fill="#FDEEE4" stroke="#C2410C" stroke-width="2.5"/>
+<path d="M248,138 H352 L345,170 Q344,174 340,174 H260 Q256,174 255,170 Z" fill="#FEF3C7" stroke="#A16207" stroke-width="2"/>
+<text x="300" y="161" text-anchor="middle" font-size="14" font-weight="700" fill="#713F12">Gewinn</text>
+<line x1="300" y1="188" x2="300" y2="286" stroke="#C2410C" stroke-width="3"/>
+<path d="M293,282 L300,294 L307,282 Z" fill="#C2410C"/>
+<text x="308" y="236" font-size="13" fill="#C2410C">direkt</text>
+
+<!-- Finanzamt links -->
+<rect x="12" y="298" width="176" height="30" rx="6" fill="#4B5563"/>
+<text x="100" y="318" text-anchor="middle" font-weight="700" fill="#fff">Finanzamt</text>
+<rect x="12" y="336" width="176" height="62" rx="8" fill="#E8EEFC" stroke="#1D4ED8" stroke-width="2"/>
+<text x="100" y="360" text-anchor="middle" font-size="15" font-weight="700" fill="#1D4ED8">Einkommensteuer</text>
+<text x="100" y="384" text-anchor="middle" font-size="13">(jede Person selbst)</text>
+
+<!-- Finanzamt rechts -->
+<rect x="212" y="298" width="176" height="30" rx="6" fill="#4B5563"/>
+<text x="300" y="318" text-anchor="middle" font-weight="700" fill="#fff">Finanzamt</text>
+<rect x="212" y="336" width="176" height="62" rx="8" fill="#FDEEE4" stroke="#C2410C" stroke-width="2"/>
+<text x="300" y="360" text-anchor="middle" font-size="15" font-weight="700" fill="#C2410C">Körperschaftsteuer</text>
+<text x="300" y="384" text-anchor="middle" font-size="13">(die Gesellschaft selbst)</text>
+</svg>

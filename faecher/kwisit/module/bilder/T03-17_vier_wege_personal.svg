@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222" role="img">
+<title>Vier Wege, Personal zu finden. Zwei Fragen: Woher kommt die Person, intern oder extern? Wer macht den ersten Schritt, aktiv oder passiv? Intern und aktiv: Die Chefin fragt gute Mitarbeiter oder Azubis direkt. Intern und passiv: Ausschreibung im Intranet oder am Schwarzen Brett. Extern und aktiv: Personalberater oder Headhunter, Jobmesse, bekannte Bewerber anschreiben. Extern und passiv: Stellenanzeige in Online-Jobbörse oder Zeitung, Initiativbewerbungen sichten. Der Betriebsrat kann verlangen, dass freie Stellen vor der Besetzung auch intern ausgeschrieben werden, Paragraf 93 Betriebsverfassungsgesetz.</title>
+<rect width="400" height="520" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="18" font-weight="700" fill="#102E69">Vier Wege, Personal zu finden</text>
+
+<!-- Spaltenkoepfe -->
+<rect x="10" y="40" width="185" height="70" rx="10" fill="#102E69"/>
+<path d="M28,54 h34 a6,6 0 0 1 6,6 v14 a6,6 0 0 1 -6,6 h-20 l-8,8 v-8 h-6 a6,6 0 0 1 -6,-6 v-14 a6,6 0 0 1 6,-6 z" fill="#fff"/>
+<text x="130" y="68" text-anchor="middle" font-size="18" font-weight="800" fill="#fff">AKTIV</text>
+<text x="130" y="88" text-anchor="middle" font-size="13" fill="#fff">Firma spricht</text>
+<text x="130" y="103" text-anchor="middle" font-size="13" fill="#fff">Leute an</text>
+
+<rect x="205" y="40" width="185" height="70" rx="10" fill="#102E69"/>
+<rect x="220" y="54" width="40" height="32" rx="2" fill="#ffcc80"/>
+<rect x="226" y="60" width="13" height="16" fill="#fff"/><rect x="243" y="62" width="12" height="12" fill="#fff"/>
+<text x="328" y="68" text-anchor="middle" font-size="18" font-weight="800" fill="#fff">PASSIV</text>
+<text x="328" y="88" text-anchor="middle" font-size="13" fill="#fff">Firma veröffentlicht</text>
+<text x="328" y="103" text-anchor="middle" font-size="13" fill="#fff">und wartet</text>
+
+<!-- Zeile INTERN -->
+<rect x="10" y="120" width="380" height="28" rx="6" fill="#1565C0"/>
+<rect x="20" y="126" width="16" height="16" fill="#fff"/><polygon points="18,127 28,120 38,127" fill="#fff"/>
+<text x="46" y="140" font-size="15" font-weight="800" fill="#fff">INTERN <tspan font-weight="400" font-size="13">– aus der eigenen Firma</tspan></text>
+<rect x="10" y="154" width="185" height="100" rx="8" fill="#e3eefb"/>
+<text x="102" y="184" text-anchor="middle" font-size="14">Chefin fragt gute</text>
+<text x="102" y="204" text-anchor="middle" font-size="14">Mitarbeiter oder</text>
+<text x="102" y="224" text-anchor="middle" font-size="14">Azubis direkt</text>
+<rect x="205" y="154" width="185" height="100" rx="8" fill="#e3eefb"/>
+<text x="297" y="184" text-anchor="middle" font-size="14">Ausschreibung im</text>
+<text x="297" y="204" text-anchor="middle" font-size="14">Intranet oder am</text>
+<text x="297" y="224" text-anchor="middle" font-size="14">Schwarzen Brett</text>
+
+<!-- Zeile EXTERN -->
+<rect x="10" y="266" width="380" height="28" rx="6" fill="#E65100"/>
+<circle cx="28" cy="280" r="9" fill="none" stroke="#fff" stroke-width="2"/>
+<ellipse cx="28" cy="280" rx="4" ry="9" fill="none" stroke="#fff" stroke-width="1.5"/>
+<line x1="19" y1="280" x2="37" y2="280" stroke="#fff" stroke-width="1.5"/>
+<text x="46" y="286" font-size="15" font-weight="800" fill="#fff">EXTERN <tspan font-weight="400" font-size="13">– von außen</tspan></text>
+<rect x="10" y="300" width="185" height="120" rx="8" fill="#fdeee0"/>
+<text x="102" y="326" text-anchor="middle" font-size="14">Personalberater /</text>
+<text x="102" y="346" text-anchor="middle" font-size="14">Headhunter,</text>
+<text x="102" y="366" text-anchor="middle" font-size="14">Jobmesse, bekannte</text>
+<text x="102" y="386" text-anchor="middle" font-size="14">Bewerber</text>
+<text x="102" y="406" text-anchor="middle" font-size="14">anschreiben</text>
+<rect x="205" y="300" width="185" height="120" rx="8" fill="#fdeee0"/>
+<text x="297" y="326" text-anchor="middle" font-size="14">Stellenanzeige in</text>
+<text x="297" y="346" text-anchor="middle" font-size="14">Online-Jobbörse</text>
+<text x="297" y="366" text-anchor="middle" font-size="14">oder Zeitung,</text>
+<text x="297" y="386" text-anchor="middle" font-size="14">Initiativbewerbungen</text>
+<text x="297" y="406" text-anchor="middle" font-size="14">sichten</text>
+
+<!-- Hinweis Betriebsrat -->
+<rect x="10" y="434" width="380" height="76" rx="10" fill="#fff7e0" stroke="#f0b400" stroke-width="2"/>
+<text x="200" y="460" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">Betriebsrat kann verlangen:</text>
+<text x="200" y="480" text-anchor="middle" font-size="14">freie Stellen auch intern ausschreiben</text>
+<text x="200" y="499" text-anchor="middle" font-size="13" fill="#555">§ 93 BetrVG</text>
+</svg>

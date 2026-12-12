@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 590" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Wer ist wofür zuständig? In der Mitte der Betrieb. Darüber ein blauer Block: Körperschaften des öffentlichen Rechts, vom Staat eingerichtet, verwalten sich selbst: IHK (Pflichtmitglied, Prüfungen), Kranken- und Pflegekassen, Berufsgenossenschaft (Unfallversicherung), Arbeitsagentur (Vermittlung, Arbeitslosengeld), Deutsche Rentenversicherung. Darunter links ein oranger Block Interessenvertretung: Gewerkschaften (Arbeitnehmer, Streik), Wirtschaftsverbände (Unternehmen, Lobby). Rechts ein grauer Block staatliche Behörden: Kartellamt (freier Wettbewerb), Gewerbeaufsicht (Arbeits- und Umweltschutz), Finanzamt (Steuern).</title>
+<rect width="400" height="590" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Wer ist wofür zuständig?</text>
+
+<!-- Körperschaften -->
+<rect x="8" y="40" width="384" height="244" rx="12" fill="#E8EEFC" stroke="#1D4ED8" stroke-width="2"/>
+<text x="20" y="62" font-weight="700" fill="#1D4ED8">Körperschaften des öffentlichen Rechts</text>
+<text x="20" y="80" font-size="13" fill="#1E3A8A">vom Staat eingerichtet · verwalten sich selbst</text>
+<g fill="#fff" stroke="#1D4ED8" stroke-width="1.5">
+<rect x="18" y="92" width="364" height="32" rx="6"/><rect x="18" y="130" width="364" height="32" rx="6"/>
+<rect x="18" y="168" width="364" height="32" rx="6"/><rect x="18" y="206" width="364" height="32" rx="6"/>
+<rect x="18" y="244" width="364" height="32" rx="6"/>
+</g>
+<g font-weight="700" fill="#102E69">
+<text x="30" y="113">IHK</text>
+<text x="30" y="151">Kranken- und Pflegekassen</text>
+<text x="30" y="189">Berufsgenossenschaft</text>
+<text x="30" y="227">Arbeitsagentur</text>
+<text x="30" y="265">Deutsche Rentenversicherung</text>
+</g>
+<g font-size="13" fill="#4B5563" text-anchor="end">
+<text x="372" y="113">Pflichtmitglied, Prüfungen</text>
+<text x="372" y="189">Unfallversicherung</text>
+<text x="372" y="227">Vermittlung, Arbeitslosengeld</text>
+</g>
+
+<!-- Betrieb -->
+<path d="M200,284 V294 M200,346 V356 H104 V366 M200,356 H296 V366" stroke="#102E69" stroke-width="2.5" fill="none"/>
+<path d="M150,314 L200,292 L250,314 Z" fill="#102E69"/>
+<rect x="160" y="314" width="80" height="32" fill="#102E69"/>
+<text x="200" y="336" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Betrieb</text>
+
+<!-- Interessenvertretung -->
+<rect x="8" y="366" width="188" height="156" rx="12" fill="#FDEEE4" stroke="#C2410C" stroke-width="2"/>
+<text x="102" y="388" text-anchor="middle" font-size="13" font-weight="700" fill="#C2410C">Interessenvertretung</text>
+<g fill="#fff" stroke="#C2410C" stroke-width="1.5">
+<rect x="16" y="400" width="172" height="52" rx="6"/><rect x="16" y="460" width="172" height="52" rx="6"/>
+</g>
+<g text-anchor="middle">
+<text x="102" y="421" font-weight="700" fill="#7C2D12">Gewerkschaften</text>
+<text x="102" y="440" font-size="13" fill="#4B5563">Arbeitnehmer, Streik</text>
+<text x="102" y="481" font-weight="700" fill="#7C2D12">Wirtschaftsverbände</text>
+<text x="102" y="500" font-size="13" fill="#4B5563">Unternehmen, Lobby</text>
+</g>
+
+<!-- Behörden -->
+<rect x="204" y="366" width="188" height="216" rx="12" fill="#F3F4F6" stroke="#4B5563" stroke-width="2"/>
+<text x="298" y="388" text-anchor="middle" font-size="13" font-weight="700" fill="#374151">staatliche Behörden</text>
+<g fill="#fff" stroke="#4B5563" stroke-width="1.5">
+<rect x="212" y="400" width="172" height="52" rx="6"/><rect x="212" y="460" width="172" height="52" rx="6"/><rect x="212" y="520" width="172" height="52" rx="6"/>
+</g>
+<g text-anchor="middle">
+<text x="298" y="421" font-weight="700" fill="#1F2937">Kartellamt</text>
+<text x="298" y="440" font-size="13" fill="#4B5563">freier Wettbewerb</text>
+<text x="298" y="481" font-weight="700" fill="#1F2937">Gewerbeaufsicht</text>
+<text x="298" y="500" font-size="13" fill="#4B5563">Arbeits-, Umweltschutz</text>
+<text x="298" y="541" font-weight="700" fill="#1F2937">Finanzamt</text>
+<text x="298" y="560" font-size="13" fill="#4B5563">Steuern</text>
+</g>
+</svg>

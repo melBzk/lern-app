@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 486" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Kartell als Ampel ohne grünes Licht. Rotes Licht, verboten nach Paragraf 1 GWB: Sprechblase „Keiner verkauft unter 900 Euro“ gleich Preisabsprache, Sprechblase „Du Nord, ich Süd“ gleich Gebiete aufteilen. Gelbes Licht, Ausnahme nach Paragraf 2 GWB: unter anderem nur wenn die Verbraucher fair beteiligt sind, Herstellung, Verteilung oder Fortschritt besser werden, nicht mehr beschränkt wird als nötig und der Wettbewerb nicht ausgeschaltet wird; das prüfen die Unternehmen selbst. Das grüne Licht ist aus: Es gibt keine Genehmigung vom Amt.</title>
+<rect width="400" height="486" fill="#fff"/>
+<text x="200" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Kartell – grundsätzlich verboten</text>
+
+<!-- Ampel -->
+<rect x="14" y="46" width="70" height="428" rx="16" fill="#374151"/>
+<circle cx="49" cy="146" r="26" fill="#DC2626" stroke="#FCA5A5" stroke-width="3"/>
+<circle cx="49" cy="334" r="26" fill="#F59E0B" stroke="#FDE68A" stroke-width="3"/>
+<circle cx="49" cy="440" r="22" fill="#4B5563" stroke="#6B7280" stroke-width="2"/>
+<text x="49" y="445" text-anchor="middle" font-size="13" fill="#9CA3AF">aus</text>
+
+<!-- Rot -->
+<rect x="96" y="46" width="296" height="200" rx="10" fill="#FDECEC" stroke="#B91C1C" stroke-width="2"/>
+<text x="108" y="72" font-size="16" font-weight="700" fill="#B91C1C">verboten – § 1 GWB</text>
+<path d="M120,84 H378 a6,6 0 0 1 6,6 V118 a6,6 0 0 1 -6,6 H140 L126,136 L128,124 H120 a6,6 0 0 1 -6,-6 V90 a6,6 0 0 1 6,-6 Z" fill="#fff" stroke="#B91C1C" stroke-width="1.5"/>
+<text x="249" y="109" text-anchor="middle" font-weight="700">„Keiner verkauft unter 900 €“</text>
+<text x="140" y="154" font-size="13" fill="#7F1D1D">= Preisabsprache</text>
+<path d="M120,166 H378 a6,6 0 0 1 6,6 V200 a6,6 0 0 1 -6,6 H140 L126,218 L128,206 H120 a6,6 0 0 1 -6,-6 V172 a6,6 0 0 1 6,-6 Z" fill="#fff" stroke="#B91C1C" stroke-width="1.5"/>
+<text x="249" y="191" text-anchor="middle" font-weight="700">„Du Nord, ich Süd“</text>
+<text x="140" y="236" font-size="13" fill="#7F1D1D">= Gebiete aufteilen</text>
+
+<!-- Gelb -->
+<rect x="96" y="258" width="296" height="150" rx="10" fill="#FEF6D8" stroke="#B45309" stroke-width="2"/>
+<text x="108" y="284" font-size="16" font-weight="700" fill="#92400E">Ausnahme – § 2 GWB</text>
+<text x="108" y="302" font-size="12">u. a. nur wenn die Verbraucher fair</text>
+<text x="108" y="318" font-size="12">beteiligt sind, Herstellung, Verteilung</text>
+<text x="108" y="334" font-size="12">oder Fortschritt besser werden und der</text>
+<text x="108" y="350" font-size="12">Wettbewerb nicht ausgeschaltet wird</text>
+<rect x="108" y="360" width="272" height="36" rx="8" fill="#fff" stroke="#B45309" stroke-width="1.5"/>
+<text x="244" y="383" text-anchor="middle" font-weight="700" fill="#92400E">Unternehmen prüfen selbst</text>
+
+<!-- Grün aus -->
+<rect x="96" y="420" width="296" height="54" rx="10" fill="#F3F4F6" stroke="#6B7280" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="108" y="442" font-size="13" fill="#4B5563">kein grünes Licht:</text>
+<text x="108" y="462" font-weight="700" fill="#374151">keine Genehmigung vom Amt</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 430" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Prokura – ab wann, bis wann? Zeitstrahl von links nach rechts. Punkt 1: Chef erteilt Prokura ausdrücklich, grüner Haken: gilt ab jetzt. Punkt 2: Eintragung ins Handelsregister ist Pflicht, Sprechblase: bestätigt nur, deklaratorisch. Punkt 3: Widerruf, jederzeit möglich, rotes Stopp-Schild. Von Punkt 1 bis Punkt 3 ein grüner Balken: Prokura gilt. Darunter zwei Kästen: nicht übertragbar, der Prokurist kann sie nicht weitergeben. Inhaber stirbt, Prokura gilt weiter.</title>
+<rect width="400" height="430" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Prokura – ab wann, bis wann?</text>
+
+<!-- 1 Haken -->
+<circle cx="68" cy="80" r="26" fill="#2F7A22"/>
+<path d="M55,80 L65,91 L83,69" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="68" y="128" text-anchor="middle" font-size="14" font-weight="700" fill="#2F7A22">gilt ab JETZT</text>
+
+<!-- 2 Sprechblase -->
+<path d="M140,52 H260 A8,8 0 0 1 268,60 V102 A8,8 0 0 1 260,110 H210 L200,122 L190,110 H140 A8,8 0 0 1 132,102 V60 A8,8 0 0 1 140,52 Z" fill="#F9FAFB" stroke="#4B5563" stroke-width="2"/>
+<text x="200" y="76" text-anchor="middle" font-size="14" font-weight="700" fill="#4B5563">bestätigt nur</text>
+<text x="200" y="97" text-anchor="middle" font-size="13" fill="#4B5563">(deklaratorisch)</text>
+
+<!-- 3 Stopp -->
+<path d="M321,56 H345 L362,73 V97 L345,114 H321 L304,97 V73 Z" fill="#B91C1C"/>
+<text x="333" y="90" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">STOPP</text>
+
+<!-- Zeitachse -->
+<line x1="14" y1="152" x2="380" y2="152" stroke="#102E69" stroke-width="3"/>
+<path d="M376,144 L392,152 L376,160 Z" fill="#102E69"/>
+<text x="386" y="140" text-anchor="end" font-size="13" fill="#4B5563">Zeit</text>
+<rect x="68" y="164" width="265" height="24" rx="6" fill="#2F7A22"/>
+<text x="200" y="181" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Prokura gilt</text>
+
+<g font-size="15" font-weight="700" fill="#fff" text-anchor="middle">
+<circle cx="68" cy="152" r="13" fill="#2F7A22"/><text x="68" y="157">1</text>
+<circle cx="200" cy="152" r="13" fill="#4B5563"/><text x="200" y="157">2</text>
+<circle cx="333" cy="152" r="13" fill="#B91C1C"/><text x="333" y="157">3</text>
+</g>
+
+<!-- Beschriftungen unten -->
+<g text-anchor="middle" font-size="13">
+<text x="68" y="212" font-size="14" font-weight="700" fill="#2F7A22">Chef erteilt</text>
+<text x="68" y="230" font-size="14" font-weight="700" fill="#2F7A22">Prokura</text>
+<text x="68" y="248" fill="#222">(ausdrücklich)</text>
+<text x="200" y="212" font-size="14" font-weight="700" fill="#4B5563">Eintragung ins</text>
+<text x="200" y="230" font-size="14" font-weight="700" fill="#4B5563">Handelsregister</text>
+<text x="200" y="248" fill="#222">(Pflicht)</text>
+<text x="333" y="212" font-size="14" font-weight="700" fill="#B91C1C">Widerruf</text>
+<text x="333" y="230" fill="#222">jederzeit</text>
+<text x="333" y="248" fill="#222">möglich</text>
+</g>
+
+<!-- zwei Kästen -->
+<rect x="4" y="272" width="392" height="66" rx="10" fill="#FDEEE4" stroke="#C2410C" stroke-width="2"/>
+<text x="20" y="298" font-size="15" font-weight="700" fill="#C2410C">nicht übertragbar</text>
+<text x="20" y="322" font-size="13" fill="#222">Der Prokurist kann sie nicht weitergeben.</text>
+<rect x="4" y="350" width="392" height="66" rx="10" fill="#E7F3E3" stroke="#2F7A22" stroke-width="2"/>
+<text x="20" y="376" font-size="15" font-weight="700" fill="#2F7A22">Inhaber stirbt → Prokura gilt weiter</text>
+<text x="20" y="400" font-size="13" fill="#222">Sie erlischt dadurch nicht.</text>
+</svg>

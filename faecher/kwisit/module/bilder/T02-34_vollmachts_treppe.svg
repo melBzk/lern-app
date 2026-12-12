@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 470" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Die Vollmachts-Treppe: fünf Stufen, oben breit, unten schmal. Links ein Pfeil nach unten: Umfang wird kleiner. Stufe 1 oben: Inhaber, Geschäftsführer oder Vorstand, darf alles, auch Chefsachen. Stufe 2: Prokura nach Paragraf 48 bis 53 HGB, gewöhnliche und außergewöhnliche Geschäfte, Grundstück nur mit Sondererlaubnis, Unterschrift mit ppa. Darunter ein Rahmen Handlungsvollmacht nach Paragraf 54 HGB mit drei Stufen: allgemeine Handlungsvollmacht, alle gewöhnlichen Geschäfte, zum Beispiel Filialleiter, Unterschrift i. V.; Artvollmacht, eine Art von Geschäften, zum Beispiel Einkäufer oder Kassierer, Unterschrift i. A.; Einzelvollmacht, ein einzelnes Geschäft, zum Beispiel Geld zur Bank bringen, Unterschrift i. A.</title>
+<rect width="400" height="470" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Die Vollmachts-Treppe</text>
+
+<!-- Pfeil links -->
+<line x1="30" y1="46" x2="30" y2="440" stroke="#4B5563" stroke-width="3"/>
+<path d="M22,436 L30,452 L38,436 Z" fill="#4B5563"/>
+<text transform="translate(19,250) rotate(-90)" text-anchor="middle" font-size="13" font-weight="700" fill="#4B5563">Umfang wird kleiner</text>
+
+<!-- Stufe 1 -->
+<rect x="44" y="44" width="346" height="56" rx="8" fill="#102E69"/>
+<text x="56" y="67" font-size="14" font-weight="700" fill="#fff">Inhaber / Geschäftsführer / Vorstand</text>
+<text x="56" y="88" font-size="13" fill="#fff">darf alles – auch Chefsachen</text>
+
+<!-- Stufe 2 Prokura -->
+<rect x="44" y="106" width="290" height="82" rx="8" fill="#C2410C"/>
+<text x="56" y="127" font-size="15" font-weight="700" fill="#fff">Prokura <tspan font-size="13" font-weight="400">· §§ 48–53 HGB</tspan></text>
+<text x="56" y="146" font-size="13" fill="#fff">gewöhnliche UND außergewöhnliche</text>
+<text x="56" y="163" font-size="13" fill="#fff">Geschäfte</text>
+<text x="56" y="180" font-size="13" fill="#fff">Grundstück nur mit <tspan font-weight="700">Sondererlaubnis</tspan></text>
+<rect x="342" y="128" width="48" height="34" rx="6" fill="#FDEEE4" stroke="#C2410C" stroke-width="2"/>
+<text x="366" y="150" text-anchor="middle" font-size="15" font-weight="700" fill="#C2410C">ppa.</text>
+
+<!-- Rahmen Handlungsvollmacht -->
+<rect x="40" y="194" width="356" height="262" rx="10" fill="#F9FAFB" stroke="#1D4ED8" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="52" y="216" font-size="15" font-weight="700" fill="#1D4ED8">Handlungsvollmacht <tspan font-size="13" font-weight="400">· § 54 HGB</tspan></text>
+
+<!-- Stufe 3 -->
+<rect x="48" y="226" width="272" height="66" rx="8" fill="#1D4ED8"/>
+<text x="60" y="247" font-size="14" font-weight="700" fill="#fff">allgemeine Handlungsvollmacht</text>
+<text x="60" y="265" font-size="13" fill="#fff">alle gewöhnlichen Geschäfte</text>
+<text x="60" y="283" font-size="13" fill="#fff">z. B. Filialleiter</text>
+<rect x="328" y="242" width="52" height="34" rx="6" fill="#E8EEFC" stroke="#1D4ED8" stroke-width="2"/>
+<text x="354" y="264" text-anchor="middle" font-size="15" font-weight="700" fill="#1D4ED8">i. V.</text>
+
+<!-- Stufe 4 -->
+<rect x="48" y="300" width="240" height="66" rx="8" fill="#1D4ED8"/>
+<text x="60" y="321" font-size="14" font-weight="700" fill="#fff">Artvollmacht</text>
+<text x="60" y="339" font-size="13" fill="#fff">eine Art von Geschäften</text>
+<text x="60" y="357" font-size="13" fill="#fff">z. B. Einkäufer, Kassierer</text>
+<rect x="296" y="316" width="52" height="34" rx="6" fill="#E8EEFC" stroke="#1D4ED8" stroke-width="2"/>
+<text x="322" y="338" text-anchor="middle" font-size="15" font-weight="700" fill="#1D4ED8">i. A.</text>
+
+<!-- Stufe 5 -->
+<rect x="48" y="374" width="212" height="66" rx="8" fill="#1D4ED8"/>
+<text x="60" y="395" font-size="14" font-weight="700" fill="#fff">Einzelvollmacht</text>
+<text x="60" y="413" font-size="13" fill="#fff">ein einzelnes Geschäft</text>
+<text x="60" y="431" font-size="13" fill="#fff">z. B. Geld zur Bank bringen</text>
+<rect x="268" y="390" width="52" height="34" rx="6" fill="#E8EEFC" stroke="#1D4ED8" stroke-width="2"/>
+<text x="294" y="412" text-anchor="middle" font-size="15" font-weight="700" fill="#1D4ED8">i. A.</text>
+</svg>

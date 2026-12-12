@@ -2,7 +2,7 @@
 // Wenn du Fragen änderst: VERSION hochzählen, damit das Handy die neue Fassung lädt.
 // Neues Fach? Dessen Dateien hier ebenfalls eintragen.
 importScripts("faecher/module-dateien.js"); // Bilder der Lernmodule (automatisch erzeugt)
-const VERSION = "v71";
+const VERSION = "v74";
 const FILES = ["./", "index.html", "style.css", "app.js", "umschulung.js", "praxis/linux.html", "daten/lernfelder.js", "daten/pruefungen.js", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png", "icon-fisi-180.png", "icon-fisi-192.png", "icon-fisi-512.png", "quiz/coa1-klausurquiz.html", "shortcuts.html", "shortcuts.webmanifest",
   "faecher/wiso/fragen.js", "faecher/wiso/wissensbasis.md",
   "faecher/ite1/fragen.js", "faecher/ite1/wissensbasis.md",

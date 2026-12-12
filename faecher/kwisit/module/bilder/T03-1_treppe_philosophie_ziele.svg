@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 412" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
-<title>Treppe von der Idee zur Aufgabe bei der ByteWerk GmbH. Vier Stufen von oben links nach unten rechts. Stufe 1, Glühbirne: Unternehmensphilosophie – Warum gibt es uns? Stufe 2, Blatt mit Stift: Unternehmensleitbild – aufgeschrieben. Stufe 3, Zielscheibe: Unternehmensziele – konkret, SMART. Stufe 4, Laptop mit Häkchen: Aufgaben der Mitarbeitenden; dort steht Lena mit Headset. Ein Pfeil an der Seite zeigt nach unten: wird immer konkreter.</title>
+<title>Treppe von der Idee zur Aufgabe bei der ByteWerk GmbH. Vier Stufen von oben links nach unten rechts. Stufe 1, Glühbirne: Grundwerte – Warum gibt es uns? Stufe 2, Blatt mit Stift: Unternehmensleitbild – aufgeschrieben. Stufe 3, Zielscheibe: Unternehmensziele – konkret, SMART. Stufe 4, Laptop mit Häkchen: Aufgaben der Mitarbeitenden; dort steht Lena mit Headset. Ein Pfeil an der Seite zeigt nach unten: wird immer konkreter.</title>
 <rect width="400" height="412" fill="#fff"/>
 <text x="16" y="28" font-size="17" font-weight="700" fill="#102E69">Von der Idee zur Aufgabe</text>
 
@@ -44,7 +44,7 @@
 
 <!-- Texte -->
 <g font-size="14" font-weight="700" fill="#102E69">
-<text x="76" y="81">Unternehmensphilosophie</text>
+<text x="76" y="81">Grundwerte</text>
 <text x="116" y="173">Unternehmensleitbild</text>
 <text x="156" y="265">Unternehmensziele</text>
 <text x="196" y="357">Aufgaben</text>

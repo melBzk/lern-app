@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 556" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Wertschöpfung eines kleinen Systemhauses, Beispielzahlen. Oben ein langer Balken Umsatzerlöse 500 000 Euro. Davon werden zwei graue Stücke abgezogen: Vorleistungen minus 200 000 Euro (eingekauft: EDV, Miete, Werbung) und Abschreibungen minus 50 000 Euro (Wertverlust der Geräte). Übrig bleibt der grüne Block Wertschöpfung 250 000 Euro. Pfeil nach unten: verteilt an. Ein Kuchen mit vier Stücken: Mitarbeiter, Löhne, 160 000 Euro, das größte Stück; Staat, Steuern, 50 000 Euro; Banken, Zinsen, 25 000 Euro; Unternehmer, Gewinn, 15 000 Euro, das kleinste Stück, rot. Hinweis: Gewinn ist nur das Stück des Unternehmers.</title>
+<defs>
+<marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#2F7A22"/></marker>
+</defs>
+<rect width="400" height="556" fill="#fff"/>
+<text x="200" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Wer bekommt die Wertschöpfung?</text>
+
+<!-- Umsatz -->
+<rect x="16" y="44" width="368" height="38" rx="4" fill="#102E69"/>
+<text x="200" y="69" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Umsatzerlöse 500 000 €</text>
+<path d="M200,214 V226 M237,82 V160" stroke="#6B7280" stroke-width="1.5" stroke-dasharray="4 3"/>
+
+<!-- Vorleistungen -->
+<rect x="237" y="94" width="147" height="54" fill="#9CA3AF"/>
+<g text-anchor="end">
+<text x="228" y="110" font-weight="700">Vorleistungen</text>
+<text x="228" y="127" font-weight="700" fill="#4B5563">− 200 000 €</text>
+<text x="228" y="144" font-size="13" fill="#4B5563">eingekauft: EDV, Miete, Werbung</text>
+<!-- Abschreibungen -->
+<text x="192" y="176" font-weight="700">Abschreibungen</text>
+<text x="192" y="193" font-weight="700" fill="#4B5563">− 50 000 €</text>
+<text x="192" y="210" font-size="13" fill="#4B5563">Wertverlust der Geräte</text>
+</g>
+<rect x="200" y="160" width="37" height="54" fill="#6B7280"/>
+
+<!-- Wertschöpfung -->
+<rect x="16" y="226" width="184" height="50" rx="4" fill="#2F7A22"/>
+<text x="108" y="246" text-anchor="middle" font-weight="700" fill="#fff">Wertschöpfung</text>
+<text x="108" y="267" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">250 000 €</text>
+<text x="210" y="256" font-size="13" fill="#4B5563">= bleibt übrig</text>
+<line x1="108" y1="278" x2="108" y2="306" stroke="#2F7A22" stroke-width="3" marker-end="url(#m)"/>
+<text x="94" y="298" text-anchor="end" font-size="13" fill="#1F4F16">verteilt an:</text>
+
+<!-- Kuchen -->
+<g stroke="#fff" stroke-width="2">
+<path d="M140,400 L210.9,458.6 A92,92 0 1 1 140,308 Z" fill="#1D4ED8"/>
+<path d="M140,400 L217.7,350.7 A92,92 0 0 1 210.9,458.6 Z" fill="#6B7280"/>
+<path d="M140,400 L173.9,314.5 A92,92 0 0 1 217.7,350.7 Z" fill="#9CA3AF"/>
+<path d="M140,400 L140,308 A92,92 0 0 1 173.9,314.5 Z" fill="#DC2626"/>
+</g>
+<g text-anchor="middle" fill="#fff">
+<text x="94" y="410" font-weight="700">Mitarbeiter</text>
+<text x="94" y="427" font-size="13">Löhne</text>
+<text x="94" y="444" font-weight="700">160 000 €</text>
+</g>
+<!-- Beschriftung kleine Stücke -->
+<g stroke="#4B5563" stroke-width="1.5" fill="none">
+<path d="M157,310 L250,298"/>
+<path d="M199,329 L250,342"/>
+<path d="M232,405 L250,405"/>
+</g>
+<text x="256" y="298" font-weight="700" fill="#B91C1C">Unternehmer</text>
+<text x="256" y="315" font-size="13" fill="#B91C1C">Gewinn 15 000 €</text>
+<text x="256" y="342" font-weight="700">Banken</text>
+<text x="256" y="359" font-size="13">Zinsen 25 000 €</text>
+<text x="256" y="401" font-weight="700">Staat</text>
+<text x="256" y="418" font-size="13">Steuern 50 000 €</text>
+
+<rect x="16" y="508" width="368" height="38" rx="8" fill="#FDECEC" stroke="#B91C1C" stroke-width="2"/>
+<text x="200" y="532" text-anchor="middle" font-weight="700" fill="#B91C1C">Gewinn = nur das Stück des Unternehmers</text>
+</svg>

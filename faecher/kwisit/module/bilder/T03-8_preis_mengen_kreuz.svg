@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
-<title>Das Preis-Mengen-Kreuz. Senkrechte Achse: Preis, waagerechte Achse: Menge. Die rote Angebotskurve A (Verkäufer) steigt, die grüne Nachfragekurve N (Käufer) fällt. Im Schnittpunkt liegt das Gleichgewicht: waagerecht zur Preisachse der Gleichgewichtspreis, senkrecht zur Mengenachse die Gleichgewichtsmenge. Über dem Gleichgewichtspreis ist die Nachfragelücke (orange): Angebot größer als Nachfrage, der Preis sinkt. Unter dem Gleichgewichtspreis ist die Angebotslücke (blau): Nachfrage größer als Angebot, der Preis steigt. Beide Pfeile zeigen zum Schnittpunkt.</title>
+<title>Das Preis-Mengen-Kreuz. Senkrechte Achse: Preis, waagerechte Achse: Menge. Die rote Angebotskurve A (Verkäufer) steigt, die grüne Nachfragekurve N (Käufer) fällt. Im Schnittpunkt liegt das Gleichgewicht: waagerecht zur Preisachse der Gleichgewichtspreis, senkrecht zur Mengenachse die Gleichgewichtsmenge.</title>
 <rect width="400" height="400" fill="#fff"/>
 <text x="200" y="24" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Das Preis-Mengen-Kreuz</text>
 
@@ -21,24 +21,6 @@
 <text x="117" y="83" font-size="13" fill="#1F5A16">(Käufer)</text>
 <text x="392" y="52" text-anchor="end" font-size="15" font-weight="700" fill="#A31F1F">Angebotskurve A</text>
 <text x="392" y="69" text-anchor="end" font-size="13" fill="#A31F1F">(Verkäufer)</text>
-
-<!-- Nachfragelücke oben -->
-<text x="240" y="94" text-anchor="middle" font-size="13" fill="#8A4500">Angebot &gt; Nachfrage</text>
-<text x="240" y="112" text-anchor="middle" font-size="15" font-weight="700" fill="#B35A00">Nachfragelücke</text>
-<g stroke="#D9690B" stroke-width="6"><line x1="150" y1="120" x2="330" y2="120"/></g>
-<g stroke="#D9690B" stroke-width="3"><line x1="150" y1="112" x2="150" y2="128"/><line x1="330" y1="112" x2="330" y2="128"/></g>
-<text x="240" y="144" text-anchor="middle" font-size="14" font-weight="700" fill="#B35A00">Preis sinkt ↓</text>
-<g fill="#D9690B"><rect x="236" y="150" width="8" height="30"/><path d="M228,178 L240,196 L252,178 Z"/></g>
-
-<!-- Angebotslücke unten -->
-<g fill="#1E63B5"><rect x="236" y="240" width="8" height="30"/><path d="M228,242 L240,224 L252,242 Z"/></g>
-<rect x="190" y="273" width="100" height="18" fill="#fff"/>
-<text x="240" y="287" text-anchor="middle" font-size="14" font-weight="700" fill="#1E63B5">Preis steigt ↑</text>
-<g stroke="#1E63B5" stroke-width="6"><line x1="150" y1="300" x2="330" y2="300"/></g>
-<g stroke="#1E63B5" stroke-width="3"><line x1="150" y1="292" x2="150" y2="308"/><line x1="330" y1="292" x2="330" y2="308"/></g>
-<rect x="180" y="306" width="120" height="38" fill="#fff"/>
-<text x="240" y="322" text-anchor="middle" font-size="15" font-weight="700" fill="#1E63B5">Angebotslücke</text>
-<text x="240" y="340" text-anchor="middle" font-size="13" fill="#174C8A">Nachfrage &gt; Angebot</text>
 
 <!-- Schnittpunkt mit Fähnchen -->
 <path d="M252,210 L262,199 H370 V221 H262 Z" fill="#102E69"/>

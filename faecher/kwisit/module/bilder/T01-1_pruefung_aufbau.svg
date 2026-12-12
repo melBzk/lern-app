@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222" role="img">
+<title>So ist die FISI-Abschlussprüfung aufgebaut. Ein Balken steht für 100 Prozent der Gesamtnote. Teil 1, 20 Prozent: Einrichten eines IT-gestützten Arbeitsplatzes, 90 Minuten. Teil 2, zusammen 80 Prozent: Projekt 50 Prozent, je zur Hälfte Projektarbeit und Präsentation mit Fachgespräch; die Präsentation dauert höchstens 15 Minuten, mit Fachgespräch höchstens 30 Minuten. Dazu drei Bereiche mit je 10 Prozent: Konzeption und Administration 90 Minuten, Netzwerke 90 Minuten, WiSo 60 Minuten. WiSo ist dieses Fach.</title>
+<rect width="400" height="600" fill="#fff"/>
+<defs>
+<g id="uhr"><circle cx="0" cy="0" r="7" fill="#fff" stroke="#102E69" stroke-width="2"/><path d="M0,-4 V0 H3" stroke="#102E69" stroke-width="1.6" fill="none" stroke-linecap="round"/></g>
+</defs>
+
+<text x="200" y="26" text-anchor="middle" font-size="18" font-weight="700" fill="#102E69">So ist die Prüfung aufgebaut</text>
+<text x="200" y="46" text-anchor="middle" font-size="13" fill="#555">Balken = 100 % deiner Gesamtnote</text>
+
+<!-- Klammern oben -->
+<g fill="none" stroke="#102E69" stroke-width="2">
+<path d="M12,80 V72 H84 V80"/>
+<path d="M88,80 V72 H388 V80"/>
+</g>
+<text x="48" y="66" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">Teil 1</text>
+<text x="238" y="66" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">Teil 2 = 80 %</text>
+
+<!-- Balken -->
+<rect x="10" y="84" width="76" height="50" fill="#5b7fb5"/>
+<rect x="86" y="84" width="95" height="50" fill="#8cc977"/>
+<rect x="181" y="84" width="95" height="50" fill="#5fa84a"/>
+<rect x="276" y="84" width="38" height="50" fill="#90a4ae"/>
+<rect x="314" y="84" width="38" height="50" fill="#c5cfd4"/>
+<rect x="352" y="84" width="38" height="50" fill="#f0b400"/>
+<g stroke="#fff" stroke-width="2"><line x1="86" y1="84" x2="86" y2="134"/><line x1="276" y1="84" x2="276" y2="134"/><line x1="314" y1="84" x2="314" y2="134"/><line x1="352" y1="84" x2="352" y2="134"/></g>
+<line x1="181" y1="84" x2="181" y2="134" stroke="#fff" stroke-width="2" stroke-dasharray="4 3"/>
+<rect x="10" y="84" width="380" height="50" fill="none" stroke="#102E69" stroke-width="2"/>
+<g font-weight="700" text-anchor="middle">
+<text x="48" y="114" font-size="16" fill="#fff">20 %</text>
+<text x="133" y="114" font-size="13" fill="#1b3d12">Hälfte</text>
+<text x="228" y="114" font-size="13" fill="#fff">Hälfte</text>
+<text x="295" y="114" font-size="13" fill="#222">10 %</text>
+<text x="333" y="114" font-size="13" fill="#222">10 %</text>
+<text x="371" y="114" font-size="13" fill="#222">10 %</text>
+</g>
+
+<!-- Klammer Projekt unten -->
+<path d="M88,140 V148 H274 V140" fill="none" stroke="#2F7A22" stroke-width="2"/>
+<text x="181" y="166" text-anchor="middle" font-size="14" font-weight="700" fill="#2F7A22">Projekt = 50 %</text>
+<text x="371" y="156" text-anchor="middle" font-size="14" font-weight="700" fill="#c78f00">★</text>
+<text x="390" y="173" text-anchor="end" font-size="13" font-weight="700" fill="#c78f00">dieses Fach</text>
+
+<!-- Karte Teil 1 -->
+<rect x="10" y="190" width="380" height="58" rx="10" fill="#e8edf5"/>
+<rect x="10" y="190" width="9" height="58" rx="4" fill="#5b7fb5"/>
+<text x="30" y="212" font-size="14" font-weight="700" fill="#102E69">Teil 1 · 20 %</text>
+<use href="#uhr" x="324" y="207"/>
+<text x="382" y="212" text-anchor="end" font-size="13">90 min</text>
+<text x="30" y="236" font-size="13">Einrichten eines IT-gestützten Arbeitsplatzes</text>
+
+<!-- Karte Projekt -->
+<rect x="10" y="260" width="380" height="146" rx="10" fill="#eef7ea"/>
+<rect x="10" y="260" width="9" height="146" rx="4" fill="#5fa84a"/>
+<text x="30" y="282" font-size="14" font-weight="700" fill="#2F7A22">Teil 2 · Projekt · 50 %</text>
+<rect x="30" y="294" width="170" height="54" rx="8" fill="#8cc977"/>
+<rect x="208" y="294" width="174" height="54" rx="8" fill="#5fa84a"/>
+<text x="115" y="326" text-anchor="middle" font-size="14" font-weight="700" fill="#1b3d12">Projektarbeit</text>
+<text x="295" y="317" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Präsentation +</text>
+<text x="295" y="336" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Fachgespräch</text>
+<use href="#uhr" x="40" y="370"/>
+<text x="56" y="375" font-size="13">Präsentation höchstens 15 min,</text>
+<text x="56" y="394" font-size="13">mit Fachgespräch höchstens 30 min</text>
+
+<!-- Drei Bereiche je 10 % -->
+<rect x="10" y="418" width="380" height="44" rx="10" fill="#eceff1"/>
+<rect x="10" y="418" width="9" height="44" rx="4" fill="#90a4ae"/>
+<text x="30" y="445" font-size="14" font-weight="700">Konzeption und Administration</text>
+<text x="382" y="445" text-anchor="end" font-size="13">90 min · 10 %</text>
+
+<rect x="10" y="470" width="380" height="44" rx="10" fill="#f4f6f7"/>
+<rect x="10" y="470" width="9" height="44" rx="4" fill="#c5cfd4"/>
+<text x="30" y="497" font-size="14" font-weight="700">Netzwerke</text>
+<text x="382" y="497" text-anchor="end" font-size="13">90 min · 10 %</text>
+
+<rect x="10" y="522" width="380" height="44" rx="10" fill="#fff7e0" stroke="#f0b400" stroke-width="2.5"/>
+<rect x="10" y="522" width="9" height="44" rx="4" fill="#f0b400"/>
+<text x="30" y="549" font-size="14" font-weight="700">WiSo</text>
+<text x="74" y="549" font-size="13" font-weight="700" fill="#c78f00">★ dieses Fach</text>
+<text x="382" y="549" text-anchor="end" font-size="13">60 min · 10 %</text>
+
+<text x="200" y="588" text-anchor="middle" font-size="13" fill="#555">Teil 1 (20 %) + Teil 2 (80 %) = 100 %</text>
+</svg>

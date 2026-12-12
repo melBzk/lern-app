@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 516" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Marktmacht und Kartellamt. Oben eine Torte: Markt für ein Produkt gleich 100 Prozent. Ein großes rotes Stück: Anbieter X hat 45 Prozent, die kleinen grauen Stücke sind andere Anbieter. Pfeil zum Schild: ab 40 Prozent Marktanteil gilt X als marktbeherrschend (wird vermutet). Unten ein Wächter-Schild mit Waage: Bundeskartellamt und Landeskartellämter wachen über freien Wettbewerb. Grüne Sprechblase: Groß sein ist erlaubt. Rote Sprechblase: Macht missbrauchen, z. B. Preise diktieren, ist verboten.</title>
+<defs>
+<marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#B91C1C"/></marker>
+</defs>
+<rect width="400" height="516" fill="#fff"/>
+<text x="200" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Wer ist zu mächtig?</text>
+<text x="16" y="62" font-weight="700" fill="#102E69">Markt für ein Produkt = 100 %</text>
+
+<!-- Torte -->
+<circle cx="110" cy="160" r="76" fill="#D1D5DB"/>
+<path d="M110,160 L48.5,204.7 M110,160 L37.7,136.5 M110,160 L73.4,93.4" stroke="#fff" stroke-width="2"/>
+<path d="M110,160 L110,84 A76,76 0 0 1 133.5,232.3 Z" fill="#DC2626" stroke="#7F1D1D" stroke-width="3"/>
+<text x="153" y="152" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">X</text>
+<text x="153" y="172" text-anchor="middle" font-weight="700" fill="#fff">45 %</text>
+<text x="110" y="258" text-anchor="middle" font-size="13" fill="#4B5563">graue Stücke: andere Anbieter</text>
+
+<!-- Schild -->
+<line x1="188" y1="156" x2="210" y2="156" stroke="#B91C1C" stroke-width="3" marker-end="url(#m)"/>
+<rect x="214" y="92" width="178" height="128" rx="10" fill="#FDECEC" stroke="#B91C1C" stroke-width="2"/>
+<text x="303" y="118" text-anchor="middle" font-weight="700">ab 40 % Marktanteil:</text>
+<text x="303" y="144" text-anchor="middle" font-size="13">X gilt als</text>
+<text x="303" y="168" text-anchor="middle" font-size="15" font-weight="700" fill="#B91C1C">marktbeherrschend</text>
+<text x="303" y="194" text-anchor="middle" font-size="13">(wird vermutet)</text>
+
+<line x1="16" y1="280" x2="384" y2="280" stroke="#C7CCD4" stroke-width="1.5"/>
+
+<!-- Wächter -->
+<path d="M52,294 L86,304 V330 Q86,358 52,372 Q18,358 18,330 V304 Z" fill="#102E69"/>
+<g stroke="#fff" stroke-width="2" fill="none">
+<path d="M52,310 V352 M44,352 H60 M34,318 H70"/>
+<path d="M34,318 L27,334 M34,318 L41,334 M70,318 L63,334 M70,318 L77,334"/>
+<path d="M26,334 Q34,344 42,334 Z M62,334 Q70,344 78,334 Z" fill="#fff"/>
+</g>
+<text x="100" y="316" font-size="15" font-weight="700" fill="#102E69">Bundeskartellamt</text>
+<text x="100" y="336" font-weight="700" fill="#102E69">+ Landeskartellämter</text>
+<text x="100" y="358" font-size="13" fill="#4B5563">wachen über freien Wettbewerb</text>
+
+<!-- Sprechblasen -->
+<path d="M28,386 H44 L52,376 L60,386 H376 a8,8 0 0 1 8,8 V422 a8,8 0 0 1 -8,8 H24 a8,8 0 0 1 -8,-8 V394 a8,8 0 0 1 8,-8 Z" fill="#E7F3E3" stroke="#2F7A22" stroke-width="2"/>
+<path d="M30,408 L37,415 L50,400" fill="none" stroke="#2F7A22" stroke-width="3.5"/>
+<text x="62" y="413" font-weight="700" fill="#1F4F16">Groß sein: erlaubt</text>
+<rect x="16" y="442" width="368" height="64" rx="8" fill="#FDECEC" stroke="#B91C1C" stroke-width="2"/>
+<path d="M31,467 L47,483 M47,467 L31,483" stroke="#B91C1C" stroke-width="3.5"/>
+<text x="62" y="468" font-weight="700">Macht missbrauchen,</text>
+<text x="62" y="490">z. B. Preise diktieren: <tspan font-weight="700" fill="#B91C1C">verboten</tspan></text>
+</svg>

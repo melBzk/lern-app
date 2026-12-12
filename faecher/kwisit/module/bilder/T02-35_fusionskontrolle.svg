@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 486" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Fusionskontrolle in drei Schritten von oben nach unten. 1: Große Unternehmen (über den gesetzlichen Umsatzgrenzen) wollen sich zusammenschließen. 2: Vorher beim Bundeskartellamt anmelden, Stoppschild: bis zur Freigabe nicht vollziehen. 3: Das Amt prüft, ob der Wettbewerb erheblich behindert würde. Weiche: Nein, der Wettbewerb bleibt wirksam, dann grün: Freigabe. Ja, zum Beispiel durch Marktbeherrschung, dann rot: Untersagung.</title>
+<defs>
+<marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#102E69"/></marker>
+<marker id="mg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#2F7A22"/></marker>
+<marker id="mr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#B91C1C"/></marker>
+</defs>
+<rect width="400" height="486" fill="#fff"/>
+<text x="200" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Fusionskontrolle</text>
+
+<!-- 1 -->
+<rect x="16" y="44" width="368" height="70" rx="10" fill="#E8EEFC" stroke="#1D4ED8" stroke-width="2"/>
+<circle cx="38" cy="66" r="12" fill="#1D4ED8"/><text x="38" y="71" text-anchor="middle" font-weight="700" fill="#fff">1</text>
+<text x="60" y="71" font-weight="700">Große Unternehmen wollen sich</text>
+<text x="60" y="89" font-weight="700">zusammenschließen</text>
+<text x="60" y="106" font-size="13" fill="#4B5563">(über den gesetzlichen Umsatzgrenzen)</text>
+<line x1="200" y1="114" x2="200" y2="132" stroke="#102E69" stroke-width="3" marker-end="url(#m)"/>
+
+<!-- 2 -->
+<rect x="16" y="136" width="368" height="92" rx="10" fill="#E8EEFC" stroke="#1D4ED8" stroke-width="2"/>
+<circle cx="38" cy="158" r="12" fill="#1D4ED8"/><text x="38" y="163" text-anchor="middle" font-weight="700" fill="#fff">2</text>
+<text x="60" y="163" font-weight="700">Vorher beim Bundes-</text>
+<text x="60" y="181" font-weight="700">kartellamt anmelden</text>
+<polygon points="335,144 357,144 373,160 373,182 357,198 335,198 319,182 319,160" fill="#B91C1C" stroke="#fff" stroke-width="2"/>
+<text x="346" y="176" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">STOP</text>
+<text x="60" y="216" font-weight="700" fill="#B91C1C">bis zur Freigabe nicht vollziehen</text>
+<line x1="200" y1="228" x2="200" y2="246" stroke="#102E69" stroke-width="3" marker-end="url(#m)"/>
+
+<!-- 3 -->
+<rect x="16" y="250" width="368" height="70" rx="10" fill="#E8EEFC" stroke="#1D4ED8" stroke-width="2"/>
+<circle cx="38" cy="272" r="12" fill="#1D4ED8"/><text x="38" y="277" text-anchor="middle" font-weight="700" fill="#fff">3</text>
+<text x="60" y="277" font-weight="700">Amt prüft: Würde der Wettbewerb</text>
+<text x="60" y="298" font-weight="700">erheblich behindert?</text>
+
+<!-- Weiche -->
+<path d="M150,320 Q130,340 106,358" fill="none" stroke="#2F7A22" stroke-width="3" marker-end="url(#mg)"/>
+<path d="M250,320 Q270,340 294,358" fill="none" stroke="#B91C1C" stroke-width="3" marker-end="url(#mr)"/>
+<text x="148" y="350" font-weight="700" fill="#2F7A22">nein</text>
+<text x="230" y="350" font-weight="700" fill="#B91C1C">ja</text>
+
+<rect x="16" y="362" width="180" height="114" rx="10" fill="#E7F3E3" stroke="#2F7A22" stroke-width="2.5"/>
+<text x="106" y="388" text-anchor="middle" font-size="13">Wettbewerb bleibt</text>
+<text x="106" y="406" text-anchor="middle" font-size="13">wirksam</text>
+<text x="106" y="448" text-anchor="middle" font-size="18" font-weight="700" fill="#2F7A22">Freigabe</text>
+
+<rect x="204" y="362" width="180" height="114" rx="10" fill="#FDECEC" stroke="#B91C1C" stroke-width="2.5"/>
+<text x="294" y="388" text-anchor="middle" font-size="13">z. B. durch</text>
+<text x="294" y="406" text-anchor="middle" font-size="13">Marktbeherrschung</text>
+<text x="294" y="448" text-anchor="middle" font-size="18" font-weight="700" fill="#B91C1C">Untersagung</text>
+</svg>

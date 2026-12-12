@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 596" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Konzern und Fusion. Oben Konzern: ein großes gemeinsames Dach „einheitliche Leitung (herrschendes Unternehmen)“, darunter drei eigene Häuser mit eigenen Namensschildern Web GmbH, Mail GmbH, Server AG. Jedes rechtlich selbstständig, wirtschaftlich eine Einheit. Unten Fusion mit zwei Wegen. Aufnahme: Haus A plus Haus B wird zu nur noch Haus A, Haus B verschwindet (gestrichelt). Neugründung: Haus A plus Haus B wird zu einem neuen Haus C. Am Ende gibt es nur noch ein Unternehmen, rechtlich und wirtschaftlich eine Einheit.</title>
+<defs>
+<g id="h" stroke-width="2"><path d="M-26,0 L0,-20 L26,0 Z"/><rect x="-21" y="0" width="42" height="34"/></g>
+<marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#102E69"/></marker>
+</defs>
+<rect width="400" height="596" fill="#fff"/>
+<text x="200" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Konzern und Fusion</text>
+
+<!-- Konzern -->
+<rect x="8" y="42" width="384" height="232" rx="12" fill="#E8EEFC" stroke="#1D4ED8" stroke-width="2"/>
+<text x="20" y="66" font-size="16" font-weight="700" fill="#1D4ED8">Konzern</text>
+<path d="M18,146 L200,74 L382,146 Z" fill="#1D4ED8"/>
+<text x="200" y="118" text-anchor="middle" font-weight="700" fill="#fff">einheitliche Leitung</text>
+<text x="200" y="137" text-anchor="middle" font-size="13" fill="#fff">(herrschendes Unternehmen)</text>
+<path d="M70,146 V160 M200,146 V160 M330,146 V160" stroke="#1D4ED8" stroke-width="3"/>
+<g fill="#fff" stroke="#1D4ED8" stroke-width="2">
+<rect x="18" y="160" width="104" height="56" rx="6"/><rect x="148" y="160" width="104" height="56" rx="6"/><rect x="278" y="160" width="104" height="56" rx="6"/>
+</g>
+<g font-weight="700" text-anchor="middle" fill="#102E69">
+<text x="70" y="193">Web GmbH</text><text x="200" y="193">Mail GmbH</text><text x="330" y="193">Server AG</text>
+</g>
+<text x="200" y="240" text-anchor="middle" font-size="13">jedes rechtlich selbstständig –</text>
+<text x="200" y="260" text-anchor="middle" font-weight="700" fill="#1D4ED8">wirtschaftlich eine Einheit</text>
+
+<!-- Fusion -->
+<rect x="8" y="286" width="384" height="302" rx="12" fill="#FDEEE4" stroke="#C2410C" stroke-width="2"/>
+<text x="20" y="310" font-size="16" font-weight="700" fill="#C2410C">Fusion</text>
+
+<text x="20" y="336" font-weight="700">Aufnahme</text>
+<text x="96" y="336" font-size="13" fill="#4B5563">eines übernimmt das andere</text>
+<use href="#h" transform="translate(50,368)" fill="#fff" stroke="#102E69"/>
+<text x="50" y="392" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">A</text>
+<text x="96" y="390" text-anchor="middle" font-size="20" font-weight="700">+</text>
+<use href="#h" transform="translate(142,368)" fill="#fff" stroke="#102E69"/>
+<text x="142" y="392" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">B</text>
+<line x1="180" y1="384" x2="226" y2="384" stroke="#102E69" stroke-width="3" marker-end="url(#m)"/>
+<use href="#h" transform="translate(270,368)" fill="#F6C7AE" stroke="#C2410C"/>
+<text x="270" y="392" text-anchor="middle" font-size="16" font-weight="700" fill="#7C2D12">A</text>
+<g stroke-dasharray="4 3"><use href="#h" transform="translate(346,368)" fill="none" stroke="#9CA3AF"/></g>
+<text x="346" y="392" text-anchor="middle" font-size="16" font-weight="700" fill="#9CA3AF">B</text>
+<text x="346" y="422" text-anchor="middle" font-size="13" fill="#4B5563">weg</text>
+
+<line x1="20" y1="436" x2="380" y2="436" stroke="#F0B89A" stroke-width="1.5"/>
+
+<text x="20" y="460" font-weight="700">Neugründung</text>
+<text x="118" y="460" font-size="13" fill="#4B5563">beide verschmelzen zu einem neuen</text>
+<use href="#h" transform="translate(50,492)" fill="#fff" stroke="#102E69"/>
+<text x="50" y="516" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">A</text>
+<text x="96" y="514" text-anchor="middle" font-size="20" font-weight="700">+</text>
+<use href="#h" transform="translate(142,492)" fill="#fff" stroke="#102E69"/>
+<text x="142" y="516" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">B</text>
+<line x1="180" y1="508" x2="226" y2="508" stroke="#102E69" stroke-width="3" marker-end="url(#m)"/>
+<use href="#h" transform="translate(270,492)" fill="#F6C7AE" stroke="#C2410C"/>
+<text x="270" y="516" text-anchor="middle" font-size="16" font-weight="700" fill="#7C2D12">C</text>
+<text x="300" y="516" font-size="13" font-weight="700" fill="#C2410C">neu</text>
+
+<text x="200" y="556" text-anchor="middle" font-size="13">am Ende nur noch ein Unternehmen –</text>
+<text x="200" y="576" text-anchor="middle" font-weight="700" fill="#C2410C">rechtlich und wirtschaftlich eine Einheit</text>
+</svg>

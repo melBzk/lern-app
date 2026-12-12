@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 424" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
-<title>Wippe: Preise rauf, Kaufkraft runter. Die linke Seite mit einem Preisschild geht nach oben, Schild Preisniveau steigt. Die rechte Seite mit einem Euro-Stück und einem kleinen Einkaufskorb geht nach unten, Schild Kaufkraft sinkt. Unten: Preise plus 100 Prozent, dann Kaufkraft nur noch 50 Prozent. Beispiel: VPI 120 auf 124,2, Preise plus 3,5 Prozent, Kaufkraft minus 3,38 Prozent.</title>
-<rect width="400" height="424" fill="#fff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 310" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Wippe: Preise rauf, Kaufkraft runter. Die linke Seite mit einem Preisschild geht nach oben, Schild Preisniveau steigt. Die rechte Seite mit einem Euro-Stück und einem kleinen Einkaufskorb geht nach unten, Schild Kaufkraft sinkt.</title>
+<rect width="400" height="310" fill="#fff"/>
 <text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Preise rauf – Kaufkraft runter</text>
 
 <!-- Schilder -->
@@ -30,9 +30,4 @@
 <text x="328" y="219" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">€</text>
 </g>
 
-<!-- Ergebnis -->
-<rect x="10" y="318" width="380" height="94" rx="10" fill="#FDF0E4" stroke="#D9690B" stroke-width="2.5"/>
-<text x="200" y="346" text-anchor="middle" font-size="16" font-weight="700">Preise +100 % → Kaufkraft nur noch 50 %</text>
-<text x="200" y="374" text-anchor="middle" font-size="13" fill="#444">Beispiel VPI 120 → 124,2:</text>
-<text x="200" y="395" text-anchor="middle" font-size="14">Preise <tspan font-weight="700">+3,5 %</tspan> · Kaufkraft <tspan font-weight="700" fill="#B35A00">−3,38 %</tspan></text>
 </svg>

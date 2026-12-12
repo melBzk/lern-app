@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222" role="img">
+<title>Schadensersatz nach Paragraf 23 BBiG, wenn die Ausbildung vorzeitig endet? Drei Fragen nacheinander: 1 Ist die Probezeit vorbei? 2 Hat die andere Seite den Grund verschuldet? 3 Wird der Anspruch innerhalb von 3 Monaten nach dem Ende geltend gemacht? Nur wenn alle drei mit Ja beantwortet sind: Schadensersatz möglich. Stopp: kein Schadensersatz, wenn der Azubi kündigt, um die Ausbildung aufzugeben oder den Beruf zu wechseln.</title>
+<rect width="400" height="560" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="18" font-weight="700" fill="#102E69">Schadensersatz nach § 23 BBiG?</text>
+<text x="200" y="46" text-anchor="middle" font-size="13" fill="#555">wenn die Ausbildung vorzeitig endet</text>
+
+<!-- Feld 1 -->
+<rect x="10" y="60" width="380" height="74" rx="10" fill="#f4f4f4" stroke="#78909c" stroke-width="1.5"/>
+<circle cx="32" cy="97" r="12" fill="#102E69"/><text x="32" y="102" text-anchor="middle" font-weight="700" fill="#fff">1</text>
+<rect x="54" y="80" width="36" height="34" rx="3" fill="#fff" stroke="#455a64" stroke-width="2.5"/>
+<rect x="54" y="80" width="36" height="9" fill="#455a64"/>
+<g fill="#455a64"><rect x="59" y="94" width="6" height="6"/><rect x="69" y="94" width="6" height="6"/><rect x="79" y="94" width="6" height="6"/><rect x="59" y="104" width="6" height="6"/></g>
+<text x="104" y="94" font-size="16" font-weight="700">Probezeit vorbei?</text>
+<circle cx="360" cy="97" r="16" fill="#2F7A22"/>
+<path d="M352,97 L358,104 L369,90" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="104" y="116" font-size="13" fill="#555">in der Probezeit: kein Anspruch</text>
+
+<polygon points="190,136 210,136 200,150" fill="#2F7A22"/>
+<text x="216" y="148" font-size="13" font-weight="700" fill="#2F7A22">ja</text>
+
+<!-- Feld 2 -->
+<rect x="10" y="154" width="380" height="74" rx="10" fill="#f4f4f4" stroke="#78909c" stroke-width="1.5"/>
+<circle cx="32" cy="191" r="12" fill="#102E69"/><text x="32" y="196" text-anchor="middle" font-weight="700" fill="#fff">2</text>
+<!-- zeigender Finger -->
+<rect x="54" y="182" width="20" height="22" rx="6" fill="#8d6e63"/>
+<rect x="68" y="184" width="24" height="8" rx="4" fill="#8d6e63"/>
+<text x="104" y="182" font-size="15" font-weight="700">Hat die <tspan fill="#C62828">ANDERE</tspan> Seite</text>
+<text x="104" y="201" font-size="15" font-weight="700">den Grund verschuldet?</text>
+<circle cx="360" cy="191" r="16" fill="#2F7A22"/>
+<path d="M352,191 L358,198 L369,184" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="104" y="219" font-size="13" fill="#555">Gesetz: „zu vertreten“</text>
+
+<polygon points="190,230 210,230 200,244" fill="#2F7A22"/>
+<text x="216" y="242" font-size="13" font-weight="700" fill="#2F7A22">ja</text>
+
+<!-- Feld 3 -->
+<rect x="10" y="248" width="380" height="74" rx="10" fill="#f4f4f4" stroke="#78909c" stroke-width="1.5"/>
+<circle cx="32" cy="285" r="12" fill="#102E69"/><text x="32" y="290" text-anchor="middle" font-weight="700" fill="#fff">3</text>
+<circle cx="72" cy="285" r="18" fill="#fff" stroke="#455a64" stroke-width="3"/>
+<path d="M72,274 L72,285 L80,290" fill="none" stroke="#455a64" stroke-width="2.5" stroke-linecap="round"/>
+<text x="104" y="280" font-size="15" font-weight="700">Innerhalb von <tspan fill="#C62828">3 Monaten</tspan></text>
+<text x="104" y="300" font-size="15" font-weight="700">nach dem Ende gefordert?</text>
+<circle cx="360" cy="285" r="16" fill="#2F7A22"/>
+<path d="M352,285 L358,292 L369,278" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+<polygon points="190,324 210,324 200,338" fill="#2F7A22"/>
+<text x="216" y="336" font-size="13" font-weight="700" fill="#2F7A22">ja</text>
+
+<!-- Ergebnis -->
+<rect x="10" y="342" width="380" height="62" rx="10" fill="#a8db93" stroke="#2F7A22" stroke-width="2.5"/>
+<text x="200" y="368" text-anchor="middle" font-size="17" font-weight="800" fill="#1b4d13">Alle 3 ja → Schadensersatz möglich</text>
+<text x="200" y="392" text-anchor="middle" font-size="13" fill="#1b4d13">Geld für den entstandenen Schaden</text>
+
+<!-- Stopp -->
+<rect x="10" y="420" width="380" height="130" rx="10" fill="#fdecea" stroke="#C62828" stroke-width="2.5"/>
+<polygon points="40,444 62,444 78,460 78,482 62,498 40,498 24,482 24,460" fill="#C62828"/>
+<text x="51" y="476" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">STOPP</text>
+<text x="92" y="452" font-size="15" font-weight="800" fill="#C62828">Kein Schadensersatz,</text>
+<text x="92" y="474" font-size="14">wenn der Azubi kündigt, um</text>
+<text x="92" y="494" font-size="14">• die Ausbildung aufzugeben</text>
+<text x="92" y="514" font-size="14">• oder den Beruf zu wechseln</text>
+<text x="92" y="538" font-size="13" fill="#555">Dann bekommt der Betrieb nichts.</text>
+</svg>

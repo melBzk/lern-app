@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 460" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Richtig unterschreiben: drei Briefschlüsse untereinander, jeweils Mit freundlichen Grüßen, NetzWerk GmbH. Erstens ppa., Unterschrift, Sara Klein: Prokura. Zweitens i. V., Unterschrift, Tom Berg: allgemeine Handlungsvollmacht. Drittens i. A., Unterschrift, Lea Wolf: Art- oder Einzelvollmacht. Jeweils ein Pfeil vom Kürzel zur Vollmacht.</title>
+<rect width="400" height="460" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Richtig unterschreiben</text>
+<rect x="4" y="44" width="392" height="128" rx="10" fill="#fff" stroke="#C7CCD4" stroke-width="1.5"/>
+<text x="18" y="70" font-size="14">Mit freundlichen Grüßen</text>
+<text x="18" y="90" font-size="14" font-weight="700">NetzWerk GmbH</text>
+<text x="18" y="132" font-size="20" font-weight="700" fill="#C2410C">ppa.</text>
+<path d="M110,130 c10,-22 18,-20 14,-2 c-3,14 10,-18 20,-12 c8,5 -4,16 8,8 c10,-8 14,-14 22,-6 c6,6 12,-4 20,-2" stroke="#222" stroke-width="2" fill="none" stroke-linecap="round"/>
+<text x="18" y="158" font-size="14">Sara Klein</text>
+<rect x="262" y="58" width="122" height="100" rx="8" fill="#FDEEE4" stroke="#C2410C" stroke-width="2"/>
+<path d="M262,126 L238,126" stroke="#C2410C" stroke-width="2.5"/><path d="M244,120 L232,126 L244,132 Z" fill="#C2410C"/>
+<text x="323" y="113.0" text-anchor="middle" font-size="15" font-weight="700" fill="#C2410C">Prokura</text>
+<rect x="4" y="184" width="392" height="128" rx="10" fill="#fff" stroke="#C7CCD4" stroke-width="1.5"/>
+<text x="18" y="210" font-size="14">Mit freundlichen Grüßen</text>
+<text x="18" y="230" font-size="14" font-weight="700">NetzWerk GmbH</text>
+<text x="18" y="272" font-size="20" font-weight="700" fill="#1D4ED8">i. V.</text>
+<path d="M110,270 c6,-18 14,-22 12,-4 c-2,12 8,-8 16,-6 c10,2 0,12 12,6 c12,-6 18,-10 26,-2 c6,4 10,-2 16,-4" stroke="#222" stroke-width="2" fill="none" stroke-linecap="round"/>
+<text x="18" y="298" font-size="14">Tom Berg</text>
+<rect x="262" y="198" width="122" height="100" rx="8" fill="#E8EEFC" stroke="#1D4ED8" stroke-width="2"/>
+<path d="M262,266 L238,266" stroke="#1D4ED8" stroke-width="2.5"/><path d="M244,260 L232,266 L244,272 Z" fill="#1D4ED8"/>
+<text x="323" y="235.0" text-anchor="middle" font-size="15" font-weight="700" fill="#1D4ED8">allgemeine</text>
+<text x="323" y="253.0" text-anchor="middle" font-size="15" font-weight="700" fill="#1D4ED8">Handlungs-</text>
+<text x="323" y="271.0" text-anchor="middle" font-size="15" font-weight="700" fill="#1D4ED8">vollmacht</text>
+<rect x="4" y="324" width="392" height="128" rx="10" fill="#fff" stroke="#C7CCD4" stroke-width="1.5"/>
+<text x="18" y="350" font-size="14">Mit freundlichen Grüßen</text>
+<text x="18" y="370" font-size="14" font-weight="700">NetzWerk GmbH</text>
+<text x="18" y="412" font-size="20" font-weight="700" fill="#1D4ED8">i. A.</text>
+<path d="M110,410 c8,-20 16,-18 12,-2 c-2,10 6,-12 16,-8 c8,4 -2,14 10,6 c8,-6 16,-12 22,-4 c4,6 14,-2 20,-4" stroke="#222" stroke-width="2" fill="none" stroke-linecap="round"/>
+<text x="18" y="438" font-size="14">Lea Wolf</text>
+<rect x="262" y="338" width="122" height="100" rx="8" fill="#E8EEFC" stroke="#1D4ED8" stroke-width="2"/>
+<path d="M262,406 L238,406" stroke="#1D4ED8" stroke-width="2.5"/><path d="M244,400 L232,406 L244,412 Z" fill="#1D4ED8"/>
+<text x="323" y="375.0" text-anchor="middle" font-size="15" font-weight="700" fill="#1D4ED8">Art- oder</text>
+<text x="323" y="393.0" text-anchor="middle" font-size="15" font-weight="700" fill="#1D4ED8">Einzel-</text>
+<text x="323" y="411.0" text-anchor="middle" font-size="15" font-weight="700" fill="#1D4ED8">vollmacht</text>
+</svg>

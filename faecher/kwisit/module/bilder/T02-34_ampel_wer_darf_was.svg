@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 534" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Wer darf was? Ampel-Tabelle mit zwei Spalten Prokura und Handlungsvollmacht. Gewöhnliche Geschäfte, zum Beispiel Waren einkaufen: beide grün, darf. Darlehen aufnehmen, Wechsel unterschreiben, Prozess führen: Prokura grün, darf; Handlungsvollmacht gelb, nur mit besonderer Erlaubnis. Grundstück verkaufen oder belasten: beide gelb, nur mit besonderer Erlaubnis. Chefsachen: Bilanz und Steuererklärung unterschreiben, Handelsregister anmelden, Eid leisten, Gesellschafter aufnehmen, Prokura erteilen oder entziehen, Unternehmen ändern oder beenden: beide rot, nie, das dürfen nur die Chefs selbst: der Inhaber bzw. die Geschäftsführung oder der Vorstand.</title>
+<rect width="400" height="534" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Wer darf was? Die Ampel</text>
+<text x="14" y="74" font-size="13" fill="#4B5563">Geschäft</text>
+<rect x="230" y="48" width="80" height="38" rx="8" fill="#C2410C"/>
+<text x="270" y="72" text-anchor="middle" font-weight="700" fill="#fff">Prokura</text>
+<rect x="316" y="48" width="80" height="38" rx="8" fill="#1D4ED8"/>
+<text x="356" y="64" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Handlungs-</text>
+<text x="356" y="80" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">vollmacht</text>
+<rect x="4" y="90" width="392" height="48" fill="#F3F4F6"/>
+<text x="14" y="111" font-weight="700">gewöhnliche Geschäfte</text>
+<text x="14" y="129" font-size="13" fill="#4B5563">(z. B. Waren einkaufen)</text>
+<rect x="232" y="99.0" width="76" height="30" rx="15" fill="#2F7A22"/>
+<text x="270" y="119.0" text-anchor="middle" font-weight="700" fill="#fff">✓ darf</text>
+<rect x="318" y="99.0" width="76" height="30" rx="15" fill="#2F7A22"/>
+<text x="356" y="119.0" text-anchor="middle" font-weight="700" fill="#fff">✓ darf</text>
+<text x="14" y="167" font-weight="700">Darlehen aufnehmen</text>
+<rect x="232" y="147.0" width="76" height="30" rx="15" fill="#2F7A22"/>
+<text x="270" y="167.0" text-anchor="middle" font-weight="700" fill="#fff">✓ darf</text>
+<rect x="318" y="143.0" width="76" height="38" rx="10" fill="#FDE68A" stroke="#A16207" stroke-width="1.5"/>
+<text x="356" y="159.0" text-anchor="middle" font-size="13" fill="#713F12">nur mit</text>
+<text x="356" y="175.0" text-anchor="middle" font-size="13" font-weight="700" fill="#713F12">Erlaubnis</text>
+<rect x="4" y="186" width="392" height="48" fill="#F3F4F6"/>
+<text x="14" y="215" font-weight="700">Wechsel unterschreiben</text>
+<rect x="232" y="195.0" width="76" height="30" rx="15" fill="#2F7A22"/>
+<text x="270" y="215.0" text-anchor="middle" font-weight="700" fill="#fff">✓ darf</text>
+<rect x="318" y="191.0" width="76" height="38" rx="10" fill="#FDE68A" stroke="#A16207" stroke-width="1.5"/>
+<text x="356" y="207.0" text-anchor="middle" font-size="13" fill="#713F12">nur mit</text>
+<text x="356" y="223.0" text-anchor="middle" font-size="13" font-weight="700" fill="#713F12">Erlaubnis</text>
+<text x="14" y="263" font-weight="700">Prozess führen</text>
+<rect x="232" y="243.0" width="76" height="30" rx="15" fill="#2F7A22"/>
+<text x="270" y="263.0" text-anchor="middle" font-weight="700" fill="#fff">✓ darf</text>
+<rect x="318" y="239.0" width="76" height="38" rx="10" fill="#FDE68A" stroke="#A16207" stroke-width="1.5"/>
+<text x="356" y="255.0" text-anchor="middle" font-size="13" fill="#713F12">nur mit</text>
+<text x="356" y="271.0" text-anchor="middle" font-size="13" font-weight="700" fill="#713F12">Erlaubnis</text>
+<rect x="4" y="282" width="392" height="48" fill="#F3F4F6"/>
+<text x="14" y="303" font-weight="700">Grundstück verkaufen</text>
+<text x="14" y="321" font-weight="700">oder belasten</text>
+<rect x="232" y="287.0" width="76" height="38" rx="10" fill="#FDE68A" stroke="#A16207" stroke-width="1.5"/>
+<text x="270" y="303.0" text-anchor="middle" font-size="13" fill="#713F12">nur mit</text>
+<text x="270" y="319.0" text-anchor="middle" font-size="13" font-weight="700" fill="#713F12">Erlaubnis</text>
+<rect x="318" y="287.0" width="76" height="38" rx="10" fill="#FDE68A" stroke="#A16207" stroke-width="1.5"/>
+<text x="356" y="303.0" text-anchor="middle" font-size="13" fill="#713F12">nur mit</text>
+<text x="356" y="319.0" text-anchor="middle" font-size="13" font-weight="700" fill="#713F12">Erlaubnis</text>
+<rect x="4" y="330" width="392" height="160" fill="#FDECEC"/>
+<text x="14" y="352" font-size="15" font-weight="700" fill="#B91C1C">„Chefsachen“</text>
+<text x="14" y="372" font-size="13">• Bilanz und Steuererklärung</text>
+<text x="26" y="390" font-size="13">unterschreiben</text>
+<text x="14" y="408" font-size="13">• Handelsregister anmelden</text>
+<text x="14" y="426" font-size="13">• Eid leisten</text>
+<text x="14" y="444" font-size="13">• Gesellschafter aufnehmen</text>
+<text x="14" y="462" font-size="13">• Prokura erteilen/entziehen</text>
+<text x="14" y="480" font-size="13">• Unternehmen ändern/beenden</text>
+<rect x="232" y="395.0" width="76" height="30" rx="15" fill="#B91C1C"/>
+<text x="270" y="415.0" text-anchor="middle" font-weight="700" fill="#fff">✗ nie</text>
+<rect x="318" y="395.0" width="76" height="30" rx="15" fill="#B91C1C"/>
+<text x="356" y="415.0" text-anchor="middle" font-weight="700" fill="#fff">✗ nie</text>
+<line x1="226" y1="48" x2="226" y2="490" stroke="#C7CCD4" stroke-width="1.5"/>
+<line x1="313" y1="48" x2="313" y2="490" stroke="#C7CCD4" stroke-width="1.5"/>
+<text x="200" y="518" text-anchor="middle" font-size="13" fill="#B91C1C"><tspan font-weight="700">nie</tspan> = nur Inhaber bzw. Geschäftsführung/Vorstand</text>
+</svg>
