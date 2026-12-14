@@ -2481,6 +2481,10 @@ const FRAGEN = [
   { d:138, m:"T02-24", lv:2, t:"multi", q:"Welche Aufgaben hat das Handelsregister laut IT-Buch?",
     o:["Öffentlichkeit: Jeder darf hineinschauen, auch online","Schutz: Kunden und Lieferanten erfahren, mit wem sie es zu tun haben","Steuern der Kaufleute festsetzen","Ausbildungsverträge eintragen"], k:[0,1],
     e:"Publikationsfunktion (Öffentlichkeit) und Schutz. Steuern setzt das Finanzamt fest, Ausbildungsverträge trägt die IHK ein.", s:"IT-Buch S. 53–54" },
+  // Nachtrag 14.12.2026 (Rechtsformen-Unterschiede)
+  { d:138, m:"T02-24", lv:2, kern:true, q:"Was unterscheidet eine Kapitalgesellschaft von einer Personengesellschaft?",
+    o:["Die Kapitalgesellschaft ist eine juristische Person; für ihre Schulden haftet nur das Gesellschaftsvermögen, und sie braucht ein Mindestkapital","In der Kapitalgesellschaft haften alle Gesellschafter privat","Die Personengesellschaft braucht mehr Mindestkapital","Die KG ist eine Kapitalgesellschaft"],
+    e:"Kapitalgesellschaft (GmbH, UG, AG): juristische Person, nur das Gesellschaftsvermögen haftet, Mindestkapital (UG ab 1 €, GmbH 25 000 €, AG 50 000 €). Personengesellschaft (GbR, OHG, KG): kein Mindestkapital, mindestens ein Gesellschafter haftet privat. Die KG ist eine Personengesellschaft.", s:"Buch S. 265, 272 · § 1 Abs. 1, § 7 AktG · § 5 Abs. 1, § 13 Abs. 2 GmbHG" },
 
   // ---------- T02-26 · Einzelunternehmen, GbR und OHG ----------
   { d:139, m:"T02-26", lv:1, kern:true, t:"text", q:"Welchen Zusatz trägt die Firma eines eingetragenen Einzelunternehmers? (Abkürzung oder ausgeschrieben)",
@@ -2543,6 +2547,13 @@ const FRAGEN = [
   { d:139, m:"T02-26", lv:2, q:"Mit welcher Steuer wird der Gewinn eines Einzelunternehmens versteuert (bei einem Gewerbe zusätzlich Gewerbesteuer)?",
     o:["Einkommensteuer","Körperschaftsteuer","Umsatzsteuer","Grundsteuer"],
     e:"Der Gewinn gehört der Person, also gilt die Einkommensteuer (Steuer auf das Einkommen einer Person). Die Körperschaftsteuer betrifft Kapitalgesellschaften wie die GmbH.", s:"Folie Unterricht 09.12. · § 15 EStG · § 2 Abs. 1 GewStG" },
+  // Nachtrag 14.12.2026 (Rechtsformen-Unterschiede)
+  { d:139, m:"T02-26", lv:3, q:"Lena macht sich allein selbstständig und haftet mit ihrem Privatvermögen. Welche Rechtsform hat sie?",
+    o:["Einzelunternehmen","GbR","OHG","KG"],
+    e:"Eine Person allein = Einzelunternehmen. GbR, OHG und KG sind Gesellschaften und brauchen mindestens zwei Gesellschafter.", s:"Folie Unterricht 09.12. · § 161 Abs. 1 HGB" },
+  { d:139, m:"T02-26", lv:3, q:"Zwei Freiberuflerinnen arbeiten zusammen, ohne Handelsgewerbe und ohne Eintragung ins Handelsregister. Beide haften voll. Welche Rechtsform liegt vor?",
+    o:["GbR","OHG","KG","Einzelunternehmen"],
+    e:"Freiberufler sind keine Kaufleute. Ohne Handelsgewerbe und ohne Eintragung ins Handelsregister ist ihr Zusammenschluss keine OHG, sondern eine GbR – laut Folie die passende Form für Freiberufler. Eine KG bräuchte einen Teilhafter, ein Einzelunternehmen hat nur eine Person.", s:"Folie Unterricht 09.12. · Buch S. 250 · §§ 105 Abs. 1, 107 Abs. 1 HGB" },
 
   // ---------- T02-28 · KG und stille Gesellschaft ----------
   { d:140, m:"T02-28", lv:1, kern:true, t:"text", q:"Wie heißt der Gesellschafter einer KG, der unbeschränkt haftet und die Geschäfte führt (Vollhafter)?",
@@ -2599,6 +2610,16 @@ const FRAGEN = [
   { d:140, m:"T02-28", lv:2, q:"Wie viel Verlust trägt ein stiller Gesellschafter höchstens?",
     o:["Höchstens bis zur Höhe seiner Einlage – der Vertrag kann Verlust auch ganz ausschließen","Unbegrenzt","Immer die Hälfte des Verlusts","Gar keinen, das ist gesetzlich verboten"],
     e:"Verlust höchstens bis zur Einlage; per Vertrag ganz ausschließbar. Den Gewinnanteil darf man dagegen nicht ganz ausschließen.", s:"§§ 231, 232 Abs. 2 HGB" },
+  // Nachtrag 14.12.2026 (Rechtsformen-Unterschiede)
+  { d:140, m:"T02-28", lv:3, kern:true, q:"Anna und Ben wollen gemeinsam ein Handelsgewerbe betreiben. Beide sollen mit ihrem Privatvermögen voll haften und die Geschäfte führen. Welche Rechtsform passt?",
+    o:["OHG","KG","stille Gesellschaft","GmbH"],
+    e:"Nur Vollhafter → OHG. Eine KG braucht mindestens einen Teilhafter (Kommanditist); bei der GmbH haftet niemand privat. Die stille Gesellschaft ist keine eigene Rechtsform des Unternehmens.", s:"§§ 105 Abs. 1, 161 Abs. 1 HGB · Buch S. 265" },
+  { d:140, m:"T02-28", lv:3, kern:true, q:"Eine OHG mit zwei Gesellschaftern nimmt einen Geldgeber auf. Er soll nur bis zu einer Haftsumme haften. Was gilt danach?",
+    o:["Es ist eine KG; die zwei bisherigen sind Komplementäre, der Geldgeber ist Kommanditist","Es bleibt eine OHG, alle drei heißen Gesellschafter","Es ist eine KG; der Geldgeber ist Komplementär","Es ist eine stille Gesellschaft"],
+    e:"Wer nur bis zur Haftsumme haftet, ist Kommanditist (Teilhafter). Sobald ein Teilhafter dabei ist, wird aus der OHG eine KG; die Vollhafter heißen jetzt Komplementäre. Stünde der Geldgeber nicht im Handelsregister und haftete den Gläubigern gar nicht, bliebe es eine OHG – er wäre dann stiller Gesellschafter.", s:"§§ 161 Abs. 1, 162 Abs. 1, 171 Abs. 1, 230 HGB" },
+  { d:140, m:"T02-28", lv:3, kern:true, q:"Mira gibt dem IT-Laden von Jonas 20 000 €. Sie steht nicht im Handelsregister, tritt nach außen nicht auf und haftet den Gläubigern nicht. Was ist Mira?",
+    o:["stille Gesellschafterin","Kommanditistin","Komplementärin","Geschäftsführerin"],
+    e:"Unsichtbar und keine Haftung gegenüber Gläubigern = stille Gesellschafterin; der Laden behält seine Rechtsform. Eine Kommanditistin stünde mit ihrer Haftsumme im Handelsregister und haftete bis zu dieser Summe.", s:"Folie Unterricht 09.12. · §§ 162, 171 Abs. 1, 230 HGB" },
 
   // ---------- T02-29 · GmbH und UG ----------
   { d:141, m:"T02-29", lv:1, q:"Wie heißt das Startkapital einer GmbH, und wie hoch muss es mindestens sein?",
@@ -2665,6 +2686,10 @@ const FRAGEN = [
   { d:141, m:"T02-29", ihk:1, lv:2, kern:true, q:"Drei Freunde gründen die ByteWerk GmbH und übernehmen unterschiedlich große Geschäftsanteile. Welche Aussage über ihre GmbH ist richtig?",
     o:["Steht im Gesellschaftsvertrag nichts anderes, wird der Gewinn im Verhältnis der Geschäftsanteile verteilt.","Ihre Geschäftsanteile kann jeder an der Börse kaufen.","Bei der Gründung muss das Stammkapital mindestens 50 000 € betragen.","Jeder der drei darf die Geschäfte jederzeit selbst führen, auch ohne zum Geschäftsführer bestellt zu sein.","Reicht das Vermögen der GmbH nicht, zahlen die drei die Schulden aus ihrem Privatvermögen."],
     e:"Gewinn wird nach dem Verhältnis der Geschäftsanteile verteilt, wenn der Vertrag nichts anderes sagt. Falsch: GmbH-Anteile werden nicht an der Börse gehandelt; das Stammkapital beträgt mindestens 25 000 €; die Geschäfte führt der Geschäftsführer, den die Gesellschafterversammlung bestellt; Gläubigern haftet nur das Vermögen der GmbH, nicht das Privatvermögen der Gesellschafter.", s:"nach IHK-Prüfungsstil (Thema aus Übungsaufgaben 11.12.) · Buch S. 273, 275 · § 5 Abs. 1, § 13 Abs. 2, § 29 Abs. 3 GmbHG" },
+  // Nachtrag 14.12.2026 (Rechtsformen-Unterschiede)
+  { d:141, m:"T02-29", lv:2, kern:true, q:"Was unterscheidet die UG (haftungsbeschränkt) von der GmbH?",
+    o:["Die UG darf mit weniger als 25 000 € Stammkapital starten, muss aber jedes Jahr ein Viertel ihres Jahresüberschusses zurücklegen","Bei der UG haften die Gesellschafter privat","Die UG hat einen Vorstand statt eines Geschäftsführers","Die UG braucht mehr Stammkapital"],
+    e:"Die UG ist eine Variante der GmbH: Haftung und Organe sind gleich. Anders sind das Stammkapital (1 € bis 24 999 €) und die Rücklagepflicht. Einen Vorstand hat die AG.", s:"Folie Unterricht 09.12. · § 5a Abs. 1, 3 GmbHG" },
 
   // ---------- T02-30 · Die AG und weitere Rechtsformen ----------
   { d:142, m:"T02-30", lv:1, kern:true, q:"Wie heißt das Kapital einer AG, und wie hoch muss es mindestens sein?",
@@ -2724,6 +2749,10 @@ const FRAGEN = [
   { d:142, m:"T02-30", lv:2, q:"Auf einer Folie stehen „Gewerkschaft“ und „Reederei“ bei den Rechtsformen. Was stimmt?",
     o:["Beides sind keine Rechtsformen – Reederei ist eine Branche, Gewerkschaft ein Verband der Arbeitnehmer","Beides sind Kapitalgesellschaften","Beides sind Personengesellschaften","Die Reederei ist eine eigene Rechtsform, die Gewerkschaft nicht"],
     e:"Eine Reederei (Schifffahrt) wird meist als Kapital- oder Personengesellschaft geführt. Eine Gewerkschaft ist ein Verband der Arbeitnehmer.", s:"Folie Unterricht 09.12. · Korrektur zur Folie" },
+  // Nachtrag 14.12.2026 (Rechtsformen-Unterschiede)
+  { d:142, m:"T02-30", lv:2, kern:true, q:"Welche Aussage zu GmbH und AG ist richtig?",
+    o:["Die AG braucht mindestens 50 000 € Grundkapital und wird vom Vorstand geführt; die GmbH braucht 25 000 € Stammkapital und hat einen Geschäftsführer","Bei der AG haften die Aktionäre privat","Die GmbH wird vom Vorstand geführt","Beide brauchen kein Mindestkapital"],
+    e:"AG: Grundkapital mind. 50 000 €, der Vorstand führt. GmbH: Stammkapital mind. 25 000 €, der Geschäftsführer führt. Bei beiden haftet nur das Gesellschaftsvermögen – Aktionäre und Gesellschafter haften nicht privat.", s:"§ 5 Abs. 1 GmbHG · § 7 AktG · Buch S. 275, 279" },
 
   // ---------- T02-33 · Rechtsformen im Vergleich (plus Unternehmensgröße) ----------
   { d:143, m:"T02-33", lv:1, kern:true, t:"multi", q:"Bei welchen Rechtsformen ist kein Mindestkapital vorgeschrieben?",
@@ -2796,6 +2825,13 @@ const FRAGEN = [
   { d:143, m:"T02-33", lv:1, t:"multi", q:"Welche Punkte nennt das IT-Buch als Kriterien für die Wahl der Rechtsform?",
     o:["Haftung","Leitungsbefugnis","Kapitalbedarf und Finanzierung","Steuerbelastung","Anzahl der Kunden","Farbe des Firmenlogos"], k:[0,1,2,3],
     e:"Neun Kriterien, u. a. Haftung, Leitungsbefugnis, Gewinn- und Verlustbeteiligung, Kapitalbedarf, Flexibilität, Steuerbelastung, Jahresabschluss, Kosten, Verkauf oder Nachfolge.", s:"IT-Buch S. 55" },
+  // Nachtrag 14.12.2026 (Rechtsformen-Unterschiede)
+  { d:143, m:"T02-33", lv:2, kern:true, q:"Warum schreibt das Gesetz für die GmbH ein Mindestkapital vor, für die OHG aber nicht?",
+    o:["Weil bei der GmbH nur das Gesellschaftsvermögen haftet, bei der OHG die Gesellschafter auch privat","Weil die GmbH mehr Mitarbeiter hat","Weil die OHG keine Gewinne macht","Weil die GmbH nicht ins Handelsregister muss"],
+    e:"In der OHG haften die Gesellschafter persönlich – darum gibt es dort keine Mindestkapital-Vorschrift. Bei der GmbH haftet nur das Gesellschaftsvermögen; deshalb muss zur Gründung ein festes Startkapital (25 000 €) da sein, an das Gläubiger herankommen.", s:"§ 126 HGB · § 13 Abs. 2 GmbHG · bpb Lexikon der Wirtschaft „Personengesellschaften“" },
+  { d:143, m:"T02-33", lv:2, q:"Warum wählt ein großer Konzern eher die AG als die GmbH?",
+    o:["Weil die AG über Aktien Geld von sehr vielen Anlegern sammeln kann","Weil bei der AG ein Mensch voll haftet","Weil die AG kein Mindestkapital braucht","Weil die AG nicht ins Handelsregister muss"],
+    e:"Die AG passt zu großen Unternehmen mit hohem Kapitalbedarf: Ihr Grundkapital ist in viele Aktien zerlegt, die man weiterverkaufen kann, oft über die Börse. Bei der AG haftet niemand privat, und sie braucht mindestens 50 000 € Grundkapital.", s:"Folie Unterricht 09.12. · Buch S. 277, 279" },
 
   // ---------- T02-34 · Vollmachten – Prokura und Handlungsvollmacht (Leseauftrag 12.12.2026, Lernnummer 27) ----------
   { d:160, m:"T02-34", lv:1, kern:true, t:"text", q:"Wie heißt die größte Vollmacht im Handelsrecht?",
