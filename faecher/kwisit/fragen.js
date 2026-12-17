@@ -4653,7 +4653,7 @@ registerFach({
   fragen: FRAGEN,
   // Klausur-Fokus (Stufe je Lernmodul: material/KWISIT/klausur_fokus.md)
   klausur: {
-    datum: "2026-12-18", text: "Fr 18.12. mittags",
+    datum: "2026-12-18", text: "Fr 18.12.", seite: "quiz/kwisit-klausurquiz.html",
     plan: [
       { tag: "2026-12-17", name: "Do 17.12.", text: "Spickzettel der Klausur-Themen durchblättern · zuerst Güter, Informationsmanagement, PESTEL, Managementkreislauf · Klausur-Quiz · Fehler üben" },
       { tag: "2026-12-18", name: "Fr 18.12. vormittags", text: "Probeklausur im Chat · nur noch Fehler üben · nichts Neues lesen · ruhig bleiben 🍀" }

@@ -760,6 +760,7 @@ function klausurView(f) {
       ${naechster ? `<button class="btn primary" id="spick">⭐ Spickzettel lernen <small>weiter mit: ${esc(naechster.titel)}</small></button>` : `<button class="btn ghost" id="spick">⭐ Alle Spickzettel nochmal durchblättern <small>${km.length} Karten, je 1–2 Min.</small></button>`}
       <button class="btn ${naechster ? "dark" : "primary"}" id="kquiz">🎯 Klausur-Quiz: 20 Fragen <small>nur Klausur-Themen · Fehler und Fällige zuerst</small></button>
       ${wrong.length ? `<button class="btn dark" id="kwrong">Nur meine Fehler <small>${wrong.length} Klausur-Fragen, die zuletzt falsch waren</small></button>` : ""}
+      ${f.klausur.seite ? `<a class="btn ghost" href="${esc(f.klausur.seite)}" target="_blank" rel="noopener">🔗 Klausur-Quiz als eigene Seite <small>zum Teilen: läuft ohne die App, im Browser</small></a>` : ""}
     </div>
     <div class="card">
       <h2>🗓 Dein Plan bis zur Klausur</h2>
