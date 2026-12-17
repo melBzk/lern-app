@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 378" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Kübler-Ross-Kurve, vereinfacht. Waagerechte Achse Zeit, senkrechte Achse: Gefühl, die Veränderung beeinflussen zu können. Die Kurve beginnt bei Schock, steigt kurz an zu Verneinen, fällt dann steil über Wut und Verhandeln bis zum Tiefpunkt Akzeptanz (rot markiert) und steigt wieder über Überlegung und Wahl bis Integration oben rechts. Drei Abschnitte unter der Achse: Anfang (Schock, Verneinen), Hauptteil (Wut, Verhandeln, Akzeptanz, Überlegung), Auflösung (Wahl, Integration).</title>
+<rect width="400" height="378" fill="#fff"/>
+<text x="200" y="24" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Kübler-Ross-Kurve</text>
+<text x="200" y="44" text-anchor="middle" font-size="13" fill="#4B5563">erst runter, dann wieder hoch</text>
+
+<!-- Abschnitte -->
+
+
+<!-- Achsen -->
+<path d="M50,334 V60 M50,334 H390" stroke="#102E69" stroke-width="2.5" fill="none"/>
+<path d="M50,52 L44,64 H56 Z M398,334 L386,328 V340 Z" fill="#102E69"/>
+<text transform="translate(36,198) rotate(-90)" text-anchor="middle" font-size="13" fill="#102E69">Gefühl: Ich kann es beeinflussen</text>
+<text x="390" y="324" text-anchor="end" font-size="13" font-weight="700" fill="#102E69">Zeit</text>
+
+<!-- Kurve -->
+<path d="M66,166 C68,163 71,159 78,150 C85,141 98,117 108,112 C118,107 128,102 140,122 C152,142 170,207 180,230 C190,253 192,252 200,262 C208,272 212,296 226,292 C240,288 267,261 282,240 C297,219 306,187 318,165 C330,143 345,120 356,108 C367,96 379,95 384,92" stroke="#1D4ED8" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M393,88 L380,86 L386,98 Z" fill="#1D4ED8"/>
+
+<!-- Stationen -->
+<g fill="#102E69" stroke="#fff" stroke-width="2">
+<circle cx="78" cy="150" r="7"/><circle cx="140" cy="122" r="7"/><circle cx="180" cy="230" r="7"/><circle cx="200" cy="262" r="7"/>
+<circle cx="282" cy="240" r="7"/><circle cx="318" cy="165" r="7"/><circle cx="356" cy="108" r="7"/>
+</g>
+<circle cx="226" cy="292" r="9" fill="#B91C1C" stroke="#fff" stroke-width="2"/>
+
+<g font-size="13" font-weight="700" fill="#102E69">
+<text x="90" y="170">1 Schock</text>
+<text x="152" y="118">2 Verneinen</text>
+<text x="192" y="232">3 Wut</text>
+<text x="190" y="280" text-anchor="end">4 Verhandeln</text>
+<text x="294" y="250">6 Überlegung</text>
+<text x="330" y="172">7 Wahl</text>
+<text x="344" y="100" text-anchor="end">8 Integration</text>
+</g>
+<text x="226" y="318" text-anchor="middle" font-size="14" font-weight="700" fill="#B91C1C">5 Akzeptanz = Tiefpunkt</text>
+
+<!-- Abschnittsnamen -->
+<path d="M54,342 V350 H156 V342 M166,342 V350 H296 V342 M306,342 V350 H390 V342" stroke="#C2410C" stroke-width="2" fill="none"/>
+<g font-size="13" font-weight="700" fill="#C2410C" text-anchor="middle">
+<text x="105" y="368">Anfang</text>
+<text x="231" y="368">Hauptteil</text>
+<text x="348" y="368">Auflösung</text>
+</g>
+</svg>

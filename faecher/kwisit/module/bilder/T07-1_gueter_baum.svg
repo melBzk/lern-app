@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 548" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Der Güter-Baum, von oben nach unten gelesen. Oben: Güter sind Mittel, die Bedürfnisse erfüllen. Darunter zwei Äste: links blau die knappen Güter (begrenzt, haben einen Preis), rechts grau die freien Güter (im Überfluss, kosten nichts), ohne weitere Äste. Knappe Güter teilen sich in materielle Güter (fassbar) und immaterielle Güter (nicht fassbar). Immaterielle Güter sind Dienstleistungen und Rechte, zum Beispiel Patent oder Lizenz. Materielle Güter teilen sich in Produktionsgüter (Firma, geschäftlich) und Konsumgüter (privat). Unter beiden gibt es jeweils Gebrauchsgüter (mehrmals nutzbar) und Verbrauchsgüter (einmal nutzbar).</title>
+<rect width="400" height="548" fill="#fff"/>
+
+<!-- Ebene 1 -->
+<rect x="50" y="10" width="300" height="52" rx="10" fill="#102E69"/>
+<text x="200" y="33" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">Güter</text>
+<text x="200" y="52" text-anchor="middle" font-size="13" fill="#fff">= Mittel, die Bedürfnisse erfüllen</text>
+
+<g stroke="#102E69" stroke-width="2.5" fill="none">
+<path d="M200,62 V76 H120 V90 M200,76 H320 V90"/>
+<path d="M120,156 V168 H100 V180 M120,168 H300 V180"/>
+<path d="M222,230 V313 M222,265 H234 M222,313 H234"/>
+<path d="M100,230 V354 H300 V370 M100,354 V370"/>
+<path d="M100,416 V428 H52 V440 M100,428 H148 V440"/>
+<path d="M300,416 V428 H252 V440 M300,428 H348 V440"/>
+</g>
+
+<!-- Ebene 2 -->
+<rect x="10" y="90" width="220" height="66" rx="10" fill="#1D4ED8"/>
+<text x="120" y="113" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">knappe Güter</text>
+<text x="120" y="132" text-anchor="middle" font-size="13" fill="#fff">begrenzt</text>
+<text x="120" y="148" text-anchor="middle" font-size="13" fill="#fff">haben einen Preis</text>
+
+<rect x="250" y="90" width="140" height="66" rx="10" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="2"/>
+<text x="320" y="113" text-anchor="middle" font-size="16" font-weight="700" fill="#4B5563">freie Güter</text>
+<text x="320" y="132" text-anchor="middle" font-size="13" fill="#4B5563">im Überfluss</text>
+<text x="320" y="148" text-anchor="middle" font-size="13" fill="#4B5563">kosten nichts</text>
+
+<!-- Ebene 3 -->
+<rect x="10" y="180" width="180" height="50" rx="9" fill="#E8EEFC" stroke="#1D4ED8" stroke-width="2"/>
+<text x="100" y="201" text-anchor="middle" font-weight="700" fill="#1D4ED8">materielle Güter</text>
+<text x="100" y="220" text-anchor="middle" font-size="13" fill="#1D4ED8">fassbar</text>
+<rect x="210" y="180" width="180" height="50" rx="9" fill="#E8EEFC" stroke="#1D4ED8" stroke-width="2"/>
+<text x="300" y="201" text-anchor="middle" font-weight="700" fill="#1D4ED8">immaterielle Güter</text>
+<text x="300" y="220" text-anchor="middle" font-size="13" fill="#1D4ED8">nicht fassbar</text>
+
+<!-- immateriell: Dienstleistungen, Rechte -->
+<rect x="234" y="248" width="156" height="34" rx="8" fill="#fff" stroke="#1D4ED8" stroke-width="2"/>
+<text x="312" y="270" text-anchor="middle" font-weight="700" fill="#1D4ED8">Dienstleistungen</text>
+<rect x="234" y="292" width="156" height="44" rx="8" fill="#fff" stroke="#1D4ED8" stroke-width="2"/>
+<text x="312" y="310" text-anchor="middle" font-weight="700" fill="#1D4ED8">Rechte</text>
+<text x="312" y="328" text-anchor="middle" font-size="13" fill="#4B5563">Patent, Lizenz</text>
+
+<!-- Ebene 4 -->
+<rect x="10" y="370" width="180" height="46" rx="9" fill="#1D4ED8"/>
+<text x="100" y="389" text-anchor="middle" font-weight="700" fill="#fff">Produktionsgüter</text>
+<text x="100" y="407" text-anchor="middle" font-size="13" fill="#fff">Firma, geschäftlich</text>
+<rect x="210" y="370" width="180" height="46" rx="9" fill="#1D4ED8"/>
+<text x="300" y="389" text-anchor="middle" font-weight="700" fill="#fff">Konsumgüter</text>
+<text x="300" y="407" text-anchor="middle" font-size="13" fill="#fff">privat</text>
+
+<!-- Ebene 5 -->
+<g fill="#fff" stroke="#1D4ED8" stroke-width="2">
+<rect x="10" y="440" width="85" height="60" rx="8"/><rect x="105" y="440" width="85" height="60" rx="8"/>
+<rect x="210" y="440" width="85" height="60" rx="8"/><rect x="305" y="440" width="85" height="60" rx="8"/>
+</g>
+<g font-size="13" text-anchor="middle">
+<g font-weight="700" fill="#1D4ED8">
+<text x="52" y="459">Gebrauchs-</text><text x="52" y="474">gut</text>
+<text x="147" y="459">Verbrauchs-</text><text x="147" y="474">gut</text>
+<text x="252" y="459">Gebrauchs-</text><text x="252" y="474">gut</text>
+<text x="347" y="459">Verbrauchs-</text><text x="347" y="474">gut</text>
+</g>
+<g fill="#C2410C" font-weight="700">
+<text x="52" y="492">mehrmals</text><text x="147" y="492">einmal</text>
+<text x="252" y="492">mehrmals</text><text x="347" y="492">einmal</text>
+</g>
+</g>
+<text x="200" y="530" text-anchor="middle" font-size="13" fill="#4B5563">Gebrauchs- und Verbrauchsgüter gibt es auf beiden Seiten.</text>
+</svg>

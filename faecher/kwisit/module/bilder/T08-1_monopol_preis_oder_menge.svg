@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Der Monopolist, ein einziger Anbieter, hat zwei Möglichkeiten. Links: er legt den Preis fest, dann entscheidet der Markt, also die Kunden, über die Menge. Rechts: er legt die Menge fest, dann entscheidet der Markt über den Preis. Darunter ein rot durchgestrichener Kasten: Preis und Menge zugleich festlegen geht nicht. Unten ein Diagramm mit Achsen Preis und Menge und einer fallenden Linie: die Preis-Absatz-Kurve, das ist die Nachfrage aller Kunden. Sie zeigt, wie viel er zu welchem Preis verkaufen kann.</title>
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#102E69"/></marker>
+</defs>
+<rect width="400" height="500" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Der Monopolist: Preis ODER Menge</text>
+
+<rect x="110" y="40" width="180" height="40" rx="8" fill="#102E69"/>
+<text x="200" y="58" text-anchor="middle" font-weight="700" fill="#fff">Monopolist</text>
+<text x="200" y="74" text-anchor="middle" font-size="13" fill="#fff">(1 Anbieter)</text>
+<path d="M200,80 V92 H99 V104 M200,92 H301 V104" stroke="#102E69" stroke-width="2.5" fill="none"/>
+
+<!-- links -->
+<rect x="4" y="106" width="190" height="128" rx="10" fill="#FDEEE4" stroke="#C2410C" stroke-width="2"/>
+<text x="99" y="130" text-anchor="middle" font-size="13" fill="#7C2D12">er legt fest:</text>
+<text x="99" y="150" text-anchor="middle" font-size="16" font-weight="700" fill="#C2410C">PREIS</text>
+<path d="M99,158 V178" stroke="#102E69" stroke-width="3" marker-end="url(#ar)"/>
+<text x="99" y="204" text-anchor="middle" font-size="13" fill="#222">der Markt entscheidet</text>
+<text x="99" y="222" text-anchor="middle" font-weight="700" fill="#1D4ED8">die MENGE</text>
+
+<!-- rechts -->
+<rect x="206" y="106" width="190" height="128" rx="10" fill="#E8EEFC" stroke="#1D4ED8" stroke-width="2"/>
+<text x="301" y="130" text-anchor="middle" font-size="13" fill="#1E3A8A">er legt fest:</text>
+<text x="301" y="150" text-anchor="middle" font-size="16" font-weight="700" fill="#1D4ED8">MENGE</text>
+<path d="M301,158 V178" stroke="#102E69" stroke-width="3" marker-end="url(#ar)"/>
+<text x="301" y="204" text-anchor="middle" font-size="13" fill="#222">der Markt entscheidet</text>
+<text x="301" y="222" text-anchor="middle" font-weight="700" fill="#C2410C">den PREIS</text>
+
+<circle cx="200" cy="170" r="18" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<text x="200" y="175" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">oder</text>
+
+<!-- geht nicht -->
+<rect x="44" y="248" width="312" height="50" rx="10" fill="#FDECEC" stroke="#B91C1C" stroke-width="2.5"/>
+<text x="214" y="270" text-anchor="middle" font-weight="700" fill="#7F1D1D">Preis UND Menge zugleich</text>
+<text x="214" y="289" text-anchor="middle" font-size="13" font-weight="700" fill="#B91C1C">geht nicht</text>
+<circle cx="74" cy="273" r="15" fill="#B91C1C"/><path d="M67,266 L81,280 M81,266 L67,280" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/>
+
+<!-- Preis-Absatz-Kurve -->
+<rect x="4" y="312" width="392" height="180" rx="10" fill="#F9FAFB" stroke="#C7CCD4" stroke-width="1.5"/>
+<g stroke="#102E69" stroke-width="2.5" fill="none"><path d="M40,334 V468 H210"/></g>
+<g fill="#102E69"><path d="M34,338 L40,328 L46,338 Z"/><path d="M206,462 L216,468 L206,474 Z"/></g>
+<text x="48" y="340" font-size="13" font-weight="700" fill="#102E69">Preis</text>
+<text x="210" y="486" text-anchor="end" font-size="13" font-weight="700" fill="#102E69">Menge</text>
+<line x1="58" y1="350" x2="190" y2="456" stroke="#2F7A22" stroke-width="5" stroke-linecap="round"/>
+<text x="222" y="372" font-weight="700" fill="#1F5A16">Preis-Absatz-</text>
+<text x="222" y="390" font-weight="700" fill="#1F5A16">Kurve</text>
+<text x="222" y="414" font-size="13" fill="#222">= Nachfrage aller</text>
+<text x="222" y="431" font-size="13" fill="#222">Kunden: so viel kann</text>
+<text x="222" y="448" font-size="13" fill="#222">er zu welchem Preis</text>
+<text x="222" y="465" font-size="13" fill="#222">verkaufen</text>
+</svg>

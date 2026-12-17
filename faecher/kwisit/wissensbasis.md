@@ -1,7 +1,7 @@
 # KWISIT – Wissensbasis
 
 **Lernübersicht Wirtschafts- und Geschäftsprozesse (Lernfeld 1)**
-**Klausur:** noch kein Termin bekannt · **Buch:** Merkur, *Wirtschafts- und Sozialkunde – kompetenzorientiert*, 4. Aufl. 2022
+**Klausur:** Fr 18.12.2026 · **Buch:** Merkur, *Wirtschafts- und Sozialkunde – kompetenzorientiert*, 4. Aufl. 2022
 
 | Tag | Thema im Unterricht | Buch | Themen hier |
 |---|---|---|---|
@@ -10,10 +10,13 @@
 | Do 10.12. | Unternehmensziele: Leitbild und SMART, Umsatz/Gewinn/Rentabilität/Rendite, effektiv/effizient, Gewinn als Oberziel und Zielarten, Ziele öffentlicher Unternehmen (Dataport), Zielharmonie/Zielkonflikt · ökonomisches Prinzip, Produktionsfaktoren · Markt: Angebot, Nachfrage, Gleichgewichtspreis · Businessplan · Zeitmanagement (ALPEN, Eisenhower) · Umfeld analysieren (Umwelt-, Stakeholder-Analyse) · Unternehmensanalyse und SWOT · Organisationssysteme (Aufbauorganisation, Einlinien-, Stablinien-, Mehrliniensystem, Matrix) | S. 284–293 · S. 115–124 · S. 238–243 · Buch 2: S. 12–15, 25, 30–38, 62, 127–136, 183–189, 437, 446, 479, 493–497 · Folie Unternehmen S. 36–38 · Folien F-W, F-K, F-B, F-O · Grafiken F-A, F-E, SMART | 44–57 |
 | Fr 11.12. | Übungsaufgaben (Übungsklausur „Aufgabe A“, IHK-Prüfungsfragen): neu Managementebenen und Managementkreislauf · Nachträge zu früheren Themen | Buch 2 S. 31, 74–75, 139 | Kapitel 159 + Nachträge |
 | Sa 12.12. | Leseauftrag (aufgegeben): Vollmachten, Unternehmenszusammenschlüsse, Personal planen, finden, auswählen | Buch 2 S. 52–92 | Kapitel 160–162 |
+| Mo/Di 14./15.12. | Gruppen-Präsentationen zum IT-Buch Kapitel 3 (nur Überblick): Marketing und die 4 P · Verkaufen und Verträge · Kalkulation, Finanzierung, Beschaffung | Buch 2 Kap. 3 (S. 211–300) | Kapitel 171–173 |
+| Mi 16.12. | Bedürfnis, Bedarf, Nachfrage · Güter · Unternehmensführung (Prozess der Führung, Führungsstile, Kübler-Ross-Kurve) · Informationsmanagement · Konjunktur, Konjunkturindikatoren · Stabilitätsgesetz, magisches Viereck/Sechseck · Fiskalpolitik · Zielmessung · Übungsklausur „Aufgabe B“ | Folien Güter, Konjunktur, Unternehmensführung, Führungsstile | Kapitel 163–170, 174–176 |
+| Do 17.12. | Klausurvorbereitung: Märkte (Verschiebung von Angebot und Nachfrage, Marktarten, Marktformen) · Nachträge: Markt (151), Zusammenschlüsse/Kartellarten (161), monetäre Ziele (147), PESTEL (154), Managementkreislauf (159) | Folien Märkte, Kooperation und Konzentration, Allgemeine BWL | Kapitel 177–178 + Nachträge |
 
 Alle Tage sind Prüfungsstoff für den Teil Wirtschafts- und Sozialkunde (WiSo) der IHK-Abschlussprüfung – Berufsbildung, Arbeitsrecht und Mitbestimmung (Tag 1) ebenso wie Sozialversicherung, Wirtschaft (Kreislauf, BIP, Inflation, Unternehmen) und Rechtsformen (Tag 2) sowie Unternehmensziele, Markt, Businessplan, Umfeld- und Unternehmensanalyse und Organisationssysteme (Tag 3), für Azubis und Umschüler gleich. Die Zahlen im Buch zu Tag 2 sind Stand 2022; hier stehen die Werte **Stand 2026**.
 
-Kürzel: **Buch S.** = gedruckte Buchseite · **Buch 2 S.** = Buchseite in Gratzke, *Wirtschafts- und Geschäftsprozesse für IT-Berufe*, westermann 2022 (zweites Lehrbuch, ab Tag 3) · **F-O S. …** = Unterrichtsfolien „Organisationssysteme“ (10.12.) · **BWL-Lexikon** = BWL-Lexikon.de · **Art. 38 DSGVO** = Datenschutz-Grundverordnung · **IHK Region Stuttgart** = IHK-Seite „Der betriebliche Datenschutzbeauftragte“ · **u-form Prüfungstrainer** = Prüfungstrainer Abschlussprüfung Teil 1 (Leseprobe) · **§ …** = Gesetz · **R** = FISI-Rahmen · **BAG** = Bundesarbeitsgericht · **Stand 2026** = amtlicher Wert, am 09.12.2026 am Gesetz geprüft · **KV, PV, RV, ALV, UV** = Kranken-, Pflege-, Renten-, Arbeitslosen-, Unfallversicherung · **Folie BIP S. …** = Unterrichtsfolien „Bruttoinlandsprodukt“ · **Folie Unternehmen S. …** = Unterrichtsfolien „Unternehmen & Betrieb“ (auch die Rechtsformen) · **F-W S. …** = Unterrichtsfolien „Wirtschaftlichkeitsprinzipien – Das ökonomische Prinzip“ (10.12.) · **F-K S. …** = Unterrichtsfolien „Einfacher-Vollständiger Wirtschaftskreislauf“ (10.12.) · **MBS** = Munich Business School, BWL-Lexikon · **F-B S. …** = Unterrichtsfolien „Businessplan“ (10.12., auch SWOT/Umweltanalyse) · **F-A** = Grafik „Die ALPEN-Methode“ · **F-E** = Grafik „Eisenhower-Matrix“ · **Grafiken SMART** = SMART-Grafiken aus dem Unterricht (10.12.) · **Fachquellen ALPEN** = Hochschul-Handreichungen (TU Darmstadt, Hochschule Darmstadt, Hochschule Mainz) · **Fachquellen Eisenhower** = Haufe, Uni Marburg, Uni Frankfurt, Uni Paderborn · **Haufe** = Haufe-Fachbeitrag „SWOT-Analyse“ · **Kotler** = Armstrong/Kotler, *Marketing: An Introduction*, Kap. 4 · **IHK Limburg / Schleswig-Holstein / Nordschwarzwald** = Gründungs- bzw. SWOT-Seiten der IHK · **Existenzgründungsportal** = Portal des Bundeswirtschaftsministeriums · **Vorkurs ITE1** = Vorkurs-Skript „Management-Arbeitsmethoden“ (Kursmaterial) · **Ü-A** = Übungsklausur „Aufgabe A KWISIT“ der Lehrkraft (11.12.) · **Ü-IHK** = Übungsblatt „IHK Prüfungsfragen“ der Lehrkraft (11.12.) · **Europass-Info** = europass-info.de (Nationales Europass Center beim BIBB), abgerufen 11.12.2026 · **Unterricht** = Aussage aus dem Unterricht (Mitschrift, gegen Buch/Gesetz geprüft) · **Lernhilfe** = eigene Merk- oder Praxishilfe, keine Quellenaussage · **(eigenes Beispiel)** = zur Veranschaulichung ausgedacht, nicht aus der Quelle · **Vorkurs WISO §…** = Wissensbasis des Vorkurses WISO · **Gabler** = Gabler Wirtschaftslexikon · **Destatis** = Statistisches Bundesamt · **EZB** = Europäische Zentralbank (geldpolitische Strategie) · **bpb** = Bundeszentrale für politische Bildung (bei Tag 3: Lexikon der Wirtschaft, Stichwort in „…“) · **Gabler „…“** = Stichwort im Gabler Wirtschaftslexikon · **Gabler Banklexikon** = Gabler Banklexikon · **GO NRW** = Gemeindeordnung Nordrhein-Westfalen (Fassung ab 01.01.2026) · **Dataport** = Unternehmensseite der Dataport AöR · **Staatsvertrag Dataport** = Gesetz zum Staatsvertrag über Dataport (Brem. GBl. 2013 Nr. 86) · Lexika und Webseiten zu Tag 3 abgerufen am 10.12.2026 · **ADS** = Antidiskriminierungsstelle des Bundes, „Was Arbeitgeber fragen (dürfen)“, 2018, abgerufen 12.12.2026 · **Roter Faden KW 50–51** = Unterrichtsplan der Lehrkraft · **GWB** = Gesetz gegen Wettbewerbsbeschränkungen, **AGG** = Allgemeines Gleichbehandlungsgesetz (Kapitel 160–162: Gesetze geprüft am 12.12.2026) · **HGB, BGB, GmbHG, AktG, GenG, AO, EStG, GewStG, DrittelbG, MitbestG, GBO** = Gesetze, geprüft am 09.12.2026.
+Kürzel: **Buch S.** = gedruckte Buchseite · **Buch 2 S.** = Buchseite in Gratzke, *Wirtschafts- und Geschäftsprozesse für IT-Berufe*, westermann 2022 (zweites Lehrbuch, ab Tag 3) · **F-O S. …** = Unterrichtsfolien „Organisationssysteme“ (10.12.) · **BWL-Lexikon** = BWL-Lexikon.de · **Art. 38 DSGVO** = Datenschutz-Grundverordnung · **IHK Region Stuttgart** = IHK-Seite „Der betriebliche Datenschutzbeauftragte“ · **u-form Prüfungstrainer** = Prüfungstrainer Abschlussprüfung Teil 1 (Leseprobe) · **§ …** = Gesetz · **R** = FISI-Rahmen · **BAG** = Bundesarbeitsgericht · **Stand 2026** = amtlicher Wert, am 09.12.2026 am Gesetz geprüft · **KV, PV, RV, ALV, UV** = Kranken-, Pflege-, Renten-, Arbeitslosen-, Unfallversicherung · **Folie BIP S. …** = Unterrichtsfolien „Bruttoinlandsprodukt“ · **Folie Unternehmen S. …** = Unterrichtsfolien „Unternehmen & Betrieb“ (auch die Rechtsformen) · **F-W S. …** = Unterrichtsfolien „Wirtschaftlichkeitsprinzipien – Das ökonomische Prinzip“ (10.12.) · **F-K S. …** = Unterrichtsfolien „Einfacher-Vollständiger Wirtschaftskreislauf“ (10.12.) · **MBS** = Munich Business School, BWL-Lexikon · **F-B S. …** = Unterrichtsfolien „Businessplan“ (10.12., auch SWOT/Umweltanalyse) · **F-A** = Grafik „Die ALPEN-Methode“ · **F-E** = Grafik „Eisenhower-Matrix“ · **Grafiken SMART** = SMART-Grafiken aus dem Unterricht (10.12.) · **Fachquellen ALPEN** = Hochschul-Handreichungen (TU Darmstadt, Hochschule Darmstadt, Hochschule Mainz) · **Fachquellen Eisenhower** = Haufe, Uni Marburg, Uni Frankfurt, Uni Paderborn · **Haufe** = Haufe-Fachbeitrag „SWOT-Analyse“ · **Kotler** = Armstrong/Kotler, *Marketing: An Introduction*, Kap. 4 · **IHK Limburg / Schleswig-Holstein / Nordschwarzwald** = Gründungs- bzw. SWOT-Seiten der IHK · **Existenzgründungsportal** = Portal des Bundeswirtschaftsministeriums · **Vorkurs ITE1** = Vorkurs-Skript „Management-Arbeitsmethoden“ (Kursmaterial) · **Ü-A** = Übungsklausur „Aufgabe A KWISIT“ der Lehrkraft (11.12.) · **Ü-IHK** = Übungsblatt „IHK Prüfungsfragen“ der Lehrkraft (11.12.) · **Europass-Info** = europass-info.de (Nationales Europass Center beim BIBB), abgerufen 11.12.2026 · **Unterricht** = Aussage aus dem Unterricht (Mitschrift, gegen Buch/Gesetz geprüft) · **Lernhilfe** = eigene Merk- oder Praxishilfe, keine Quellenaussage · **(eigenes Beispiel)** = zur Veranschaulichung ausgedacht, nicht aus der Quelle · **Vorkurs WISO §…** = Wissensbasis des Vorkurses WISO · **Gabler** = Gabler Wirtschaftslexikon · **Destatis** = Statistisches Bundesamt · **EZB** = Europäische Zentralbank (geldpolitische Strategie) · **bpb** = Bundeszentrale für politische Bildung (bei Tag 3: Lexikon der Wirtschaft, Stichwort in „…“) · **Gabler „…“** = Stichwort im Gabler Wirtschaftslexikon · **Gabler Banklexikon** = Gabler Banklexikon · **GO NRW** = Gemeindeordnung Nordrhein-Westfalen (Fassung ab 01.01.2026) · **Dataport** = Unternehmensseite der Dataport AöR · **Staatsvertrag Dataport** = Gesetz zum Staatsvertrag über Dataport (Brem. GBl. 2013 Nr. 86) · Lexika und Webseiten zu Tag 3 abgerufen am 10.12.2026 · **ADS** = Antidiskriminierungsstelle des Bundes, „Was Arbeitgeber fragen (dürfen)“, 2018, abgerufen 12.12.2026 · **Roter Faden KW 50–51** = Unterrichtsplan der Lehrkraft · **GWB** = Gesetz gegen Wettbewerbsbeschränkungen, **AGG** = Allgemeines Gleichbehandlungsgesetz (Kapitel 160–162: Gesetze geprüft am 12.12.2026) · **HGB, BGB, GmbHG, AktG, GenG, AO, EStG, GewStG, DrittelbG, MitbestG, GBO** = Gesetze, geprüft am 09.12.2026 · **Ab Kapitel 163 (Tag 6–8):** **Ü-B** = Übungsklausur „Aufgabe B KWISIT“ der Lehrkraft (16.12.) · **Präs. Marketing F …** / **Präs. Vertragsrecht S. …** / **Präs. Kunde–Kredit S. …** / **Präs. Beschaffung F …** = Gruppen-Präsentationen im Unterricht zu Buch 2 Kap. 3 (14./15.12.; F = Folie) · **Vortragsgrundlage ¶ …** = eigene Vortragsgrundlage zu Buch 2 S. 211–219 (am Buch gegengelesen) · **Folie Güter S. …**, **Folie Konjunktur S. …** = Unterrichtsfolien „Güter“ bzw. „Konjunktur“ (16.12.; nicht F-K!) · **Folie Unternehmensführung**, **Folie Prozess der Führung**, **Folien Führungsstile**, **Folie Situativer Führungsstil** = Unterrichtsfolien zur Unternehmensführung (16.12.) · **Bild(er) der Kurve** = Bilder der Kübler-Ross-Kurve (deutsch/englisch) aus dem Unterricht 16.12. · **Folien Allgemeine BWL S. …** (auch „Folien Klausurvorbereitung „Allgemeine BWL““) = Foliensatz „Allgemeine Betriebswirtschaftslehre“ der Lehrkraft (17.12.; S. = PDF-Seite) · **Folien Märkte S. …** = Folien „Märkte“ (17.12.; S. = PDF-Seite) · **Folien Kooperation und Konzentration S. …** = Folien „Kooperation und Konzentration unterscheiden“ (17.12.; S. = PDF-Seite) · **IHK-Prüfung 2015 / Winter 2018/19 Aufg. …** = echte IHK-Abschlussprüfungen WiSo · **DGIQ** = Deutsche Gesellschaft für Informations- und Datenqualität, „15 IQ-Dimensionen“ · **Heinrich/Klier** = „Die Messung der Datenqualität im Controlling“, Zeitschrift für Controlling & Management 2009 · **Rautenstrauch** = „Informationsmanagement: Gestaltung des betrieblichen Berichtswesens“, WEKA 2026 · **WEKA „Reportings“** = WEKA-Redaktion, „Reportings: Was gute Berichte auszeichnet“, 2026 · **ifo.de** = ifo Institut, „ifo Geschäftsklima Deutschland“ · **Bundesbank** = Deutsche Bundesbank, Basiszinssatz · **StabG** = Stabilitätsgesetz · **UWG** = Gesetz gegen den unlauteren Wettbewerb (Web-Quellen und Gesetze ab Kapitel 163 abgerufen bzw. geprüft am 16./17.12.2026).
 
 ## 100. Prüfungsfallen & Zahlen, die man kennen muss
 
@@ -1611,19 +1614,36 @@ Fundstellen: § 54 Abs. 1 HGB · Buch 2 S. 59
 
 ## 161. 28. Unternehmenszusammenschlüsse – Kooperation und Konzentration
 
-- Gründe: mehr Kunden, größeres Angebot, bessere Einkaufspreise, mehr Fachwissen, weniger Verwaltung, finanziell besser abgesichert = **Synergien**. – Buch 2 S. 64
-- Richtungen: **horizontal** = gleiche Stufe (Kosten sparen, weniger Mitbewerber) · **vertikal** = aufeinanderfolgende Stufen (Kosten-/Technologievorteile, Absatz) · **diagonal** (anorganisch) = branchenfremd → Mischkonzern (Risiken streuen). – Buch 2 S. 64
-- **Kooperation** = Partner bleiben **wirtschaftlich und rechtlich selbstständig**: **ARGE** (gemeinsame Rechnung und Gefahr, z. B. Werbe-/Bietergemeinschaft) · **Konsortium** (zeitlich begrenzt, Risiko teilen, z. B. Bankenkonsortium) · **Kartell** (Vertrag für Wettbewerbsvorteile) · **Joint Venture** (gemeinsam ein neues Unternehmen gründen). – Buch 2 S. 66
-- **Konzentration** = Selbstständigkeit geht verloren: **Konzern** (rechtlich selbstständige Unternehmen unter **einheitlicher Leitung**, oft mit Holding) · **Fusion** (wirtschaftlich **und** rechtlich eins; durch Aufnahme oder Neugründung). – Buch 2 S. 66 · § 18 Abs. 1 AktG
+- **Ziele in drei Gruppen** (Folie): **allgemeine Ziele** (Interessen bündeln, gemeinsame Werbung und Marktanalysen, gemeinsame Forschung) · **generelle Oberziele** (Wirtschaftlichkeit und Rentabilität verbessern, Wettbewerbsfähigkeit stärken, Risiken mindern) · **funktionsspezifische Ziele** = für einen Bereich wie Einkauf oder Vertrieb (bessere Einkaufsmacht, Kapazitäten besser auslasten, gemeinsamer Vertrieb). – Folien Kooperation und Konzentration S. 9
+- IT-Buch ähnlich: mehr Kunden, größeres Angebot, bessere Einkaufspreise, mehr Fachwissen, weniger Verwaltung, finanziell besser abgesichert = **Synergien**. – Buch 2 S. 64
+- Richtungen: **horizontal** = gleiche Stufe (Kosten sparen, weniger Mitbewerber) · **vertikal** = aufeinanderfolgende Stufen (Kosten-/Technologievorteile, Absatz) · **diagonal** (auch anorganisch, auf der Folie **konglomerat**) = branchenfremd → Mischkonzern (Risiken streuen). – Buch 2 S. 64 · Folien Kooperation und Konzentration S. 11
+- **Kooperation** = **freiwillig** zusammenarbeiten; Partner bleiben **rechtlich selbstständig** und **wirtschaftlich selbstständig – außer in dem, was im Vertrag abgesprochen ist**: **ARGE** (gemeinsame Rechnung und Gefahr, z. B. Werbe-/Bietergemeinschaft) · **Konsortium** (zeitlich begrenzt, Risiko teilen, z. B. Bankenkonsortium) · **Kartell** (Vertrag für Wettbewerbsvorteile) · **Joint Venture** (gemeinsam ein neues Unternehmen gründen). Folie zusätzlich: **Gelegenheitsgesellschaft** = Oberbegriff für ARGE und Konsortium · **Interessengemeinschaft**. – Buch 2 S. 66 · Folien Kooperation und Konzentration S. 6, 10, 12 · Buch S. 107–108
+- **Konzentration** = Selbstständigkeit geht verloren, Ziel mehr Marktmacht (im Extremfall Monopol, Kapitel 178): **Konzern** (herrschendes Unternehmen = **Muttergesellschaft** leitet abhängige **Tochtergesellschaften** einheitlich; jede rechtlich selbstständig, wirtschaftlich eine Einheit; Leitung oft eine **Holding** – Holding = nur die Dachgesellschaft, Konzern = die ganze Gruppe) · **Fusion** (auch **Trust**; wirtschaftlich **und** rechtlich eins; durch Aufnahme oder Neugründung). – Buch 2 S. 66 · § 18 Abs. 1 AktG · Folien Kooperation und Konzentration S. 7, 15, 16 · Buch S. 106, 109
+- ⚠ Folie: bei Konzentration „fusionieren“ Unternehmen – zu eng: Fusion ist nur **eine** Form, auch Konzern und Beteiligung zählen dazu. – Folien Kooperation und Konzentration S. 7, 10 · Buch 2 S. 66
 
-| | Kartell | Konzern | Fusion |
+| | Kartell | Konzern | Fusion (Trust) |
 |---|---|---|---|
 | Art | Kooperation | Konzentration | Konzentration |
 | rechtlich selbstständig? | ja | ja | nein |
-| wirtschaftlich selbstständig? | ja | nein | nein |
+| wirtschaftlich selbstständig? | ja – nur im abgesprochenen Bereich nicht | nein | nein |
 | erlaubt? | grundsätzlich **verboten** | ja; groß → vorher anmelden | ja; groß → vorher anmelden |
 
-Fundstellen: Buch 2 S. 66 · §§ 1, 35, 37, 39 GWB · § 18 Abs. 1 AktG
+Fundstellen: Buch 2 S. 66 · Folien Kooperation und Konzentration S. 10 · §§ 1, 35, 37, 39 GWB · § 18 Abs. 1 AktG
+
+**Fünf Kartellarten** (Folie) – im Kartell geben die Firmen per **Vertrag** einen Teil ihrer wirtschaftlichen Selbstständigkeit auf:
+
+| Kartellart | Was wird abgesprochen? |
+|---|---|
+| **Konditionenkartell** | gleiche Lieferungs- und Zahlungsbedingungen (Rabatte, Zahlungsfristen) |
+| **Preiskartell** | gleiche Preise oder Preisgrenzen |
+| **Produktionskartell** | gemeinsame Normen (Buch 2: „Normungskartell“) |
+| **Gewinnkartell** | Gewinne werden aufgeteilt (nur Folie) |
+| **Absatzkartell** | Verkaufsgebiete werden aufgeteilt (Buch: „Gebietskartell“) |
+
+Fundstellen: Folien Kooperation und Konzentration S. 13–14 · Buch S. 108 · Buch 2 S. 66
+
+- **Syndikat** = Kartell, bei dem alle über eine **gemeinsame Vertriebsgesellschaft** verkaufen müssen. Merkhilfe: Das Wort vor „-kartell“ sagt, **was** abgesprochen wird. ⚠ Merkur-Buch nennt zusätzlich z. B. Rationalisierungs- und Quotenkartell – **für die Klausur:** die fünf Arten der Folie. – Buch S. 107–108 · Folien Kooperation und Konzentration S. 14 · Lernhilfe
+- **GWB – drei Säulen:** Kartellverbot · Diskriminierungs- und Behinderungsverbot (Marktmacht nicht missbrauchen) · Fusionskontrolle; darüber wacht das **Bundeskartellamt**. – Folien Kooperation und Konzentration S. 13, 17 · Buch 2 S. 68 · §§ 1, 19, 36, 39 GWB
 
 - **Kartellverbot:** Preisabsprachen, Gebietsaufteilung verboten; Ausnahme nur, wenn **alle** Bedingungen von § 2 GWB erfüllt sind (u. a. Verbraucher fair beteiligt, Wettbewerb nicht ausgeschaltet) – die Unternehmen prüfen selbst. ⚠ Buch: Kartelle könnten „genehmigt“ werden – richtig: **keine Genehmigung**. – §§ 1, 2 GWB · Buch 2 S. 65–66
 - **Bundeskartellamt** und Landeskartellämter schützen den Wettbewerb (GWB). **Marktbeherrschung** wird ab **40 %** Marktanteil vermutet; verboten ist der **Missbrauch**, nicht die Größe. – Buch 2 S. 68 · §§ 18, 19 GWB
@@ -1719,6 +1739,15 @@ Fundstellen: Gabler „Produktivität“, „Wirtschaftlichkeit“, „Rentabili
 
 Fundstellen: Buch S. 290 · Buch 2 S. 62 · Folie Unternehmen S. 37 · R §2 LF 1 · Abfall vermeiden und Recycling: Reihenfolge = **Abfallhierarchie** (Kapitel 108) · **Für die Klausur: drei Zielarten.** Buchaufgabe: Umsatzsteigerung, Wachstum, Kostendeckung = ökonomisch · Verminderung der Umweltbelastungen = ökologisch (Buch S. 293, Aufgabe 49).
 
+| **monetäre Ziele** (in **Geld** messbar) | **nicht monetäre Ziele** |
+|---|---|
+| Gewinnmaximierung · Umsatzmaximierung · Kostenminimierung · Liquidität (= Zahlungsfähigkeit) · Marktanteil erhöhen | Image (= Ruf) verbessern · Service verbessern · Qualität verbessern · Umweltschutz verbessern |
+
+Fundstellen: Folien Allgemeine BWL S. 84 · Monetäre Ziele gehören zu den **wichtigsten** Vorgaben (Umsatz, Gewinn, stabile Liquidität); nicht monetäre sind aber auch wichtig (Folien Allgemeine BWL S. 85).
+
+- ⚠ **Marktanteil** wird in **Prozent** gemessen (oft nach Stückzahl), die Folie zählt ihn trotzdem zu den **monetären** Zielen – **für die Klausur:** Marktanteil = monetär. – Folien Allgemeine BWL S. 84
+- ⚠ **monetär** passt zu **ökonomisch**; **nicht monetär** heißt aber nicht automatisch **sozial**: Umweltschutz ist nicht monetär und **ökologisch**. – Folien Allgemeine BWL S. 84 · Buch S. 290
+
 - **Ökologische Ziele nützen auch dem Unternehmen:** Ressourcen sparen senkt Kosten; gelungener Umweltschutz kann Umsatz, Marktanteil, langfristigen Gewinn und **Image** steigern (= **Zielharmonie**, Kapitel 149). – Unterricht · Buch S. 291–292 · Folie Unternehmen S. 37
 - Folie zusätzlich: **Prozessziele** – kundenorientiert, betriebssicher, rechtssicher, effektiv, effizient (Kapitel 146); **kundenorientiert** = Kunden kennen, in Kontakt bleiben, wissen, was sie wollen und brauchen. – Folie Unternehmen S. 37 · Unterricht · Buch S. 291
 - Folie: **ethische Ziele** (z. B. gerechte Entlohnung, Rücksicht auf Anwohner, Gesundheitsförderung); laut Fußnote stecken sie **in den anderen Zielgruppen**. – Folie Unternehmen S. 37
@@ -1789,13 +1818,27 @@ Fundstellen: F-W S. 4–7 · Unterricht · bpb „ökonomisches Prinzip“ · Ga
 
 ## 151. 8. Markt: Angebot, Nachfrage, Gleichgewichtspreis
 
-- **Markt** = Ort, an dem **Angebot und Nachfrage** aufeinandertreffen (Wochenmarkt, Supermarkt, Arbeitsmarkt …). Anbieter und Nachfrager kennst du aus dem Kreislauf (Kapitel 128). Anbieter wollen möglichst viel **Gewinn**, Nachfrager möglichst viel **Nutzen**; über den **Preis** finden sie zusammen. – Buch S. 115
-- Im Unterricht nur als Grafik (Angebots- und Nachfrage**funktion** = Kurve), nicht weiter erklärt; Inhalt nach Buch. – F-W S. 3 · Buch S. 115–124
-- **Nachfrage** = Bedarf, der auf dem Markt erscheint (**Bedarf** = Bedürfnisse mit Kaufkraft, siehe nächster Punkt) · **Gesetz der Nachfrage:** Preis ↑ → Nachfrage ↓ → Kurve **fällt** (Ausnahme: hoher Preis gilt als Qualitätszeichen). – Buch S. 116–117 · Buch 2 S. 25
+- **Markt** = Ort, an dem **Angebot und Nachfrage** aufeinandertreffen (Wochenmarkt, Flohmarkt, Arbeitsmarkt; auch ein Online-Shop). Anbieter und Nachfrager kennst du aus dem Kreislauf (Kapitel 128). Anbieter wollen möglichst viel **Gewinn**, Nachfrager möglichst viel **Nutzen**; über den **Preis** finden sie zusammen. – Buch S. 115 · Folien Märkte S. 3
+- Im Unterricht erst als Grafik (Angebots- und Nachfrage**funktion** = Kurve), am 17.12. mit den Folien „Märkte“ zur Klausurvorbereitung → **Klausurstoff**. – F-W S. 3 · Folien Märkte S. 3–19 · Buch S. 115–124
+- **Nachfrage** = Bedarf, der auf dem Markt erscheint (**Bedarf** = Bedürfnisse mit Kaufkraft, Kapitel 163) · **Gesetz der Nachfrage:** Preis ↑ → Nachfrage ↓ → Kurve **fällt** (Ausnahme: hoher Preis gilt als Qualitätszeichen). – Buch S. 116–117 · Buch 2 S. 25 · Folien Märkte S. 8
 - ⚠ **Kaufkraft – zwei Bedeutungen:** hier = **Geld, das du zum Kaufen hast** (ohne Geld keine Nachfrage) ≠ **Kaufkraft des Geldes** (Kapitel 134) = **was du für einen Euro bekommst**, sinkt bei steigenden Preisen. – Buch S. 116, 196–197 · Buch 2 S. 25
-- **Angebot** = Verkaufswünsche auf dem Markt · **Gesetz des Angebots:** Preis ↑ → Angebot ↑ (mehr Gewinn erwartet) → Kurve **steigt**. – Buch S. 119, 124
-- **Gleichgewichtspreis** (Buch auch **Einheitspreis**) = Preis, bei dem Angebot = Nachfrage; zu ihm werden **die meisten Waren** umgesetzt, er **räumt den Markt**; im Diagramm der **Schnittpunkt**. **Gleichgewichtsmenge** = die dort angebotene und nachgefragte Menge. Wer teurer verkaufen oder billiger kaufen will, geht leer aus. – Buch S. 123–124 · bpb „Gleichgewichtspreis“, „Gleichgewichtsmenge“
+- **Angebot** = Verkaufswünsche **der Anbieter** auf dem Markt · **Gesetz des Angebots:** Preis ↑ → Angebot ↑ (mehr Gewinn erwartet), Preis ↓ → Angebot ↓ → Kurve **steigt**. ⚠ Folie: „Verkaufswünsche der **Nachfrager**“ – richtig: der **Anbieter**. – Buch S. 119, 124 · Folien Märkte S. 9, 19
+- **Gleichgewichtspreis** (Buch auch **Einheitspreis**) = Preis, bei dem Angebot = Nachfrage; zu ihm werden **die meisten Waren** umgesetzt, er **räumt den Markt** (keine Ware bleibt übrig, kein kaufwilliger Käufer geht leer aus); im Diagramm der **Schnittpunkt**. **Gleichgewichtsmenge** = die dort angebotene und nachgefragte Menge. Wer teurer verkaufen oder billiger kaufen will, geht leer aus. – Buch S. 123–124 · bpb „Gleichgewichtspreis“, „Gleichgewichtsmenge“
+- **Rechnen:** Verkauft wird immer die **kleinere** Zahl (Angebot oder Nachfrage); Umsatz = Menge × Preis. Beispiel Grafikkarten: 300 € → 900 nachgefragt, 300 angeboten → 300 verkauft (90 000 €) · **400 € → 600 = 600 → 240 000 €** · 500 € → 300 verkauft (150 000 €) → Gleichgewichtspreis **400 €**, Gleichgewichtsmenge **600 Stück** (eigenes Beispiel). Buch: 62 € je dt × 160 dt = 9 920 €. – Buch S. 117, 123
 
+| | **Angebots**lücke | **Nachfrage**lücke |
+|---|---|---|
+| Was fehlt? | **Ware** (Folie: „hohe Nachfrage, wenig Güter“) | **Käufer** (Folie: „zu viele Güter, zu wenig Nachfrage“) |
+| Vergleich | Angebot < Nachfrage | Nachfrage < Angebot |
+| Preis liegt … | **unter** dem Gleichgewichtspreis | **über** dem Gleichgewichtspreis |
+| Preis wird … | **steigen** ↑ | **sinken** ↓ |
+| Wer ist stark? | Verkäufer → **Verkäufermarkt** | Käufer → **Käufermarkt** |
+| anderes Wort | **Nachfrageüberhang** | **Angebotsüberhang** |
+
+Fundstellen: Buch S. 123–124 · Folien Märkte S. 5 · bpb „Angebotslücke“, „Nachfragelücke“, „Angebotsüberhang“
+
+- ⚠ **Angebots­lücke** (Ware fehlt) und **Angebots­überhang** (zu viel Ware) sind **Gegenteile**. Merkhilfe: Das Wort vor „-lücke“ sagt, **was fehlt**. ⚠ Folie: „Verkaufsmärkte“ – Fachbegriff: **Verkäufermarkt**. – Buch S. 123–124 · bpb · Folien Märkte S. 5 · Lernhilfe
+- Wie sich die Kurven **verschieben** (Einkommen, Geschmack, Kosten …): Kapitel 177 · Marktformen (Polypol, Oligopol, Monopol): Kapitel 178.
 - Prüfung: LF 1 Marktstruktur der Branche · AP1 Marktbeobachtung (Wettbewerberpreise) · AP2 WiSo Marktformen. – R §2 LF 1, §3.1, §4.4
 
 ## 152. 9. Der Businessplan
@@ -1872,6 +1915,21 @@ Fundstellen: F-E · Fachquellen Eisenhower · Buch 2 S. 479 (dort Feld B: „in 
 Fundstellen: F-B S. 6–8 · Haufe „SWOT-Analyse“ · Kotler (Mikro-/Makroumwelt)
 
 - ⚠ **Ferne Umwelt + ökologisch:** Auf der Folie fehlt **ökologisch** (Natur, Rohstoffe, Umweltschutz); Fachquellen und die Folie „Unternehmensumfeld“ („physikalisch-ökologisch“, Kapitel 137) zählen es dazu. **Für die Klausur:** die vier von der Folie nennen und **ökologisch** ergänzen. – F-B S. 6 · Folie Unternehmen S. 7 · Haufe · Kotler
+
+**PESTEL** = Name für die externen Einflussfaktoren der fernen Umwelt (Makro-Umwelt), **sechs** Faktoren:
+
+| | Faktor | Beispiele (Folie) |
+|---|---|---|
+| **P** | **politisch** (Political) | Wirtschaftsordnung, Außenpolitik, Stabilität des politischen Systems |
+| **E** | **ökonomisch** (Economic) | Wirtschaftswachstum, Zinsen, Inflation, Wechselkurse, Arbeitslosigkeit |
+| **S** | **soziokulturell** (Social) | Bevölkerungsstruktur, Bildung, Werte, Religion |
+| **T** | **technologisch** (Technological) | Forschungsausgaben, technische Entwicklung |
+| **E** | **ökologisch-geografisch** (Environmental) | Standort, Infrastruktur, Rohstoffe, Emissionen |
+| **L** | **rechtlich** (Legal) | Gesetze, Wettbewerbsrecht, Umweltrecht |
+
+Fundstellen: Folien Allgemeine BWL S. 79–81 · **STEP** = nur die vier oben (soziokulturell, technologisch, ökonomisch, politisch); **PESTEL** = STEP **plus** ökologisch und rechtlich (Folien Allgemeine BWL S. 80). Merkhilfe: **P**olitik, **E**conomy, **S**ozial, **T**echnik, **E**nvironment, **L**aw (Lernhilfe).
+
+- 🎯 **Klausurantwort „5 externe Einflussfaktoren“** (Ü-B Aufg. 2): politisch, ökonomisch, soziokulturell, technologisch, ökologisch – dazu **rechtlich** als sechsten. Sind genau fünf verlangt: politisch und rechtlich zusammen nennen („politisch-rechtlich“, wie die Folie „Politik/Rechtssystem“); je Faktor ein Beispiel dazuschreiben. – Ü-B Aufg. 2 · Folien Allgemeine BWL S. 78–80 · Lernhilfe
 - ⚠ **Mikro ≈ nah, Makro ≈ fern** (Mikro wie „mini“: nah dran · Makro wie „maxi“: das ganze Bild) – die Folie setzt die Namen gleich, die Modelle decken sich aber nicht ganz (Kotler hat vier Ebenen). – F-B S. 7–8, 12 · Haufe · Kotler
 - Beispiele: Kunde will 50 PCs mieten = nah, Chance · neuer PC-Händler im Ort = nah, Risiko · Chips knapp und teuer = fern, Risiko · neues Datenschutzgesetz = fern (politisch), Chance · mehr Homeoffice = fern (soziokulturell), Chance · „unsere Techniker können Server“ = intern → Stärke (Schritt 2). – F-B S. 6 · Haufe
 - **Stakeholder-Analyse** (vor allem nahe/Mikro-Umwelt): für jede Anspruchsgruppe zwei Fragen – **Einstellung** (gut / neutral / schlecht) und **Einfluss** (hoch / mittel / gering); Ergebnis als Karte. Zuerst kümmern um Gruppen mit **hohem Einfluss und schlechter Einstellung** (Lernhilfe; z. B. zweifelnde Bank beim Kredit, eigenes Beispiel). – F-B S. 9 · Unterricht
@@ -2020,16 +2078,17 @@ Fundstellen: Buch 2 S. 139 · Buch S. 275, 279 (Vorstand, Geschäftsführer; Kap
 - ⚠ Abteilungsleiter: Kursbuch = **Middle** Management, bpb-Lexikon = Lower. **Für die Klausur gilt:** Middle (Kursbuch). – Buch 2 S. 139 · bpb „Management“
 - Je größer das Unternehmen, desto mehr Führungsebenen. – bpb „Führung“
 
-**Managementkreislauf** – ständiger Kreislauf auf **allen** Leitungsebenen (Ü-A Aufg. 15)
-1. **Ziele setzen** – vorgeben oder vereinbaren (gute Ziele: SMART, Kapitel 144)
-2. **Planen** – Wege und Maßnahmen festlegen
-3. **Entscheiden** – einen Plan auswählen
-4. **Durchführen / Organisieren** – wer macht was wann, umsetzen
-5. **Kontrollieren** – Ergebnis mit dem Ziel vergleichen → daraus neue Ziele, **wieder von vorn**
+**Managementkreislauf** – ständiger Kreislauf auf **allen** Leitungsebenen (Ü-A Aufg. 15); die **vier Teilprozesse** der Lehrkraft:
+1. **Zielvorgabe bzw. Zielvereinbarung** – Ziele vorgeben oder mit den Mitarbeitenden vereinbaren (gute Ziele: SMART, Kapitel 144)
+2. **Planung** – Wege und Maßnahmen zum Ziel festlegen
+3. **Organisation der Durchführung** – festlegen, wer was wann macht, und umsetzen
+4. **Kontrolle** – Ergebnis mit dem Ziel vergleichen → daraus neue Ziele, **wieder von vorn**
 
-Fundstellen: Ü-A Aufg. 14 (Einleitung: Zielvorgabe/Zielvereinbarung, Planung, Organisation der Durchführung, Kontrolle), Aufg. 15 · bpb „Führung“, „Management“ · Buch 2 S. 31 („Leitung, Planung, Organisation, Kontrolle“)
+Fundstellen: Ü-A Aufg. 14 (Einleitung), Aufg. 15 · Ü-B Aufg. 1
 
-- Die Übungsklausur nennt **vier** Teile; **Entscheiden** ergänzt das bpb-Lexikon. Für die Klausur am sichersten alle **fünf** in dieser Reihenfolge nennen. – Ü-A Aufg. 14 · bpb „Führung“ · Lernhilfe
+- 🎯 **Klausurhinweis:** Fragt die Klausur nach den Teilprozessen des Managementkreislaufs (Ü-B Aufg. 1, 15 P.), nennst du **genau diese vier Begriffe**. – Ü-A Aufg. 14 · Ü-B Aufg. 1
+- Nur **Zusatzwissen:** Das bpb-Lexikon nennt **Entscheidung** als eigenen Schritt nach der Planung (Planung, Entscheidung, Realisation, Kontrolle); das Kursbuch „Leitung, Planung, Organisation, Kontrolle“. – bpb „Führung“ · Buch 2 S. 31
+- ⚠ **Managementkreislauf** (4 Teilprozesse, Kapitel 159) ≠ **Prozess der Führung** (4 Phasen, Kapitel 174) – nicht verwechseln. – Ü-A Aufg. 14 · Folie Prozess der Führung
 - Ziele **gemeinsam vereinbaren** = **Management by Objectives** (Führen durch Zielvereinbarung; nur kennen). – Buch 2 S. 140
 - Prüfung: LF 1 „Aufbauorganisation“ · AP2 WiSo „Aufbau und Organisation des Betriebs“ (Ebenen und Teilprozesse nennen, Stellen zuordnen). – R §2 LF 1, §6.3
 
@@ -2045,6 +2104,432 @@ Fundstellen: Ü-A Aufg. 14 (Einleitung: Zielvorgabe/Zielvereinbarung, Planung, O
 - Auf eine unzulässige Frage darf man **schweigen oder falsch antworten**; der Vertrag kann deshalb **nicht angefochten** werden. Ablehnung nach so einer Frage → Benachteiligung wird vermutet (Beweislast bei der Firma). Auch Stellenanzeigen dürfen nicht benachteiligen. ⚠ Buch nur „müssen nicht beantwortet werden“. – ADS S. 4 (§ 22 AGG) · § 11 AGG · Buch 2 S. 92
 - Prüfung: AP2 WiSo „Aufbau und Organisation des Betriebs“, „Wertschätzung und Vielfalt, Persönlichkeitsrechte“; Fall „Ist diese Frage zulässig?“. – R §4.4
 
+## 171. 1. Marketing im Überblick – die vier P und ihre Werkzeuge
+
+- Überblick: Die Präsentationen zum Buch-Kapitel „Markt- und Kundenbeziehungen“ wurden im Unterricht nur oberflächlich besprochen → Begriffe kennen und zuordnen. Markt: Kapitel 151, SWOT: Kapitel 155, ökonomisches Prinzip: Kapitel 150.
+- **Marketing** = die ganze Firma auf Kunden und Märkte ausrichten; nötig, weil seit spätestens den 1990er-Jahren **Käufermarkt** (mehr Ware als Kunden) statt **Verkäufermarkt**. **Strategisch** = langfristig (welche Märkte, Kunden, Produkte?) · **operativ** = kurzfristig (Werbung, Preise, Absatzweg). Zuständig: Geschäftsleitung, Marketingabteilung oder Produkt-/Key-Account-Manager. – Präs. Marketing F 2–3 · Buch 2 S. 179–180
+- **Marketingmix** = die **4 P** kombinieren: **Product** (Produkt-), **Price** (Preis-), **Promotion** (Kommunikations-), **Place** (Distributionspolitik) → daraus das **Marketingkonzept**; vorher **Marktforschung**. – Präs. Marketing F 3, 10–11 · Buch 2 S. 180, 192–193
+- **Marktforschung** (systematisch) ≠ **Markterkundung** (zufällig, intern) · **Marktbeobachtung** (Zeitraum) ≠ **Marktanalyse** (Zeitpunkt) · **Primärerhebung** (selbst neu: Befragung, Beobachtung, Test) ≠ **Sekundärerhebung** (vorhandene Daten: eigene Umsätze, Statistikämter, Verbände) · **Voll-** ≠ **Teilerhebung** (Stichprobe) · **Panel** = dieselbe Gruppe regelmäßig befragt · **Marktprognose** = Entwicklung vorhersagen. – Präs. Marketing F 5–6 · Buch 2 S. 182–184
+- **Wettbewerbsstrategien:** Kostenführerschaft · Qualitätsführerschaft · Differenzierung (z. B. eigene Marke) · Nische. **ABC-Analyse der Kunden:** wenige **A-Kunden** bringen den Großteil (oft 60–80 %) des Umsatzes → **Key-Account-Manager**. **Kaufmotive:** Impuls-, Gewohnheits-, Ziel-, Notkauf. – Präs. Marketing F 7, 9 · Präs. Kunde–Kredit S. 4, 13 · Buch 2 S. 185, 190–191, 241, 253
+- **Product:** **Produktlebenszyklus** Einführung (Gewinn negativ) – Wachstum (Gewinn positiv) – Reife (**höchster Gewinn**) – Sättigung – Niedergang; davor **Entwicklung**; Absatz am höchsten am Übergang Reife/Sättigung. **Portfolio** (Marktwachstum/Marktanteil): **Fragezeichen** (hoch/klein: ausbauen oder aufgeben) · **Star** (hoch/groß: investieren) · **Cash-Cow** (niedrig/groß: abschöpfen) · **Armer Hund** (niedrig/klein: vom Markt nehmen). **Up-Selling** = teureres Modell · **Cross-Selling** = Zubehör · **After-Sales** = Wartung, Ersatzteile. – Präs. Marketing F 13–15 · Buch 2 S. 193–198
+- **Price:** kosten-, nachfrage-, konkurrenzorientiert · **Abschöpfung** (startet hoch, dann gesenkt) ≠ **Penetration** (startet niedrig, dann erhöht) · Hoch-/Niedrigpreis dauerhaft · **Konditionenpolitik** = Rabatte, Skonto, Ratenzahlung, frei Haus. – Präs. Marketing F 16–17 · Buch 2 S. 199–200
+- **Promotion** (Kommunikationspolitik) = **Werbung**, **Verkaufsförderung** (unterstützt den Verkauf direkt: Gutschein, Gewinnspiel, Händlerschulung), **PR** (Firma positiv darstellen, nach außen und innen), **persönlicher Verkauf**; dazu **Sponsoring** und **Product-Placement** – PR, Sponsoring, Product-Placement ohne direkten Kaufaufruf. Werbegrundsätze: wirksam, wahr, klar, wirtschaftlich · **Werbeplan**: Ziel, Zielgruppe, Botschaft, Werbemittel/-träger, Etat, Gebiet, Zeit, Erfolgskontrolle · informativ ↔ suggestiv, Einführungs- ↔ Erhaltungswerbung · **AIDA** = Attention, Interest, Desire, Action. – Präs. Marketing F 18–22 · Präs. Kunde–Kredit S. 14 · Vortragsgrundlage ¶66 · Buch 2 S. 201–213, 254
+- **E-Mail-Werbung** nur mit **vorheriger ausdrücklicher Einwilligung**; Ausnahme Bestandskunden bei ähnlichen eigenen Waren, solange kein Widerspruch. – Präs. Marketing F 20 · Buch 2 S. 205–206 · § 7 Abs. 2 Nr. 2, Abs. 3 UWG
+- ⚠ Buch: Werbegeschenke bis **35 €** absetzbar – richtig seit 2024: **50 €** netto je Kunde und Jahr. – Buch 2 S. 211 · Präs. Marketing F 21 · § 4 Abs. 5 Nr. 1 EStG
+- **Place:** Ziel **5 R** · **direkt** (eigenes Vertriebsnetz, teuer) ↔ **indirekt** über **Absatzmittler** (übernehmen Werbung, Lager, Auslieferung). **Absatzmittler** = alle, die zwischen Hersteller und Kunde verkaufen oder vermitteln: **Groß- und Einzelhandel** sowie die **Handelsvermittler** Kommissionär, Handelsvertreter, Makler – nur der **Reisende** nicht (angestellt). **E-Commerce** = Handel über das Internet (2022 jeder 7. Euro online); **B2B**, **B2C**, **C2C** (B = Firma, C = Verbraucher, A = Behörde) · **Outbound** (Firma spricht aktiv an) ↔ **Inbound** (Kunde findet die Firma). – Präs. Marketing F 23, 25 · Präs. Vertragsrecht S. 9 · Vortragsgrundlage ¶57, 95–96, 114, 120 · Buch 2 S. 213–217, 229–232
+
+| Wer verkauft? | Name | Rechnung | Besonderheit |
+|---|---|---|---|
+| Groß-/Einzelhandel | eigener | eigene | kauft die Ware selbst |
+| **Kommissionär** | **eigener** | **fremde** | Unverkauftes geht zurück |
+| **Handelsvertreter** | fremder | fremde | selbstständig, Provision (§ 84 HGB) |
+| **Handelsmakler** | – | – | vermittelt nur, Provision |
+| **Reisender** | Firma | Firma | **angestellt** → direkter Absatz, **kein** Absatzmittler |
+
+Fundstellen: Präs. Marketing F 24 · Buch 2 S. 213–214 · Rechenbeispiel Reisender (1.200 € + 4 %) vs. Vertreter (16 %): gleich teuer bei **10.000 €** Umsatz, darunter Vertreter billiger – Vortragsgrundlage ¶111 · Buch 2 S. 215 Aufg. 3b
+
+- ⚠ **Werbemittel** (Spot, Plakat) ≠ **Werbeträger** (Fernsehen, Litfaßsäule) · **Handelsvertreter** (ständig für eine Firma, in deren Namen) ≠ **Handelsmakler** (vermittelt nur) · **PR** ist **kein** eigenes P (gehört zu Promotion) · **E-Commerce** ≠ **E-Business** (alle elektronischen Geschäftsprozesse). – Präs. Marketing F 19, 24 · Vortragsgrundlage ¶184, 188 · Buch 2 S. 201–202, 214, 219
+- 🎯 Unterricht: „5 Phasen ab Einführung“ – **Klausur:** Einführung bis Niedergang nennen, Entwicklung kommt davor. – Präs. Marketing F 13 · Buch 2 S. 194
+- Prüfung: LF 1 „Marktstruktur der Branche analysieren, Markt- und Kundenbeziehungen“, AP2 WiSo (gebundene Aufgaben: zuordnen, ankreuzen); Tiefe T1. – R §2 LF 1, §4.4
+
+## 172. 2. Verkaufen und Verträge – vom ersten Kontakt bis zum Service
+
+- Überblick: Die Präsentationen dazu wurden im Unterricht nur oberflächlich besprochen → Begriffe kennen und zuordnen. Vollmachten (wer darf Verträge schließen?): Kapitel 160.
+- **Absatzprozess** (4 Phasen): **Geschäftsanbahnung** (Werbung, Anfrage, Beratung – unverbindlich) → **Vertragsabschluss** (= **Verpflichtungsgeschäft**: beide versprechen) → **Herstellung/Bereitstellung** → **Erfüllungsgeschäft** (liefern, annehmen, bezahlen). – Präs. Kunde–Kredit S. 3 · Buch 2 S. 239–240
+- ⚠ Unterricht: „Absatzvorbereitung – Absatzanbahnung – Vertragsabschluss – Auftragsabwicklung“ – richtig ist die Buch-Reihenfolge oben. – Präs. Vertragsrecht S. 13 · Buch 2 S. 239–240
+- **TCO** (Total Cost of Ownership) = **alle** Kosten, nicht nur der Kaufpreis; Buchbeispiel: neue Software beim Kauf 30.000 € billiger, insgesamt 11.000 € teurer (140.000 ↔ 129.000 €). – Präs. Kunde–Kredit S. 5 · Buch 2 S. 243
+- **AIDA** = Attention, Interest, Desire, Action; **AIDCAS** + Confidence (Vertrauen) + Satisfaction (Zufriedenheit). **Ausschreibung** (oft Behörde): **öffentlich** (jede Firma) · **beschränkt** (ausgewählte Firmen) · **freihändige Vergabe** (formlos, Eile/kleiner Auftrag). – Präs. Kunde–Kredit S. 14, 16 · Buch 2 S. 241, 254, 257–258
+- **UWG** verbietet irreführende Werbung, **Lockvogel**, Angst/Mitleid ausnutzen, **Schleichwerbung**, Werbeanrufe ohne Erlaubnis; erlaubt: Mengenbegrenzung, Sonderangebote/Räumungsverkauf, wahre Preisvergleiche, Gewinnspiele ohne Kaufzwang. Folgen: Abmahnung, Klage, Bußgeld. – Präs. Kunde–Kredit S. 15 · Buch 2 S. 255–256 · § 7 UWG
+- **Kaufvertrag** = zwei passende **Willenserklärungen**: **Antrag** + **Annahme** (Antrag vom Verkäufer = Angebot oder vom Käufer = Bestellung). **Verkäufer:** mangelfrei und rechtzeitig übergeben, **Eigentum** verschaffen · **Käufer:** annehmen, **zahlen**. – Präs. Beschaffung F 11 · Buch 2 S. 273–274 · §§ 145, 433 BGB
+- **Angebot** an eine bestimmte Person = **verbindlich**, außer **Freizeichnung** („freibleibend“, „ohne Gewähr“). Annahme rechtzeitig und **unverändert**, sonst **neuer Antrag**. **Mindestbestandteile:** Verkäufer, Käufer, Menge, Art und Qualität, Preis (Liefer-/Zahlungsbedingungen = sonstige). – Präs. Beschaffung F 8–9 · Buch 2 S. 273 · §§ 147, 150 BGB
+- ⚠ **Anpreisung** (Katalog, Anzeige, Schaufenster, Prospekt – an **alle**) = **kein** Angebot ≠ **Angebot** (an dich, verbindlich). ⚠ Unterricht: Pflichtinhalte „Preis, Menge, Liefer- und Zahlungsziel“ – richtig: Liste oben. – Präs. Beschaffung F 8 · Präs. Vertragsrecht S. 12 · Buch 2 S. 273
+
+| Kaufvertragsart | Besonderheit |
+|---|---|
+| Kauf **nach** Probe | Lieferung muss dem **Muster** entsprechen |
+| Kauf **zur** Probe | **kleine** Menge zum Testen |
+| Kauf **auf** Probe | ausprobieren und zurückgeben (§ 454 BGB) |
+| Bestimmungskauf | Details (z. B. Farbe) **später** bestimmen (§ 375 HGB) |
+| Terminkauf · **Fixkauf** | vereinbarter Termin · Termin **fest und entscheidend** (zu spät → Rücktritt ohne Nachfrist, § 323 Abs. 2 Nr. 2 BGB) |
+| Kauf auf Abruf | Ware abrufen, **wann** man sie braucht |
+
+Fundstellen: Präs. Beschaffung F 19–20 · Buch 2 S. 279
+
+- **AGB** = vorformulierte Bedingungen für viele Verträge; gegenüber Verbrauchern nur wirksam bei ausdrücklichem **Hinweis**, Möglichkeit zum **Lesen**, **Einverständnis**. **Einzelabsprachen gehen vor**; unangemessen benachteiligende Klausel = **unwirksam**. – Präs. Beschaffung F 32 · Buch 2 S. 285 · §§ 305 Abs. 2, 307 BGB
+- **Gewährleistung** = Gesetz, **2 Jahre** ab Übergabe (gebrauchte Ware an Verbraucher: auf 1 Jahr kürzbar, nur ausdrücklich und gesondert vereinbart) ≠ **Garantie** (freiwillig, zusätzlich, oft Hersteller) ≠ **Kulanz** (freiwilliges Entgegenkommen). **Beweislastumkehr:** Mangel im **ersten Jahr** → vermutet, er war schon da; Verkäufer muss Gegenteil beweisen. – Buch 2 S. 278 · §§ 438 Abs. 1 Nr. 3, 443, 476 Abs. 2, 477 Abs. 1 BGB
+- ⚠ Buch und Unterricht: Beweislastumkehr „6 Monate“ – richtig seit 2022: **1 Jahr**. – Präs. Beschaffung F 18 · Buch 2 S. 278 · § 477 Abs. 1 BGB
+- Ohne Absprache **sofort** zahlen; **Skonto** = Abzug bei schneller Zahlung. **Verzugszins** pro Jahr: Basiszinssatz **+ 5 Prozentpunkte** (Verbraucher beteiligt) · **+ 9 Prozentpunkte** (nur Unternehmen); Basiszinssatz seit 01.07.2026 **1,52 %** (Bundesbank, zum 1.1. und 1.7.). Beispiel: 10.000 € zwischen Firmen → 10,52 % = 1.052 € pro Jahr. – Präs. Beschaffung F 17 · Buch 2 S. 275, 277 · §§ 247, 271, 288 BGB · Bundesbank
+- ⚠ Buch und Unterricht: „höchstens 5 % / 8 % über Basiszins“ – richtig: **5 bzw. 9 Prozentpunkte über** dem Basiszinssatz. – Präs. Beschaffung F 17 · Buch 2 S. 277 · § 288 BGB
+- **Fernabsatz** = Vertrag ohne Treffen (Onlineshop), nur bei **Verbrauchern** (B2C): Informationspflicht (Gesamtpreis, Versandkosten, Widerrufsrecht) · **Button** „zahlungspflichtig bestellen“ · **Widerruf 14 Tage** ohne Grund ab Erhalt (muss erklärt werden) · ohne Belehrung spätestens **12 Monate + 14 Tage** · Ausnahmen: nach Kundenwunsch angefertigt, schnell verderblich, **entsiegelte** Software. – Präs. Vertragsrecht S. 10–11 · Buch 2 S. 237–238 · §§ 312c, 312g, 312j, 355, 356 BGB
+- **Servicearten:** Bring-in · **Door-to-Door** (defektes Gerät wird **sofort gegen ein Ersatzgerät getauscht** – an der Haustür, ohne Beratung/Installation) · **Desk-to-Desk** (ebenfalls **Tausch**, aber am Arbeitsplatz, mit Beratung/Installation) · Express. **Abrechnung:** Stunden, Leistung, Festpreis, Wartungsvertrag. **SLA** (Service Level Agreement) = **messbare** Zielwerte + Grundbetrag mit **Bonus/Malus**. – Präs. Kunde–Kredit S. 17 · Präs. Beschaffung F 22–23 · Buch 2 S. 242, 280–281
+- **Leasing** = nutzen gegen Raten, Eigentümer ist die Leasinggesellschaft; Leasingnehmer wartet und trägt Verlustrisiko → kein reiner Mietvertrag. **Operating** (kurz, kündbar, Risiko beim Leasinggeber) · **Financial** (lange, feste Grundlaufzeit) · **Sale-and-lease-back** (eigene Geräte verkaufen und zurückleasen). Buchbeispiel: ca. **7 % teurer** als Darlehen, aber keine Kreditsicherheiten nötig. – Präs. Beschaffung F 24–31 · Buch 2 S. 281–284
+- Prüfung: LF 1 „Markt- und Kundenbeziehungen“, LF 2 „Kaufvertrag, Beschaffungsprozess“, AP2 WiSo „Kaufvertrag“; Tiefe T1. – R §2 LF 1, LF 2, §4.4
+
+## 173. 3. Preis, Geld, Einkauf – Kalkulation, Finanzierung und Beschaffung
+
+- Überblick: Die Präsentationen dazu wurden im Unterricht nur oberflächlich besprochen → Begriffe kennen, Zweck nennen, je ein einfaches Beispiel. Umsatz, Gewinn: Kapitel 145; Unternehmensbereiche: Kapitel 136; Leasing: Kapitel 172.
+- **Kalkulation** = ausrechnen, welcher Preis die Kosten deckt und Gewinn bringt. **Handel:** **Bezugspreis** (Einstandspreis = Einkaufspreis − Rabatt − Skonto + Bezugskosten wie Fracht) + **Handlungskosten** (Miete, Personal, Verwaltung) = **Selbstkosten** + Gewinn + Kundenskonto, Vertreterprovision, Kundenrabatt = **Listenverkaufspreis** (Buchbeispiel: **232,06 €**). **Hersteller (Fertigungskalkulation):** Material- + Fertigungskosten = **Herstellkosten** + Verwaltungs- und Vertriebskosten = Selbstkosten. – Präs. Kunde–Kredit S. 18–19 · Buch 2 S. 259, 262, 288
+- **Fixe Kosten** = fallen immer an (Miete, Abschreibungen) ≠ **variable Kosten** = steigen mit jedem Stück (Material, variable Löhne). **Deckungsbeitrag je Stück** = Verkaufspreis − variable Kosten je Stück. **Gewinnschwelle** (Break-even-Point) = Fixkosten ÷ Deckungsbeitrag je Stück, aufrunden. Buchbeispiel: 130.000 € ÷ (2.900 − 1.200 €) = 76,5 → ab dem **77. PC** alle Kosten gedeckt. – Präs. Kunde–Kredit S. 21 · Buch 2 S. 263
+
+| | **Eigen**finanzierung (wem gehört's? Eigentümern) | **Fremd**finanzierung (geliehen) |
+|---|---|---|
+| **Innen**finanzierung (aus der Firma) | einbehaltene Gewinne = **Selbstfinanzierung**, Rücklagen | **Rückstellungen** (künftige, ungewisse Zahlungen, z. B. Steuern) |
+| **Außen**finanzierung (von außen) | **Beteiligung** (neue Teilhaber) | **Kredit**; Sonderformen Leasing, Factoring |
+
+Fundstellen: Präs. Kunde–Kredit S. 24 · Buch 2 S. 266–267 · Innenfinanzierung auch durch Abschreibungen und Verkauf von Vermögen (Buch 2 S. 266) · Rückstellungen: Buch zählt sie zur Innenfinanzierung, nicht zum Eigenkapital; Einordnung als Fremdkapital = Lernhilfe
+
+- ⚠ **Eigen**finanzierung ≠ **Innen**finanzierung: Beteiligung ist eigen, kommt aber **von außen**; Bankkredit = fremd **und** außen. ⚠ **Rücklage** (einbehaltener Gewinn → Eigenkapital) ≠ **Rückstellung** (ungewisse künftige Zahlung → Fremdkapital). – Buch 2 S. 266 · Lernhilfe
+- **Darlehen** = fester Betrag für bestimmte Zeit (≠ **Kontokorrentkredit**: Konto darf ins Minus, kurzfristig). **Fälligkeitsdarlehen:** alles am Ende, vorher nur Zinsen · **Ratendarlehen** (Tilgungsdarlehen): Tilgung jedes Jahr gleich → Rate **sinkt** · **Annuitätendarlehen:** Rate (Zins + Tilgung) **bleibt gleich**, Zinsanteil sinkt, Tilgungsanteil steigt. – Präs. Kunde–Kredit S. 25 · Buch 2 S. 267–268
+- ⚠ Unterricht: „Annuität = gleiche Rate“, gezeigt aber 5.000 / 5.000 / 7.301 € – das Beispiel hatte eine Schlusszahlung; nur die letzte Zahlung wird an die Restschuld angepasst. – Präs. Kunde–Kredit S. 26 · Buch 2 S. 268–269
+- **Kreditsicherung:** ohne Sicherheit = **Blankokredit**. **Personalsicherheit** (Person haftet): **Bürgschaft** · **Realsicherheit** (Sache haftet): **Sicherungsübereignung** (Bank wird Eigentümerin, Firma nutzt weiter), **Grundschuld** (Recht am Grundstück, Grundbuch); weitere: Zession, Pfand, Hypothek, Eigentumsvorbehalt. – Präs. Kunde–Kredit S. 27 · Buch 2 S. 270
+- **ERP** (Enterprise Resource Planning) = **eine** Software mit gemeinsamen Daten für alle Bereiche: Personal (HRM), Kunden/Verkauf (CRM), Produktion (MRP), Lieferkette/Einkauf/Lager (SCM), Finanzen (FRM); Anbieter z. B. SAP. – Präs. Beschaffung F 3–5 · Buch 2 S. 271–272
+- **ABC-Analyse** (Einkauf): **A** = wenig Menge, **hoher Wert** (PC-Systeme, Drucker) → genau verhandeln, Angebote vergleichen · **B** = dazwischen · **C** = viel Menge, geringer Wert (Verbrauchsmaterial) → einfach bestellen. – Präs. Beschaffung F 38 · Buch 2 S. 288
+- **Mindestbestand** (Sicherheits-, „eiserner“ Bestand) = Notreserve · **Meldebestand** (Bestellpunkt) = jetzt bestellen; = Tagesverbrauch × Wiederbeschaffungszeit + Mindestbestand (12,5 × 4 + 50 = **100 Stück**) · **Höchstbestand** = Mindestbestand + Bestellmenge. – Präs. Beschaffung F 41–42 · Buch 2 S. 290
+- **Angebotsvergleich:** **quantitativ** = Bezugspreis ausrechnen, der billigste gewinnt ≠ **qualitativ** = auch Qualität, Design, Lieferzeit, Service → **wirtschaftlichstes** Angebot, Werkzeug **Nutzwertanalyse**: Kriterien festlegen → gewichten (zusammen 100 %) → benoten → Note × Gewicht → addieren. Buchbeispiel (Preis 40 %, Qualität 60 %, Schulnoten): Summen 225 / **215** / 280 → der Billigste verliert. – Präs. Beschaffung F 50–51 · Buch 2 S. 298–299
+- ⚠ **Noten** → **kleinste** Summe gewinnt ≠ **Punkte** (viel = gut) → **größte** Summe gewinnt. – Buch 2 S. 299
+- Prüfung: LF 2 „Angebotsvergleich quantitativ/qualitativ, Lieferantenauswahl, Kalkulation, Beschaffungsprozess“, AP1 (Kalkulation, Nutzwertanalyse, Angebotsvergleich); Tiefe T1. – R §2 LF 2, §3.3
+
+## 163. 1. Bedürfnis, Bedarf, Nachfrage – vom Wunsch zum Kauf
+
+- **Bedürfnis** = Gefühl eines Mangels mit dem Wunsch, ihn zu beseitigen (Knappheit: Kapitel 150). – Buch 2 S. 25 · Vorkurs WISO §1
+- **Kaufkraft** = das Geld, um etwas zu kaufen · **Kaufentschluss** = sich entscheiden, es wirklich zu kaufen. – Buch 2 S. 24–25
+- **Bedarf** = Bedürfnis, das auf ein **bestimmtes Gut** gerichtet ist und **bezahlt werden kann** (Bedürfnis + Kaufkraft); entschieden ist noch nichts. – Buch 2 S. 23, 25 · Vorkurs WISO §1
+- **Nachfrage** = Bedarf, der durch den **Kaufentschluss am Markt** wirksam wird (kaufen, bestellen, bezahlen; Markt: Kapitel 151). Drei Bausteine: **Kaufwille + Kaufentschluss + Kaufkraft**. – Buch 2 S. 24–25 · Vorkurs WISO §1
+- Kette: **Bedürfnis** → (+ bestimmtes Gut, + Kaufkraft) → **Bedarf** → (+ Kaufentschluss) → **Nachfrage**. Nicht jedes Bedürfnis wird Bedarf, nicht jeder Bedarf Nachfrage. – Buch 2 S. 24–25 · Vorkurs WISO §1
+- ⚠ Buch 2: Bedarf schon, sobald das Bedürfnis auf ein bestimmtes Gut konkretisiert ist; Kaufkraft erst bei der Nachfrage. **Für die Klausur gilt der Unterricht:** Bedarf = Bedürfnis + Kaufkraft. – Buch 2 S. 23, 25 · Vorkurs WISO §1
+- 🎯 Faustregel: **kein Geld = Bedürfnis · Geld da, nicht bestellt = Bedarf · bestellt/bezahlt = Nachfrage.** – Vorkurs WISO §1
+- ⚠ **Bedürfnis** (nur Wunsch, auch ohne Geld) ≠ **Bedarf** (Wunsch **mit** Geld, auf ein bestimmtes Gut gerichtet) – Unterschied ist die **Kaufkraft**. – Vorkurs WISO §1
+- Wirtschaftlich interessant nur, wenn: (1) mit einem **Gut** erfüllbar (Liebe nicht), (2) **knappe** Güter (freie wie Luft, Tageslicht nicht), (3) **Kaufkraft** vorhanden und Wille, sie auszugeben → erst dann Nachfrage, Unternehmen produzieren. – Buch 2 S. 25
+
+| sortiert nach … | Arten | Beispiele |
+|---|---|---|
+| **Dringlichkeit** | **Existenz**bedürfnisse (lebensnotwendig) · **Kultur**bedürfnisse (durch Bildung und Gesellschaft) · **Luxus**bedürfnisse (über das Übliche hinaus) | Essen, Wohnung · Bildung, Smartphone · Sportwagen, teurer Schmuck |
+| **Art der Befriedigung** | **Individual**bedürfnisse (jeder für sich) · **Kollektiv**bedürfnisse (von der Gemeinschaft erfüllt) | Schuhe, Reise · Schule, Polizei, Müllabfuhr |
+
+Fundstellen: Buch 2 S. 22 · Vorkurs WISO §1 · Zuordnung hängt von Zeit, Ort und Person ab (Vorkurs WISO §1).
+
+- **Was beeinflusst die Nachfrage?** Geld (ersatzweise Kredit) · Dringlichkeit des Bedürfnisses · Kaufstimmung · Attraktivität des Angebots (Qualität, Preis) · Bequemlichkeit des Bezugs; Vorkurs zusätzlich: **Preis des Gutes** und **Preise anderer Güter**. – Buch 2 S. 24 · Vorkurs WISO §1
+- ⚠ **Lagerbestände beim Händler** sind **kein** Einflussfaktor der Nachfrage – sie betreffen das **Angebot**. – Vorkurs WISO §1
+- Weiter: **Güter** = Mittel, die Bedürfnisse erfüllen (Kapitel 164). – Ü-B Aufg. 3
+- Prüfung: AP2 WiSo, gebundene Aufgaben – Begriffe unterscheiden, Fall zuordnen; Thema in einer echten IHK-Prüfung gefragt (WiSo 2015 Aufg. 21). – R §4.4 · IHK-Prüfung 2015 Aufg. 21
+
+## 164. 2. Güter – was Bedürfnisse stillt: Güterarten und die vier Kriterien
+
+- **Güter** = alle Mittel, mit denen menschliche Bedürfnisse erfüllt werden können; dadurch stiften sie dem Menschen **Nutzen** (Wortlaut Übungsklausur). Ein Gut muss nicht anfassbar sein (auch eine Beratung). – Ü-B Aufg. 3 · Buch 2 S. 26 · Folie Güter S. 10–11
+- **Knappe Güter** = begrenzt vorhanden, haben einen **Preis**; auch **wirtschaftliche Güter**, nur mit ihnen befasst sich die Wirtschaft (Laptop, Brot) · **freie Güter** = im Überfluss, Bereitstellung kostet nichts (Atemluft, Sonnenschein, Tageslicht). **Trinkwasser** war frei, ist heute aufbereitet → knapp. – Folie Güter S. 3 · Buch 2 S. 25–26 · Vorkurs WISO §1
+- **Materiell** = fassbar (Laptop, Mehl) · **immateriell** = nicht fassbar, zwei Arten: **Dienstleistungen** (Leistungen, die Nutzen bringen, z. B. Beratung; Herstellen und Verbrauchen gleichzeitig, nicht lagerbar) und **Rechte** (Ansprüche, Befugnisse, z. B. **Patente, Lizenzen**). – Folie Güter S. 4–5, 10–11 · Vorkurs WISO §1
+- **Produktionsgüter** = vom **Unternehmen geschäftlich** genutzt (Buch 2: **Investitionsgüter**) · **Konsumgüter** = vom **Endverbraucher privat** genutzt. Entscheidend ist die **Verwendung**, nicht das Ding (Laptop in der Firma = Produktionsgut, zu Hause = Konsumgut). – Folie Güter S. 6–7 · Buch 2 S. 26 · Buch S. 77 · Vorkurs WISO §1
+- **Gebrauchsgüter** = **mehrmals** verwendbar (Telefon, Bürostuhl) · **Verbrauchsgüter** = **einmal** verwendet (Mehl, Druckerpapier, Strom). Beide gibt es bei Produktions- **und** Konsumgütern. – Folie Güter S. 8–9 · Buch 2 S. 26 · Vorkurs WISO §1
+- ⚠ Buch 2: Gebrauchs-/Verbrauchsgüter nur bei Konsumgütern. **Für die Klausur gilt die Folie:** bei beiden. – Buch 2 S. 26 · Folie Güter S. 8
+- ⚠ **Ge**brauchsgut (mehrmals) ≠ **Ver**brauchsgut (einmal, danach weg); der Preis zählt nicht. Materielles Gut bekommt **immer zwei** Etiketten (Produktions-/Konsumgut **und** Gebrauchs-/Verbrauchsgut), z. B. Shampoo zu Hause = Konsumgut + Verbrauchsgut. ⚠ Software-Lizenz ist **immateriell (Recht)**. – Folie Güter S. 7, 9, 11 · Vorkurs WISO §1
+
+| Kriterium | Frage | Güterarten |
+|---|---|---|
+| **Beschaffenheit** | anfassbar? | materiell ↔ immateriell |
+| **Nutzungsdauer** | wie oft nutzbar? | Gebrauchsgut ↔ Verbrauchsgut |
+| **Verwendungszweck** | wer nutzt es wofür? | Produktionsgut ↔ Konsumgut |
+| **Verfügbarkeit** | genug für alle? | knappes ↔ freies Gut |
+
+Fundstellen: Folie Güter S. 3–12 (S. 12 nennt die vier Kriterien; Zuordnung zu den Güterarten aus den Folien davor, Lernhilfe) · Ü-B Aufg. 4 · Merkhilfe: „**B**itte **n**icht **v**iel **v**ergessen“ (Lernhilfe)
+
+- ⚠ Buch 2 nennt **fünf** Kriterien (Beschaffenheit, Ort und Zweck, Beziehung zueinander, Knappheit, Ausschließbarkeit). **Für die Klausur gilt die Folie mit vier.** – Buch 2 S. 26 · Folie Güter S. 12 · Ü-B Aufg. 4
+- Einordnen: Glätteisen im Friseursalon = Produktions- + Gebrauchsgut, bei Privatkundin = Konsum- + Gebrauchsgut · Packtisch im Lager = Produktions- + Gebrauchsgut · Versandkartons = Produktions- + Verbrauchsgut · Beratung, Paketzustellung = Dienstleistung. – Vorkurs WISO §1
+- 🎯 Übungsklausur „Aufgabe B“: drei Aufgaben zu Gütern = **50 von 100 Punkten** – Güter definieren und Güterarten nennen (15 P.), die **4 Kriterien** nennen (20 P.), Verbrauchsgüter ankreuzen (15 P.; Lösung: **Mehl, Apfelschorle, Aspirin** – Telefon ist Gebrauchsgut). – Ü-B Aufg. 3–5 · Folie Güter S. 9
+- Prüfung: LF 1 · AP2 WiSo, gebundene Aufgaben (Gut nach Verwendung einordnen) – Liste nennen, Güter zuordnen. – R §4.4
+
+## 174. 3. Unternehmensführung – der Prozess der Führung in vier Phasen
+
+- **Unternehmensführung** = planende, leitende und kontrollierende Arbeit der Firmenleitung, auch das Führen der Mitarbeitenden; Buch 2: **dispositiver Faktor** = Leitung, Planung, Organisation, Kontrolle. Wer führt, gehört zum **Management** (Kapitel 159). – bpb „Führung“ · Buch 2 S. 31, 139
+- Folie „Aufgaben der Unternehmensführung“: **1. Prozess der Führung · 2. Führungskräfte**. – Folie Unternehmensführung (Unterricht 16.12.)
+- **Prozess der Führung** = **4 Phasen** als Pfeil: **Initiierung → Entscheidung → Umsetzung → Kontrolle**. – Folie Prozess der Führung (Unterricht 16.12.)
+
+| Phase | Inhalte laut Folie |
+|---|---|
+| **1 Initiierungsphase** (anstoßen) | Wahrnehmung von **Signalen** · Anstoß von Entscheidungsprozessen zur Lösung von Problemen |
+| **2 Entscheidungsphase** | **Alternativensuche** · **Bewertung** der Handlungsalternativen · **Auswahl** von Handlungsalternativen · Vorbereitung zur Umsetzung |
+| **3 Umsetzungsphase** | **Operationalisierung** der Handlungsalternativen (so konkret machen, dass man danach handeln kann: wer, was, bis wann) · Umsetzung in **Programme und Maßnahmen** · **gegebenenfalls** (nur wenn nötig) Anpassung von **Strukturen, Systemen und Prozessen** |
+| **4 Kontrollphase** | **Feststellung** der erzielten Ergebnisse · **Vergleich mit Zielsetzungen** (Ist gegen Soll) |
+
+Fundstellen: Folie Prozess der Führung (Unterricht 16.12.; auch Folien Klausurvorbereitung „Allgemeine BWL“ S. 64–65) · „operationalisiert“ vgl. Buch S. 289 (dort für Ziele)
+
+- **Signal** = Hinweis, dass etwas zu tun ist (z. B. Beschwerden, sinkender Umsatz). Weicht das Ergebnis in der Kontrolle vom Ziel ab, ist das wieder ein Signal. – Folie Prozess der Führung · Lernhilfe
+- ⚠ „Angebote vergleichen“ = **Bewerten** von Alternativen (Entscheidungsphase) ≠ **Kontrolle** (Ergebnis mit dem **Ziel** vergleichen). – Folie Prozess der Führung
+- **Führungskräfte** – vier Stichworte auf der Folie: **Eigentum, Führung, Entscheidungseignung, Bewusstheit**. Die Folie erklärt sie nicht → **für die Klausur als Liste nennen**. Hintergrund: Wer eine Firma besitzt, muss sie nicht selbst führen; Eigentümer geben Eigenkapital, das Management leistet leitende Arbeit. – Folie Unternehmensführung · bpb „Management“ · Buch S. 286
+- ⚠ **Prozess der Führung** ≠ **Managementkreislauf** (Kapitel 159): beide 4 Teile, aber Prozess der Führung = Initiierung, Entscheidung, Umsetzung, Kontrolle, **beginnt mit Signal**, Form **Pfeil** · Managementkreislauf = **Zielvorgabe/Zielvereinbarung, Planung, Organisation der Durchführung, Kontrolle**, **beginnt mit Ziel**, Form **Kreis**. „Entscheiden“ (oft eigener Schritt nach der Planung) ist beim Kreislauf nur **Zusatzwissen**. – Folie Prozess der Führung · Ü-A Aufg. 14–15 · bpb „Führung“
+- 🎯 **Klausurhinweis:** Übungsklausur B, Aufg. 1 fragt nach den **Teilprozessen des Managementkreislaufs** → die **vier Begriffe** des Kreislaufs nennen, **nicht** die vier Phasen. – Ü-B Aufg. 1 · Ü-A Aufg. 14
+- Prüfung: LF 1 „Aufbauorganisation“ (Unternehmensführung) · AP2 WiSo „Aufbau und Organisation des Betriebs“ (gebundene Aufgaben): vier Phasen mit Inhalten nennen, Tätigkeiten einer Phase zuordnen, vom Managementkreislauf abgrenzen. – R §4.4
+
+## 175. 4. Führungsstile – autoritär, kooperativ, Laissez-faire, situativ
+
+- **Führungsstil** = „stabiles Verhaltensmuster“ der Führung: die gleichbleibende Art, wie eine Führungskraft mit ihren Leuten umgeht. – Buch 2 S. 139
+- Folie: **sechs** Stile, von **viel Kontrolle** durch den Chef zu **viel Freiheit** für die Mitarbeitenden: **autoritär → patriarchalisch → bürokratisch → charismatisch → kooperativ → Laissez-faire**. Patriarchalisch, bürokratisch, charismatisch nennt die Folie nur mit Namen und Platz → **für die Klausur Namen und Reihenfolge** nennen können. – Folie Führungsstile (Unterricht 16.12.; auch Folien Klausurvorbereitung „Allgemeine BWL“ S. 66–68)
+
+| | **autoritär** (auch **autokratisch**) | **kooperativ** |
+|---|---|---|
+| Merkmale | Vorgesetzter **entscheidet allein**; Mitarbeitende müssen hinnehmen und umsetzen; Vorschläge und andere Meinungen **unerwünscht**; Vorgesetzter **distanziert** · Buch: Arbeit nach **Weisungen**, **laufend überprüft** | Vorgesetzter **entscheidet zusammen** mit den Mitarbeitenden; **delegiert** in gewissem Rahmen Verantwortung; Vorschläge **erwünscht**, andere Meinungen akzeptiert; sieht sich als **Teammitglied** · Buch: ständiger Informationsaustausch, eigenverantwortlich, kontrolliert werden vor allem die **Ergebnisse** |
+| Vorteile | **schnelle Entscheidungen**, **einheitliche Linie** · Buch: klare Anweisungen, eine eindeutige Person entscheidet | **höhere Motivation**, gute Ideen gehen nicht unter, starke Bindung an die Firma, **fundiertere** Entscheidungen, **geringe Fluktuation** |
+| Nachteile | **demotivierend**, schlechtes Betriebsklima, **hohe Fluktuation**, Vorgesetzter **überlastet**, Denkfähigkeit der Mitarbeitenden **ungenutzt** · Buch: Fehlentscheidungen und Warten bei überfordertem Chef, Ratlosigkeit, wenn er fehlt | **Entscheidungen dauern länger** (lange Diskussionen); Mitarbeitende müssen **qualifiziert** sein und **aktiv mitmachen** |
+
+Fundstellen: Folie Führungsstile (Vergleichstabelle, Unterricht 16.12.) · Buch 2 S. 139–140 · **Fluktuation** = wie oft Leute kündigen und neue kommen
+
+- **Laissez-faire** (ganz rechts auf der Treppe) = **größtmögliche Freiheit**, jeder handelt, wie er will; nur gut, wenn **alle sehr verantwortungsbewusst** sind; endet oft im **Chaos** (schlechte Arbeit, unzufriedene Mitarbeitende). – Folie Führungsstile · Buch 2 S. 139
+- **Situativ** = es gibt **keinen allgemein besten** Stil → Vorgesetzter passt den Stil **flexibel** an jede Person an: nach **Fähigkeiten, Erfahrung, Reifegrad**. Vorteile: hohe **Flexibilität**, Mitarbeitende im **Mittelpunkt**, bessere **Produktivität** · Nachteile: **Unsicherheit** für Mitarbeitende, **viel Verantwortung** für die Führungskraft, **langfristige Ziele** können untergehen, Wirkung **nicht wissenschaftlich belegt** („keine empirische Validität“). – Folien Führungsstile, Situativer Führungsstil
+- **Reifegradmodell** (Folie, nach Reifegrad niedrig → hoch): **Stil 1 diktieren** (genau sagen, was zu tun ist) · **2 trainieren** (anleiten und ermutigen) · **3 partizipieren** (mitentscheiden lassen, unterstützen) · **4 delegieren** (Aufgabe ganz abgeben). – Folie Situativer Führungsstil · Erklärungen: Lernhilfe nach Hersey/Blanchard
+- ⚠ **Delegieren** (Stil 4: gezielt an eine erfahrene Person, nur bei hohem Reifegrad) ≠ **Laissez-faire** (alle machen, was sie wollen, egal wie erfahren) ≠ **kooperativ** (Chef und Team entscheiden gemeinsam). – Folien Führungsstile, Situativer Führungsstil · Buch 2 S. 139
+- ⚠ **Autoritär** (fester Stil, Chef entscheidet immer allein) ≠ **Stil 1 diktieren** (nur für neue, unerfahrene Leute, später wechselt der Stil). – Folien Führungsstile, Situativer Führungsstil
+- Buchaufgabe: **zwei Vor- und zwei Nachteile des kooperativen Stils** nennen (z. B. höhere Motivation, geringe Fluktuation · längere Entscheidungen, Mitarbeitende müssen qualifiziert sein). – Buch 2 S. 141 · Folie Führungsstile
+- Prüfung: LF 1 (Unternehmensführung, Aufbauorganisation) · AP2 WiSo „Aufbau und Organisation des Betriebs“ (gebundene Aufgaben): Stile erkennen, vergleichen, Vor- und Nachteile zuordnen. – R §4.4
+
+## 176. 5. Veränderung im Team – die Kübler-Ross-Kurve
+
+- **Kübler-Ross-Kurve** (engl. *change curve*) = zeigt, wie Menschen eine **Veränderung** erleben, Schritt für Schritt: erst kurz hoch, dann **abwärts** bis zum Tiefpunkt, dann wieder **aufwärts**. Achse: Wie stark glaubt man, die Veränderung **beeinflussen zu können**? – Folie Unternehmensführung (Grafik rechts, Unterricht 16.12.) · Bilder der Kurve (Unterricht 16.12.)
+
+| Abschnitt | Stationen (deutsche Folie, 8 Stück) |
+|---|---|
+| **Anfang** | 1 **Schock** · 2 **Verneinen** („Das kann nicht sein!“) |
+| **Hauptteil** | 3 **Wut** · 4 **Verhandeln** (das Alte retten wollen) · 5 **Akzeptanz** (**Tiefpunkt**) · 6 **Überlegung** |
+| **Auflösung** | 7 **Wahl** · 8 **Integration** (das Neue gehört dazu) |
+
+Fundstellen: Folie Unternehmensführung (auch Folien Klausurvorbereitung „Allgemeine BWL“ S. 64) · Bild der Kurve, deutsch (Unterricht 16.12.) · Merkhilfe: S – V – W – V – A – Ü – W – I (Lernhilfe)
+
+- Von Schock bis Verneinen steigt die Kurve kurz an, danach fällt sie bis zum Tiefpunkt und steigt dann wieder. – Folie Unternehmensführung · Bilder der Kurve
+- Englische Fassung (Unterricht): **Shock → Denial → Frustration → Depression → Experiment → Decision → Integration**. – Bild der Kurve, englisch (Unterricht 16.12.)
+- ⚠ Deutsche Folie: **acht** Stationen, Tiefpunkt **Akzeptanz** ≠ englische Fassung: **sieben** Stationen, Tiefpunkt **Depression** (Niedergeschlagenheit). **Für die Klausur gilt die deutsche Folie.** – Folie Unternehmensführung · Bild der Kurve, englisch
+- **Führungsaufgaben** laut englischer Grafik: **Kommunikation** maximieren, **Motivation** wecken, **Fähigkeiten** entwickeln, **Wissen** teilen, gemeinsam ausrichten. – Bild der Kurve, englisch
+- Bezug: Ein neues System einführen = „Anpassung von Systemen“ in der Umsetzungsphase des Prozesses der Führung (Kapitel 174). – Folie Prozess der Führung
+- Prüfung: FISI LF 1 (Unternehmensführung) · AP2 WiSo nur am Rand; Stationen in Reihenfolge nennen (Nebenthema, nicht Kern).
+
+## 165. 6. Informationsmanagement – welche Anforderungen Informationen für das Management erfüllen müssen
+
+- 🎯 Aufgabe aus der Übungsklausur (20 Punkte): Die **Verfügbarkeit** von Information entscheidet mit über **Konkurrenzfähigkeit** und **Existenz** des Unternehmens – welche Anforderungen müssen Informationen für das Management erfüllen? – Ü-B Aufg. 6
+- ⚠ **Ungeklärt:** keine Folie, kein Kapitel im Kursbuch; die Liste unten fasst zusammen, was **mehrere Fachquellen übereinstimmend** nennen – die Wörter der Lehrkraft können abweichen. – Folien Allgemeine BWL · Buch · Gabler „Informationsmanagement“ · DGIQ · Heinrich/Klier · Rautenstrauch · WEKA „Reportings“
+- **Information** = für Unternehmen **Wirtschaftsgut, Wettbewerbsfaktor, Produktionsfaktor** (neben Arbeit, Boden, Kapital, Kapitel 128); fehlt gute Information, steigt das Risiko, dass **Entscheidungen scheitern**. – Gabler „Informationsmanagement“
+- **Informationsmanagement** = planen, steuern, überwachen, **woher** Informationen kommen, **wohin** sie gehen, **auf welchem Weg** und mit welchen Systemen – **zielgerichtet und wirtschaftlich**; richtige Information zur richtigen Zeit an der richtigen Stelle. – Gabler „Informationsmanagement“ · Rautenstrauch
+- **Informationsbedarf** = welche Informationen jemand für seine Aufgabe wirklich braucht · **Informationsqualität** = wie gut eine Information für ihren Zweck ist (richtig, aktuell, vollständig …) · Entscheidungsträger = das **Management** (muss ständig entscheiden, Managementkreislauf: Kapitel 159). – Gabler · Rautenstrauch · DGIQ · Heinrich/Klier · Ü-B Aufg. 6
+
+| Gruppe | Anforderung | heißt |
+|---|---|---|
+| **Inhalt** | **relevant** (zweckorientiert) | nur, was für **diese** Entscheidung gebraucht wird |
+| | **richtig / zuverlässig** | fehlerfrei, glaubwürdig, nicht geschönt |
+| | **vollständig** | nichts Wichtiges fehlt |
+| **Zeit** | **aktuell** | auf dem neuesten Stand |
+| | **rechtzeitig** (verfügbar) | liegt **vor** der Entscheidung vor |
+| **Form** | **verständlich** | klar, eindeutig, übersichtlich – für diese Leser |
+| | **verdichtet** (angemessener Umfang) | das Wesentliche; je höher die Führungsebene, desto knapper |
+| **Kosten** | **wirtschaftlich** | Nutzen größer als Kosten |
+
+Fundstellen: DGIQ (IQ-Dimensionen) · Heinrich/Klier S. 3, 5, 6 · Rautenstrauch · WEKA „Reportings“ · Gabler „Informationsmanagement“ · Merkhilfe: Inhalt 3 · Zeit 2 · Form 2 · Kosten 1 = 8 (Lernhilfe)
+
+- Dazu passt **einheitlich (konsistent)**: alle Berichte aus denselben Daten, keine widersprüchlichen Zahlen. – Heinrich/Klier S. 5 · Rautenstrauch · WEKA „Reportings“
+- ⚠ **aktuell** (wie alt ist der Inhalt?) ≠ **rechtzeitig** (kommt sie vor der Entscheidung an?) – ein Bericht von heute, der nach der Sitzung kommt, ist nicht rechtzeitig. **Schnelligkeit** ist oft wichtiger als absolute Genauigkeit. – DGIQ · Rautenstrauch
+- ⚠ Mehr ist nicht besser: Management braucht **kurze, strategische** Aussagen, Fachabteilungen mehr Details → **relevant** und **verdichtet**. – WEKA „Reportings“ · Rautenstrauch
+- 🎯 **Für die Klausur:** mindestens **6–8 Anforderungen** nennen, jede mit kurzem Halbsatz (Musterantwort = die 8 der Tabelle). – Ü-B Aufg. 6 · Lernhilfe
+- Prüfung: LF 1 (Qualität nach Kriterien prüfen) · AP1 „Informationen aufbereiten und präsentieren, Quellen auswerten“ – nennen, kurz erklären, an Beispielen prüfen. – R §2 LF 1 · R §3.2
+
+## 166. 8. Konjunktur – das Auf und Ab der Wirtschaft (Schwankungen, Zyklus, vier Phasen)
+
+- **Konjunktur** = die wirtschaftliche Lage eines Landes (Momentaufnahme), gemessen an Kennzahlen wie **BIP, Arbeitslosenquote, Inflationsrate** (Konjunkturindikatoren: Kapitel 167). – Folie Konjunktur S. 1–2 · Buch S. 151
+- **Konjunkturschwankung** = Auf und Ab der Wirtschaft; trifft die ganze Wirtschaft oder einzelne Branchen. Das **reale BIP** wächst in **Wellen** um einen **Trend** (langfristige Grundrichtung, meist nach oben). – Folie Konjunktur S. 3, 11 · Buch S. 151–152
+- **Konjunkturzyklus** = einmal alle vier Phasen durchlaufen, meist von Hochpunkt zu Hochpunkt gemessen; Spitze und Talsohle = **Wendepunkte**. Echte Wellen sind unterschiedlich lang und stark. – Folie Konjunktur S. 11 · Buch S. 151 mit Fußnote 1
+- Vier Phasen in fester Reihenfolge: **Aufschwung (Expansion) → Boom (Hochkonjunktur) → Abschwung (Rezession) → Tiefstand (Depression)**. – Folie Konjunktur S. 4, 12
+
+| Phase | Arbeitslosigkeit | Güterpreise | Güternachfrage | Produktionskapazitäten | Stimmung |
+|---|---|---|---|---|---|
+| **Aufschwung (Expansion)** | sinkt | steigen leicht | wächst wieder | zunehmend ausgelastet | optimistisch |
+| **Boom (Hochkonjunktur)** | niedrig | steigen | sehr hoch | komplett ausgelastet | gut, aber Abstieg erwartet |
+| **Abschwung (Rezession)** | steigt | sinken leicht | nimmt ab | geringer ausgelastet | pessimistisch |
+| **Tiefstand (Depression)** | steigt stark | sinken | sehr gering | (fast) gar nicht ausgelastet | schlecht, Hoffnung auf Besserung |
+
+Fundstellen: Folie Konjunktur S. 8, 9, 12 · Buch S. 152 · **Für die Klausur:** Preise im Abschwung „sinken leicht“ (Folien-Tabelle); Folie S. 6 sagt „stagnieren“, Buch „steigen langsamer“ – gemeinsam: Preisdruck lässt nach (Folie Konjunktur S. 6, 9 · Buch S. 152 · Vorkurs WISO §5).
+
+- **Aufschwung:** Nachfrage und Produktion steigen, Firmen **investieren** mehr, Preise, Löhne und Zinsen steigen wieder. **Boom:** Kapazitäten voll, oft **Vollbeschäftigung**, Preise und Löhne steigen, Zinsen hoch → Wirtschaft **überhitzt**, **Inflationsgefahr**. – Folie Konjunktur S. 4–5, 8, 12 · Buch S. 152
+- **Abschwung:** erst **Überstunden** abbauen, dann **Kurzarbeit**, weniger Investitionen, Arbeitslosigkeit steigt. **Tiefstand:** kann nach langer Rezession folgen; kaum Nachfrage und Investitionen, hohe Arbeitslosigkeit, Preise fallen → häufig **Deflation** (Preise sinken allgemein). – Folie Konjunktur S. 6–7, 12 · Buch 2 S. 42
+- Schwankungen nach Dauer: **kurzfristig (saisonal)** = Wetter, Feiertage (weniger Bauarbeit im Winter; jedes Jahr, Wochen bis Monate) · **mittelfristig** = Angebot und Nachfrage passen nicht zusammen (politische Ereignisse, Naturkatastrophen, Wirtschaftskrisen) · **langfristig** = **Megatrends** wie technischer Fortschritt. – Folie Konjunktur S. 10 · Vorkurs WISO §5
+- ⚠ **Saisonale Schwankung** (Eisdiele im Winter) ≠ Konjunkturschwankung (mehrere Jahre) · **Rezession** (schwächer) ≠ **Depression** (ganz unten) · **Inflation** (Gefahr im Boom) ≠ **Deflation** (Gefahr im Tiefstand). – Folie Konjunktur S. 5–10 · Vorkurs WISO §5 · Buch 2 S. 42
+- Ursachen (nie nur eine): **Aufschwung** ← Zinsen sinken (mehr Kredite), mehr Nachfrage nach Konsum- und Investitionsgütern, Export > Import, optimistische Erwartungen, gute politische Ereignisse (Kriegsende) · **Abschwung** ← Zinsen steigen, weniger Nachfrage, Export < Import, pessimistische Erwartungen, schlechte Ereignisse (Kriegsausbruch, Generalstreik). – Buch S. 153–154 · Vorkurs WISO §5
+- Zu starke Schwankungen gefährden die **Stabilität**; ein Abschwung bringt weniger Steuereinnahmen, Firmenpleiten, Arbeitslosigkeit → der Staat will die Wellen **abflachen** (Fiskalpolitik: Kapitel 169). – Folie Konjunktur S. 3 · Buch S. 151 · IHK-Prüfung Winter 2018/19 Aufg. 29
+- ⚠ Buch: Tiefpunkt = „**unterer Wendepunkt** (Talsohle)“, „Depression“ nur lang anhaltende strukturelle Krise. **Für die Klausur gilt die Folie:** 4. Phase = **Tiefstand (Depression)**, so auch oft in IHK-Aufgaben. ⚠ Folie schreibt „Konjuktur“ – richtig **Konjunktur**. – Buch S. 152 Fußnote 1 · Folie Konjunktur S. 1, 4 · Vorkurs WISO §5
+- Prüfung: AP2 WiSo „Wirtschaftspolitik und Konjunktur“, gebundene Aufgaben – Begriffe und vier Phasen nennen, Merkmale einer Phase zuordnen. – R §4.4
+
+## 167. 9. Konjunkturindikatoren – woran man die Lage erkennt (real/finanz · Früh, Präsenz, Spät)
+
+- Im Unterricht nur kurz besprochen, Thema aus dem Vorkurs WISO. Konjunktur und die vier Phasen: Kapitel 166. – Unterricht 16.12. · Folie Konjunktur S. 13–17
+- **Konjunkturindikator** („Anzeiger“) = Kennzahl, die den Konjunkturverlauf **misst** und/oder eine **Prognose** (= Voraussage) erlaubt; auch volkswirtschaftlicher Indikator, makroökonomische Kennzahl. Beispiele: Inflation, Arbeitsmarkt, Wirtschaftswachstum. Werkzeug für **Politik, Wirtschaftswissenschaft, Unternehmen**. **Grenze:** Ereignisse von außen (z. B. Naturkatastrophen) sagen sie nicht voraus. – Folie Konjunktur S. 13 · Buch S. 154
+- **Zwei Sortierungen:** **WAS** wird gemessen? (realwirtschaftlich / finanzwirtschaftlich) · **WANN** zeigt er die Lage? (Früh / Präsenz / Spät). Ein Indikator steht in **beiden**, z. B. Arbeitslosenzahlen = realwirtschaftlich **und** Spätindikator. – Folie Konjunktur S. 14–17 · Buch S. 154, 156
+- **Realwirtschaftlich** (Güter, Arbeit: Nachfrage, Produktion, Arbeitsmarkt) – acht auf der Folie, gutes Zeichen (Belebung), wenn: **Arbeitslosenzahlen und offene Stellen** (Arbeitslose ↓, offene Stellen ↑) · **Konsumgüternachfrage** (Einzelhandelsumsätze ↑) · **Investitionsgüternachfrage** (Umsätze und Aufträge ↑) · **Außenhandel** (Export wächst schneller als Import) · **Kapazitätsauslastung und Auftragsbestände** (Auftragsbestände ↑) · **Staatsausgaben und -einnahmen** (große Ausgaben ohne Steuererhöhung geplant) · **Lagerbestände** (nicht übervoll; übervoll = Überproduktion → Abschwung möglich) · **Vertrauensindikatoren** (Vertrauen von Firmen und Verbrauchern ↑). – Folie Konjunktur S. 15 · Buch S. 154–156
+- **Finanzwirtschaftlich** (Geld): **Geldpolitik** – wichtig ist, was die Zentralbank **künftig** vorhat; **Zinssenkung** → Kredite billiger → Konjunktur **belebt** · **Zinserhöhung** → bremst, verhindert „Überschäumen“ im Boom. **Wechselkurse** – Euro teurer („steigende Wechselkurse verteuern die Binnenwährung“) → Export ↓ → Konjunktur gebremst; Euro billiger → Export ↑. – Folie Konjunktur S. 16 · Buch S. 154, 156
+
+| | **Frühindikatoren** | **Präsenzindikatoren** | **Spätindikatoren** |
+|---|---|---|---|
+| zeigen | die **kommenden Monate** | den **augenblicklichen** Stand | hinken **hinterher** |
+| Beispiele | Aktienindex, Auftragseingänge, Einzelhandelsumsätze, Baugenehmigungen im Hochbau, **ifo-Geschäftsklimaindex**, Gewinnerwartungen, Geldmengenwachstum, ZEW-Index | **BIP**, Wirtschaftswachstum, Industrieproduktion, Kapazitätsauslastung, **Lagerbestände**, offene Stellen, Preise, Sparquote | **Arbeitslosenquote**, Inflationsrate, **Insolvenzen**, Preisniveauentwicklung, Steuereinnahmen, Zinsniveauentwicklung |
+| zusätzlich im Buch | Investitionsabsichten, Konsumklimaindex | aktuelle Konsumdaten, Kurzarbeit, Zinsen | Preisindizes |
+
+Fundstellen: Folie Konjunktur S. 17 · Buch S. 156 · Vorkurs WISO §5
+
+- ⚠ **Lagerbestände und BIP:** üblich = **Präsenz**; die Folie nennt die Lagerbestände zusätzlich bei **Früh**, das BIP zusätzlich bei **Spät** – in der Klausur kann auch das als richtig gelten. – Buch S. 156 · Vorkurs WISO §5 · Folie Konjunktur S. 17
+- **ifo-Geschäftsklimaindex** = bekannter Frühindikator; jeden Monat rund 9.000 Meldungen von Unternehmen: Lage jetzt + Erwartungen für die nächsten 6 Monate. Für die IT-Branche: **Bitkom-ifo-Digitalindex**. – Folie Konjunktur S. 17 · ifo.de · Buch 2 S. 42
+- Warum spät? Im Abschwung bauen Firmen erst Überstunden ab, dann Kurzarbeit (Kapitel 121) – entlassen wird erst danach → Arbeitslosenquote steigt **spät**. – Folie Konjunktur S. 6 · Lernhilfe
+- ⚠ **Zinsen** = Präsenz ≠ **Zinsniveauentwicklung** (Veränderung über längere Zeit) = Spät. ⚠ **Auftragseingänge** (neue Bestellungen) = Frühindikator ≠ **Auftragsbestände** (schon vorliegende, noch abzuarbeitende Bestellungen; steigen sie → Aufschwung). – Folie Konjunktur S. 17 · Buch S. 155–156
+- Prognosen sind nie sicher – ein Zeitungsartikel im Buch vergleicht sie mit Wettervorhersagen. – Buch S. 149–150
+- 🎯 Typische Buchaufgabe: „Nennen Sie mindestens vier wichtige Konjunkturindikatoren!“ – Buch S. 157, Aufg. 7
+- Prüfung: AP2 WiSo „Wirtschaftspolitik und Konjunktur“, gebundene Aufgaben (zuordnen: Früh/Präsenz/Spät). – R §4.4
+
+## 168. 10. Was will der Staat erreichen? Stabilitätsgesetz, magisches Viereck und Sechseck
+
+- Laut Unterricht Thema aus dem Vorkurs WISO, „nur ganz oberflächlich“. – Unterricht 16.12. · Folie Konjunktur S. 25–28
+- **Wirtschaftspolitik** = der Staat greift mit politischen Maßnahmen **regelnd und gestaltend** in die Wirtschaft ein. Am Anfang steht ein **Ziel**; welche Ziele richtig sind, bestimmen politisch berufene Stellen (z. B. **Parlament**). Werkzeug: Fiskalpolitik (Kapitel 169). – Folie Konjunktur S. 25 · Buch S. 171–172
+- **§ 1 Stabilitätsgesetz (StabG, 8. Juni 1967):** **Bund und Länder** beachten bei wirtschafts- und finanzpolitischen Maßnahmen das **gesamtwirtschaftliche Gleichgewicht** (= **Oberziel**: alle Produktionsfaktoren voll beschäftigt, alle Märkte – Arbeits-, Kredit-, Gütermärkte – gleichen sich aus). Die Maßnahmen sollen **gleichzeitig** zu vier Zielen beitragen, im Rahmen der Marktwirtschaft. – § 1 StabG · Buch S. 173 · Folie Konjunktur S. 26
+
+| Ziel (Wortlaut lernen!) | einfach gesagt | gemessen an (Kapitel 170) |
+|---|---|---|
+| **Stabilität des Preisniveaus** | Preise bleiben weitgehend stabil | Inflationsrate (Kapitel 134) |
+| **hoher Beschäftigungsstand** (Folie auch: Vollbeschäftigung) | möglichst wenige Arbeitslose | Arbeitslosenquote |
+| **außenwirtschaftliches Gleichgewicht** | Exporte und Importe im Gleichgewicht | Außenbeitragsquote, Zahlungsbilanz |
+| **stetiges und angemessenes Wirtschaftswachstum** | Wirtschaft wächst gleichmäßig | reales BIP (Kapitel 130/131) |
+
+Fundstellen: Folie Konjunktur S. 26–27, 29–33 · Buch S. 173–176 · § 1 StabG · alle vier **quantitativ** (in Zahlen erfassbar) = **magisches Viereck**. Merkhilfe: **P**reise · **B**eschäftigung · **A**ußenhandel · **W**achstum – „Pommes Bringen Alle Weiter“ (Lernhilfe).
+
+- **„Magisch“:** laut Gesetz **gleichrangig** zu verfolgen, in Wirklichkeit **nicht alle gleichzeitig** erreichbar – das könnte nur ein Magier. In der Praxis bekommt das Ziel mit den **schlechtesten Werten** die meiste Aufmerksamkeit, die anderen werden vernachlässigt. – Folie Konjunktur S. 28 · Buch S. 177
+- **Magisches Sechseck** = Viereck **plus zwei qualitative** Ziele (nicht in einer Zahl festzulegen, **nicht** ausdrücklich im StabG): **sozial verträgliche Einkommens- und Vermögensverteilung** (gleichmäßiger verteilt) · **lebenswerte Umwelt** (Buch: Erhaltung der natürlichen Lebensgrundlagen, Umweltschutz). – Folie Konjunktur S. 26 · Buch S. 173, 178
+
+| Zielbeziehung | heißt | Beispiel beim Staat |
+|---|---|---|
+| **komplementär** = Zielharmonie | eine Maßnahme hilft **mehreren** Zielen | Wachstum ↔ Beschäftigung (mehr Produktion braucht mehr Arbeitskräfte) |
+| **konkurrierend** = Zielkonflikt | bringt ein Ziel näher, **entfernt** von anderen | Preisniveaustabilität ↔ Wachstum · Preisniveaustabilität ↔ Vollbeschäftigung |
+| **indifferent** = Zielindifferenz | Ziele weder gefördert noch gefährdet | – |
+
+Fundstellen: Folie Konjunktur S. 28 · Buch S. 177 · dieselben Wörter wie bei Unternehmenszielen (Kapitel 149). Ob Harmonie oder Konflikt, hängt von der **Ausgangslage** ab (Buch S. 177).
+
+- Konflikt Schritt für Schritt: fast alle haben Arbeit → Staat kurbelt Nachfrage weiter an → Firmen schon **voll ausgelastet** → mehr Nachfrage trifft auf nicht mehr Waren → **Preise steigen**. Umgekehrt: Preise mit höheren Zinsen bremsen → Investitionen sinken → **Wachstum** leidet. – Folie Konjunktur S. 5, 28 · Vorkurs WISO §4
+- ⚠ **Viereck** (4 Ziele, quantitativ, alle in § 1 StabG) ≠ **Sechseck** (6 Ziele: 4 quantitative + 2 qualitative, nur die ersten 4 im StabG). ⚠ **Quanti**tativ = wie viel, in Zahlen (Inflationsrate) ≠ **quali**tativ = wie gut (lebenswerte Umwelt). – Folie Konjunktur S. 26–27 · Buch S. 173
+- ⚠ **Ziele der Wirtschaftspolitik** (Staat, ganze Volkswirtschaft) ≠ **Unternehmensziele** (ein Betrieb, Kapitel 144–149). ⚠ **Qualitatives Wachstum** (Wirtschaft wächst „besser“, z. B. sparsame Verfahren, mehr Freizeit) ≠ **qualitative Ziele** (die zwei neuen im Sechseck). – Buch S. 85, 173, 289–290
+- Prüfung: AP2 WiSo „Wirtschaftspolitik und Konjunktur“, gebundene Aufgaben – Ziele vollständig nennen, zu einer Maßnahme Ziel und Zielbeziehung zuordnen und begründen. – R §4.4 · Vorkurs WISO §4
+
+## 169. 11. Fiskalpolitik – der Staat steuert mit Steuern und Ausgaben gegen
+
+- Laut Unterricht Thema aus dem Vorkurs WISO, „nur ganz oberflächlich“ („Fiskalpolitik und Fiskus“). – Unterricht 16.12. · Folie Konjunktur S. 18–24
+- **Fiskus** = der Staat, wenn es um sein Geld geht: Einnahmen (vor allem Steuern), Ausgaben, Vermögen; lateinisch „Korb, Kasse“. – Buch S. 160 Fn. 1 · Folie Konjunktur S. 20
+- **Fiskalpolitik** = Teil der Finanzpolitik: der Staat beeinflusst und gleicht die Wirtschaft über **Steuern und Ausgaben** aus; Buch: alle finanzpolitischen Maßnahmen, die Konjunktur und Wachstum **stabilisieren**. Idee von **John Maynard Keynes**. – Folie Konjunktur S. 18 · Buch S. 160–162
+- **Antizyklisch** = immer **gegen** den aktuellen Trend (Buch: entgegengesetzt zu Haushalten und Unternehmen): Wirtschaft **schwach** → **mehr** ausgeben · Wirtschaft **stark** → **sparen** für schwierige Zeiten. Ziel: Schwankungen dämpfen (Welle wird flacher), magisches Viereck (Kapitel 168) erreichen. Zwei Stellschrauben: **Einnahmen** und **Ausgaben**. Konjunkturphasen: Kapitel 166. – Folie Konjunktur S. 20–21 · Buch S. 160–161
+
+| | **expansiv** (Gas geben) | **restriktiv** (bremsen) |
+|---|---|---|
+| wann? | Abschwung, Tiefstand | Boom (Hochkonjunktur); Anlass Inflationsgefahr |
+| Ziel | ankurbeln, Arbeitslosigkeit senken | bremsen, Inflation (Preisauftrieb) dämpfen |
+| Einnahmen | **senken:** Steuern senken · Gebühren und Abgaben senken (Müllabfuhr, Bus und Bahn) | **erhöhen:** Steuern erhöhen (Einkommen-, Mehrwertsteuer → Kaufkraft sinkt) · Gebühren und Abgaben erhöhen · Staatseigentum verkaufen (Unternehmensanteile, Immobilien) |
+| Ausgaben | **erhöhen:** Staatsausgaben (Straßen, Schulen, Krankenhäuser → Arbeitsplätze) · Förderungen für Branchen | **senken:** Förderungen abbauen · Staatsausgaben kürzen (Bildung, Forschung, soziale Programme; Buch: Einstellungsstopp im öffentlichen Dienst) |
+| Haushalt | Defizit, Kredite, Rücklage auflösen | Überschuss, Schulden tilgen, Rücklage bilden |
+
+Fundstellen: Folie Konjunktur S. 22–23 · Buch S. 161–162, 164
+
+- **Defizitfinanzierung** (**Deficit-Spending**) = im Abschwung bewusst **mehr ausgeben als einnehmen** („Politik bewussten Schuldenmachens“), bezahlt aus der aufgelösten **Konjunkturausgleichsrücklage** und/oder **Krediten**. Im Boom: Mehreinnahmen bei der **Deutschen Bundesbank** stilllegen (= Rücklage) und Schulden tilgen. – Folie Konjunktur S. 22 · Buch S. 161, 164
+- **Multiplikatorwirkung** (Multiplikator = Vervielfältiger): Staatsaufträge → Firmen stellen ein → Beschäftigte kaufen mehr → weitere Aufträge. – Buch S. 161
+- **Grenzen laut Folie:** 1. **Wirkung braucht Zeit** (richtiger Zeitpunkt schwer) · 2. **Kapital langfristig gebunden** (z. B. Autobahnen, Krankenhäuser – kein schnelles Umsteuern) · 3. **gesellschaftliche Akzeptanz** (Steuererhöhungen unbeliebt; Steuersenkung wird evtl. nicht an Kunden weitergegeben). **Buch ergänzt:** zu späte Maßnahme verstärkt die Schwankung · Bund, Länder, Gemeinden müssen an einem Strang ziehen · Ausgaben leichter erhöht als gekürzt → Staatsschulden wachsen · viele Staatskredite → Zinsen steigen → weniger Investitionen. – Folie Konjunktur S. 24 · Buch S. 163–165
+- 🎯 IHK-Aufgabe: Wirtschaft im **Tiefstand (Depression)** → passende **antizyklische** Maßnahme = **expansiv** (z. B. Staatsausgaben erhöhen); **falsch:** Steuern erhöhen (nimmt Kaufkraft, bremst weiter). – IHK-Prüfung WiSo Winter 2018/19, Aufg. 29 · Folie Konjunktur S. 22–23
+- ⚠ **Expansion** = Aufschwung, eine **Phase** (Kapitel 166) ≠ **expansive** Fiskalpolitik = **Maßnahme** des Staates, vor allem im Abschwung und Tiefstand. – Folie Konjunktur S. 4, 8, 22
+- ⚠ **Fiskal**politik = **Staat** mit Steuern und Ausgaben ≠ **Geld**politik = **Zentralbank** (EZB) mit Zinsen; die EZB legt keine Steuern fest. – Folie Konjunktur S. 16, 18, 37 · Buch S. 163 · Vorkurs WISO §6
+- Prüfung: AP2 WiSo „Wirtschaftspolitik und Konjunktur“, gebundene Aufgaben – Maßnahme der Konjunkturphase zuordnen und begründen. – R §4.4
+
+## 170. 12. Woran man die Ziele misst – Arbeitslosigkeit, Außenbeitrag, Preise, Wachstum
+
+- Jedes Ziel des magischen Vierecks (Kapitel 168) hat eine **Messgröße**; neu hier: Arbeitslosigkeit und Außenhandel. Laut Unterricht Thema aus dem Vorkurs WISO, „nur ganz oberflächlich“. – Folie Konjunktur S. 29–33 · Buch S. 173 · Unterricht 16.12.
+- **Arbeitslos** = **keine** Beschäftigung, aber **aktiv** auf Arbeitssuche. Wer aufhört zu suchen, zählt nicht mehr → Quote sinkt, ohne dass mehr Menschen Arbeit haben. – Folie Konjunktur S. 29
+- **Erwerbspersonen** = Erwerbstätige **+** Arbeitslose · **ALQ = Arbeitslose × 100 : Erwerbspersonen**. Beispiel: 42,5 Mio. Erwerbstätige + 2,5 Mio. Arbeitslose = 45 Mio. → 2,5 : 45 × 100 = **5,56 %**. ⚠ Falle: 2,5 : 42,5 = 5,88 % ist falsch (Arbeitslose fehlen im Nenner). – Buch S. 174 · Vorkurs WISO §3
+- **Vollbeschäftigung** = Arbeitslosenquote sehr niedrig; nur zur Zeit des **Wirtschaftswunders** erreicht → als Ziel oft **hoher Beschäftigungsstand**. Auch dann bleibt kleine Arbeitslosigkeit (Stellenwechsel). ⚠ Folie „**unter 3–4 %**“ ≠ Buch „**nicht mehr als rund 2 %**“. **Für die Klausur gilt:** in der Lehrkraft-Klausur den Folienwert nennen und den Buchwert dazuschreiben; in IHK-Aufgaben rund 2 %. – Folie Konjunktur S. 29 · Buch S. 174, 185
+
+| Dauer | Art | Ursache |
+|---|---|---|
+| **kurzfristig** | **friktionell** | **Wechsel** des Arbeitsplatzes (frictio = Reibung) |
+| | **saisonal** | **Jahreszeit** (Bau, Landwirtschaft, Hotels und Gaststätten) |
+| **mittelfristig** | **konjunkturell** | **Schwankungen** der Gesamtwirtschaft; immer unfreiwillig; baut sich im Aufschwung weitgehend selbst ab |
+| | **Sockelarbeitslosigkeit** | finden nach dem Abschwung **keine** Stelle mehr, obwohl der Staat gegensteuert |
+| **langfristig** | **strukturell** | wirtschaftlicher und technischer **Wandel**; trifft **strukturschwache Regionen** |
+
+Fundstellen: Folie Konjunktur S. 29–30 · Buch S. 185 · Kurzfristige und konjunkturelle Arbeitslosigkeit sind **weniger gravierend**, strukturelle deutet auf **große** Probleme hin (Folie Konjunktur S. 29).
+
+- ⚠ **Sockelarbeitslosigkeit:** Folie = **mittelfristig** ≠ Buch = Teil der **strukturellen** (langfristig; auch im Aufschwung kaum abgebaut, oft Langzeitarbeitslosigkeit). **Für die Klausur gilt:** in der Lehrkraft-Klausur „mittelfristig“ (Folie), in IHK-Aufgaben eher wie im Buch. – Folie Konjunktur S. 30 · Buch S. 185–186
+- ⚠ **friktionell** = kurz, beim Stellenwechsel ≠ **strukturell** = lang, Stellen fallen durch Wandel dauerhaft weg. – Folie Konjunktur S. 30 · Buch S. 185
+- **Außenwirtschaftliches Gleichgewicht** = Exporte und Importe im Gleichgewicht; langfristig weder Defizit noch Überschuss in der **Leistungsbilanz**; Buch: **Zahlungsbilanz** (alle Geldbewegungen In-/Ausland) mittelfristig ausgeglichen. Zu viel **Import** → **Devisen** (Geld in fremder Währung) knapp, im schlimmsten Fall Importe nicht bezahlbar · zu viel **Export** bei Vollbeschäftigung → Inlandspreise steigen („**importierte Inflation**“). – Folie Konjunktur S. 31 · Buch S. 175–176
+- **Außenbeitragsquote = (Exporte − Importe) : nominales BIP × 100**; Ziel um **0 %**. Beispiel (erfundene Zahlen): (1.600 − 1.400) : 4.000 × 100 = **+5 %** → Exportüberschuss · (900 − 1.000) : 5.000 × 100 = **−2 %** → Importüberschuss. ⚠ **Außenbeitrag** = Betrag in € ≠ **Außenbeitragsquote** = in % vom BIP. – Folie Konjunktur S. 31 · Vorkurs WISO §3
+
+| Ziel | Messgröße | Zielwert Folie | Achtung |
+|---|---|---|---|
+| Stabilität des Preisniveaus | Inflationsrate (Warenkorb, monatlich mit Vorperiode verglichen; Kapitel 134) | „knapp unter 2 %, Toleranz 0–2 %“ | richtig seit 2021: **2 % mittelfristig, symmetrisch** |
+| hoher Beschäftigungsstand | Arbeitslosenquote | unter 3–4 % | Buch: rund 2 % |
+| außenwirtschaftliches Gleichgewicht | Außenbeitragsquote, Leistungsbilanz | ausgeglichen | teilt durch **nominales** BIP |
+| stetiges und angemessenes Wachstum | **reales** BIP (Kapitel 130/131) | 2–3 % | Richtwert; „angemessen“ entscheidet die Politik; stetig = ohne große Schwankungen |
+
+Fundstellen: Folie Konjunktur S. 29–33, 36 · Buch S. 174–176 · EZB · **Für die Klausur:** Preisziel **2 %** schreiben (Folien: „Zielwert in der EU: 2 %“, „nahe bei 2 %“, Folie Konjunktur S. 17, 36). Stabile Preise sichern das Geld als Tauschmittel, Wertspeicher und Recheneinheit (Folie Konjunktur S. 32).
+
+- Prüfung: AP2 WiSo „Wirtschaftspolitik und Konjunktur“ – gebundene Aufgaben, kleine Rechnungen (Quote berechnen, Art der Arbeitslosigkeit zuordnen); Buch übt friktionell, konjunkturell, strukturell erklären. – R §4.4 · Buch S. 191
+
+## 177. 1. Wenn sich die Kurven verschieben – was Nachfrage und Angebot bestimmt
+
+- Grundlagen (Angebot, Nachfrage, Kurven, Gleichgewichtspreis, Angebots-/Nachfragelücke): Kapitel 151. **Bestimmungsgründe** (Folie: „Faktoren“) = was beeinflusst, wie viel gekauft oder angeboten wird. – Buch S. 116, 119 · Folien Märkte S. 7, 9
+
+| | **Nachfrage** hängt ab von … | **Angebot** hängt ab von … |
+|---|---|---|
+| 1 | **Dringlichkeit** des Bedürfnisses (Kapitel 163) | **Zielsetzung** (z. B. möglichst viel Gewinn oder nur Kosten decken) |
+| 2 | **verfügbarem Einkommen** bzw. **Vermögen** | **Marktstellung** (wie stark und bekannt der Anbieter ist) |
+| 3 | **Preis des Gutes** selbst | **Marktlage** (wie es läuft oder erwartet wird) |
+| 4 | **Preisen anderer Güter**: Substitutions- und Komplementärgüter | **Kosten** des Anbieters |
+
+Fundstellen: Buch S. 116, 119 · Folien Märkte S. 7, 9, 19 · darum sind Angebotskurven von Anbieter zu Anbieter verschieden (Buch S. 119)
+
+- **Substitutionsgut** = austauschbar (Laptop **oder** Tablet): A wird teurer → Nachfrage nach B steigt · **Komplementärgut** = ergänzend (Drucker **und** Patrone): Patronen viel teurer → Nachfrage nach dem Drucker sinkt. – Buch S. 116, 118 · Beispiele: Lernhilfe
+- ⚠ **Komplementärgut** (ergänzendes Gut) ≠ **Komplementär** in der KG (voll haftender Gesellschafter). – Buch S. 116 · Lernhilfe
+- **Preis des Gutes ändert sich → wandern auf der Kurve** · **etwas anderes ändert sich** (Einkommen, Mode, Preise anderer Güter …) → **ganze Kurve verschiebt sich**; beim Angebot genauso. – Buch S. 117–118, 120
+- **Rechts = bei gleichem Preis mehr · links = bei gleichem Preis weniger** – für beide Kurven. Zunehmende Nachfrage (rechts): Studie „Sport verlängert das Leben“ → Joggingschuhe · abnehmende (links): Anti-Raucher-Kampagne → Zigaretten. Weitere Auslöser: Bedürfnisse, Preise anderer Güter, Zahl der Nachfrager, Einkommen. – Buch S. 118 · Folien Märkte S. 8
+- Zunehmendes Angebot (rechts): mehr Anbieter von Smartphones · abnehmendes (links): weniger Thunfisch (Meere überfischt). **Gründe:** Zahl der Anbieter · **technischer Fortschritt** (anlagenintensivere Verfahren) · **Zukunftserwartungen** der Unternehmer · **Faktorpreise** (Material, Energie, Löhne) sinken oder steigen. – Buch S. 120 · Folien Märkte S. 10, 22
+
+| Verschiebung | beim alten Preis | Preis |
+|---|---|---|
+| Nachfrage → rechts | **Angebotslücke** (Ware fehlt) | **steigt** |
+| Nachfrage → links | **Nachfragelücke** (Käufer fehlen) | **sinkt** |
+| Angebot → rechts | **Nachfragelücke** | **sinkt** (E-Autos: 30 000 → 20 000 €) |
+| Angebot → links | **Angebotslücke** | **steigt** (Sekt: 3 → 4 € je Liter) |
+
+Fundstellen: Buch S. 123–124 · Folien Märkte S. 13, 22
+
+- ⚠ Verschiebung nach **rechts** heißt **nicht „teurer“** – rechts/links bezieht sich auf die **Menge** (waagerechte Achse). Ob der Preis steigt oder sinkt, hängt davon ab, **welche** Kurve sich verschiebt. – Buch S. 118, 120 · Lernhilfe
+- ⚠ Folie: Angebote = „Verkaufswünsche der **Nachfrager**“ – richtig: Verkaufswünsche der **Anbieter**. – Folien Märkte S. 9, 19 · Buch S. 119
+- Prüfung: LF 1 „Marktstruktur der Branche analysieren“ · AP2 WiSo (Marktformen, Preisbildung): Bestimmungsgründe nennen, Verschiebung deuten (Ereignis → welche Kurve, welche Richtung, Preis?). – R §2 LF 1, §4.4
+
+## 178. 2. Marktarten – vollkommener oder unvollkommener Markt? Polypol, Oligopol, Monopol
+
+- Märkte sortiert man auf **zwei** Arten: nach der **Preisbildung** (vollkommen ↔ unvollkommen) und nach der **Anzahl** der Anbieter und Nachfrager (Polypol, Oligopol, Monopol); Buch: **Marktformen**. Ein Markt bekommt also **zwei** Etiketten. – Buch S. 116 · Folien Märkte S. 2
+- **Vollkommener Markt** = nur **ein** Preis für ein bestimmtes Gut (Gleichgewichtspreis = Einheitspreis, Kapitel 151); braucht **alle fünf** Voraussetzungen: – Buch S. 116, 126 · Folien Märkte S. 4
+
+| Voraussetzung | Beispiel (Buch) |
+|---|---|
+| Güter **völlig gleichartig** (homogen) | Banknoten, Aktien einer bestimmten AG, Benzin mit bestimmter Oktanzahl |
+| **Punktmarkt** (alle zur selben Zeit am selben Ort) | Kauf- und Verkaufsaufträge eines Tages beim Börsenmakler |
+| **Markttransparenz** (alle Preise und Qualitäten bekannt) | Käufer kennt alle Preise und Qualitäten, Anbieter die Kaufabsichten |
+| **sofort reagieren** | bei steigenden Kursen sofort mehr anbieten |
+| **keine Präferenzen** (Bevorzugungen) | niemand bevorzugt jemanden |
+
+Fundstellen: Buch S. 126 · Folien Märkte S. 4
+
+- **Präferenzen:** **sachlich** (Produkt für besser gehalten, obwohl objektiv gleich) · **persönlich** (freundliche Bedienung) · **räumlich** (nächstgelegener Anbieter) · **zeitlich** (schneller, pünktlicher liefern). – Buch S. 126 · Folien Märkte S. 4
+- **Unvollkommener Markt** = fehlt **auch nur eine** Voraussetzung; Merkmal: **unterschiedliche Preise** für dieselbe Güterart. Unvollkommen = **die Regel**, fast vollkommen = Ausnahme; nahe dran: die **Börse**. – Buch S. 122, 126 · Folien Märkte S. 4
+
+| Marktform | wie viele? (auf einer und/oder beiden Marktseiten) | Beispiel |
+|---|---|---|
+| **Polypol** (poly = viel) | **unzählige** Anbieter und Nachfrager (vollständige Konkurrenz) | Börse; einzelner Anbieter muss den Preis **hinnehmen** |
+| **Oligopol** (olig = wenig) | **wenige** | drei Tankstellen ändern Preise **nahezu zeitgleich** |
+| **Monopol** (mono = ein) | nur **einer** | siehe unten |
+
+Fundstellen: Buch S. 116, 122, 139, 141 · Folien Märkte S. 6 · gezählt wird auf **beiden** Marktseiten
+
+- **Monopol – drei Varianten:** **Angebotsmonopol** (ein Anbieter, viele Nachfrager) · **Nachfragemonopol** (ein Nachfrager, viele Anbieter, z. B. Bundeswehr gegenüber Zulieferern) · **zweiseitiges Monopol** (je einer, annähernd z. B. Arbeitgeber und Gewerkschaften). – Buch S. 140 · Folien Märkte S. 20
+- ⚠ Folie: „Monopol = nur ein Anbieter“ – das ist nur das **Angebots**monopol; ein Monopol kann auch auf der Nachfrageseite liegen. – Folien Märkte S. 6 · Buch S. 116, 140
+- **Monopolist:** hat alle Kunden; deren Nachfragekurve = **Preis-Absatz-Kurve**. Er legt **den Preis oder die Menge** fest – **nie beides zugleich**. Folienbeispiel: höchster Gewinn bei 300 Stück, höchster Umsatz bei 400 Stück → **höchster Umsatz ≠ höchster Gewinn**. – Buch S. 141–142 · Folien Märkte S. 20–21
+- **Konzentration** (Kapitel 161) → mehr Marktmacht, im Extremfall **Monopol**; in der Sozialen Marktwirtschaft soll der Staat **Wettbewerb sichern** und **Monopole kontrollieren** → **Bundeskartellamt**. – Folien Kooperation und Konzentration S. 4, 7, 13
+- ⚠ **Oligopol** (wenige) ≠ **Monopol** (einer) · **Monopol** (Marktform) ≠ **marktbeherrschend** (Kartellrecht, ab **40 %** Marktanteil vermutet, Kapitel 161) · **vollkommen/unvollkommen** (Preisbildung) ≠ **Polypol/Oligopol/Monopol** (Anzahl). – Buch S. 116 · § 18 Abs. 4 GWB
+- Zuordnen geübt: Aktien an der Börse = Polypol, nahezu vollkommen · **wenige** Mobilfunknetze = **Oligopol**, unvollkommen · Alleinvertriebsrecht für Spezialwerkzeug = Angebotsmonopol (in Wirklichkeit meist unvollkommen; im Buchbeispiel vereinfacht vollkommen) · viele Shops, ein Ladekabel, verschiedene Preise = Polypol, unvollkommen. – Buch S. 116, 122, 126, 140, 142 · Lernhilfe
+- Prüfung: LF 1 „Marktstruktur der Branche analysieren“ · AP2 WiSo „Marktformen“ (typisches Thema): Voraussetzungen nennen, Marktform zuordnen. – R §2 LF 1, §4.4
+
 ---
 
-Stand 12.12.2026 · Kapitel 160–162 neu aus dem Leseauftrag IT-Buch S. 52–92 (Module T02-34, T02-35, T03-17, geprüft 12.12.2026) · Stand 10.12.2026 · geprüft (Fach-, Verständlichkeits-, Vollständigkeitsprüfung) · Kapitel 155–157 und tagesübergreifende Zusammenführung Tag 1–3 nach den geprüften Modulen nachgetragen (10.12.2026) · 11.12.2026: Kapitel 158–159 neu, Nachträge aus den Übungsaufgaben in Kapitel 102, 104, 105, 109, 110, 118, 128, 129, 132, 146, 149; Kapitelnummern 144–157 an die App (Lernnummern 1–16) angeglichen
+Stand 17.12.2026 · Kapitel 163–178 neu aus den geprüften Modulen Tag 6–8 (T06-1 bis T06-3, T07-1 bis T07-13, T08-1, T08-3; geprüft 16./17.12.2026) · Nachträge 17.12. aus geprüften Modul-Nachträgen: Kapitel 147 (monetäre/nicht monetäre Ziele), 151 (Markt ausgebaut: Lücken, Käufer-/Verkäufermarkt), 154 (PESTEL), 159 (Managementkreislauf = 4 Begriffe der Lehrkraft), 161 (Ziele in drei Gruppen, Kartellarten, GWB) · Stand 12.12.2026 · Kapitel 160–162 neu aus dem Leseauftrag IT-Buch S. 52–92 (Module T02-34, T02-35, T03-17, geprüft 12.12.2026) · Stand 10.12.2026 · geprüft (Fach-, Verständlichkeits-, Vollständigkeitsprüfung) · Kapitel 155–157 und tagesübergreifende Zusammenführung Tag 1–3 nach den geprüften Modulen nachgetragen (10.12.2026) · 11.12.2026: Kapitel 158–159 neu, Nachträge aus den Übungsaufgaben in Kapitel 102, 104, 105, 109, 110, 118, 128, 129, 132, 146, 149; Kapitelnummern 144–157 an die App (Lernnummern 1–16) angeglichen

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 646" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Checkliste Gute Information fürs Management: acht Anforderungen in vier Gruppen. Blau INHALT, Was steht drin: relevant, nur was für die Entscheidung gebraucht wird; richtig bzw. zuverlässig, fehlerfrei und glaubwürdig; vollständig, nichts Wichtiges fehlt. Grün ZEIT, Wann: aktuell, auf dem neuesten Stand; rechtzeitig, da bevor entschieden wird. Orange FORM, Wie: verständlich, klar, eindeutig, übersichtlich; verdichtet, das Wesentliche in passendem Umfang. Grau KOSTEN, Lohnt es sich: wirtschaftlich, Nutzen größer als Kosten. Merkspruch unten: Inhalt 3, Zeit 2, Form 2, Kosten 1 gleich 8.</title>
+<rect width="400" height="646" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Gute Information fürs Management</text>
+<text x="200" y="48" text-anchor="middle" font-size="15" fill="#4B5563">die Checkliste: 8 Häkchen in 4 Gruppen</text>
+<rect x="4" y="62" width="392" height="166" rx="10" fill="#E8EEFC" stroke="#1D4ED8" stroke-width="2"/>
+<path d="M14,62 H386 A10,10 0 0 1 396,72 V94 H4 V72 A10,10 0 0 1 14,62 Z" fill="#1D4ED8"/>
+<text x="16" y="84" font-size="15" font-weight="700" fill="#fff">INHALT – Was steht drin?</text>
+<circle cx="374" cy="78" r="12" fill="#fff"/><text x="374" y="83" text-anchor="middle" font-size="14" font-weight="700" fill="#1D4ED8">3</text>
+<rect x="18" y="103" width="20" height="20" rx="3" fill="#fff" stroke="#1D4ED8" stroke-width="2"/>
+<path d="M22,113 l4,5 l9,-11" fill="none" stroke="#1D4ED8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="50" y="116" font-size="15" font-weight="700" fill="#222">relevant</text>
+<text x="50" y="133" font-size="13" fill="#4B5563">nur, was für die Entscheidung gebraucht wird</text>
+<rect x="18" y="145" width="20" height="20" rx="3" fill="#fff" stroke="#1D4ED8" stroke-width="2"/>
+<path d="M22,155 l4,5 l9,-11" fill="none" stroke="#1D4ED8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="50" y="158" font-size="15" font-weight="700" fill="#222">richtig / zuverlässig</text>
+<text x="50" y="175" font-size="13" fill="#4B5563">fehlerfrei und glaubwürdig</text>
+<rect x="18" y="187" width="20" height="20" rx="3" fill="#fff" stroke="#1D4ED8" stroke-width="2"/>
+<path d="M22,197 l4,5 l9,-11" fill="none" stroke="#1D4ED8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="50" y="200" font-size="15" font-weight="700" fill="#222">vollständig</text>
+<text x="50" y="217" font-size="13" fill="#4B5563">nichts Wichtiges fehlt</text>
+<rect x="4" y="238" width="392" height="124" rx="10" fill="#E7F3E3" stroke="#2F7A22" stroke-width="2"/>
+<path d="M14,238 H386 A10,10 0 0 1 396,248 V270 H4 V248 A10,10 0 0 1 14,238 Z" fill="#2F7A22"/>
+<text x="16" y="260" font-size="15" font-weight="700" fill="#fff">ZEIT – Wann?</text>
+<circle cx="374" cy="254" r="12" fill="#fff"/><text x="374" y="259" text-anchor="middle" font-size="14" font-weight="700" fill="#2F7A22">2</text>
+<rect x="18" y="279" width="20" height="20" rx="3" fill="#fff" stroke="#2F7A22" stroke-width="2"/>
+<path d="M22,289 l4,5 l9,-11" fill="none" stroke="#2F7A22" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="50" y="292" font-size="15" font-weight="700" fill="#222">aktuell</text>
+<text x="50" y="309" font-size="13" fill="#4B5563">auf dem neuesten Stand</text>
+<rect x="18" y="321" width="20" height="20" rx="3" fill="#fff" stroke="#2F7A22" stroke-width="2"/>
+<path d="M22,331 l4,5 l9,-11" fill="none" stroke="#2F7A22" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="50" y="334" font-size="15" font-weight="700" fill="#222">rechtzeitig</text>
+<text x="50" y="351" font-size="13" fill="#4B5563">da, bevor entschieden wird</text>
+<rect x="4" y="372" width="392" height="124" rx="10" fill="#FDEEE4" stroke="#C2410C" stroke-width="2"/>
+<path d="M14,372 H386 A10,10 0 0 1 396,382 V404 H4 V382 A10,10 0 0 1 14,372 Z" fill="#C2410C"/>
+<text x="16" y="394" font-size="15" font-weight="700" fill="#fff">FORM – Wie?</text>
+<circle cx="374" cy="388" r="12" fill="#fff"/><text x="374" y="393" text-anchor="middle" font-size="14" font-weight="700" fill="#C2410C">2</text>
+<rect x="18" y="413" width="20" height="20" rx="3" fill="#fff" stroke="#C2410C" stroke-width="2"/>
+<path d="M22,423 l4,5 l9,-11" fill="none" stroke="#C2410C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="50" y="426" font-size="15" font-weight="700" fill="#222">verständlich</text>
+<text x="50" y="443" font-size="13" fill="#4B5563">klar, eindeutig, übersichtlich</text>
+<rect x="18" y="455" width="20" height="20" rx="3" fill="#fff" stroke="#C2410C" stroke-width="2"/>
+<path d="M22,465 l4,5 l9,-11" fill="none" stroke="#C2410C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="50" y="468" font-size="15" font-weight="700" fill="#222">verdichtet</text>
+<text x="50" y="485" font-size="13" fill="#4B5563">das Wesentliche, passender Umfang</text>
+<rect x="4" y="506" width="392" height="82" rx="10" fill="#F3F4F6" stroke="#4B5563" stroke-width="2"/>
+<path d="M14,506 H386 A10,10 0 0 1 396,516 V538 H4 V516 A10,10 0 0 1 14,506 Z" fill="#4B5563"/>
+<text x="16" y="528" font-size="15" font-weight="700" fill="#fff">KOSTEN – Lohnt es sich?</text>
+<circle cx="374" cy="522" r="12" fill="#fff"/><text x="374" y="527" text-anchor="middle" font-size="14" font-weight="700" fill="#4B5563">1</text>
+<rect x="18" y="547" width="20" height="20" rx="3" fill="#fff" stroke="#4B5563" stroke-width="2"/>
+<path d="M22,557 l4,5 l9,-11" fill="none" stroke="#4B5563" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="50" y="560" font-size="15" font-weight="700" fill="#222">wirtschaftlich</text>
+<text x="50" y="577" font-size="13" fill="#4B5563">Nutzen größer als Kosten</text>
+<rect x="4" y="598" width="392" height="40" rx="10" fill="#102E69"/>
+<text x="200" y="624" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Inhalt 3 · Zeit 2 · Form 2 · Kosten 1 = 8</text>
+</svg>

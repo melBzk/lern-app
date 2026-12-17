@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 470" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Portfolio als Vier-Felder-Matrix. Senkrecht das Marktwachstum (unten niedrig, oben hoch), waagerecht der relative Marktanteil (links klein, rechts groß). Oben links Fragezeichen: ausbauen oder aufgeben, passt zur Einführung. Oben rechts Star: investieren, passt zum Wachstum. Unten rechts Cash-Cow (Melkkuh): Gewinn abschöpfen, melken, passt zu Reife und Sättigung. Unten links Armer Hund (Poor Dog): vom Markt nehmen, passt zum Niedergang. Ein Pfeil läuft im Uhrzeigersinn: Fragezeichen, Star, Cash-Cow, Armer Hund.</title>
+<rect width="400" height="470" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Das Portfolio: 4 Felder</text>
+
+<!-- Felder -->
+<rect x="50" y="44" width="170" height="170" fill="#E8EEFC" stroke="#fff" stroke-width="3"/>
+<rect x="220" y="44" width="170" height="170" fill="#E7F3E3" stroke="#fff" stroke-width="3"/>
+<rect x="220" y="214" width="170" height="170" fill="#FEF3C7" stroke="#fff" stroke-width="3"/>
+<rect x="50" y="214" width="170" height="170" fill="#F3F4F6" stroke="#fff" stroke-width="3"/>
+
+<!-- Achsen -->
+<path d="M44,390 V40" stroke="#222" stroke-width="2"/><path d="M38,50 L44,38 L50,50 Z" fill="#222"/>
+<path d="M44,390 H392" stroke="#222" stroke-width="2"/><path d="M384,384 L396,390 L384,396 Z" fill="#222"/>
+<text transform="translate(24,214) rotate(-90)" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">Marktwachstum</text>
+<text transform="translate(24,80) rotate(-90)" text-anchor="middle" font-size="13" fill="#4B5563">hoch</text>
+<text transform="translate(24,360) rotate(-90)" text-anchor="middle" font-size="13" fill="#4B5563">niedrig</text>
+<text x="220" y="432" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">relativer Marktanteil</text>
+<text x="60" y="410" font-size="13" fill="#4B5563">klein</text>
+<text x="380" y="410" text-anchor="end" font-size="13" fill="#4B5563">groß</text>
+
+<!-- Fragezeichen -->
+<text x="135" y="96" text-anchor="middle" font-size="40" font-weight="700" fill="#1D4ED8">?</text>
+<text x="135" y="122" text-anchor="middle" font-size="15" font-weight="700" fill="#1D4ED8">Fragezeichen</text>
+<text x="135" y="142" text-anchor="middle" font-size="13" fill="#1F2937">ausbauen oder</text>
+<text x="135" y="158" text-anchor="middle" font-size="13" fill="#1F2937">aufgeben</text>
+<text x="118" y="178" text-anchor="middle" font-size="13" fill="#4B5563">≈ Einführung</text>
+
+<!-- Star -->
+<path d="M305,58 L311,72 L326,73 L314,83 L318,98 L305,90 L292,98 L296,83 L284,73 L299,72 Z" fill="#2F7A22"/>
+<text x="305" y="122" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">Star</text>
+<text x="305" y="142" text-anchor="middle" font-size="13" fill="#1F2937">investieren</text>
+<text x="322" y="178" text-anchor="middle" font-size="13" fill="#4B5563">≈ Wachstum</text>
+
+<!-- Cash-Cow -->
+<text x="305" y="262" text-anchor="middle" font-size="15" font-weight="700" fill="#92400E">Cash-Cow</text>
+<text x="305" y="280" text-anchor="middle" font-size="13" fill="#92400E">(Melkkuh)</text>
+<text x="305" y="300" text-anchor="middle" font-size="13" fill="#1F2937">abschöpfen, melken</text>
+<text x="305" y="318" text-anchor="middle" font-size="13" fill="#4B5563">≈ Reife / Sättigung</text>
+<g fill="#FDE68A" stroke="#92400E" stroke-width="2"><path d="M292,346 C286,352 284,374 305,374 C326,374 324,352 318,346 Z"/><path d="M296,340 H314 L318,346 H292 Z"/></g>
+<text x="305" y="368" text-anchor="middle" font-size="14" font-weight="700" fill="#92400E">€</text>
+
+<!-- Armer Hund -->
+<text x="135" y="262" text-anchor="middle" font-size="15" font-weight="700" fill="#4B5563">Armer Hund</text>
+<text x="135" y="280" text-anchor="middle" font-size="13" fill="#4B5563">(Poor Dog)</text>
+<text x="135" y="300" text-anchor="middle" font-size="13" fill="#B91C1C" font-weight="700">vom Markt nehmen</text>
+<text x="135" y="318" text-anchor="middle" font-size="13" fill="#4B5563">≈ Niedergang</text>
+<g fill="#D1D5DB" stroke="#4B5563" stroke-width="2"><ellipse cx="121" cy="350" rx="6" ry="13"/><ellipse cx="149" cy="350" rx="6" ry="13"/><circle cx="135" cy="354" r="14"/></g>
+<circle cx="130" cy="351" r="2" fill="#374151"/><circle cx="140" cy="351" r="2" fill="#374151"/><ellipse cx="135" cy="359" rx="3" ry="2" fill="#374151"/>
+
+<!-- Kreislauf im Uhrzeigersinn -->
+<g stroke="#B91C1C" stroke-width="3" fill="none">
+<path d="M190,190 A42,42 0 0 1 248,188"/>
+<path d="M252,198 A42,42 0 0 1 250,232"/>
+<path d="M244,240 A42,42 0 0 1 192,238"/>
+</g>
+<g fill="#B91C1C"><path d="M246,180 L256,192 L242,194 Z"/><path d="M243,228 L255,240 L256,226 Z"/><path d="M196,232 L186,244 L200,246 Z"/></g>
+</svg>

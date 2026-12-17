@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 478" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Nicht verwechseln: Beide haben 4 Teile, aber andere Namen. Links der Prozess der Führung mit 4 Phasen als gerader Pfeil, beginnt mit einem Signal: Initiierung, Entscheidung, Umsetzung, Kontrolle. Rechts der Managementkreislauf mit 4 Teilprozessen als Kreis, beginnt mit einem Ziel: Zielvorgabe oder Zielvereinbarung, Planung, Organisation der Durchführung, Kontrolle, dann wieder von vorn. Zwischen Planung und Organisation ein gestricheltes Feld ohne Nummer: Entscheiden, oft als eigener Schritt genannt. Gestrichelte Linien zeigen ungefähr passende Teile: Entscheidung zu Planung und Entscheiden, Umsetzung zu Organisation der Durchführung, Kontrolle zu Kontrolle. Grüner Hinweis: Fragt die Klausur nach dem Managementkreislauf, die 4 Begriffe aus der Aufgabe nennen.</title>
+<rect width="400" height="478" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">Nicht verwechseln: gleiche Zahl, andere Namen</text>
+
+<!-- Köpfe -->
+<text x="92" y="58" text-anchor="middle" font-weight="700" fill="#1D4ED8">Prozess der Führung</text>
+<text x="92" y="86" text-anchor="middle" font-size="22" font-weight="700" fill="#B91C1C">4 Phasen</text>
+<text x="92" y="108" text-anchor="middle" font-size="13" fill="#4B5563">Pfeil · Start: Signal</text>
+
+<text x="293" y="58" text-anchor="middle" font-weight="700" fill="#C2410C">Managementkreislauf</text>
+<text x="293" y="86" text-anchor="middle" font-size="22" font-weight="700" fill="#B91C1C">4 Teilprozesse</text>
+<text x="293" y="108" text-anchor="middle" font-size="13" fill="#4B5563">Kreis · Start: Ziel</text>
+
+<!-- Verbindungen ungefähr -->
+<path d="M172,208 H214 M172,264 H214 M172,320 H214 M172,376 H214" stroke="#6B7280" stroke-width="2" stroke-dasharray="4 4" fill="none"/>
+<text x="193" y="202" text-anchor="middle" font-size="13" fill="#6B7280">≈</text>
+
+<!-- links: Pfeil -->
+<g fill="#E8EEFC" stroke="#1D4ED8" stroke-width="2">
+<rect x="12" y="130" width="160" height="44" rx="8"/>
+<rect x="12" y="186" width="160" height="100" rx="8"/>
+<rect x="12" y="298" width="160" height="44" rx="8"/>
+<rect x="12" y="354" width="160" height="44" rx="8"/>
+</g>
+<g fill="#1D4ED8">
+<path d="M86,174 h12 l-6,12 z M86,286 h12 l-6,12 z M86,342 h12 l-6,12 z"/>
+</g>
+<g font-weight="700" fill="#1D4ED8" text-anchor="middle">
+<text x="92" y="157">1 Initiierung</text>
+<text x="92" y="241">2 Entscheidung</text>
+<text x="92" y="325">3 Umsetzung</text>
+<text x="92" y="381">4 Kontrolle</text>
+</g>
+
+<!-- rechts: Kreislauf -->
+<g fill="#FDEEE4" stroke="#C2410C" stroke-width="2">
+<rect x="214" y="130" width="158" height="44" rx="8"/>
+<rect x="214" y="186" width="158" height="44" rx="8"/>
+<rect x="214" y="298" width="158" height="44" rx="8"/>
+<rect x="214" y="354" width="158" height="44" rx="8"/>
+</g>
+<rect x="214" y="242" width="158" height="44" rx="8" fill="#fff" stroke="#C2410C" stroke-width="2" stroke-dasharray="6 4"/>
+<g fill="#C2410C">
+<path d="M287,174 h12 l-6,12 z M287,230 h12 l-6,12 z M287,286 h12 l-6,12 z M287,342 h12 l-6,12 z"/>
+</g>
+<path d="M372,376 H388 V152 H382" stroke="#C2410C" stroke-width="2.5" fill="none"/>
+<path d="M373,152 L385,146 V158 Z" fill="#C2410C"/>
+<g font-weight="700" fill="#C2410C" text-anchor="middle">
+<text x="293" y="149" font-size="13">1 Zielvorgabe /</text>
+<text x="293" y="166" font-size="13">Zielvereinbarung</text>
+<text x="293" y="213">2 Planung</text>
+<text x="293" y="310" font-size="13">3 Organisation der</text>
+<text x="293" y="331" font-size="13">Durchführung</text>
+<text x="293" y="381">4 Kontrolle</text>
+</g>
+<text x="293" y="262" text-anchor="middle" font-size="13" font-weight="700" fill="#C2410C">(Entscheiden)</text>
+<text x="293" y="278" text-anchor="middle" font-size="11" fill="#6B7280">oft eigener Schritt</text>
+
+<!-- Klausurhinweis -->
+<rect x="12" y="414" width="376" height="50" rx="8" fill="#E7F3E3" stroke="#2F7A22" stroke-width="2"/>
+<text x="200" y="435" text-anchor="middle" font-size="13" font-weight="700" fill="#2F7A22">Klausur fragt „Managementkreislauf“?</text>
+<text x="200" y="454" text-anchor="middle" font-size="13" fill="#2F7A22">→ die 4 Begriffe aus der Aufgabe nennen (rechts)</text>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>ABC-Analyse als Vergleich zweier Balken-Pyramiden. Links Anteil an der Menge (Stück): A schmal (wenig), B mittel, C sehr breit (viel). Rechts Anteil am Wert (Euro): A sehr breit (viel), B mittel, C schmal (wenig). Linien verbinden A mit A, B mit B, C mit C. A-Artikel: wenige Stück, teuer, z. B. PC-Systeme, Drucker, Server; genau beschaffen, Angebote vergleichen, verhandeln. B-Artikel: liegen dazwischen. C-Artikel: viele Stück, billig, z. B. Verbrauchsmaterial wie Druckerpapier; einfach bestellen, wenig Aufwand.</title>
+<rect width="400" height="560" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">ABC-Analyse im Einkauf</text>
+
+<!-- Panels -->
+<rect x="4" y="40" width="190" height="230" rx="10" fill="#F9FAFB" stroke="#C7CCD4" stroke-width="1.5"/>
+<rect x="206" y="40" width="190" height="230" rx="10" fill="#F9FAFB" stroke="#C7CCD4" stroke-width="1.5"/>
+<text x="99" y="62" text-anchor="middle" font-size="13" fill="#4B5563">Anteil an der</text>
+<text x="99" y="80" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">MENGE (Stück)</text>
+<text x="301" y="62" text-anchor="middle" font-size="13" fill="#4B5563">Anteil am</text>
+<text x="301" y="80" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">WERT (Euro)</text>
+
+<!-- Verbindungslinien -->
+<g stroke="#6B7280" stroke-width="1.5" stroke-dasharray="4 4" fill="none">
+<path d="M119,121 H216"/>
+<path d="M149,181 H251"/>
+<path d="M184,241 H281"/>
+</g>
+
+<!-- Links: Menge -->
+<rect x="79" y="100" width="40" height="42" rx="6" fill="#B91C1C"/>
+<text x="99" y="127" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">A</text>
+<rect x="49" y="160" width="100" height="42" rx="6" fill="#6B7280"/>
+<text x="99" y="187" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">B</text>
+<rect x="14" y="220" width="170" height="42" rx="6" fill="#1D4ED8"/>
+<text x="99" y="247" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">C  viel</text>
+<text x="60" y="127" text-anchor="end" font-size="13" fill="#4B5563">wenig</text>
+
+<!-- Rechts: Wert -->
+<rect x="216" y="100" width="170" height="42" rx="6" fill="#B91C1C"/>
+<text x="301" y="127" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">A  viel</text>
+<rect x="251" y="160" width="100" height="42" rx="6" fill="#6B7280"/>
+<text x="301" y="187" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">B</text>
+<rect x="281" y="220" width="40" height="42" rx="6" fill="#1D4ED8"/>
+<text x="301" y="247" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">C</text>
+<text x="330" y="247" font-size="13" fill="#4B5563">wenig</text>
+
+<!-- A-Box -->
+<rect x="4" y="284" width="392" height="104" rx="10" fill="#FBE9E9" stroke="#B91C1C" stroke-width="2.5"/>
+<text x="16" y="307" font-size="15" font-weight="700" fill="#B91C1C">A = wenige Stück, aber teuer</text>
+<text x="16" y="327" font-size="13">z. B. PC-Systeme, Drucker, Server</text>
+<text x="16" y="352" font-size="14" font-weight="700" fill="#B91C1C">→ genau beschaffen:</text>
+<text x="16" y="372" font-size="13">Angebote vergleichen, genau verhandeln</text>
+
+<!-- B-Box -->
+<rect x="4" y="398" width="392" height="40" rx="10" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.5"/>
+<text x="16" y="423" font-size="15" font-weight="700" fill="#374151">B = liegt dazwischen</text>
+
+<!-- C-Box -->
+<rect x="4" y="448" width="392" height="104" rx="10" fill="#E8EEFC" stroke="#1D4ED8" stroke-width="2"/>
+<text x="16" y="471" font-size="15" font-weight="700" fill="#1D4ED8">C = viele Stück, aber billig</text>
+<text x="16" y="491" font-size="13">z. B. Verbrauchsmaterial wie Druckerpapier</text>
+<text x="16" y="516" font-size="14" font-weight="700" fill="#1D4ED8">→ einfach bestellen:</text>
+<text x="16" y="536" font-size="13">z. B. online, wenig Aufwand</text>
+</svg>

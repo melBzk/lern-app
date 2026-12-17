@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Produktlebenszyklus als Liniendiagramm. Waagerecht die Zeit, senkrecht Absatz und Gewinn, mit einer Nulllinie. Vor den fünf Phasen liegt grau die Entwicklung. Dann 1 Einführung, 2 Wachstum, 3 Reife, 4 Sättigung, 5 Niedergang. Die blaue Absatzkurve ist in der Entwicklung null, steigt ab der Einführung, flacht in der Reife ab, hat ihren Höhepunkt am Übergang von Reife zu Sättigung und fällt danach bis in den Niedergang. Die rote Gewinnkurve liegt in Entwicklung und Einführung unter der Nulllinie, also Verlust, schneidet zu Beginn des Wachstums die Nulllinie (Gewinnschwelle), hat in der Reife den höchsten Gewinn und fällt danach. Stichworte: Einführung hohe Kosten, Wachstum Nachfolger planen, Reife viel Konkurrenz, Sättigung Kosten senken, Niedergang vom Markt nehmen.</title>
+<rect width="400" height="520" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Der Produktlebenszyklus</text>
+
+<!-- Phasen-Hintergrund -->
+<rect x="44" y="58" width="40" height="262" fill="#E5E7EB"/>
+<g stroke="#9CA3AF" stroke-width="1.5" stroke-dasharray="5 4">
+<path d="M84,58 V320 M144,58 V320 M204,58 V320 M264,58 V320 M324,58 V320"/>
+</g>
+<text transform="translate(68,200) rotate(-90)" text-anchor="middle" font-size="13" fill="#4B5563">Entwicklung</text>
+<g font-size="14" font-weight="700" fill="#fff" text-anchor="middle">
+<circle cx="114" cy="72" r="11" fill="#102E69"/><text x="114" y="77">1</text>
+<circle cx="174" cy="72" r="11" fill="#102E69"/><text x="174" y="77">2</text>
+<circle cx="234" cy="72" r="11" fill="#102E69"/><text x="234" y="77">3</text>
+<circle cx="294" cy="72" r="11" fill="#102E69"/><text x="294" y="77">4</text>
+<circle cx="354" cy="72" r="11" fill="#102E69"/><text x="354" y="77">5</text>
+</g>
+
+<!-- Achsen -->
+<path d="M44,330 V50" stroke="#222" stroke-width="2"/><path d="M38,58 L44,46 L50,58 Z" fill="#222"/>
+<path d="M44,320 H390" stroke="#222" stroke-width="2"/><path d="M382,314 L394,320 L382,326 Z" fill="#222"/>
+<text transform="translate(26,190) rotate(-90)" text-anchor="middle" font-size="13" fill="#374151">Absatz / Gewinn</text>
+<text x="384" y="340" text-anchor="end" font-size="13" fill="#374151">Zeit →</text>
+<!-- Nulllinie -->
+<path d="M44,260 H384" stroke="#374151" stroke-width="1.5"/>
+<text x="38" y="265" font-size="13" fill="#374151" text-anchor="end">0</text>
+
+<!-- Verlustflaeche -->
+<path d="M44,260 C60,272 74,292 104,294 C126,295 138,272 144,260 Z" fill="#FCE4E4"/>
+<text x="100" y="312" stroke="#fff" stroke-width="4" paint-order="stroke" text-anchor="middle" font-size="13" font-weight="700" fill="#B91C1C">Verlust</text>
+
+<!-- Absatz (Höhepunkt am Übergang Reife/Sättigung, x=264) -->
+<path d="M44,260 L84,260 C110,258 130,230 150,205 C175,170 212,119 232,104 C248,92 256,92 264,92 C290,92 345,150 384,222" stroke="#1D4ED8" stroke-width="4" fill="none" stroke-linecap="round"/>
+<text x="146" y="196" text-anchor="end" font-weight="700" fill="#1D4ED8">Absatz</text>
+
+<!-- Gewinn -->
+<path d="M44,260 C60,272 74,292 104,294 C126,295 138,272 144,260 C165,215 200,160 236,156 C270,154 320,200 384,252" stroke="#B91C1C" stroke-width="4" fill="none" stroke-linecap="round"/>
+<text x="312" y="242" text-anchor="middle" font-weight="700" fill="#B91C1C">Gewinn</text>
+
+<!-- Gewinnschwelle -->
+<circle cx="144" cy="260" r="6" fill="#fff" stroke="#B91C1C" stroke-width="3"/>
+<text x="150" y="282" stroke="#fff" stroke-width="4" paint-order="stroke" font-size="13" font-weight="700" fill="#B91C1C">Gewinnschwelle</text>
+<!-- hoechster Gewinn -->
+<path d="M236,143 L240,152 L250,153 L242,160 L245,170 L236,164 L227,170 L230,160 L222,153 L232,152 Z" fill="#B91C1C"/>
+<path d="M236,172 V206" stroke="#B91C1C" stroke-width="1.5" stroke-dasharray="3 3"/>
+<text x="236" y="222" text-anchor="middle" font-size="13" font-weight="700" fill="#B91C1C">höchster Gewinn</text>
+
+<!-- Liste -->
+<g font-size="14">
+<rect x="6" y="356" width="388" height="156" rx="10" fill="#F9FAFB" stroke="#C7CCD4" stroke-width="1.5"/>
+<g font-weight="700" fill="#fff" text-anchor="middle" font-size="13">
+<circle cx="26" cy="380" r="10" fill="#102E69"/><text x="26" y="385">1</text>
+<circle cx="26" cy="408" r="10" fill="#102E69"/><text x="26" y="413">2</text>
+<circle cx="26" cy="436" r="10" fill="#102E69"/><text x="26" y="441">3</text>
+<circle cx="26" cy="464" r="10" fill="#102E69"/><text x="26" y="469">4</text>
+<circle cx="26" cy="492" r="10" fill="#102E69"/><text x="26" y="497">5</text>
+</g>
+<text x="44" y="385"><tspan font-weight="700">Einführung</tspan>  hohe Kosten, Verlust</text>
+<text x="44" y="413"><tspan font-weight="700">Wachstum</tspan>  Gewinn positiv, Nachfolger planen</text>
+<text x="44" y="441"><tspan font-weight="700">Reife</tspan>  höchster Gewinn, viel Konkurrenz</text>
+<text x="44" y="469"><tspan font-weight="700">Sättigung</tspan>  Markt ausgeschöpft, Kosten senken</text>
+<text x="44" y="497"><tspan font-weight="700">Niedergang</tspan>  vom Markt nehmen</text>
+</g>
+</svg>

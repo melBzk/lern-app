@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 652" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
-<title>Wie selbstständig bleiben die Unternehmen? Ein senkrechter Pfeil links zeigt nach unten: oben steht „oben: Selbstständigkeit hoch“ (grün), unten steht „unten: Selbstständigkeit gering“ (orange). Oben der grüne Block Kooperation, alle bleiben wirtschaftlich und rechtlich selbstständig: ARGE, Arbeitsgemeinschaft für einen Auftrag (zwei Firmen-Häuschen verbunden); Konsortium, auf Zeit, senkt das Risiko, z. B. Bankenkonsortium (zwei Häuschen mit Uhr); Kartell, Vertrag für Vorteile im Wettbewerb, grundsätzlich verboten (zwei Häuschen mit Vertragsblatt); Joint Venture, gründen zusammen ein neues Unternehmen (zwei Häuschen und darunter ein neues kleines Häuschen). Unten der orange Block Konzentration, Selbstständigkeit geht verloren: Konzern, jedes rechtlich selbstständig, aber eine einheitliche Leitung (drei Häuschen unter einem gemeinsamen Dach); Fusion, verschmelzen zu einem einzigen Unternehmen (ein großes Haus).</title>
+<title>Wie selbstständig bleiben die Unternehmen? Ein senkrechter Pfeil links zeigt nach unten: oben steht „oben: Selbstständigkeit hoch“ (grün), unten steht „unten: Selbstständigkeit gering“ (orange). Oben der grüne Block Kooperation, alle bleiben rechtlich selbstständig, wirtschaftlich selbstständig außer in dem, was im Vertrag abgesprochen ist: ARGE, Arbeitsgemeinschaft für einen Auftrag (zwei Firmen-Häuschen verbunden); Konsortium, auf Zeit, senkt das Risiko, z. B. Bankenkonsortium (zwei Häuschen mit Uhr); Kartell, Vertrag für Vorteile im Wettbewerb, grundsätzlich verboten (zwei Häuschen mit Vertragsblatt); Joint Venture, gründen zusammen ein neues Unternehmen (zwei Häuschen und darunter ein neues kleines Häuschen). Unten der orange Block Konzentration, Selbstständigkeit geht verloren: Konzern, jedes rechtlich selbstständig, aber eine einheitliche Leitung (drei Häuschen unter einem gemeinsamen Dach); Fusion, verschmelzen zu einem einzigen Unternehmen (ein großes Haus).</title>
 <defs>
 <linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2F7A22"/><stop offset="1" stop-color="#C2410C"/></linearGradient>
 <g id="h" stroke="#102E69" stroke-width="1.5"><path d="M-13,0 L0,-12 L13,0 Z"/><rect x="-10" y="0" width="20" height="15"/></g>
@@ -17,8 +17,8 @@
 <!-- Kooperation -->
 <rect x="54" y="46" width="342" height="338" rx="10" fill="#EEF7EC" stroke="#2F7A22" stroke-width="2"/>
 <text x="66" y="70" font-size="16" font-weight="700" fill="#2F7A22">Kooperation</text>
-<text x="66" y="88" font-size="13" fill="#1F4F16">alle bleiben wirtschaftlich und</text>
-<text x="66" y="104" font-size="13" fill="#1F4F16">rechtlich selbstständig</text>
+<text x="66" y="88" font-size="13" fill="#1F4F16">rechtlich selbstständig; wirtschaftlich</text>
+<text x="66" y="104" font-size="13" fill="#1F4F16">auch – außer, was im Vertrag steht</text>
 <g fill="#fff" stroke="#9CC58F" stroke-width="1">
 <rect x="62" y="112" width="326" height="60" rx="8"/><rect x="62" y="178" width="326" height="60" rx="8"/>
 <rect x="62" y="244" width="326" height="60" rx="8"/><rect x="62" y="310" width="326" height="60" rx="8"/>

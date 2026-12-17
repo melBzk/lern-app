@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 460" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Lenas Laptop in drei Bildern untereinander. 1 Bedürfnis: Ihr alter Laptop ist zu langsam, Sanduhr; sie wünscht sich, schneller zu arbeiten. 2 Bedarf: Sie sucht einen Laptop für 600 Euro aus und hat 700 Euro auf dem Konto, also bestimmtes Gut plus Kaufkraft. 3 Nachfrage: Sie klickt auf Bestellen, Kaufentschluss am Markt. Hinweis unten: Mit nur 100 Euro bliebe es beim Bedürfnis.</title>
+<rect width="400" height="460" fill="#fff"/>
+<defs><marker id="p" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#102E69"/></marker></defs>
+
+<!-- 1 -->
+<rect x="6" y="8" width="388" height="112" rx="10" fill="#FEF3C7" stroke="#B45309" stroke-width="2"/>
+<rect x="22" y="36" width="70" height="46" rx="4" fill="#6B7280"/><rect x="28" y="42" width="58" height="34" fill="#fff"/>
+<path d="M10,82 H104 L98,90 H16 Z" fill="#6B7280"/>
+<path d="M50,47 H64 L57,59 L64,71 H50 L57,59 Z" fill="#B45309"/>
+<text x="116" y="36" font-size="16" font-weight="700" fill="#B45309">1  Bedürfnis</text>
+<text x="116" y="60" fill="#222">Alter Laptop – viel zu langsam.</text>
+<text x="116" y="82" fill="#222">„Ich will schneller arbeiten.“</text>
+<text x="116" y="106" font-size="13" fill="#4B5563">nur ein Gefühl: mir fehlt etwas</text>
+<path d="M200,122 V140" stroke="#102E69" stroke-width="3" marker-end="url(#p)"/>
+
+<!-- 2 -->
+<rect x="6" y="146" width="388" height="112" rx="10" fill="#FFEDD5" stroke="#C2410C" stroke-width="2"/>
+<rect x="12" y="168" width="96" height="30" rx="6" fill="#fff" stroke="#C2410C" stroke-width="2"/>
+<text x="60" y="188" text-anchor="middle" font-size="13" font-weight="700" fill="#C2410C">Laptop 600 €</text>
+<rect x="12" y="208" width="96" height="30" rx="6" fill="#fff" stroke="#2F7A22" stroke-width="2"/>
+<text x="60" y="228" text-anchor="middle" font-size="13" font-weight="700" fill="#2F7A22">Konto 700 €</text>
+<text x="116" y="174" font-size="16" font-weight="700" fill="#C2410C">2  Bedarf</text>
+<text x="116" y="198" fill="#222">Sie sucht einen Laptop aus –</text>
+<text x="116" y="220" fill="#222">und das Geld reicht.</text>
+<text x="116" y="244" font-size="13" fill="#4B5563">bestimmtes Gut + Kaufkraft</text>
+<path d="M200,260 V278" stroke="#102E69" stroke-width="3" marker-end="url(#p)"/>
+
+<!-- 3 -->
+<rect x="6" y="284" width="388" height="112" rx="10" fill="#FEE2E2" stroke="#B91C1C" stroke-width="2"/>
+<rect x="18" y="320" width="86" height="34" rx="8" fill="#B91C1C"/>
+<text x="61" y="342" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Bestellen</text>
+<path d="M92,346 l0,18 l5,-5 l5,9 l4,-2 l-5,-9 l7,0 Z" fill="#102E69" stroke="#fff" stroke-width="1"/>
+<text x="116" y="312" font-size="16" font-weight="700" fill="#B91C1C">3  Nachfrage</text>
+<text x="116" y="336" fill="#222">Sie klickt auf „Bestellen“.</text>
+<text x="116" y="358" fill="#222">Der Bedarf ist am Markt.</text>
+<text x="116" y="382" font-size="13" fill="#4B5563">Kaufentschluss</text>
+
+<rect x="6" y="408" width="388" height="44" rx="10" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="1.5"/>
+<text x="200" y="436" text-anchor="middle" fill="#222">Nur 100 € auf dem Konto? → bleibt <tspan font-weight="700">Bedürfnis</tspan></text>
+</svg>

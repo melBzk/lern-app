@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 666" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Die vier Konjunkturphasen auf einen Blick, vier Kacheln im Uhrzeigersinn mit Pfeilen verbunden. 1 Aufschwung (Expansion): Arbeitslosigkeit sinkt, Güterpreise steigen leicht, Güternachfrage wächst wieder, Kapazitäten zunehmend ausgelastet, Stimmung optimistisch. 2 Boom (Hochkonjunktur): Arbeitslosigkeit niedrig, Güterpreise steigen, Güternachfrage sehr hoch, Kapazitäten komplett ausgelastet, Stimmung gut, Abstieg erwartet, Inflationsgefahr. 3 Abschwung (Rezession): Arbeitslosigkeit steigt, Güterpreise sinken leicht, Güternachfrage nimmt ab, Kapazitäten geringer ausgelastet, Stimmung pessimistisch. 4 Tiefstand (Depression): Arbeitslosigkeit steigt stark, Güterpreise sinken, Güternachfrage sehr gering, Kapazitäten (fast) nicht ausgelastet, Stimmung schlecht, Hoffnung, Deflationsgefahr. Reihenfolge immer gleich.</title>
+<rect width="400" height="666" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Die 4 Phasen auf einen Blick</text>
+<rect x="4" y="40" width="184" height="292" rx="10" fill="#F9FAFB" stroke="#2F7A22" stroke-width="2"/>
+<path d="M4,86 V50 a10,10 0 0 1 10,-10 H178 a10,10 0 0 1 10,10 V86 Z" fill="#2F7A22"/>
+<text x="14" y="60" font-size="15" font-weight="700" fill="#fff">1 Aufschwung</text>
+<text x="14" y="78" font-size="13" fill="#fff">(Expansion)</text>
+<text x="14" y="104" font-size="13" fill="#4B5563">Arbeitslosigkeit</text>
+<text x="14" y="121" font-size="14" font-weight="700" fill="#111">↓ sinkt</text>
+<text x="14" y="142" font-size="13" fill="#4B5563">Güterpreise</text>
+<text x="14" y="159" font-size="14" font-weight="700" fill="#111">↗ steigen leicht</text>
+<text x="14" y="180" font-size="13" fill="#4B5563">Güternachfrage</text>
+<text x="14" y="197" font-size="14" font-weight="700" fill="#111">↗ wächst wieder</text>
+<text x="14" y="218" font-size="13" fill="#4B5563">Kapazitäten</text>
+<text x="14" y="235" font-size="14" font-weight="700" fill="#111">zunehmend ausgelastet</text>
+<text x="14" y="256" font-size="13" fill="#4B5563">Stimmung</text>
+<text x="14" y="273" font-size="14" font-weight="700" fill="#111">optimistisch</text>
+<rect x="212" y="40" width="184" height="292" rx="10" fill="#F9FAFB" stroke="#C2410C" stroke-width="2"/>
+<path d="M212,86 V50 a10,10 0 0 1 10,-10 H386 a10,10 0 0 1 10,10 V86 Z" fill="#C2410C"/>
+<text x="222" y="60" font-size="15" font-weight="700" fill="#fff">2 Boom</text>
+<text x="222" y="78" font-size="13" fill="#fff">(Hochkonjunktur)</text>
+<text x="222" y="104" font-size="13" fill="#4B5563">Arbeitslosigkeit</text>
+<text x="222" y="121" font-size="14" font-weight="700" fill="#111">niedrig</text>
+<text x="222" y="142" font-size="13" fill="#4B5563">Güterpreise</text>
+<text x="222" y="159" font-size="14" font-weight="700" fill="#111">↑ steigen</text>
+<text x="222" y="180" font-size="13" fill="#4B5563">Güternachfrage</text>
+<text x="222" y="197" font-size="14" font-weight="700" fill="#111">sehr hoch</text>
+<text x="222" y="218" font-size="13" fill="#4B5563">Kapazitäten</text>
+<text x="222" y="235" font-size="14" font-weight="700" fill="#111">komplett ausgelastet</text>
+<text x="222" y="256" font-size="13" fill="#4B5563">Stimmung</text>
+<text x="222" y="273" font-size="14" font-weight="700" fill="#111">gut, Abstieg erwartet</text>
+<rect x="220" y="298" width="168" height="26" rx="6" fill="#FDECEC" stroke="#B91C1C" stroke-width="2"/>
+<text x="304.0" y="316" text-anchor="middle" font-size="14" font-weight="700" fill="#B91C1C">⚠ Inflationsgefahr</text>
+<rect x="212" y="366" width="184" height="292" rx="10" fill="#F9FAFB" stroke="#2563EB" stroke-width="2"/>
+<path d="M212,412 V376 a10,10 0 0 1 10,-10 H386 a10,10 0 0 1 10,10 V412 Z" fill="#2563EB"/>
+<text x="222" y="386" font-size="15" font-weight="700" fill="#fff">3 Abschwung</text>
+<text x="222" y="404" font-size="13" fill="#fff">(Rezession)</text>
+<text x="222" y="430" font-size="13" fill="#4B5563">Arbeitslosigkeit</text>
+<text x="222" y="447" font-size="14" font-weight="700" fill="#111">↗ steigt</text>
+<text x="222" y="468" font-size="13" fill="#4B5563">Güterpreise</text>
+<text x="222" y="485" font-size="14" font-weight="700" fill="#111">↘ sinken leicht</text>
+<text x="222" y="506" font-size="13" fill="#4B5563">Güternachfrage</text>
+<text x="222" y="523" font-size="14" font-weight="700" fill="#111">↘ nimmt ab</text>
+<text x="222" y="544" font-size="13" fill="#4B5563">Kapazitäten</text>
+<text x="222" y="561" font-size="14" font-weight="700" fill="#111">geringer ausgelastet</text>
+<text x="222" y="582" font-size="13" fill="#4B5563">Stimmung</text>
+<text x="222" y="599" font-size="14" font-weight="700" fill="#111">pessimistisch</text>
+<rect x="4" y="366" width="184" height="292" rx="10" fill="#F9FAFB" stroke="#102E69" stroke-width="2"/>
+<path d="M4,412 V376 a10,10 0 0 1 10,-10 H178 a10,10 0 0 1 10,10 V412 Z" fill="#102E69"/>
+<text x="14" y="386" font-size="15" font-weight="700" fill="#fff">4 Tiefstand</text>
+<text x="14" y="404" font-size="13" fill="#fff">(Depression)</text>
+<text x="14" y="430" font-size="13" fill="#4B5563">Arbeitslosigkeit</text>
+<text x="14" y="447" font-size="14" font-weight="700" fill="#111">↑ steigt stark</text>
+<text x="14" y="468" font-size="13" fill="#4B5563">Güterpreise</text>
+<text x="14" y="485" font-size="14" font-weight="700" fill="#111">↓ sinken</text>
+<text x="14" y="506" font-size="13" fill="#4B5563">Güternachfrage</text>
+<text x="14" y="523" font-size="14" font-weight="700" fill="#111">sehr gering</text>
+<text x="14" y="544" font-size="13" fill="#4B5563">Kapazitäten</text>
+<text x="14" y="561" font-size="14" font-weight="700" fill="#111">(fast) nicht ausgelastet</text>
+<text x="14" y="582" font-size="13" fill="#4B5563">Stimmung</text>
+<text x="14" y="599" font-size="14" font-weight="700" fill="#111">schlecht, Hoffnung</text>
+<rect x="12" y="624" width="168" height="26" rx="6" fill="#FDECEC" stroke="#B91C1C" stroke-width="2"/>
+<text x="96.0" y="642" text-anchor="middle" font-size="14" font-weight="700" fill="#B91C1C">⚠ Deflationsgefahr</text>
+<path d="M190,186.0 H206" stroke="#102E69" stroke-width="3"/><path d="M203,180.0 L211,186.0 L203,192.0 Z" fill="#102E69"/>
+<path d="M304,334 V360" stroke="#102E69" stroke-width="3"/><path d="M298,356 L304,364 L310,356 Z" fill="#102E69"/>
+<path d="M210,512.0 H194" stroke="#102E69" stroke-width="3"/><path d="M197,506.0 L189,512.0 L197,518.0 Z" fill="#102E69"/>
+<path d="M96,364 V338" stroke="#102E69" stroke-width="3"/><path d="M90,342 L96,334 L102,342 Z" fill="#102E69"/>
+<text x="200" y="354" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">Reihenfolge immer gleich</text>
+</svg>

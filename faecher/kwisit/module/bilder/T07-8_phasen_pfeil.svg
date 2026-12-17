@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Der Prozess der Führung in 4 Phasen, von oben nach unten mit Pfeilen. 1 Initiierung: Signale wahrnehmen, Entscheidung zur Lösung anstoßen. 2 Entscheidung: Alternativen suchen und bewerten, eine auswählen, Umsetzung vorbereiten. 3 Umsetzung: konkret machen (operationalisieren), Programme und Maßnahmen umsetzen, gegebenenfalls Strukturen, Systeme, Prozesse anpassen. 4 Kontrolle: Ergebnisse feststellen, mit dem Ziel vergleichen. Gestrichelter Pfeil von 4 zurück zu 1: Weicht das Ergebnis ab, ist das ein neues Signal.</title>
+<rect width="400" height="520" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Prozess der Führung: 4 Phasen</text>
+
+<!-- Rückweg -->
+<path d="M346,452 H378 V92 H354" stroke="#6B7280" stroke-width="2" stroke-dasharray="6 5" fill="none"/>
+<path d="M346,92 L358,86 V98 Z" fill="#6B7280"/>
+<text transform="translate(392,272) rotate(90)" text-anchor="middle" font-size="13" fill="#4B5563">Ziel verfehlt? → neues Signal</text>
+
+<!-- Pfeile zwischen den Phasen -->
+<g fill="#102E69">
+<path d="M170,146 H190 V156 H200 L180,172 L160,156 H170 Z"/>
+<path d="M170,262 H190 V272 H200 L180,288 L160,272 H170 Z"/>
+<path d="M170,378 H190 V388 H200 L180,404 L160,388 H170 Z"/>
+</g>
+
+<!-- Phasen -->
+<g stroke-width="2">
+<rect x="12" y="46" width="334" height="98" rx="10" fill="#E8EEFC" stroke="#1D4ED8"/>
+<rect x="12" y="174" width="334" height="86" rx="10" fill="#E8EEFC" stroke="#1D4ED8"/>
+<rect x="12" y="290" width="334" height="86" rx="10" fill="#E8EEFC" stroke="#1D4ED8"/>
+<rect x="12" y="406" width="334" height="92" rx="10" fill="#E8EEFC" stroke="#1D4ED8"/>
+</g>
+<g fill="#102E69">
+<circle cx="38" cy="72" r="16"/><circle cx="38" cy="200" r="16"/><circle cx="38" cy="316" r="16"/><circle cx="38" cy="432" r="16"/>
+</g>
+<g fill="#fff" font-size="17" font-weight="700" text-anchor="middle">
+<text x="38" y="78">1</text><text x="38" y="206">2</text><text x="38" y="322">3</text><text x="38" y="438">4</text>
+</g>
+
+<g font-size="16" font-weight="700" fill="#102E69">
+<text x="64" y="78">Initiierung</text>
+<text x="64" y="206">Entscheidung</text>
+<text x="64" y="322">Umsetzung</text>
+<text x="64" y="438">Kontrolle</text>
+</g>
+<text x="190" y="78" font-size="13" font-weight="700" fill="#C2410C">Start: ein Signal</text>
+
+<g font-size="13" fill="#1F2937">
+<text x="64" y="106">• Signale wahrnehmen</text>
+<text x="64" y="128">• Entscheidung zur Lösung anstoßen</text>
+
+<text x="64" y="230">• Alternativen suchen und bewerten</text>
+<text x="64" y="250">• eine auswählen · Umsetzung vorbereiten</text>
+
+<text x="64" y="346">• konkret machen (operationalisieren)</text>
+<text x="64" y="366">• Maßnahmen · ggf. Strukturen anpassen</text>
+
+<text x="64" y="462">• Ergebnisse feststellen</text>
+<text x="64" y="484">• mit dem <tspan font-weight="700">Ziel</tspan> vergleichen (Ist ↔ Soll)</text>
+</g>
+</svg>

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 488" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222" role="img">
-<title>Kreislauf der Teamleitung Support als Schleife von oben nach unten. 1 Ziel setzen: 90 Prozent der Tickets in 24 Stunden lösen, ab 1. März. 2 Planen: Plan A Frühschicht-Plan, Plan B zusätzliche Kraft. 3 Entscheiden: Wir nehmen Plan A. 4 Durchführen: Lena und ein Kollege übernehmen die Frühschicht. 5 Kontrollieren: Ende März 82 Prozent, Ziel 90 Prozent, rotes Kreuz, Ziel verfehlt. Ein orangefarbener Pfeil führt von 5 zurück nach oben: Nächste Runde, Plan anpassen.</title>
+<title>Kreislauf der Teamleitung Support als Schleife von oben nach unten. 1 Ziel setzen: 90 Prozent der Tickets in 24 Stunden lösen, ab 1. März. 2 Planen: Plan A Frühschicht-Plan, Plan B zusätzliche Kraft. Gestrichelt ein Zwischenschritt ohne Nummer, Entscheiden: Wir nehmen Plan A. 3 Durchführen: Lena und ein Kollege übernehmen die Frühschicht. 4 Kontrollieren: Ende März 82 Prozent, Ziel 90 Prozent, rotes Kreuz, Ziel verfehlt. Ein orangefarbener Pfeil führt von 4 zurück nach oben: Nächste Runde, Plan anpassen.</title>
 <rect width="400" height="488" fill="#fff"/>
 <text x="200.0" y="26.0" font-size="17" font-weight="700" fill="#102E69" text-anchor="middle">Kreislauf der Teamleitung Support</text>
 <rect x="6" y="44" width="330" height="70" rx="10" fill="#EEF2F9" stroke="#102E69" stroke-width="1.5"/>
@@ -18,16 +18,14 @@
 <text x="22.0" y="191.0" font-size="13" font-weight="400" fill="#222" text-anchor="start">Plan B: zusätzliche Kraft.“</text>
 <line x1="171.0" y1="199.0" x2="171.0" y2="204.0" stroke="#102E69" stroke-width="2"/>
 <polygon points="171.0,211.0 166.8,204.0 175.2,204.0" fill="#102E69"/>
-<rect x="6" y="212" width="330" height="52" rx="10" fill="#EEF2F9" stroke="#102E69" stroke-width="1.5"/>
-<circle cx="26.0" cy="232.0" r="10" fill="#102E69"/>
-<text x="26.0" y="236.5" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">3</text>
-<text x="44.0" y="237.0" font-size="14" font-weight="700" fill="#102E69" text-anchor="start">Entscheiden</text>
+<rect x="6" y="212" width="330" height="52" rx="10" fill="#FFF7ED" stroke="#102E69" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="22.0" y="237.0" font-size="14" font-weight="700" fill="#102E69" text-anchor="start">(Zwischenschritt: Entscheiden)</text>
 <text x="22.0" y="258.0" font-size="13" font-weight="400" fill="#222" text-anchor="start">„Wir nehmen Plan A.“</text>
 <line x1="171.0" y1="265.0" x2="171.0" y2="270.0" stroke="#102E69" stroke-width="2"/>
 <polygon points="171.0,277.0 166.8,270.0 175.2,270.0" fill="#102E69"/>
 <rect x="6" y="278" width="330" height="70" rx="10" fill="#EEF2F9" stroke="#102E69" stroke-width="1.5"/>
 <circle cx="26.0" cy="298.0" r="10" fill="#102E69"/>
-<text x="26.0" y="302.5" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<text x="26.0" y="302.5" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">3</text>
 <text x="44.0" y="303.0" font-size="14" font-weight="700" fill="#102E69" text-anchor="start">Durchführen</text>
 <text x="22.0" y="324.0" font-size="13" font-weight="400" fill="#222" text-anchor="start">„Lena und ein Kollege</text>
 <text x="22.0" y="341.0" font-size="13" font-weight="400" fill="#222" text-anchor="start">übernehmen die Frühschicht.“</text>
@@ -35,7 +33,7 @@
 <polygon points="171.0,361.0 166.8,354.0 175.2,354.0" fill="#102E69"/>
 <rect x="6" y="362" width="330" height="92" rx="10" fill="#EEF2F9" stroke="#102E69" stroke-width="1.5"/>
 <circle cx="26.0" cy="382.0" r="10" fill="#102E69"/>
-<text x="26.0" y="386.5" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<text x="26.0" y="386.5" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">4</text>
 <text x="44.0" y="387.0" font-size="14" font-weight="700" fill="#102E69" text-anchor="start">Kontrollieren</text>
 <text x="326.0" y="387.0" font-size="13" font-weight="700" fill="#B91C1C" text-anchor="end">Ziel verfehlt</text>
 <rect x="22" y="406" width="250" height="18" rx="3" fill="#fff" stroke="#9CA3AF" stroke-width="1.2"/>
@@ -48,5 +46,5 @@
 <path d="M336,408.0 L372,408.0 L372,64.0 L346,64.0" fill="none" stroke="#C2410C" stroke-width="4"/>
 <polygon points="337,64 349,56 349,72" fill="#C2410C"/>
 <text x="388.0" y="236.0" font-size="13" font-weight="700" fill="#C2410C" text-anchor="middle" transform="rotate(-90 388 236.0)">Nächste Runde: Plan anpassen</text>
-<text x="200.0" y="476.0" font-size="12" font-weight="400" fill="#4B5563" text-anchor="middle">Nach Schritt 5 geht es oben wieder los.</text>
+<text x="200.0" y="476.0" font-size="12" font-weight="400" fill="#4B5563" text-anchor="middle">Nach Schritt 4 geht es oben wieder los.</text>
 </svg>

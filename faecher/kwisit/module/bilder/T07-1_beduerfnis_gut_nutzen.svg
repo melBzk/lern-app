@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 420" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Vom Bedürfnis über das Gut zum Nutzen, drei Kästen von oben nach unten. 1 Bedürfnis: Ich habe Durst. 2 Gut: ein Glas Apfelschorle. 3 Nutzen: Durst gestillt. Satz unten: Güter sind Mittel, die Bedürfnisse erfüllen, und stiften dadurch Nutzen.</title>
+<rect width="400" height="420" fill="#fff"/>
+<defs><marker id="p" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#102E69"/></marker></defs>
+
+<!-- 1 -->
+<rect x="30" y="10" width="340" height="80" rx="10" fill="#F9FAFB" stroke="#C7CCD4" stroke-width="1.5"/>
+<circle cx="64" cy="38" r="11" fill="#102E69"/><path d="M46,78 Q64,50 82,78 Z" fill="#102E69"/>
+<text x="100" y="40" font-size="17" font-weight="700" fill="#102E69">1  Bedürfnis</text>
+<rect x="100" y="52" width="160" height="28" rx="14" fill="#fff" stroke="#9CA3AF" stroke-width="1.5"/>
+<text x="180" y="71" text-anchor="middle" fill="#4B5563">„Ich habe Durst.“</text>
+<path d="M200,92 V120" stroke="#102E69" stroke-width="3" marker-end="url(#p)"/>
+
+<!-- 2 -->
+<rect x="30" y="126" width="340" height="80" rx="10" fill="#E8EEFC" stroke="#1D4ED8" stroke-width="2"/>
+<path d="M52,144 L80,144 L76,194 L56,194 Z" fill="#fff" stroke="#1D4ED8" stroke-width="2"/>
+<path d="M54,158 L78,158 L76,192 L56,192 Z" fill="#F4B860"/>
+<text x="100" y="156" font-size="17" font-weight="700" fill="#1D4ED8">2  Gut</text>
+<text x="100" y="182" fill="#1D4ED8">ein Glas Apfelschorle</text>
+<path d="M200,208 V236" stroke="#102E69" stroke-width="3" marker-end="url(#p)"/>
+
+<!-- 3 -->
+<rect x="30" y="242" width="340" height="80" rx="10" fill="#E7F3E3" stroke="#2F7A22" stroke-width="2"/>
+<circle cx="64" cy="270" r="11" fill="#2F7A22"/><path d="M46,310 Q64,282 82,310 Z" fill="#2F7A22"/>
+<text x="100" y="272" font-size="17" font-weight="700" fill="#2F7A22">3  Nutzen</text>
+<text x="100" y="300" font-weight="700" fill="#2F7A22">✓ Durst gestillt</text>
+
+<rect x="10" y="340" width="380" height="68" rx="10" fill="#102E69"/>
+<text x="200" y="368" text-anchor="middle" font-weight="700" fill="#fff">Güter sind Mittel, die Bedürfnisse erfüllen –</text>
+<text x="200" y="390" text-anchor="middle" font-weight="700" fill="#fff">und stiften dadurch <tspan fill="#FDBA74">Nutzen</tspan>.</text>
+</svg>

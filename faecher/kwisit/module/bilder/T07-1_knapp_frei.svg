@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Freies Gut und knappes Gut im Vergleich. Links grau: freies Gut, zum Beispiel Atemluft und Sonnenschein, im Überfluss, kostet nichts, 0 Euro. Rechts blau: knappes Gut, zum Beispiel Laptop und Brot, begrenzt, hat einen Preis. Unten: Trinkwasser war früher frei, heute ist es meist aufbereitet und damit knapp.</title>
+<rect width="400" height="400" fill="#fff"/>
+<defs><marker id="p" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#C2410C"/></marker></defs>
+
+<!-- frei -->
+<rect x="6" y="8" width="190" height="250" rx="10" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="2"/>
+<text x="101" y="36" text-anchor="middle" font-size="17" font-weight="700" fill="#4B5563">freies Gut</text>
+<circle cx="101" cy="88" r="18" fill="#FBBF24"/>
+<g stroke="#FBBF24" stroke-width="3"><path d="M101,58 V64 M101,112 V118 M71,88 H77 M125,88 H131 M80,67 L84,71 M118,105 L122,109 M80,109 L84,105 M118,71 L122,67"/></g>
+<text x="101" y="146" text-anchor="middle" fill="#4B5563">Atemluft, Sonnenschein</text>
+<rect x="66" y="160" width="70" height="30" rx="6" fill="#fff" stroke="#4B5563" stroke-width="2"/>
+<text x="101" y="181" text-anchor="middle" font-size="16" font-weight="700" fill="#4B5563">0 €</text>
+<text x="101" y="216" text-anchor="middle" font-weight="700" fill="#4B5563">im Überfluss</text>
+<text x="101" y="238" text-anchor="middle" font-weight="700" fill="#4B5563">kostet nichts</text>
+
+<!-- knapp -->
+<rect x="204" y="8" width="190" height="250" rx="10" fill="#E8EEFC" stroke="#1D4ED8" stroke-width="2"/>
+<text x="299" y="36" text-anchor="middle" font-size="17" font-weight="700" fill="#1D4ED8">knappes Gut</text>
+<rect x="266" y="68" width="66" height="42" rx="4" fill="#102E69"/>
+<rect x="271" y="73" width="56" height="32" fill="#fff"/>
+<path d="M254,110 H344 L338,118 H260 Z" fill="#102E69"/>
+<text x="299" y="146" text-anchor="middle" fill="#1D4ED8">Laptop, Brot</text>
+<rect x="264" y="160" width="70" height="30" rx="6" fill="#fff" stroke="#1D4ED8" stroke-width="2"/>
+<text x="299" y="181" text-anchor="middle" font-size="16" font-weight="700" fill="#1D4ED8">€</text>
+<text x="299" y="216" text-anchor="middle" font-weight="700" fill="#1D4ED8">begrenzt</text>
+<text x="299" y="238" text-anchor="middle" font-weight="700" fill="#1D4ED8">hat einen Preis</text>
+
+<!-- Trinkwasser -->
+<rect x="6" y="272" width="388" height="118" rx="10" fill="#FDEEE4" stroke="#C2410C" stroke-width="2"/>
+<text x="200" y="296" text-anchor="middle" font-weight="700" fill="#C2410C">Achtung, das kann sich ändern: Trinkwasser</text>
+<text x="101" y="330" text-anchor="middle" fill="#4B5563">früher:</text>
+<text x="101" y="350" text-anchor="middle" font-weight="700" fill="#4B5563">frei</text>
+<path d="M150,338 H244" stroke="#C2410C" stroke-width="3" marker-end="url(#p)"/>
+<text x="299" y="330" text-anchor="middle" fill="#1D4ED8">heute aufbereitet:</text>
+<text x="299" y="350" text-anchor="middle" font-weight="700" fill="#1D4ED8">knapp</text>
+<text x="200" y="376" text-anchor="middle" font-size="13" fill="#4B5563">knappe Güter = wirtschaftliche Güter</text>
+</svg>

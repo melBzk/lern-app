@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 424" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Checkliste: Vollkommener Markt gleich ein Preis. Fünf grüne Haken: 1 gleiche Güter, völlig gleichartig, zum Beispiel Banknoten. 2 Punktmarkt, gleiche Zeit und gleicher Ort. 3 Markttransparenz, alle kennen alle Preise und Qualitäten. 4 sofort reagieren, zum Beispiel bei steigenden Kursen. 5 keine Präferenzen, niemand bevorzugt jemanden. Roter Kasten unten: Fehlt nur ein Haken, ist der Markt unvollkommen, es gibt unterschiedliche Preise, und das ist die Regel.</title>
+<defs>
+<g id="ok"><circle r="13" fill="#2F7A22"/><path d="M-6,0 L-2,5 L7,-5" stroke="#fff" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+</defs>
+<rect width="400" height="424" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Vollkommener Markt = 1 Preis</text>
+
+<g fill="#F9FAFB" stroke="#C7CCD4" stroke-width="1.5">
+<rect x="4" y="42" width="392" height="54" rx="10"/><rect x="4" y="102" width="392" height="54" rx="10"/>
+<rect x="4" y="162" width="392" height="54" rx="10"/><rect x="4" y="222" width="392" height="54" rx="10"/>
+<rect x="4" y="282" width="392" height="54" rx="10"/>
+</g>
+<use xlink:href="#ok" x="30" y="69"/><use xlink:href="#ok" x="30" y="129"/><use xlink:href="#ok" x="30" y="189"/><use xlink:href="#ok" x="30" y="249"/><use xlink:href="#ok" x="30" y="309"/>
+
+<g font-weight="700" fill="#102E69">
+<text x="54" y="65">1  gleiche Güter</text>
+<text x="54" y="125">2  Punktmarkt</text>
+<text x="54" y="185">3  Markttransparenz</text>
+<text x="54" y="245">4  sofort reagieren</text>
+<text x="54" y="305">5  keine Präferenzen</text>
+</g>
+<g font-size="13" fill="#4B5563">
+<text x="70" y="84">völlig gleichartig, z. B. Banknoten</text>
+<text x="70" y="144">gleiche Zeit, gleicher Ort</text>
+<text x="70" y="204">alle kennen alle Preise</text>
+<text x="70" y="264">z. B. bei steigenden Kursen</text>
+<text x="70" y="324">niemand bevorzugt jemanden</text>
+</g>
+
+<!-- Symbole -->
+<g stroke="#102E69" stroke-width="2" fill="#E8EEFC">
+<rect x="334" y="54" width="34" height="20" rx="3"/><rect x="344" y="64" width="34" height="20" rx="3"/>
+<circle cx="361" cy="74" r="5"/>
+</g>
+<g stroke="#102E69" stroke-width="2" fill="none">
+<circle cx="344" cy="129" r="11" fill="#E8EEFC"/><path d="M344,122 V129 H350"/>
+<path d="M372,140 C364,130 362,126 362,122 A10,10 0 0 1 382,122 C382,126 380,130 372,140 Z" fill="#E8EEFC"/><circle cx="372" cy="122" r="3.5"/>
+<circle cx="352" cy="185" r="11" fill="#E8EEFC"/><path d="M360,193 L372,205" stroke-width="4" stroke-linecap="round"/>
+</g>
+<path d="M360,234 L346,252 H356 L350,266 L368,244 H357 L364,234 Z" fill="#D9690B"/>
+<path d="M358,320 C340,308 344,294 352,294 C356,294 358,298 358,300 C358,298 360,294 364,294 C372,294 376,308 358,320 Z" fill="#E8EEFC" stroke="#102E69" stroke-width="2"/>
+<path d="M342,322 L376,292" stroke="#B91C1C" stroke-width="3.5" stroke-linecap="round"/>
+
+<rect x="4" y="350" width="392" height="66" rx="10" fill="#FDECEC" stroke="#B91C1C" stroke-width="2.5"/>
+<text x="200" y="376" text-anchor="middle" font-size="15" font-weight="700" fill="#B91C1C">Fehlt nur ein Haken → unvollkommen</text>
+<text x="200" y="400" text-anchor="middle" font-size="13" fill="#7F1D1D">unterschiedliche Preise – das ist die Regel</text>
+</svg>

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Finanzierungs-Matrix, 2 mal 2 Felder. Spalten: INNEN (aus der Firma) und AUSSEN (von außen). Zeilen: EIGEN (gehört den Eigentümern, grün) und FREMD (Schulden, Fremdkapital, rot). Eigen und innen: Selbstfinanzierung, Gewinne und Rücklagen einbehalten. Eigen und außen: Beteiligung, neuer Teilhaber legt Geld ein. Fremd und innen: Rückstellungen, Betrag für ungewisse künftige Zahlungen, z. B. Steuern, Fremdkapital, laut Buch Innenfinanzierung. Fremd und außen: Kredit, z. B. Bankdarlehen. Darunter: Sonderformen der Außenfinanzierung sind Leasing und Factoring. Merksatz: Eigen/Fremd = wem gehört es? Innen/Außen = woher kommt es?</title>
+<rect width="400" height="520" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Finanzierung: 2 Fragen, 4 Felder</text>
+
+<!-- Spaltenköpfe -->
+<rect x="100" y="42" width="146" height="50" rx="8" fill="#1D4ED8"/>
+<text x="173" y="63" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">INNEN</text>
+<text x="173" y="82" text-anchor="middle" font-size="13" fill="#fff">aus der Firma</text>
+<rect x="250" y="42" width="146" height="50" rx="8" fill="#102E69"/>
+<text x="323" y="63" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">AUSSEN</text>
+<text x="323" y="82" text-anchor="middle" font-size="13" fill="#fff">von außen</text>
+
+<!-- Zeilenköpfe -->
+<rect x="4" y="96" width="92" height="150" rx="8" fill="#2F7A22"/>
+<text x="50" y="156" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">EIGEN</text>
+<text x="50" y="176" text-anchor="middle" font-size="13" fill="#fff">gehört den</text>
+<text x="50" y="193" text-anchor="middle" font-size="13" fill="#fff">Eigentümern</text>
+<rect x="4" y="250" width="92" height="150" rx="8" fill="#B91C1C"/>
+<text x="50" y="320" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">FREMD</text>
+<text x="50" y="340" text-anchor="middle" font-size="13" fill="#fff">Schulden/</text>
+<text x="50" y="357" text-anchor="middle" font-size="13" fill="#fff">Fremd-</text>
+<text x="50" y="374" text-anchor="middle" font-size="13" fill="#fff">kapital</text>
+
+<!-- Feld eigen/innen -->
+<rect x="100" y="96" width="146" height="150" rx="8" fill="#E7F3E3" stroke="#2F7A22" stroke-width="2"/>
+<text x="110" y="118" font-size="14" font-weight="700" fill="#2F7A22">Selbst-</text>
+<text x="110" y="136" font-size="14" font-weight="700" fill="#2F7A22">finanzierung</text>
+<text x="110" y="158" font-size="13">Gewinne,</text>
+<text x="110" y="175" font-size="13">Rücklagen</text>
+<text x="110" y="192" font-size="13">einbehalten</text>
+<!-- Spardose -->
+<g fill="none" stroke="#2F7A22" stroke-width="2">
+<ellipse cx="208" cy="222" rx="22" ry="14"/>
+<path d="M200,208 H214"/>
+<path d="M196,234 V240 M220,234 V240"/>
+</g>
+<text x="208" y="227" text-anchor="middle" font-size="13" font-weight="700" fill="#2F7A22">€</text>
+
+<!-- Feld eigen/außen -->
+<rect x="250" y="96" width="146" height="150" rx="8" fill="#E7F3E3" stroke="#2F7A22" stroke-width="2"/>
+<text x="260" y="118" font-size="14" font-weight="700" fill="#2F7A22">Beteiligung</text>
+<text x="260" y="140" font-size="13">neuer Teilhaber</text>
+<text x="260" y="157" font-size="13">legt Geld ein</text>
+<!-- Person + Münze -->
+<g fill="none" stroke="#2F7A22" stroke-width="2">
+<circle cx="300" cy="196" r="8"/>
+<path d="M286,232 Q300,206 314,232"/>
+<circle cx="350" cy="218" r="13"/>
+
+</g>
+<text x="350" y="223" text-anchor="middle" font-size="13" font-weight="700" fill="#2F7A22">€</text>
+
+<!-- Feld fremd/innen -->
+<rect x="100" y="250" width="146" height="150" rx="8" fill="#FBE9E9" stroke="#B91C1C" stroke-width="2"/>
+<text x="110" y="272" font-size="14" font-weight="700" fill="#B91C1C">Rückstellungen</text>
+<text x="110" y="291" font-size="13">für ungewisse</text>
+<text x="110" y="307" font-size="13">künftige</text>
+<text x="110" y="323" font-size="13">Zahlungen,</text>
+<text x="110" y="339" font-size="13">z. B. Steuern</text>
+<text x="110" y="355" font-size="13" font-weight="700">= Fremdkapital</text>
+<text x="110" y="376" font-size="13" fill="#4B5563">(Buch: Innen-</text>
+<text x="110" y="392" font-size="13" fill="#4B5563">finanzierung)</text>
+
+<!-- Feld fremd/außen -->
+<rect x="250" y="250" width="146" height="150" rx="8" fill="#FBE9E9" stroke="#B91C1C" stroke-width="2"/>
+<text x="260" y="272" font-size="14" font-weight="700" fill="#B91C1C">Kredit</text>
+<text x="260" y="294" font-size="13">z. B. Bankdarlehen</text>
+<!-- Bank -->
+<g fill="none" stroke="#B91C1C" stroke-width="2">
+<path d="M296,336 L323,318 L350,336 Z"/>
+<path d="M302,342 V370 M316,342 V370 M330,342 V370 M344,342 V370"/>
+<path d="M294,376 H352"/>
+</g>
+
+<!-- Sonderformen -->
+<rect x="4" y="410" width="392" height="44" rx="8" fill="#F9FAFB" stroke="#C7CCD4" stroke-width="1.5"/>
+<text x="200" y="428" text-anchor="middle" font-size="13" fill="#4B5563">Sonderformen der Außenfinanzierung:</text>
+<text x="200" y="446" text-anchor="middle" font-size="14" font-weight="700" fill="#102E69">Leasing, Factoring</text>
+
+<!-- Merkzeile -->
+<rect x="4" y="464" width="392" height="50" rx="8" fill="#FFF7D6" stroke="#B45309" stroke-width="2"/>
+<text x="200" y="485" text-anchor="middle" font-size="14" font-weight="700" fill="#7C2D12">Eigen/Fremd = WEM gehört’s?</text>
+<text x="200" y="505" text-anchor="middle" font-size="14" font-weight="700" fill="#7C2D12">Innen/Außen = WOHER kommt’s?</text>
+</svg>

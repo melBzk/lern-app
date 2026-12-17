@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>So kommt ein Kaufvertrag zustande. Links der Verkäufer (Systemhaus), rechts der Käufer (Kunde). Weg 1: 1 Angebot vom Verkäufer an den Käufer ist der Antrag, 2 Bestellung vom Käufer an den Verkäufer ist die Annahme. Weg 2: 1 Bestellung vom Käufer an den Verkäufer ist der Antrag, 2 Auftragsbestätigung oder sofortige Lieferung vom Verkäufer an den Käufer ist die Annahme. Ergebnis: Kaufvertrag gleich 2 passende Willenserklärungen. Pflichten nach Paragraf 433 BGB: Verkäufer übergibt die Ware mangelfrei und rechtzeitig und verschafft das Eigentum. Käufer nimmt die Ware an und zahlt den Kaufpreis.</title>
+<defs><marker id="pf" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1D4ED8"/></marker></defs>
+<rect width="400" height="560" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">So kommt ein Kaufvertrag zustande</text>
+
+<!-- Weg-Felder -->
+<rect x="4" y="94" width="392" height="124" rx="10" fill="#F9FAFB" stroke="#C7CCD4" stroke-width="1.5"/>
+<rect x="4" y="226" width="392" height="140" rx="10" fill="#F9FAFB" stroke="#C7CCD4" stroke-width="1.5"/>
+<!-- Lebenslinien -->
+<g stroke="#9CA3AF" stroke-width="2" stroke-dasharray="5 4"><line x1="71" y1="86" x2="71" y2="366"/><line x1="329" y1="86" x2="329" y2="366"/></g>
+<!-- Köpfe -->
+<rect x="16" y="40" width="110" height="46" rx="8" fill="#102E69"/>
+<text x="71" y="59" text-anchor="middle" font-weight="700" fill="#fff">Verkäufer</text>
+<text x="71" y="77" text-anchor="middle" font-size="13" fill="#fff">(Systemhaus)</text>
+<rect x="274" y="40" width="110" height="46" rx="8" fill="#102E69"/>
+<text x="329" y="59" text-anchor="middle" font-weight="700" fill="#fff">Käufer</text>
+<text x="329" y="77" text-anchor="middle" font-size="13" fill="#fff">(Kunde)</text>
+
+<!-- Weg 1 -->
+<text x="200" y="114" text-anchor="middle" font-size="13" font-weight="700" fill="#4B5563">Weg 1 – Verkäufer beginnt</text>
+<g stroke="#1D4ED8" stroke-width="2.5" marker-end="url(#pf)"><line x1="75" y1="144" x2="323" y2="144"/><line x1="325" y1="192" x2="77" y2="192"/></g>
+<text x="200" y="137" text-anchor="middle" font-weight="700" fill="#1D4ED8">1  Angebot</text>
+<text x="200" y="162" text-anchor="middle" font-size="13" font-weight="700" fill="#C2410C">= Antrag</text>
+<text x="200" y="185" text-anchor="middle" font-weight="700" fill="#1D4ED8">2  Bestellung</text>
+<text x="200" y="210" text-anchor="middle" font-size="13" font-weight="700" fill="#2F7A22">= Annahme</text>
+
+<!-- Weg 2 -->
+<text x="200" y="246" text-anchor="middle" font-size="13" font-weight="700" fill="#4B5563">Weg 2 – Käufer beginnt</text>
+<g stroke="#1D4ED8" stroke-width="2.5" marker-end="url(#pf)"><line x1="325" y1="276" x2="77" y2="276"/><line x1="75" y1="340" x2="323" y2="340"/></g>
+<text x="200" y="269" text-anchor="middle" font-weight="700" fill="#1D4ED8">1  Bestellung</text>
+<text x="200" y="294" text-anchor="middle" font-size="13" font-weight="700" fill="#C2410C">= Antrag</text>
+<text x="200" y="316" text-anchor="middle" font-weight="700" fill="#1D4ED8">2  Auftragsbestätigung</text>
+<text x="200" y="333" text-anchor="middle" font-size="13" fill="#1D4ED8">oder sofortige Lieferung</text>
+<text x="200" y="358" text-anchor="middle" font-size="13" font-weight="700" fill="#2F7A22">= Annahme</text>
+
+<!-- Ergebnis -->
+<rect x="40" y="378" width="320" height="54" rx="10" fill="#E7F3E3" stroke="#2F7A22" stroke-width="2.5"/>
+<text x="200" y="400" text-anchor="middle" font-size="16" font-weight="700" fill="#2F7A22">= Kaufvertrag</text>
+<text x="200" y="421" text-anchor="middle" font-size="13" fill="#2F7A22">2 passende Willenserklärungen</text>
+
+<!-- Pflichten -->
+<text x="200" y="458" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">Pflichten (§ 433 BGB)</text>
+<rect x="8" y="468" width="188" height="84" rx="8" fill="#E8EEFC" stroke="#1D4ED8" stroke-width="2"/>
+<text x="20" y="488" font-size="13" font-weight="700" fill="#1D4ED8">Verkäufer muss …</text>
+<text x="20" y="507" font-size="13">Ware mangelfrei und</text>
+<text x="20" y="524" font-size="13">rechtzeitig übergeben</text>
+<text x="20" y="543" font-size="13">Eigentum verschaffen</text>
+<rect x="204" y="468" width="188" height="84" rx="8" fill="#E8EEFC" stroke="#1D4ED8" stroke-width="2"/>
+<text x="216" y="488" font-size="13" font-weight="700" fill="#1D4ED8">Käufer muss …</text>
+<text x="216" y="507" font-size="13">Ware annehmen</text>
+<text x="216" y="526" font-size="13">Kaufpreis zahlen</text>
+</svg>

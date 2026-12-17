@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 462" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Reifegradmodell des situativen Führungsstils. Senkrechte Achse Personenorientierung (Beziehung, Ermutigen) von niedrig nach hoch, waagerechte Achse Aufgabenorientierung (genaue Anweisungen) von niedrig nach hoch. Vier Felder: unten rechts Stil 1 diktieren, oben rechts Stil 2 trainieren, oben links Stil 3 partizipieren, unten links Stil 4 delegieren. Eine Glockenkurve läuft mit Pfeil von Stil 1 über Stil 2 und Stil 3 zu Stil 4. Darunter der Reifegrad der Mitarbeitenden: rechts niedrig, links hoch, der Pfeil zeigt nach links.</title>
+<rect width="400" height="462" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Situativ führen: Stil 1 bis 4</text>
+
+<!-- Felder -->
+<rect x="60" y="56" width="320" height="284" fill="#F9FAFB"/>
+<path d="M220,56 V340 M60,198 H380" stroke="#C7CCD4" stroke-width="1.5" stroke-dasharray="5 5" fill="none"/>
+
+<!-- Achsen -->
+<path d="M60,340 V58 M60,340 H378" stroke="#102E69" stroke-width="2.5" fill="none"/>
+<path d="M60,46 L53,60 H67 Z M392,340 L378,333 V347 Z" fill="#102E69"/>
+<text transform="translate(40,198) rotate(-90)" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">Personenorientierung ↑</text>
+<text transform="translate(26,198) rotate(-90)" text-anchor="middle" font-size="13" fill="#4B5563">(Beziehung, ermutigen)</text>
+<text x="220" y="360" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">Aufgabenorientierung →</text>
+<text x="220" y="376" text-anchor="middle" font-size="13" fill="#4B5563">(genaue Anweisungen)</text>
+
+<!-- Glockenkurve von Stil 1 nach Stil 4 -->
+<path d="M370,326 C330,326 300,92 220,92 C140,92 110,326 76,326" stroke="#1D4ED8" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M66,326 L80,319 V333 Z" fill="#1D4ED8"/>
+
+<!-- Stile -->
+<g text-anchor="middle" font-weight="700" fill="#102E69">
+<text x="275" y="294" font-size="16">Stil 1</text>
+<text x="330" y="106" font-size="16">Stil 2</text>
+<text x="110" y="106" font-size="16">Stil 3</text>
+<text x="165" y="294" font-size="16">Stil 4</text>
+</g>
+<g text-anchor="middle" font-size="14" fill="#1F2937">
+<text x="275" y="313">diktieren</text>
+<text x="330" y="125">trainieren</text>
+<text x="110" y="125">partizipieren</text>
+<text x="165" y="313">delegieren</text>
+</g>
+
+<!-- Reifegrad -->
+<text x="220" y="404" text-anchor="middle" font-size="14" font-weight="700" fill="#C2410C">Reifegrad der Mitarbeitenden</text>
+<path d="M376,422 H78" stroke="#C2410C" stroke-width="4" fill="none"/>
+<path d="M64,422 L80,414 V430 Z" fill="#C2410C"/>
+<text x="64" y="448" font-size="13" font-weight="700" fill="#C2410C">hoch (erfahren)</text>
+<text x="380" y="448" text-anchor="end" font-size="13" font-weight="700" fill="#C2410C">niedrig (neu)</text>
+</svg>

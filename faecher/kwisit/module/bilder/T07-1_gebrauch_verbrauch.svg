@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Gebrauchsgut und Verbrauchsgut im Vergleich. Links: Gebrauchsgut wird mehrmals genutzt, zum Beispiel ein Telefon, mit Kreispfeil: 1-mal, 2-mal, 3-mal, immer wieder. Rechts: Verbrauchsgut wird einmal genutzt: Mehl ist verbacken und weg, Apfelschorle ist getrunken und leer, Aspirin ist geschluckt und weg. Merkhilfe unten: VER-braucht heißt danach VERschwunden.</title>
+<rect width="400" height="440" fill="#fff"/>
+<defs><marker id="pf" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1D4ED8"/></marker>
+<marker id="pr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#C2410C"/></marker></defs>
+
+<!-- links -->
+<rect x="6" y="8" width="190" height="340" rx="10" fill="#E8EEFC" stroke="#1D4ED8" stroke-width="2"/>
+<text x="101" y="36" text-anchor="middle" font-size="17" font-weight="700" fill="#1D4ED8">Gebrauchsgut</text>
+<text x="101" y="58" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">mehrmals</text>
+<!-- Telefon -->
+<rect x="80" y="110" width="42" height="74" rx="7" fill="#102E69"/>
+<rect x="85" y="118" width="32" height="52" rx="2" fill="#fff"/>
+<circle cx="101" cy="177" r="3" fill="#fff"/>
+<!-- Kreispfeil -->
+<path d="M146,147 A46,46 0 1 1 101,101" fill="none" stroke="#1D4ED8" stroke-width="3" marker-end="url(#pf)"/>
+<text x="101" y="226" text-anchor="middle" font-weight="700" fill="#102E69">Telefon</text>
+<text x="101" y="256" text-anchor="middle" fill="#1D4ED8">1×, 2×, 3× …</text>
+<text x="101" y="276" text-anchor="middle" fill="#1D4ED8">immer wieder</text>
+<text x="101" y="316" text-anchor="middle" font-size="13" fill="#4B5563">auch: Bürostuhl</text>
+
+<!-- rechts -->
+<rect x="204" y="8" width="190" height="340" rx="10" fill="#FDEEE4" stroke="#C2410C" stroke-width="2"/>
+<text x="299" y="36" text-anchor="middle" font-size="17" font-weight="700" fill="#C2410C">Verbrauchsgut</text>
+<text x="299" y="58" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">einmal</text>
+<g font-weight="700" fill="#102E69">
+<text x="216" y="112">Mehl</text>
+<text x="216" y="182">Apfelschorle</text>
+<text x="216" y="252">Aspirin</text>
+</g>
+<g font-size="13" fill="#4B5563">
+<text x="216" y="130">verbacken</text>
+<text x="216" y="200">getrunken</text>
+<text x="216" y="270">geschluckt</text>
+</g>
+<g stroke="#C2410C" stroke-width="2.5" fill="none" marker-end="url(#pr)">
+<path d="M300,114 H332"/><path d="M314,184 H332"/><path d="M300,254 H332"/>
+</g>
+<g font-weight="700" fill="#C2410C">
+<text x="340" y="119">weg</text><text x="340" y="189">leer</text><text x="340" y="259">weg</text>
+</g>
+<text x="299" y="316" text-anchor="middle" font-size="13" fill="#4B5563">auch: Druckerpapier, Strom</text>
+
+<!-- Merkhilfe -->
+<rect x="6" y="362" width="388" height="68" rx="10" fill="#E7F3E3" stroke="#2F7A22" stroke-width="2"/>
+<text x="200" y="386" text-anchor="middle" font-size="13" fill="#2F7A22">Merkhilfe</text>
+<text x="200" y="414" text-anchor="middle" font-size="17" font-weight="700" fill="#2F7A22"><tspan fill="#C2410C">VER</tspan>-braucht = danach <tspan fill="#C2410C">VER</tspan>schwunden</text>
+</svg>

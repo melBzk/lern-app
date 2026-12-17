@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Antizyklische Fiskalpolitik: gegen die Welle steuern. Eine blaue Konjunkturwelle mit den Phasen 1 Aufschwung (Expansion), 2 Boom, 3 Abschwung (Rezession), 4 Tiefstand (Depression). Über dem Boom ein roter Pfeil nach unten: Bremse, restriktiv, sparen und Steuern rauf. Unter dem Tiefstand ein grüner Pfeil nach oben: Gas, expansiv, mehr ausgeben und Steuern runter. Eine gestrichelte, flachere Welle zeigt das Ziel: Schwankungen dämpfen.</title>
+<rect width="400" height="500" fill="#fff"/>
+<text x="200" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Antizyklisch: gegen die Welle</text>
+
+<!-- Bremse oben -->
+<rect x="20" y="42" width="230" height="52" rx="10" fill="#FDECEC" stroke="#B91C1C" stroke-width="2"/>
+<text x="135" y="63" text-anchor="middle" font-weight="700" fill="#B91C1C">Bremse = restriktiv</text>
+<text x="135" y="83" text-anchor="middle" font-size="13" fill="#B91C1C">sparen · Steuern rauf</text>
+<path d="M115,96 V134" stroke="#B91C1C" stroke-width="4" fill="none"/>
+<path d="M105,128 L115,142 L125,128 Z" fill="#B91C1C"/>
+
+<!-- Wellen -->
+<polyline points="30,235.0 36,232.2 42,229.5 48,226.8 54,224.3 60,221.8 66,219.6 72,217.5 78,215.6 84,214.0 90,212.6 96,211.5 102,210.7 108,210.2 114,210.0 120,210.1 126,210.5 132,211.2 138,212.2 144,213.5 150,215.0 156,216.8 162,218.9 168,221.1 174,223.4 180,226.0 186,228.6 192,231.3 198,234.1 204,236.8 210,239.6 216,242.3 222,244.9 228,247.4 234,249.7 240,251.8 246,253.8 252,255.5 258,257.0 264,258.1 270,259.0 276,259.7 282,260.0 288,260.0 294,259.7 300,259.0 306,258.1 312,257.0 318,255.5 324,253.8 330,251.8 336,249.7 342,247.4 348,244.9 354,242.3 360,239.6 366,236.8" fill="none" stroke="#6B7280" stroke-width="2.5" stroke-dasharray="7 6"/>
+<polyline points="30,235.0 36,227.3 42,219.6 48,212.1 54,205.0 60,198.1 66,191.8 72,186.0 78,180.7 84,176.2 90,172.3 96,169.3 102,167.0 108,165.6 114,165.0 120,165.3 126,166.4 132,168.4 138,171.2 144,174.8 150,179.1 156,184.1 162,189.8 168,196.0 174,202.6 180,209.7 186,217.1 192,224.7 198,232.4 204,240.2 210,247.9 216,255.4 222,262.7 228,269.6 234,276.1 240,282.2 246,287.6 252,292.4 258,296.5 264,299.8 270,302.3 276,304.0 282,304.9 288,304.9 294,304.0 300,302.3 306,299.8 312,296.5 318,292.4 324,287.6 330,282.2 336,276.1 342,269.6 348,262.7 354,255.4 360,247.9 366,240.2" fill="none" stroke="#1D4ED8" stroke-width="4" stroke-linecap="round"/>
+
+<!-- Phasen -->
+<text x="115" y="156" text-anchor="middle" font-weight="700" fill="#1D4ED8">2 Boom</text>
+<text x="20" y="266" font-weight="700" fill="#1D4ED8">1 Aufschwung</text>
+<text x="20" y="283" font-size="13" fill="#1D4ED8">(Expansion)</text>
+<text x="214" y="198" font-weight="700" fill="#1D4ED8">3 Abschwung</text>
+<text x="214" y="215" font-size="13" fill="#1D4ED8">(Rezession)</text>
+<text x="285" y="330" text-anchor="middle" font-weight="700" fill="#1D4ED8">4 Tiefstand</text>
+<text x="285" y="347" text-anchor="middle" font-size="13" fill="#1D4ED8">(Depression)</text>
+
+<!-- Gas unten -->
+<path d="M285,398 V364" stroke="#2F7A22" stroke-width="4" fill="none"/>
+<path d="M275,370 L285,356 L295,370 Z" fill="#2F7A22"/>
+<rect x="150" y="398" width="236" height="52" rx="10" fill="#E7F3E3" stroke="#2F7A22" stroke-width="2"/>
+<text x="268" y="419" text-anchor="middle" font-weight="700" fill="#2F7A22">Gas = expansiv</text>
+<text x="268" y="439" text-anchor="middle" font-size="13" fill="#2F7A22">mehr ausgeben · Steuern runter</text>
+
+<!-- Ziel -->
+<path d="M20,478 H70" stroke="#6B7280" stroke-width="2.5" stroke-dasharray="7 6"/>
+<text x="78" y="483" font-size="13" font-weight="700" fill="#374151">Ziel: flachere Welle = Schwankungen dämpfen</text>
+</svg>

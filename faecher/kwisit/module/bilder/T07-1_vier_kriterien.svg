@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Die 4 Kriterien, nach denen man Güter sortiert (Folie Seite 12). 1 Beschaffenheit: Kann ich es anfassen? materiell oder immateriell. 2 Nutzungsdauer: Wie oft kann ich es nutzen? Gebrauchsgut oder Verbrauchsgut. 3 Verwendungszweck: Wer nutzt es wofür? Produktionsgut oder Konsumgut. 4 Verfügbarkeit: Gibt es genug für alle? knappes Gut oder freies Gut. Merkhilfe: Bitte nicht viel vergessen, B N V V.</title>
+<rect width="400" height="520" fill="#fff"/>
+<text x="200" y="28" text-anchor="middle" font-size="18" font-weight="700" fill="#102E69">4 Kriterien für Güter</text>
+<text x="200" y="48" text-anchor="middle" font-size="13" fill="#4B5563">Folie S. 12 · Übungsklausur Aufgabe 4</text>
+
+<g id="karten">
+<!-- 1 -->
+<rect x="8" y="62" width="384" height="86" rx="10" fill="#F9FAFB" stroke="#C7CCD4" stroke-width="1.5"/>
+<circle cx="34" cy="88" r="15" fill="#102E69"/><text x="34" y="94" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">1</text>
+<text x="58" y="94" font-size="18" font-weight="700" fill="#C2410C">Beschaffenheit</text>
+<text x="58" y="115" font-size="14" fill="#4B5563">Kann ich es anfassen?</text>
+<text x="58" y="137" font-size="14" font-weight="700" fill="#1D4ED8">materiell ↔ immateriell</text>
+<!-- 2 -->
+<rect x="8" y="158" width="384" height="86" rx="10" fill="#F9FAFB" stroke="#C7CCD4" stroke-width="1.5"/>
+<circle cx="34" cy="184" r="15" fill="#102E69"/><text x="34" y="190" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">2</text>
+<text x="58" y="190" font-size="18" font-weight="700" fill="#C2410C">Nutzungsdauer</text>
+<text x="58" y="211" font-size="14" fill="#4B5563">Wie oft kann ich es nutzen?</text>
+<text x="58" y="233" font-size="14" font-weight="700" fill="#1D4ED8">Gebrauchsgut ↔ Verbrauchsgut</text>
+<!-- 3 -->
+<rect x="8" y="254" width="384" height="86" rx="10" fill="#F9FAFB" stroke="#C7CCD4" stroke-width="1.5"/>
+<circle cx="34" cy="280" r="15" fill="#102E69"/><text x="34" y="286" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">3</text>
+<text x="58" y="286" font-size="18" font-weight="700" fill="#C2410C">Verwendungszweck</text>
+<text x="58" y="307" font-size="14" fill="#4B5563">Wer nutzt es wofür?</text>
+<text x="58" y="329" font-size="14" font-weight="700" fill="#1D4ED8">Produktionsgut ↔ Konsumgut</text>
+<!-- 4 -->
+<rect x="8" y="350" width="384" height="86" rx="10" fill="#F9FAFB" stroke="#C7CCD4" stroke-width="1.5"/>
+<circle cx="34" cy="376" r="15" fill="#102E69"/><text x="34" y="382" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">4</text>
+<text x="58" y="382" font-size="18" font-weight="700" fill="#C2410C">Verfügbarkeit</text>
+<text x="58" y="403" font-size="14" fill="#4B5563">Gibt es genug für alle?</text>
+<text x="58" y="425" font-size="14" font-weight="700" fill="#1D4ED8">knappes Gut ↔ freies Gut</text>
+</g>
+
+<rect x="8" y="450" width="384" height="58" rx="10" fill="#E7F3E3" stroke="#2F7A22" stroke-width="2"/>
+<text x="200" y="473" text-anchor="middle" font-size="13" fill="#2F7A22">Merkhilfe</text>
+<text x="200" y="496" text-anchor="middle" font-size="17" fill="#2F7A22"><tspan font-weight="700" fill="#C2410C">B</tspan>itte <tspan font-weight="700" fill="#C2410C">n</tspan>icht <tspan font-weight="700" fill="#C2410C">v</tspan>iel <tspan font-weight="700" fill="#C2410C">v</tspan>ergessen</text>
+</svg>

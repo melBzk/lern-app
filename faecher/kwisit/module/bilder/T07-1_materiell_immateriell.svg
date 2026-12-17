@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 360" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Materielle und immaterielle Güter. Links: materiell heißt fassbar, du kannst es anfassen, zum Beispiel Laptop oder Mehl. Rechts: immateriell heißt nicht fassbar. Davon gibt es zwei Arten: Dienstleistung, zum Beispiel der IT-Support hilft oder eine Beratung, und Recht, zum Beispiel eine Lizenz: du darfst die Software nutzen, oder ein Patent.</title>
+<rect width="400" height="360" fill="#fff"/>
+
+<rect x="6" y="8" width="160" height="342" rx="10" fill="#E8EEFC" stroke="#1D4ED8" stroke-width="2"/>
+<text x="86" y="36" text-anchor="middle" font-size="17" font-weight="700" fill="#1D4ED8">materiell</text>
+<text x="86" y="58" text-anchor="middle" font-weight="700" fill="#102E69">= fassbar</text>
+<text x="86" y="78" text-anchor="middle" font-size="13" fill="#4B5563">anfassen geht</text>
+<rect x="53" y="108" width="66" height="42" rx="4" fill="#102E69"/>
+<rect x="58" y="113" width="56" height="32" fill="#fff"/>
+<path d="M41,150 H131 L125,158 H47 Z" fill="#102E69"/>
+<text x="86" y="182" text-anchor="middle" font-weight="700" fill="#102E69">Laptop</text>
+<path d="M66,214 H106 L110,276 H62 Z" fill="#fff" stroke="#102E69" stroke-width="2"/>
+<text x="86" y="304" text-anchor="middle" font-weight="700" fill="#102E69">Mehl</text>
+
+<rect x="176" y="8" width="218" height="342" rx="10" fill="#FDEEE4" stroke="#C2410C" stroke-width="2"/>
+<text x="285" y="36" text-anchor="middle" font-size="17" font-weight="700" fill="#C2410C">immateriell</text>
+<text x="285" y="58" text-anchor="middle" font-weight="700" fill="#102E69">= nicht fassbar</text>
+<text x="285" y="78" text-anchor="middle" font-size="13" fill="#4B5563">anfassen geht nicht</text>
+
+<rect x="188" y="96" width="194" height="110" rx="9" fill="#fff" stroke="#C2410C" stroke-width="2"/>
+<text x="285" y="122" text-anchor="middle" font-size="16" font-weight="700" fill="#C2410C">Dienstleistung</text>
+<text x="285" y="148" text-anchor="middle" fill="#102E69">jemand tut etwas für dich</text>
+<text x="285" y="172" text-anchor="middle" font-size="13" fill="#4B5563">z. B. der IT-Support hilft,</text>
+<text x="285" y="190" text-anchor="middle" font-size="13" fill="#4B5563">eine Beratung</text>
+
+<rect x="188" y="218" width="194" height="120" rx="9" fill="#fff" stroke="#C2410C" stroke-width="2"/>
+<text x="285" y="244" text-anchor="middle" font-size="16" font-weight="700" fill="#C2410C">Recht</text>
+<text x="285" y="270" text-anchor="middle" fill="#102E69">Anspruch, Erlaubnis</text>
+<text x="285" y="294" text-anchor="middle" font-size="13" fill="#4B5563">Lizenz: du darfst die</text>
+<text x="285" y="312" text-anchor="middle" font-size="13" fill="#4B5563">Software nutzen</text>
+<text x="285" y="330" text-anchor="middle" font-size="13" fill="#4B5563">Patent</text>
+</svg>

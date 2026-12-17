@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 540" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Übersicht magisches Sechseck. Ziele der Wirtschaftspolitik, darunter das Oberziel gesamtwirtschaftliches Gleichgewicht. Darunter sechs Ziele. Blau, quantitativ, magisches Viereck, steht im Stabilitätsgesetz: 1 Stabilität des Preisniveaus, 2 hoher Beschäftigungsstand, 3 außenwirtschaftliches Gleichgewicht, 4 stetiges und angemessenes Wirtschaftswachstum. Grün, qualitativ, steht nicht im Stabilitätsgesetz: 5 sozial verträgliche Einkommens- und Vermögensverteilung, 6 lebenswerte Umwelt (Umweltschutz). Alle sechs zusammen heißen magisches Sechseck.</title>
+<rect width="400" height="540" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Vom Viereck zum Sechseck</text>
+
+<rect x="70" y="40" width="260" height="32" rx="8" fill="#102E69"/>
+<text x="200" y="61" text-anchor="middle" font-weight="700" fill="#fff">Ziele der Wirtschaftspolitik</text>
+<path d="M200,72 V86" stroke="#102E69" stroke-width="2.5"/>
+<rect x="40" y="86" width="320" height="32" rx="8" fill="#E5E7EB" stroke="#102E69" stroke-width="2"/>
+<text x="200" y="107" text-anchor="middle" font-weight="700" fill="#102E69">gesamtwirtschaftliches Gleichgewicht</text>
+<path d="M200,118 V134" stroke="#102E69" stroke-width="2.5"/>
+
+<!-- Sechseck-Rahmen -->
+<rect x="4" y="134" width="392" height="398" rx="10" fill="#F9FAFB" stroke="#6D28D9" stroke-width="2.5"/>
+<text x="200" y="156" text-anchor="middle" font-size="15" font-weight="700" fill="#6D28D9">alle 6 zusammen = magisches Sechseck</text>
+
+<!-- quantitativ -->
+<rect x="12" y="166" width="376" height="214" rx="8" fill="#EEF3FD" stroke="#1D4ED8" stroke-width="2"/>
+<text x="24" y="187" font-weight="700" fill="#1D4ED8">quantitativ = magisches Viereck</text>
+<text x="24" y="205" font-size="13" fill="#1D4ED8">in Zahlen messbar · steht im StabG (§ 1)</text>
+<g fill="#fff" stroke="#1D4ED8" stroke-width="1.5">
+<rect x="20" y="214" width="360" height="36" rx="6"/>
+<rect x="20" y="256" width="360" height="36" rx="6"/>
+<rect x="20" y="298" width="360" height="36" rx="6"/>
+<rect x="20" y="340" width="360" height="36" rx="6"/>
+</g>
+<g fill="#1D4ED8"><circle cx="38" cy="232" r="11"/><circle cx="38" cy="274" r="11"/><circle cx="38" cy="316" r="11"/><circle cx="38" cy="358" r="11"/></g>
+<g fill="#fff" font-size="13" font-weight="700" text-anchor="middle">
+<text x="38" y="237">1</text><text x="38" y="279">2</text><text x="38" y="321">3</text><text x="38" y="363">4</text>
+</g>
+<g font-size="13">
+<text x="56" y="237">Stabilität des Preisniveaus</text>
+<text x="56" y="279">hoher Beschäftigungsstand</text>
+<text x="56" y="321">außenwirtschaftliches Gleichgewicht</text>
+<text x="56" y="363">stetiges und angemessenes Wirtschaftswachstum</text>
+</g>
+
+<!-- qualitativ -->
+<rect x="12" y="390" width="376" height="134" rx="8" fill="#EDF6EA" stroke="#2F7A22" stroke-width="2"/>
+<text x="24" y="411" font-weight="700" fill="#2F7A22">qualitativ = kommen dazu</text>
+<text x="24" y="429" font-size="13" fill="#2F7A22">steht nicht im StabG</text>
+<g fill="#fff" stroke="#2F7A22" stroke-width="1.5">
+<rect x="20" y="438" width="360" height="42" rx="6"/>
+<rect x="20" y="484" width="360" height="34" rx="6"/>
+</g>
+<g fill="#2F7A22"><circle cx="38" cy="459" r="11"/><circle cx="38" cy="501" r="11"/></g>
+<g fill="#fff" font-size="13" font-weight="700" text-anchor="middle">
+<text x="38" y="464">5</text><text x="38" y="506">6</text>
+</g>
+<g font-size="13">
+<text x="56" y="455">sozial verträgliche Einkommens- und</text>
+<text x="56" y="472">Vermögensverteilung</text>
+<text x="56" y="506">lebenswerte Umwelt (Umweltschutz)</text>
+</g>
+</svg>

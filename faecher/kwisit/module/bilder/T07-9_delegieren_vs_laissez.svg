@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 470" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Drei Begriffe nicht verwechseln, untereinander. Delegieren (Stil 4): Der Chef gibt eine Aufgabe gezielt an eine erfahrene Person ab, nur bei hohem Reifegrad. Laissez-faire: Der Chef führt kaum, jeder macht, wie er will, Pfeile laufen in alle Richtungen, für alle gleich egal wie erfahren, Gefahr Chaos. Kooperativ: Chef und Team sitzen am runden Tisch und entscheiden gemeinsam.</title>
+<defs>
+<g id="p"><circle cx="0" cy="-10" r="8"/><path d="M-13,12 C-13,-1 13,-1 13,12 Z"/></g>
+</defs>
+<rect width="400" height="470" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Nicht verwechseln</text>
+
+<!-- 1 delegieren -->
+<rect x="4" y="40" width="392" height="130" rx="10" fill="#F9FAFB" stroke="#C7CCD4" stroke-width="1.5"/>
+<use href="#p" x="34" y="110" fill="#102E69"/>
+<text x="34" y="138" text-anchor="middle" font-size="13" fill="#102E69">Chef</text>
+<path d="M52,104 H100" stroke="#2F7A22" stroke-width="3" fill="none"/>
+<path d="M110,104 L98,97 V111 Z" fill="#2F7A22"/>
+<text x="78" y="94" text-anchor="middle" font-size="13" fill="#2F7A22">Aufgabe</text>
+<use href="#p" x="128" y="110" fill="#2F7A22"/>
+<text x="128" y="138" text-anchor="middle" font-size="13" fill="#2F7A22">erfahren</text>
+<text x="160" y="66" font-size="16" font-weight="700" fill="#2F7A22">delegieren (Stil 4)</text>
+<text x="160" y="90" font-size="13">gezielt an <tspan font-weight="700">eine</tspan> erfahrene</text>
+<text x="160" y="108" font-size="13">Person abgeben</text>
+<text x="160" y="134" font-size="13" font-weight="700" fill="#2F7A22">✓ nur bei hohem Reifegrad</text>
+
+<!-- 2 Laissez-faire -->
+<rect x="4" y="182" width="392" height="130" rx="10" fill="#F9FAFB" stroke="#C7CCD4" stroke-width="1.5"/>
+<use href="#p" x="34" y="222" fill="#9CA3AF"/>
+<text x="34" y="250" text-anchor="middle" font-size="13" fill="#6B7280">Chef</text>
+<g fill="#6B7280">
+<use href="#p" x="96" y="230"/><use href="#p" x="78" y="282"/><use href="#p" x="128" y="282"/>
+</g>
+<g stroke="#B91C1C" stroke-width="2.5" fill="none">
+<path d="M108,214 L130,198 M62,282 L48,300 M144,280 L148,302"/>
+</g>
+<g fill="#B91C1C">
+<path d="M136,194 L122,197 L130,208 Z M44,306 L44,292 L55,297 Z M149,309 L141,298 L154,297 Z"/>
+</g>
+<text x="160" y="208" font-size="16" font-weight="700" fill="#B91C1C">Laissez-faire</text>
+<text x="160" y="232" font-size="13">jeder macht, wie er will</text>
+<text x="160" y="250" font-size="13">für <tspan font-weight="700">alle</tspan> gleich – egal</text>
+<text x="160" y="268" font-size="13">wie erfahren</text>
+<text x="160" y="294" font-size="13" font-weight="700" fill="#B91C1C">✗ Gefahr: Chaos</text>
+
+<!-- 3 kooperativ -->
+<rect x="4" y="324" width="392" height="130" rx="10" fill="#F9FAFB" stroke="#C7CCD4" stroke-width="1.5"/>
+<ellipse cx="80" cy="398" rx="40" ry="20" fill="#E8EEFC" stroke="#1D4ED8" stroke-width="2"/>
+<use href="#p" x="80" y="366" fill="#1D4ED8"/>
+<g fill="#6B7280">
+<use href="#p" x="26" y="402"/><use href="#p" x="134" y="402"/><use href="#p" x="80" y="438"/>
+</g>
+<text x="160" y="350" font-size="16" font-weight="700" fill="#1D4ED8">kooperativ</text>
+<text x="160" y="374" font-size="13">Chef <tspan font-weight="700">und</tspan> Team</text>
+<text x="160" y="392" font-size="13">entscheiden gemeinsam</text>
+<text x="160" y="418" font-size="13" font-weight="700" fill="#1D4ED8">für das ganze Team</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 420" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Die sechs Führungsstile als Treppe von oben links nach unten rechts: 1 autoritär (autokratisch), 2 patriarchalisch, 3 bürokratisch, 4 charismatisch, 5 kooperativ, 6 Laissez-faire. Senkrechter roter Pfeil nach oben: mehr Kontrolle des Chefs. Waagerechter grüner Pfeil nach rechts: mehr Freiheit der Mitarbeitenden. Je weiter rechts unten, desto weniger Kontrolle und desto mehr Freiheit.</title>
+<rect width="400" height="420" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">6 Führungsstile als Treppe</text>
+
+<!-- Achsen -->
+<path d="M24,338 V58" stroke="#B91C1C" stroke-width="4" fill="none"/>
+<path d="M24,46 L16,62 H32 Z" fill="#B91C1C"/>
+<text transform="translate(12,200) rotate(-90)" text-anchor="middle" font-size="13" font-weight="700" fill="#B91C1C">mehr Kontrolle des Chefs</text>
+<path d="M24,338 H378" stroke="#2F7A22" stroke-width="4" fill="none"/>
+<path d="M392,338 L376,330 V346 Z" fill="#2F7A22"/>
+<text x="384" y="362" text-anchor="end" font-size="13" font-weight="700" fill="#2F7A22">mehr Freiheit der Mitarbeitenden</text>
+
+<!-- Treppe -->
+<g stroke-width="2">
+<rect x="40" y="52" width="200" height="38" rx="8" fill="#FBE4E4" stroke="#B91C1C"/>
+<rect x="70" y="98" width="200" height="38" rx="8" fill="#F3F4F6" stroke="#6B7280"/>
+<rect x="100" y="144" width="200" height="38" rx="8" fill="#F3F4F6" stroke="#6B7280"/>
+<rect x="130" y="190" width="200" height="38" rx="8" fill="#F3F4F6" stroke="#6B7280"/>
+<rect x="160" y="236" width="200" height="38" rx="8" fill="#E8EEFC" stroke="#1D4ED8"/>
+<rect x="190" y="282" width="200" height="38" rx="8" fill="#E7F3E3" stroke="#2F7A22"/>
+</g>
+<g text-anchor="middle" font-weight="700">
+<text x="140" y="76" font-size="13" fill="#B91C1C">1 autoritär (autokratisch)</text>
+<text x="170" y="122" fill="#374151">2 patriarchalisch</text>
+<text x="200" y="168" fill="#374151">3 bürokratisch</text>
+<text x="230" y="214" fill="#374151">4 charismatisch</text>
+<text x="260" y="260" fill="#1D4ED8">5 kooperativ</text>
+<text x="290" y="306" fill="#2F7A22">6 Laissez-faire</text>
+</g>
+
+<text x="200" y="392" text-anchor="middle" font-size="13" fill="#4B5563">je weiter rechts: weniger Kontrolle,</text>
+<text x="200" y="410" text-anchor="middle" font-size="13" fill="#4B5563">mehr Freiheit</text>
+</svg>

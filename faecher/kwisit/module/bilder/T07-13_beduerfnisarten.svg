@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Zwei Arten, Bedürfnisse zu sortieren. Oben nach Dringlichkeit als Stapel: unten breit Existenzbedürfnisse, lebensnotwendig, zum Beispiel Essen und Wohnung; Mitte Kulturbedürfnisse, durch Bildung und Gesellschaft, zum Beispiel Bildung und Smartphone; oben schmal Luxusbedürfnisse, über das Übliche hinaus, zum Beispiel Sportwagen und teurer Schmuck. Unten nach Art der Befriedigung: Individualbedürfnisse, jeder für sich, zum Beispiel Schuhe und Reise; Kollektivbedürfnisse, von der Gemeinschaft erfüllt, zum Beispiel Schule, Polizei und Müllabfuhr. Hinweis: Die Einordnung hängt von Zeit, Ort und Person ab.</title>
+<rect width="400" height="500" fill="#fff"/>
+
+<text x="10" y="28" font-size="16" font-weight="700" fill="#102E69">A  nach Dringlichkeit</text>
+<path d="M120,40 H280 L300,104 H100 Z" fill="#FDEEE4" stroke="#C2410C" stroke-width="2"/>
+<text x="200" y="64" text-anchor="middle" font-weight="700" fill="#C2410C">Luxus</text>
+<text x="200" y="84" text-anchor="middle" font-size="13" fill="#222">Sportwagen,</text>
+<text x="200" y="99" text-anchor="middle" font-size="13" fill="#222">teurer Schmuck</text>
+<path d="M98,110 H302 L324,174 H76 Z" fill="#E8EEFC" stroke="#1D4ED8" stroke-width="2"/>
+<text x="200" y="134" text-anchor="middle" font-weight="700" fill="#1D4ED8">Kultur</text>
+<text x="200" y="152" text-anchor="middle" font-size="13" fill="#222">durch Bildung und Gesellschaft</text>
+<text x="200" y="168" text-anchor="middle" font-size="13" fill="#222">Bildung, Smartphone</text>
+<path d="M74,180 H326 L350,244 H50 Z" fill="#102E69"/>
+<text x="200" y="204" text-anchor="middle" font-weight="700" fill="#fff">Existenz – lebensnotwendig</text>
+<text x="200" y="226" text-anchor="middle" font-size="13" fill="#fff">Essen, Wohnung</text>
+<text x="370" y="60" text-anchor="middle" font-size="13" fill="#4B5563">weniger</text>
+<text x="370" y="76" text-anchor="middle" font-size="13" fill="#4B5563">dringend</text>
+<path d="M370,236 V92" stroke="#9CA3AF" stroke-width="2.5" fill="none"/>
+<path d="M364,98 L370,86 L376,98 Z" fill="#9CA3AF"/>
+
+<text x="10" y="284" font-size="16" font-weight="700" fill="#102E69">B  nach Art der Befriedigung</text>
+<rect x="6" y="296" width="190" height="150" rx="10" fill="#F9FAFB" stroke="#C7CCD4" stroke-width="1.5"/>
+<circle cx="101" cy="322" r="10" fill="#102E69"/><path d="M85,354 Q101,328 117,354 Z" fill="#102E69"/>
+<text x="101" y="380" text-anchor="middle" font-weight="700" fill="#102E69">Individual</text>
+<text x="101" y="400" text-anchor="middle" font-size="13" fill="#222">jeder für sich</text>
+<text x="101" y="426" text-anchor="middle" font-size="13" fill="#4B5563">Schuhe, Reise</text>
+
+<rect x="204" y="296" width="190" height="150" rx="10" fill="#F9FAFB" stroke="#C7CCD4" stroke-width="1.5"/>
+<path d="M249,322 L299,304 L349,322 Z" fill="#1D4ED8"/>
+<g fill="#102E69">
+<circle cx="269" cy="332" r="7"/><path d="M257,356 Q269,336 281,356 Z"/>
+<circle cx="299" cy="332" r="7"/><path d="M287,356 Q299,336 311,356 Z"/>
+<circle cx="329" cy="332" r="7"/><path d="M317,356 Q329,336 341,356 Z"/>
+</g>
+<text x="299" y="380" text-anchor="middle" font-weight="700" fill="#102E69">Kollektiv</text>
+<text x="299" y="400" text-anchor="middle" font-size="13" fill="#222">die Gemeinschaft erfüllt sie</text>
+<text x="299" y="426" text-anchor="middle" font-size="13" fill="#4B5563">Schule, Polizei, Müllabfuhr</text>
+
+<rect x="6" y="456" width="388" height="36" rx="8" fill="#E7F3E3" stroke="#2F7A22" stroke-width="2"/>
+<text x="200" y="479" text-anchor="middle" font-size="13" font-weight="700" fill="#2F7A22">Wohin es gehört, hängt von Zeit, Ort und Person ab.</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 506" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>PESTEL: sechs externe Einflussfaktoren der fernen Umwelt (Makro-Umwelt), je mit zwei Beispielen. Blau P politisch: Wirtschaftsordnung, Außenpolitik. E ökonomisch: Zinsen, Inflation. S soziokulturell: Bevölkerungsstruktur, Bildung. T technologisch: Forschungsausgaben, technische Entwicklung. Grün E ökologisch: Rohstoffe, Emissionen. L rechtlich: Gesetze, Wettbewerbsrecht. Unten: STEP sind die vier blauen Faktoren, PESTEL ist STEP plus ökologisch und rechtlich.</title>
+<rect width="400" height="506" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">PESTEL – 6 Faktoren von außen</text>
+<text x="200" y="48" text-anchor="middle" font-size="14" fill="#4B5563">ferne Umwelt (Makro-Umwelt) des Unternehmens</text>
+<rect x="100" y="60" width="200" height="32" rx="8" fill="#102E69"/>
+<text x="200" y="81" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Unternehmen</text>
+<rect x="4" y="104" width="192" height="102" rx="10" fill="#E8EEFC" stroke="#1D4ED8" stroke-width="2"/>
+<circle cx="30" cy="130" r="18" fill="#1D4ED8"/><text x="30" y="137" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">P</text>
+<text x="56" y="136" font-size="15" font-weight="700" fill="#1D4ED8">politisch</text>
+<text x="18" y="172" font-size="13" fill="#222">• Wirtschaftsordnung</text>
+<text x="18" y="192" font-size="13" fill="#222">• Außenpolitik</text>
+<rect x="204" y="104" width="192" height="102" rx="10" fill="#E8EEFC" stroke="#1D4ED8" stroke-width="2"/>
+<circle cx="230" cy="130" r="18" fill="#1D4ED8"/><text x="230" y="137" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">E</text>
+<text x="256" y="136" font-size="15" font-weight="700" fill="#1D4ED8">ökonomisch</text>
+<text x="218" y="172" font-size="13" fill="#222">• Zinsen</text>
+<text x="218" y="192" font-size="13" fill="#222">• Inflation</text>
+<rect x="4" y="216" width="192" height="102" rx="10" fill="#E8EEFC" stroke="#1D4ED8" stroke-width="2"/>
+<circle cx="30" cy="242" r="18" fill="#1D4ED8"/><text x="30" y="249" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">S</text>
+<text x="56" y="248" font-size="15" font-weight="700" fill="#1D4ED8">soziokulturell</text>
+<text x="18" y="284" font-size="13" fill="#222">• Bevölkerungsstruktur</text>
+<text x="18" y="304" font-size="13" fill="#222">• Bildung</text>
+<rect x="204" y="216" width="192" height="102" rx="10" fill="#E8EEFC" stroke="#1D4ED8" stroke-width="2"/>
+<circle cx="230" cy="242" r="18" fill="#1D4ED8"/><text x="230" y="249" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">T</text>
+<text x="256" y="248" font-size="15" font-weight="700" fill="#1D4ED8">technologisch</text>
+<text x="218" y="284" font-size="13" fill="#222">• Forschungsausgaben</text>
+<text x="218" y="304" font-size="13" fill="#222">• techn. Entwicklung</text>
+<rect x="4" y="328" width="192" height="102" rx="10" fill="#E7F3E3" stroke="#2F7A22" stroke-width="2"/>
+<circle cx="30" cy="354" r="18" fill="#2F7A22"/><text x="30" y="361" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">E</text>
+<text x="56" y="360" font-size="15" font-weight="700" fill="#2F7A22">ökologisch</text>
+<text x="18" y="396" font-size="13" fill="#222">• Rohstoffe</text>
+<text x="18" y="416" font-size="13" fill="#222">• Emissionen</text>
+<rect x="204" y="328" width="192" height="102" rx="10" fill="#E7F3E3" stroke="#2F7A22" stroke-width="2"/>
+<circle cx="230" cy="354" r="18" fill="#2F7A22"/><text x="230" y="361" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">L</text>
+<text x="256" y="360" font-size="15" font-weight="700" fill="#2F7A22">rechtlich</text>
+<text x="218" y="396" font-size="13" fill="#222">• Gesetze</text>
+<text x="218" y="416" font-size="13" fill="#222">• Wettbewerbsrecht</text>
+<rect x="4" y="440" width="392" height="58" rx="10" fill="#F9FAFB" stroke="#C7CCD4" stroke-width="1.5"/>
+<text x="16" y="464" font-size="14"><tspan font-weight="700" fill="#1D4ED8">STEP</tspan> = nur die 4 blauen Felder</text>
+<text x="16" y="486" font-size="14"><tspan font-weight="700" fill="#2F7A22">PESTEL</tspan> = STEP + ökologisch + rechtlich</text>
+</svg>

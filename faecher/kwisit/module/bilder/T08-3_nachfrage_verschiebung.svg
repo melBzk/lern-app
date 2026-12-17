@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 608" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Die Nachfragekurve verschiebt sich. Zwei Diagramme untereinander, Achsen Preis und Menge. Oben zunehmende Nachfrage: die blasse grüne Kurve N0 und rechts daneben die kräftige Kurve N1, orange Pfeile nach rechts: bei gleichem Preis mehr. Beispiel Joggingschuhe, eine Studie zeigt, Sport verlängert das Leben. Unten abnehmende Nachfrage: N0 blass und links daneben N1 kräftig, orange Pfeile nach links: bei gleichem Preis weniger. Beispiel Zigaretten nach einer Anti-Raucher-Kampagne. Merkzeile: rechts gleich bei gleichem Preis mehr, links gleich bei gleichem Preis weniger.</title>
+<defs>
+<marker id="sp" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#D9690B"/></marker>
+<g id="ax">
+<g stroke="#102E69" stroke-width="2.5" fill="none"><path d="M48,40 V180 H384"/></g>
+<g fill="#102E69"><path d="M42,44 L48,34 L54,44 Z"/><path d="M380,174 L390,180 L380,186 Z"/></g>
+<text x="56" y="46" font-size="13" font-weight="700" fill="#102E69">Preis</text>
+<text x="384" y="198" text-anchor="end" font-size="13" font-weight="700" fill="#102E69">Menge</text>
+</g>
+</defs>
+<rect width="400" height="608" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Die Nachfrage verschiebt sich</text>
+
+<!-- zunehmend -->
+<g transform="translate(0,38)">
+<rect x="4" y="0" width="392" height="244" rx="10" fill="#F9FAFB" stroke="#C7CCD4" stroke-width="1.5"/>
+<text x="16" y="22" font-size="15" font-weight="700" fill="#102E69">Zunehmende Nachfrage → rechts</text>
+<use xlink:href="#ax"/>
+<line x1="70" y1="54" x2="220" y2="170" stroke="#2F7A22" stroke-width="5" stroke-linecap="round" opacity="0.35"/>
+<line x1="170" y1="54" x2="320" y2="170" stroke="#2F7A22" stroke-width="5" stroke-linecap="round"/>
+<text x="226" y="170" font-size="15" font-weight="700" fill="#2F7A22" opacity="0.6">N₀</text>
+<text x="326" y="170" font-size="15" font-weight="700" fill="#1F5A16">N₁</text>
+<path d="M111,86 H197" stroke="#D9690B" stroke-width="5" fill="none" marker-end="url(#sp)"/>
+<path d="M163,126 H249" stroke="#D9690B" stroke-width="5" fill="none" marker-end="url(#sp)"/>
+<text x="320" y="74" text-anchor="middle" font-size="13" fill="#B35A00">bei gleichem</text>
+<text x="320" y="91" text-anchor="middle" font-size="13" fill="#B35A00">Preis</text>
+<text x="320" y="111" text-anchor="middle" font-size="16" font-weight="700" fill="#B35A00">MEHR</text>
+<text x="16" y="216" font-size="13" font-weight="700" fill="#102E69">Beispiel: Joggingschuhe</text>
+<text x="16" y="233" font-size="13" fill="#222">Eine Studie zeigt: Sport verlängert das Leben.</text>
+</g>
+
+<!-- abnehmend -->
+<g transform="translate(0,292)">
+<rect x="4" y="0" width="392" height="244" rx="10" fill="#F9FAFB" stroke="#C7CCD4" stroke-width="1.5"/>
+<text x="16" y="22" font-size="15" font-weight="700" fill="#102E69">Abnehmende Nachfrage ← links</text>
+<use xlink:href="#ax"/>
+<line x1="170" y1="54" x2="320" y2="170" stroke="#2F7A22" stroke-width="5" stroke-linecap="round" opacity="0.35"/>
+<line x1="70" y1="54" x2="220" y2="170" stroke="#2F7A22" stroke-width="5" stroke-linecap="round"/>
+<text x="326" y="170" font-size="15" font-weight="700" fill="#2F7A22" opacity="0.6">N₀</text>
+<text x="226" y="170" font-size="15" font-weight="700" fill="#1F5A16">N₁</text>
+<path d="M207,86 H121" stroke="#D9690B" stroke-width="5" fill="none" marker-end="url(#sp)"/>
+<path d="M259,126 H173" stroke="#D9690B" stroke-width="5" fill="none" marker-end="url(#sp)"/>
+<text x="320" y="74" text-anchor="middle" font-size="13" fill="#B35A00">bei gleichem</text>
+<text x="320" y="91" text-anchor="middle" font-size="13" fill="#B35A00">Preis</text>
+<text x="320" y="111" text-anchor="middle" font-size="16" font-weight="700" fill="#B35A00">WENIGER</text>
+<text x="16" y="216" font-size="13" font-weight="700" fill="#102E69">Beispiel: Zigaretten</text>
+<text x="16" y="233" font-size="13" fill="#222">Nach einer Anti-Raucher-Kampagne hören viele auf.</text>
+</g>
+
+<rect x="4" y="546" width="392" height="54" rx="10" fill="#102E69"/>
+<text x="200" y="568" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">rechts = bei gleichem Preis MEHR</text>
+<text x="200" y="589" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">links = bei gleichem Preis WENIGER</text>
+</svg>

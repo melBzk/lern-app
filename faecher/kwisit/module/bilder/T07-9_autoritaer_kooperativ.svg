@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Autoritär und kooperativ im Vergleich, zwei Bilder untereinander. Oben autoritär: Der Chef steht über drei Mitarbeitenden, Pfeile gehen nur von ihm nach unten (Anweisung). Ein Pfeil von unten nach oben (Vorschlag) ist rot durchgestrichen. Merksatz: Chef entscheidet allein, Vorschläge unerwünscht. Unten kooperativ: Chef und drei Mitarbeitende sitzen am runden Tisch, Pfeile gehen in beide Richtungen (Ideen, Infos). Der Chef sieht sich als Teammitglied. Merksatz: gemeinsam entscheiden, Vorschläge erwünscht.</title>
+<defs>
+<g id="p"><circle cx="0" cy="-12" r="10"/><path d="M-16,14 C-16,-2 16,-2 16,14 Z"/></g>
+</defs>
+<rect width="400" height="560" fill="#fff"/>
+
+<!-- A autoritär -->
+<rect x="4" y="8" width="392" height="262" rx="10" fill="#F9FAFB" stroke="#C7CCD4" stroke-width="1.5"/>
+<text x="16" y="32" font-size="16" font-weight="700" fill="#B91C1C">autoritär</text>
+<rect x="150" y="44" width="100" height="62" rx="8" fill="#FBE4E4"/>
+<use href="#p" x="200" y="80" fill="#B91C1C"/>
+<text x="262" y="82" font-weight="700" fill="#B91C1C">Chef</text>
+
+<g stroke="#102E69" stroke-width="2.5" fill="none">
+<path d="M184,108 L104,170 M200,108 V168 M216,108 L296,170"/>
+</g>
+<g fill="#102E69">
+<path d="M96,176 L100,162 L110,172 Z M200,178 L193,166 H207 Z M304,176 L290,172 L300,162 Z"/>
+</g>
+<text x="108" y="132" text-anchor="end" font-size="13" font-weight="700" fill="#102E69">Anweisung</text>
+
+<g fill="#6B7280">
+<use href="#p" x="90" y="200"/><use href="#p" x="200" y="200"/><use href="#p" x="310" y="200"/>
+</g>
+<!-- Vorschlag nach oben: durchgestrichen -->
+<path d="M340,176 V124 H262" stroke="#9CA3AF" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
+<path d="M254,124 L264,118 V130 Z" fill="#9CA3AF"/>
+<path d="M330,138 L350,158 M350,138 L330,158" stroke="#B91C1C" stroke-width="3.5"/>
+<text x="352" y="152" font-size="13" fill="#B91C1C">Vor-</text>
+<text x="352" y="167" font-size="13" fill="#B91C1C">schlag</text>
+
+<text x="200" y="244" text-anchor="middle" font-weight="700" fill="#B91C1C">Chef entscheidet allein</text>
+<text x="200" y="262" text-anchor="middle" font-size="13" fill="#4B5563">Vorschläge unerwünscht · Chef distanziert</text>
+
+<!-- B kooperativ -->
+<rect x="4" y="284" width="392" height="268" rx="10" fill="#F9FAFB" stroke="#C7CCD4" stroke-width="1.5"/>
+<text x="16" y="308" font-size="16" font-weight="700" fill="#1D4ED8">kooperativ</text>
+
+<ellipse cx="200" cy="418" rx="78" ry="40" fill="#E8EEFC" stroke="#1D4ED8" stroke-width="2"/>
+<use href="#p" x="200" y="350" fill="#1D4ED8"/>
+<text x="226" y="346" font-weight="700" fill="#1D4ED8">Chef = Teammitglied</text>
+<g fill="#6B7280">
+<use href="#p" x="94" y="424"/><use href="#p" x="306" y="424"/><use href="#p" x="200" y="488"/>
+</g>
+
+<g stroke="#102E69" stroke-width="2.5" fill="none">
+<path d="M128,414 H272"/>
+<path d="M200,376 V454"/>
+</g>
+<g fill="#102E69">
+<path d="M120,414 L132,407 V421 Z M280,414 L268,407 V421 Z M200,368 L193,380 H207 Z M200,462 L193,450 H207 Z"/>
+</g>
+<text x="236" y="408" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">Ideen</text>
+<text x="164" y="436" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">Infos</text>
+
+<text x="200" y="526" text-anchor="middle" font-weight="700" fill="#1D4ED8">gemeinsam entscheiden</text>
+<text x="200" y="544" text-anchor="middle" font-size="13" fill="#4B5563">Vorschläge erwünscht · Verantwortung delegiert</text>
+</svg>

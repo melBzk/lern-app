@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 540" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Distribution, der Weg vom Hersteller zum Kunden. Oben das Ziel, die 5 R: richtiges Produkt, richtige Menge, richtige Zeit, richtiger Zustand, richtiger Ort. Darunter der Hersteller. Von ihm führen zwei Wege nach unten zum Kunden. Links grün der direkte Absatz: der Hersteller verkauft selbst, über den eigenen Onlineshop, die eigene Filiale oder einen angestellten Reisenden. Rechts blau der indirekte Absatz über Absatzmittler: entweder Großhandel und Einzelhandel oder Handelsvermittler, also Handelsvertreter, Kommissionär oder Makler. Alle in diesem gestrichelten Kasten sind Absatzmittler.</title>
+<rect width="400" height="540" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Distribution: der Weg zum Kunden</text>
+
+<!-- 5 R -->
+<rect x="6" y="38" width="388" height="64" rx="10" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+<text x="200" y="58" text-anchor="middle" font-weight="700" fill="#92400E">Ziel: die 5 R</text>
+<text x="200" y="77" text-anchor="middle" font-size="13" fill="#1F2937">richtiges Produkt · richtige Menge · richtige Zeit</text>
+<text x="200" y="94" text-anchor="middle" font-size="13" fill="#1F2937">richtiger Zustand · richtiger Ort</text>
+
+<!-- Hersteller -->
+<rect x="6" y="116" width="388" height="42" rx="10" fill="#102E69"/>
+<g fill="#fff"><path d="M128,152 V132 L138,138 V132 L148,138 V124 H154 V152 Z"/></g>
+<text x="210" y="143" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">Hersteller</text>
+
+<!-- direkt -->
+<text x="100" y="182" text-anchor="middle" font-size="15" font-weight="700" fill="#2F7A22">direkter Absatz</text>
+<path d="M30,158 V468" stroke="#2F7A22" stroke-width="5"/>
+<g fill="#E7F3E3" stroke="#2F7A22" stroke-width="2">
+<rect x="46" y="200" width="146" height="34" rx="8"/>
+<rect x="46" y="250" width="146" height="34" rx="8"/>
+<rect x="46" y="300" width="146" height="48" rx="8"/>
+</g>
+<g stroke="#2F7A22" stroke-width="2"><path d="M30,217 H46 M30,267 H46 M30,324 H46"/></g>
+<g font-size="13" fill="#1F2937" text-anchor="middle">
+<text x="119" y="222">eigener Onlineshop</text>
+<text x="119" y="272">eigene Filiale</text>
+<text x="119" y="320">Reisender</text>
+<text x="119" y="338">(angestellt)</text>
+</g>
+<text x="119" y="372" text-anchor="middle" font-size="13" fill="#2F7A22">ohne Zwischenhandel</text>
+
+<!-- indirekt -->
+<text x="300" y="182" text-anchor="middle" font-size="15" font-weight="700" fill="#1D4ED8">indirekter Absatz</text>
+<rect x="214" y="192" width="176" height="244" rx="10" fill="#F3F6FD" stroke="#1D4ED8" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M300,158 V164" stroke="#1D4ED8" stroke-width="5"/>
+<path d="M300,190 V204" stroke="#1D4ED8" stroke-width="5"/>
+<rect x="236" y="204" width="128" height="36" rx="8" fill="#1D4ED8"/>
+<text x="300" y="227" text-anchor="middle" font-weight="700" fill="#fff">Großhandel</text>
+<path d="M300,240 V250" stroke="#1D4ED8" stroke-width="5"/><path d="M292,248 L300,258 L308,248 Z" fill="#1D4ED8"/>
+<rect x="236" y="258" width="128" height="36" rx="8" fill="#1D4ED8"/>
+<text x="300" y="281" text-anchor="middle" font-weight="700" fill="#fff">Einzelhandel</text>
+<text x="300" y="314" text-anchor="middle" font-size="13" font-style="italic" fill="#374151">oder</text>
+<rect x="228" y="324" width="144" height="62" rx="8" fill="#DBE4FB" stroke="#1D4ED8" stroke-width="2"/>
+<text x="300" y="343" text-anchor="middle" font-size="14" font-weight="700" fill="#1D4ED8">Handelsvermittler</text>
+<text x="300" y="360" text-anchor="middle" font-size="12" fill="#1F2937">Vertreter · Makler</text>
+<text x="300" y="376" text-anchor="middle" font-size="12" fill="#1F2937">Kommissionär</text>
+<text x="302" y="408" text-anchor="middle" font-size="14" font-weight="700" fill="#1D4ED8">= Absatzmittler</text>
+<text x="302" y="426" text-anchor="middle" font-size="12" fill="#374151">(alle in diesem Kasten)</text>
+<path d="M300,436 V468" stroke="#1D4ED8" stroke-width="5"/>
+
+<!-- Pfeilspitzen -->
+<path d="M21,466 L30,480 L39,466 Z" fill="#2F7A22"/>
+<path d="M291,466 L300,480 L309,466 Z" fill="#1D4ED8"/>
+
+<!-- Kunde -->
+<rect x="6" y="482" width="388" height="46" rx="10" fill="#B91C1C"/>
+<g fill="#fff"><circle cx="150" cy="497" r="6"/><path d="M140,520 C140,508 160,508 160,520 Z"/></g>
+<text x="210" y="512" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">Kunde</text>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 630" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Kalkulations-Treppe im Handel, Buchbeispiel, von unten (Einkauf) nach oben (Verkauf). Stufe 1 Listeneinkaufspreis 100,00 Euro. Pfeil 1: minus Rabatt, minus Skonto, plus Bezugskosten (Fracht). Stufe 2 Bezugspreis 98,10 Euro. Pfeil 2: plus Handlungskosten 80 Prozent (Miete, Personal). Stufe 3 Selbstkosten 176,58 Euro. Pfeil 3: plus Gewinn 10 Prozent. Stufe 4 Barverkaufspreis 194,24 Euro. Pfeil 4: plus Kundenskonto, Provision, Kundenrabatt. Stufe 5 Listenverkaufspreis 232,06 Euro. Darüber: plus 19 Prozent Umsatzsteuer gleich 276,16 Euro für den Kunden. Einkauf blau, eigene Kosten orange, Gewinn grün.</title>
+<rect width="400" height="630" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Kalkulation im Handel</text>
+
+<defs>
+<marker id="mg" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6B7280"/></marker><marker id="mn" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#102E69"/></marker><marker id="mgr" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2F7A22"/></marker><marker id="mo" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#C2410C"/></marker><marker id="mb" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1D4ED8"/></marker>
+</defs>
+
+<!-- USt-Fahne -->
+<rect x="150" y="44" width="240" height="46" rx="8" fill="#F9FAFB" stroke="#6B7280" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="270" y="63" text-anchor="middle" font-weight="700" fill="#374151">+ 19 % USt = 276,16 €</text>
+<text x="270" y="81" text-anchor="middle" font-size="13" fill="#4B5563">für den Kunden</text>
+<path d="M270,120 V96" stroke="#6B7280" stroke-width="2" fill="none" marker-end="url(#mg)"/>
+
+<!-- Etikett Verkauf -->
+<rect x="10" y="128" width="120" height="34" rx="17" fill="#102E69"/>
+<text x="70" y="150" text-anchor="middle" font-weight="700" fill="#fff">Ziel: Verkauf</text>
+
+<!-- Stufe 5 -->
+<rect x="150" y="120" width="240" height="50" rx="8" fill="#102E69"/>
+<text x="166" y="140" font-size="13" fill="#fff">5  Listenverkaufspreis</text>
+<text x="166" y="161" font-size="16" font-weight="700" fill="#fff">232,06 €</text>
+<!-- Pfeil 4 -->
+<path d="M135,226 V176" stroke="#102E69" stroke-width="2.5" fill="none" marker-end="url(#mn)"/>
+<text x="150" y="194" font-size="13" fill="#102E69">+ Kundenskonto, Provision,</text>
+<text x="150" y="212" font-size="13" fill="#102E69">+ Kundenrabatt</text>
+
+<!-- Stufe 4 -->
+<rect x="115" y="226" width="240" height="50" rx="8" fill="#E7F3E3" stroke="#2F7A22" stroke-width="2"/>
+<text x="131" y="246" font-size="13" fill="#2F7A22">4  Barverkaufspreis</text>
+<text x="131" y="267" font-size="16" font-weight="700" fill="#2F7A22">194,24 €</text>
+<!-- Pfeil 3 -->
+<path d="M100,332 V282" stroke="#2F7A22" stroke-width="2.5" fill="none" marker-end="url(#mgr)"/>
+<text x="115" y="311" font-size="14" font-weight="700" fill="#2F7A22">+ Gewinn 10 %</text>
+
+<!-- Stufe 3 -->
+<rect x="80" y="332" width="240" height="50" rx="8" fill="#FDEEE4" stroke="#C2410C" stroke-width="2"/>
+<text x="96" y="352" font-size="13" fill="#C2410C">3  Selbstkosten</text>
+<text x="96" y="373" font-size="16" font-weight="700" fill="#C2410C">176,58 €</text>
+<!-- Pfeil 2 -->
+<path d="M65,438 V388" stroke="#C2410C" stroke-width="2.5" fill="none" marker-end="url(#mo)"/>
+<text x="80" y="406" font-size="14" font-weight="700" fill="#C2410C">+ Handlungskosten 80 %</text>
+<text x="80" y="424" font-size="13" fill="#C2410C">(eigene Kosten: Miete, Personal …)</text>
+
+<!-- Stufe 2 -->
+<rect x="45" y="438" width="240" height="50" rx="8" fill="#1D4ED8"/>
+<text x="61" y="458" font-size="13" fill="#fff">2  Bezugspreis</text>
+<text x="61" y="479" font-size="16" font-weight="700" fill="#fff">98,10 €</text>
+<!-- Pfeil 1 -->
+<path d="M30,544 V494" stroke="#1D4ED8" stroke-width="2.5" fill="none" marker-end="url(#mb)"/>
+<text x="45" y="512" font-size="13" fill="#1D4ED8">− Rabatt, − Skonto,</text>
+<text x="45" y="530" font-size="13" fill="#1D4ED8">+ Bezugskosten (Fracht)</text>
+
+<!-- Stufe 1 -->
+<rect x="10" y="544" width="240" height="50" rx="8" fill="#E8EEFC" stroke="#1D4ED8" stroke-width="2"/>
+<text x="26" y="564" font-size="13" fill="#1D4ED8">1  Listeneinkaufspreis</text>
+<text x="26" y="585" font-size="16" font-weight="700" fill="#1D4ED8">100,00 €</text>
+
+<!-- Etikett Einkauf -->
+<rect x="266" y="552" width="124" height="34" rx="17" fill="#1D4ED8"/>
+<text x="328" y="574" text-anchor="middle" font-weight="700" fill="#fff">Start: Einkauf</text>
+
+<text x="200" y="620" text-anchor="middle" font-size="13" fill="#4B5563">Wichtig ist die Reihenfolge, nicht die Zahlen.</text>
+</svg>

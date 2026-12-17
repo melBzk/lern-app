@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 548" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Auf der Kurve wandern oder die Kurve schieben? Zwei Diagramme untereinander, Achsen Preis (senkrecht) und Menge (waagerecht). Oben, Fall 1, der Preis ändert sich: eine fallende grüne Nachfragekurve N mit zwei Punkten. Ein oranger Pfeil läuft entlang der Kurve vom oberen zum unteren Punkt: Preis sinkt, du wanderst auf derselben Kurve. Unten, Fall 2, etwas anderes ändert sich, zum Beispiel Einkommen oder Mode: die blasse Kurve N0 und rechts daneben parallel die kräftige Kurve N1, zwei waagerechte orange Pfeile von N0 nach N1: gleicher Preis, mehr Nachfrage, die ganze Kurve rückt nach rechts. Merkzeile: Preis gleich wandern, alles andere gleich schieben.</title>
+<defs>
+<marker id="sp" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#D9690B"/></marker>
+</defs>
+<rect width="400" height="548" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Wandern oder schieben?</text>
+
+<!-- Fall 1 -->
+<g transform="translate(0,38)">
+<rect x="4" y="0" width="392" height="226" rx="10" fill="#F9FAFB" stroke="#C7CCD4" stroke-width="1.5"/>
+<text x="16" y="22" font-size="15" font-weight="700" fill="#102E69">① Der Preis ändert sich</text>
+<g stroke="#102E69" stroke-width="2.5" fill="none"><path d="M48,44 V206 H384"/></g>
+<g fill="#102E69"><path d="M42,48 L48,38 L54,48 Z"/><path d="M380,200 L390,206 L380,212 Z"/></g>
+<text x="56" y="50" font-size="13" font-weight="700" fill="#102E69">Preis</text>
+<text x="384" y="196" text-anchor="end" font-size="13" font-weight="700" fill="#102E69">Menge</text>
+<g stroke="#102E69" stroke-width="1.5" stroke-dasharray="5 4"><line x1="48" y1="85" x2="120" y2="85"/><line x1="48" y1="160" x2="240" y2="160"/></g>
+<line x1="80" y1="60" x2="290" y2="190" stroke="#2F7A22" stroke-width="5" stroke-linecap="round"/>
+<text x="296" y="194" font-size="15" font-weight="700" fill="#1F5A16">N</text>
+<path d="M128,72 L242,142" stroke="#D9690B" stroke-width="5" fill="none" marker-end="url(#sp)"/>
+<circle cx="120" cy="85" r="7" fill="#102E69" stroke="#fff" stroke-width="2"/>
+<circle cx="240" cy="160" r="7" fill="#102E69" stroke="#fff" stroke-width="2"/>
+<text x="232" y="68" font-weight="700" fill="#B35A00">Preis sinkt</text>
+<text x="232" y="88" font-size="13" fill="#222">du wanderst auf</text>
+<text x="232" y="105" font-size="13" fill="#222">derselben Kurve</text>
+</g>
+
+<!-- Fall 2 -->
+<g transform="translate(0,274)">
+<rect x="4" y="0" width="392" height="216" rx="10" fill="#F9FAFB" stroke="#C7CCD4" stroke-width="1.5"/>
+<text x="16" y="22" font-size="15" font-weight="700" fill="#102E69">② Etwas anderes ändert sich</text>
+<text x="16" y="40" font-size="13" fill="#4B5563">z. B. Einkommen, Mode, Preise anderer Güter</text>
+<g stroke="#102E69" stroke-width="2.5" fill="none"><path d="M48,56 V196 H384"/></g>
+<g fill="#102E69"><path d="M42,60 L48,50 L54,60 Z"/><path d="M380,190 L390,196 L380,202 Z"/></g>
+<text x="384" y="186" text-anchor="end" font-size="13" font-weight="700" fill="#102E69">Menge</text>
+<text x="56" y="64" font-size="13" font-weight="700" fill="#102E69">Preis</text>
+<line x1="70" y1="70" x2="220" y2="186" stroke="#2F7A22" stroke-width="5" stroke-linecap="round" opacity="0.35"/>
+<line x1="160" y1="70" x2="310" y2="186" stroke="#2F7A22" stroke-width="5" stroke-linecap="round"/>
+<text x="226" y="186" font-size="15" font-weight="700" fill="#2F7A22" opacity="0.6">N₀</text>
+<text x="316" y="186" font-size="15" font-weight="700" fill="#1F5A16">N₁</text>
+<path d="M110,101 H186" stroke="#D9690B" stroke-width="5" fill="none" marker-end="url(#sp)"/>
+<path d="M162,141 H238" stroke="#D9690B" stroke-width="5" fill="none" marker-end="url(#sp)"/>
+<text x="262" y="80" font-weight="700" fill="#B35A00">gleicher Preis,</text>
+<text x="262" y="98" font-weight="700" fill="#B35A00">mehr Nachfrage</text>
+<text x="262" y="117" font-size="13" fill="#222">ganze Kurve</text>
+<text x="262" y="134" font-size="13" fill="#222">rückt nach rechts</text>
+</g>
+
+<rect x="4" y="500" width="392" height="40" rx="10" fill="#102E69"/>
+<text x="200" y="526" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Preis = wandern · alles andere = schieben</text>
+</svg>

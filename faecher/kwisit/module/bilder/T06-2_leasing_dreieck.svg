@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 540" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Leasing als Dreieck. Oben der Leasinggeber (Leasinggesellschaft), er bleibt Eigentümer. Links unten der Leasingnehmer (Kunde, z. B. Firma): nutzt und wartet das Gerät und trägt das Verlustrisiko. Rechts unten der Lieferant (Systemhaus oder Hersteller). Pfeil 1 vom Leasingnehmer zum Leasinggeber: Leasingvertrag plus monatliche Raten. Pfeil 2 vom Leasinggeber zum Lieferanten: kauft und bezahlt das Gerät. Pfeil 3 vom Lieferanten zum Leasingnehmer: liefert das Gerät direkt. Unten: Operating Leasing ist kurz, kündbar, Risiko beim Leasinggeber. Financial Leasing hat eine lange, feste Grundlaufzeit.</title>
+<defs><marker id="pf" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#102E69"/></marker></defs>
+<rect width="400" height="540" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Leasing – mieten statt kaufen</text>
+
+<!-- Pfeile -->
+<g stroke="#102E69" stroke-width="2.5" fill="none" marker-end="url(#pf)">
+<line x1="80" y1="262" x2="140" y2="122"/>
+<line x1="260" y1="122" x2="318" y2="258"/>
+<path d="M307,332 V382 H93 V366"/>
+</g>
+
+<!-- Leasinggeber -->
+<rect x="105" y="42" width="190" height="76" rx="10" fill="#102E69"/>
+<text x="200" y="64" text-anchor="middle" font-weight="700" fill="#fff">Leasinggeber</text>
+<text x="200" y="82" text-anchor="middle" font-size="13" fill="#fff">(Leasinggesellschaft)</text>
+<rect x="135" y="88" width="130" height="22" rx="11" fill="#E7F3E3"/>
+<text x="200" y="104" text-anchor="middle" font-size="13" font-weight="700" fill="#2F7A22">bleibt Eigentümer</text>
+
+<!-- Leasingnehmer -->
+<rect x="8" y="262" width="176" height="100" rx="10" fill="#E8EEFC" stroke="#1D4ED8" stroke-width="2"/>
+<text x="96" y="283" text-anchor="middle" font-weight="700" fill="#1D4ED8">Leasingnehmer</text>
+<text x="96" y="301" text-anchor="middle" font-size="13" fill="#1D4ED8">(Kunde, z. B. Firma)</text>
+<line x1="20" y1="311" x2="172" y2="311" stroke="#1D4ED8" stroke-width="1"/>
+<text x="96" y="330" text-anchor="middle" font-size="13">nutzt + wartet das Gerät</text>
+<text x="96" y="350" text-anchor="middle" font-size="13" font-weight="700" fill="#B91C1C">trägt das Verlustrisiko</text>
+
+<!-- Lieferant -->
+<rect x="222" y="262" width="170" height="70" rx="10" fill="#FDEEE4" stroke="#C2410C" stroke-width="2"/>
+<text x="307" y="290" text-anchor="middle" font-weight="700" fill="#C2410C">Lieferant</text>
+<text x="307" y="310" text-anchor="middle" font-size="13" fill="#C2410C">(Systemhaus/Hersteller)</text>
+
+<!-- Pfeil-Beschriftungen -->
+<rect x="20" y="168" width="150" height="42" rx="8" fill="#fff" stroke="#102E69" stroke-width="1.5"/>
+<text x="95" y="186" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">1  Leasingvertrag</text>
+<text x="95" y="203" text-anchor="middle" font-size="13" fill="#102E69">+ monatliche Raten</text>
+<rect x="230" y="168" width="150" height="42" rx="8" fill="#fff" stroke="#102E69" stroke-width="1.5"/>
+<text x="305" y="186" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">2  kauft + bezahlt</text>
+<text x="305" y="203" text-anchor="middle" font-size="13" fill="#102E69">das Gerät</text>
+<rect x="110" y="394" width="180" height="26" rx="8" fill="#fff" stroke="#102E69" stroke-width="1.5"/>
+<text x="200" y="412" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">3  liefert das Gerät direkt</text>
+
+<!-- Arten -->
+<text x="200" y="448" text-anchor="middle" font-size="15" font-weight="700" fill="#102E69">Zwei Leasing-Arten</text>
+<rect x="8" y="458" width="384" height="74" rx="8" fill="#F9FAFB" stroke="#C7CCD4" stroke-width="1.5"/>
+<line x1="8" y1="500" x2="392" y2="500" stroke="#C7CCD4" stroke-width="1.5"/>
+<text x="20" y="484" font-weight="700" fill="#1D4ED8">Operating</text>
+<text x="118" y="476" font-size="13">kurz, kündbar,</text>
+<text x="118" y="493" font-size="13">Risiko beim Leasinggeber</text>
+<text x="20" y="522" font-weight="700" fill="#1D4ED8">Financial</text>
+<text x="118" y="522" font-size="13">lange, feste Grundlaufzeit</text>
+</svg>

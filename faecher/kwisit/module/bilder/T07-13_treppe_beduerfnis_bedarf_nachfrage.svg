@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 76 400 444" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Treppe vom Wunsch zum Kauf, drei Stufen von unten links nach oben rechts. Stufe 1 gelb, Bedürfnis: Mir fehlt etwas. Pfeil nach oben mit plus bestimmtes Gut und plus Kaufkraft, also Geld. Stufe 2 orange, Bedarf: Den Laptop will ich und kann ihn bezahlen. Pfeil nach oben mit plus Kaufentschluss. Stufe 3 rot, Nachfrage: Ich klicke Jetzt kaufen, am Markt.</title>
+<rect y="76" width="400" height="444" fill="#fff"/>
+<defs><marker id="p" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#102E69"/></marker></defs>
+<text x="200" y="104" text-anchor="middle" font-size="18" font-weight="700" fill="#102E69">Vom Wunsch zum Kauf</text>
+
+<!-- Stufen -->
+<rect x="10" y="380" width="128" height="128" fill="#FDE68A" stroke="#B45309" stroke-width="2"/>
+<rect x="138" y="260" width="128" height="248" fill="#FDBA74" stroke="#C2410C" stroke-width="2"/>
+<rect x="266" y="140" width="124" height="368" fill="#B91C1C" stroke="#7F1D1D" stroke-width="2"/>
+
+<text x="74" y="404" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">1 Bedürfnis</text>
+<text x="74" y="428" text-anchor="middle" fill="#222">„Mir fehlt</text>
+<text x="74" y="446" text-anchor="middle" fill="#222">etwas.“</text>
+
+<text x="202" y="284" text-anchor="middle" font-size="16" font-weight="700" fill="#102E69">2 Bedarf</text>
+<text x="202" y="308" text-anchor="middle" font-size="13" fill="#222">„Den Laptop</text>
+<text x="202" y="326" text-anchor="middle" font-size="13" fill="#222">will ich – und</text>
+<text x="202" y="344" text-anchor="middle" font-size="13" fill="#222">kann ihn bezahlen.“</text>
+
+<text x="328" y="164" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">3 Nachfrage</text>
+<text x="328" y="188" text-anchor="middle" font-size="13" fill="#fff">Ich klicke</text>
+<rect x="280" y="198" width="96" height="28" rx="6" fill="#fff"/>
+<text x="328" y="217" text-anchor="middle" font-size="13" font-weight="700" fill="#B91C1C">Jetzt kaufen</text>
+<text x="328" y="248" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">am Markt</text>
+
+<!-- Pfeil 1 -->
+<text x="74" y="334" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">+ bestimmtes Gut</text>
+<text x="74" y="354" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">+ Kaufkraft (Geld)</text>
+<path d="M90,312 L140,252" stroke="#102E69" stroke-width="3" fill="none" marker-end="url(#p)"/>
+<!-- Pfeil 2 -->
+<text x="202" y="226" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">+ Kaufentschluss</text>
+<path d="M218,206 L268,134" stroke="#102E69" stroke-width="3" fill="none" marker-end="url(#p)"/>
+</svg>

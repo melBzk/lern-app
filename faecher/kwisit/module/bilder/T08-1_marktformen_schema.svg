@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 420" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#222">
+<title>Marktformen als Tabelle. Zeilen: Anbieter (verkaufen) und Nachfrager (kaufen). Spalten: viele, wenige, einer. Spalte viele, beide Zeilen zusammen, grün: Polypol, viele auf beiden Seiten, zum Beispiel Börse. Spalte wenige, blau: Oligopol, wenige, zum Beispiel Tankstellen. Spalte einer, orange: in der Zeile Anbieter das Angebotsmonopol mit 1 Anbieter und vielen Käufern, in der Zeile Nachfrager das Nachfragemonopol mit 1 Käufer und vielen Anbietern, zum Beispiel Bundeswehr. Fußzeile: Gezählt wird auf beiden Marktseiten. Monopol und Oligopol gibt es auf einer oder auf beiden Marktseiten.</title>
+<defs>
+<g id="p"><circle cx="0" cy="-9" r="4.5"/><path d="M-6,4 V-1 Q-6,-4 -3,-4 H3 Q6,-4 6,-1 V4 Z"/></g>
+</defs>
+<rect width="400" height="420" fill="#fff"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#102E69">Marktformen: Wie viele sind da?</text>
+
+<!-- Spaltenköpfe -->
+<g fill="#102E69">
+<use xlink:href="#p" x="122" y="58"/><use xlink:href="#p" x="136" y="58"/><use xlink:href="#p" x="150" y="58"/><use xlink:href="#p" x="164" y="58"/><use xlink:href="#p" x="178" y="58"/>
+<use xlink:href="#p" x="236" y="58"/><use xlink:href="#p" x="252" y="58"/><use xlink:href="#p" x="268" y="58"/>
+<use xlink:href="#p" x="350" y="58"/>
+</g>
+<g font-size="15" font-weight="700" fill="#102E69" text-anchor="middle">
+<text x="148" y="84">viele</text><text x="252" y="84">wenige</text><text x="350" y="84">einer</text>
+</g>
+
+<!-- Zeilenköpfe -->
+<rect x="4" y="96" width="88" height="112" rx="8" fill="#F3F4F6" stroke="#C7CCD4" stroke-width="1.5"/>
+<text x="48" y="148" text-anchor="middle" font-weight="700" fill="#102E69">Anbieter</text>
+<text x="48" y="166" text-anchor="middle" font-size="13" fill="#4B5563">(verkaufen)</text>
+<rect x="4" y="214" width="88" height="112" rx="8" fill="#F3F4F6" stroke="#C7CCD4" stroke-width="1.5"/>
+<text x="48" y="266" text-anchor="middle" font-size="13" font-weight="700" fill="#102E69">Nachfrager</text>
+<text x="48" y="284" text-anchor="middle" font-size="13" fill="#4B5563">(kaufen)</text>
+
+<!-- Polypol -->
+<rect x="98" y="96" width="100" height="230" rx="8" fill="#E7F3E3" stroke="#2F7A22" stroke-width="2"/>
+<text x="148" y="190" text-anchor="middle" font-size="16" font-weight="700" fill="#2F7A22">Polypol</text>
+<text x="148" y="212" text-anchor="middle" font-size="13" fill="#1F5A16">viele auf</text>
+<text x="148" y="229" text-anchor="middle" font-size="13" fill="#1F5A16">beiden Seiten</text>
+<text x="148" y="256" text-anchor="middle" font-size="13" fill="#1F5A16">z. B. Börse</text>
+
+<!-- Oligopol -->
+<rect x="204" y="96" width="96" height="230" rx="8" fill="#E8EEFC" stroke="#1D4ED8" stroke-width="2"/>
+<text x="252" y="190" text-anchor="middle" font-size="16" font-weight="700" fill="#1D4ED8">Oligopol</text>
+<text x="252" y="212" text-anchor="middle" font-size="13" fill="#1D4ED8">wenige</text>
+<text x="252" y="239" text-anchor="middle" font-size="13" fill="#1D4ED8">z. B.</text>
+<text x="252" y="256" text-anchor="middle" font-size="13" fill="#1D4ED8">Tankstellen</text>
+
+<!-- Monopole -->
+<rect x="306" y="96" width="90" height="112" rx="8" fill="#FDEEE4" stroke="#C2410C" stroke-width="2"/>
+<text x="351" y="120" text-anchor="middle" font-size="13" font-weight="700" fill="#C2410C">Angebots-</text>
+<text x="351" y="137" text-anchor="middle" font-size="13" font-weight="700" fill="#C2410C">monopol</text>
+<text x="351" y="162" text-anchor="middle" font-size="13" fill="#7C2D12">1 Anbieter,</text>
+<text x="351" y="179" text-anchor="middle" font-size="13" fill="#7C2D12">viele Käufer</text>
+<rect x="306" y="214" width="90" height="112" rx="8" fill="#FDEEE4" stroke="#C2410C" stroke-width="2"/>
+<text x="351" y="234" text-anchor="middle" font-size="13" font-weight="700" fill="#C2410C">Nachfrage-</text>
+<text x="351" y="250" text-anchor="middle" font-size="13" font-weight="700" fill="#C2410C">monopol</text>
+<text x="351" y="270" text-anchor="middle" font-size="13" fill="#7C2D12">1 Käufer,</text>
+<text x="351" y="286" text-anchor="middle" font-size="13" fill="#7C2D12">viele Anbieter</text>
+<text x="351" y="304" text-anchor="middle" font-size="13" fill="#7C2D12">z. B.</text>
+<text x="351" y="319" text-anchor="middle" font-size="13" fill="#7C2D12">Bundeswehr</text>
+
+<!-- Fußzeile -->
+<rect x="4" y="340" width="392" height="70" rx="10" fill="#F9FAFB" stroke="#102E69" stroke-width="2"/>
+<text x="200" y="363" text-anchor="middle" font-weight="700" fill="#102E69">Gezählt wird auf beiden Marktseiten.</text>
+<text x="200" y="383" text-anchor="middle" font-size="13" fill="#222">Oligopol und Monopol: auf einer</text>
+<text x="200" y="400" text-anchor="middle" font-size="13" fill="#222">ODER auf beiden Seiten möglich</text>
+</svg>
