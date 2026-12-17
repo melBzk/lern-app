@@ -728,8 +728,9 @@ const kernFragen = f => { const nrs = new Set(kernModule(f).map(m => m.nr)); ret
 function klausurQuiz(f, nurFehler) {
   const list = kernFragen(f);
   if (nurFehler) return startQuiz("Klausur · Fehler", shuffle(list.filter(isWrongLast)).slice(0, 20));
-  const rang = Q => isWrongLast(Q) ? 0 : isDue(Q) ? 1 : isNew(Q) ? (neuErlaubt(Q) ? 2 : 9) : 3;
-  const pick = [0, 1, 2, 3].flatMap(r => shuffle(list.filter(Q => rang(Q) === r))).slice(0, 20);
+  // kurz vor der Klausur auch neue Fragen ungelesener Themen (zuletzt), damit das Quiz alle Klausur-Themen abdeckt
+  const rang = Q => isWrongLast(Q) ? 0 : isDue(Q) ? 1 : isNew(Q) ? (neuErlaubt(Q) ? 2 : 4) : 3;
+  const pick = [0, 1, 2, 3, 4].flatMap(r => shuffle(list.filter(Q => rang(Q) === r))).slice(0, 20);
   if (pick.length) startQuiz("Klausur-Quiz", shuffle(pick));
   else alert("Lies zuerst ein paar Spickzettel – danach gibt es hier Fragen dazu.");
 }

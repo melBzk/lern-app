@@ -4651,6 +4651,14 @@ registerFach({
   // Symbole je Thema: eigene Zeichnungen (werkzeuge/IKONEN.md), Datei ikonen/kwisit-<d>.svg
   ikonen: Object.fromEntries(Object.keys(themen).map(d => [d, "ikonen/kwisit-" + d + ".svg"])),
   fragen: FRAGEN,
+  // Klausur-Fokus (Stufe je Lernmodul: material/KWISIT/klausur_fokus.md)
+  klausur: {
+    datum: "2026-12-18", text: "Fr 18.12. mittags",
+    plan: [
+      { tag: "2026-12-17", name: "Do 17.12.", text: "Spickzettel der Klausur-Themen durchblättern · zuerst Güter, Informationsmanagement, PESTEL, Managementkreislauf · Klausur-Quiz · Fehler üben" },
+      { tag: "2026-12-18", name: "Fr 18.12. vormittags", text: "Probeklausur im Chat · nur noch Fehler üben · nichts Neues lesen · ruhig bleiben 🍀" }
+    ]
+  },
   bloecke: [
     { name: "Tag 1 · Ausbildung und Umschulung, Arbeits-, Gesundheits- und Umweltschutz, Betriebsrat, Tarifverträge", datum: "08.12.", tag: "2026-12-08", themen: LM_TAG1, ikon: "ikonen/kwisit-tag1.svg" },
     { name: "Tag 2 · Soziale Sicherung: Sozialversicherung (Kranken-, Pflege-, Arbeitslosen-, Unfall-, Rentenversicherung), Grundsicherung, Beiträge, Generationenvertrag, Dreischichtenmodell · Wirtschaft: Kreislauf, BIP, Inflation · Unternehmen und Betrieb · Rechtsformen · Vollmachten (Prokura, Handlungsvollmacht) · Unternehmenszusammenschlüsse", datum: "09.12.", tag: "2026-12-09", themen: LM_TAG2.concat(LM_TAG2_WI, LM_TAG2_RF), ikon: "ikonen/kwisit-tag2.svg" },

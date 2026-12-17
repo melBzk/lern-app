@@ -92,6 +92,7 @@ function heuteView() {
         <div class="name"><b>${esc(bs.name)}</b>
           <div class="meta">${esc(bs.kuerzel)} · ${esc(bl.lfName)} ${esc(bl.kurz)}</div>
           <div>${bl.pruefung.map(chip).join("")}</div></div><div class="chev">›</div></div>
+      ${bf && klausurAktiv(bf) ? `<button class="btn primary" id="uklausur">🎯 Klausur ${esc(bf.name)}: ${esc(bf.klausur.text)} <small>${tageText(bf)} · Klausur-Quiz und Spickzettel · nur die ${kernModule(bf).length} Klausur-Themen</small></button>` : ""}
       ${wb ? `<button class="btn primary" id="weiterbei">${ikonKlein(modulIkon(wb))} Weiter bei: ${esc(wb.titel)} <small>${esc(weiterInfo(wb))}</small></button>
         <button class="btn ghost" id="waehlen">📚 Thema wählen <small>alle Themen von ${esc(bf.name)} nach Bereichen</small></button>`
         : letzterTag ? `<button class="btn primary" id="tag">📖 Neu: ${esc(letzterTag.b.name)} <small>${esc(letzterTag.f.name)} · ${letzterTag.b.themen.length} Themen</small></button>`
@@ -121,6 +122,7 @@ function heuteView() {
 
   on("baustein", () => go(lfView, bl));
   on("tag", () => go(blockView, letzterTag.f, letzterTag.i));
+  on("uklausur", () => go(klausurView, bf));
   on("weiterbei", () => go(kartenView, wb));
   on("waehlen", () => {
     go(lfView, bl);
